@@ -77,6 +77,8 @@ on the first trip.**
 - **Too-short ladder.** A tech fell from an 8-ft A-frame while covering a photocell. Use the right height
   ladder or a lift (case study *Too-Short Ladder at a Wall Fixture*).
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## Paperwork and photos at close-out
 
 - Work order: what you did, with **exact part codes**, ending "see return" if more is needed.

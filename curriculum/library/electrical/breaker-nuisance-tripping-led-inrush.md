@@ -65,6 +65,7 @@ also stresses relay and contactor contacts.
 2. **De-energize, LOTO, verify absence of voltage.** Disconnect the load at the panel and test
    the circuit's insulation resistance (with drivers/electronics disconnected or per your
    procedure) to rule out a fault. Expected: high readings (megohms or higher), no short.
+   > **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
 3. **(Qualified, energized, with PPE)** Measure running current with a clamp meter.
    Expected: no more than **80%** of the breaker rating for continuous lighting loads
    (e.g. 16 A or less on a 20 A breaker).

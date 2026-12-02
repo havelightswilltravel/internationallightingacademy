@@ -40,6 +40,8 @@ neutral tied to another circuit, or a neutral-to-ground connection downstream. A
 
 ## Getting an Accurate Reading
 
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live. The same rule applies to clamp-meter current readings on energized conductors.
+
 1. **Select the function** (A AC, A DC, or A AC+DC) and range.
 2. **Zero the meter** if measuring DC (Hall-effect clamps drift; press the zero button with
    the jaws closed and away from conductors).
@@ -62,6 +64,8 @@ lighting load measurements.
 
 ## Inrush Measurement
 
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
+
 LED drivers draw a very brief, very high **inrush current** when first energized — often
 many times their running current for a fraction of a millisecond. Many clamp meters have an
 **inrush** function that captures the peak over the first moments after switch-on. Use it
@@ -75,6 +79,8 @@ detail. At this level, recognize the
 symptom and capture the data for your lead.
 
 ## Using Load Readings
+
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
 
 ### Checking circuit loading
 

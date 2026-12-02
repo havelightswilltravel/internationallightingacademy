@@ -96,6 +96,8 @@ This is skill LT2-S08.
 11. **Document** components replaced, voltage tap used, and capacitor reading of the old unit.
 12. **Dispose** of the lamp as universal waste; recycle ballast per company policy.
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## When to Recommend LED Instead
 
 A failed HID ballast kit plus lamp is often a significant fraction of the cost of an LED

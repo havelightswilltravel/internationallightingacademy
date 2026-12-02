@@ -136,8 +136,8 @@ contact point = base 3 ft out.** That is about a 75-degree angle.
    (over 30 ft, so every 32-ft ladder) take **two people**.
    - **Walk it up:** lay the ladder on the ground with its feet against the base of the wall
      (or with a second person "footing" the bottom rung). Lift the top end over your head and
-     walk toward the wall, hand over hand on the rungs, until the ladder is upright. Then pull
-     the base out to the 4:1 position. Lower it the same way in reverse.
+     walk toward the wall, hand over hand on the rungs, until the ladder is upright. Lower it
+     the same way in reverse.
    - Keep the ladder **close to vertical** while you move it a short distance, and never let
      it lean away from you where you cannot hold it.
 2. Move the base out to the 4:1 position; on soft ground, **use the spur spikes**.

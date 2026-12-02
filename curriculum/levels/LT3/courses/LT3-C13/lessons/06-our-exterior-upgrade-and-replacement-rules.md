@@ -112,6 +112,8 @@ Before anyone trims, check three things:
 
 Take before-and-after photos and note what you trimmed and that the customer approved it.
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## HID Calls
 
 Metal halide ballasts in the common wattages are no longer stocked. For a failed HID fixture,

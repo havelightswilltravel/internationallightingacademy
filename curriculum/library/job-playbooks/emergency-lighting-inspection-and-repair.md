@@ -74,6 +74,8 @@ marshal or insurance inspector, so the paperwork is the product.
   wiring after the breaker was off (case study *Live Wiring in "Dead" Fixtures*).
 - **Removed batteries in the trash.** Recycle them; write chemistry and weight on the work order.
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## Paperwork and photos at close-out
 
 - Completed spreadsheet: header (site, S/O number, contact), one row per unit, required fields for every

@@ -16,8 +16,8 @@ video_suggestion: >
 Lessons 1 to 4 explained how LED drivers work and how to match a replacement. This lesson adds
 what our company has learned in the field over the last few years - at our monthly meetings, the
 LED agenda items keep coming back to three things: **drivers are getting harder to match**,
-**new fixtures are often the better buy**, and **the write-up decides which option the customer
-gets.**
+**new fixtures are often the better buy**, and **when the office decides, the write-up decides
+which option the customer gets.**
 
 ## The Market Has Flipped
 
@@ -33,14 +33,19 @@ Two trends have changed how we service LED fixtures:
 > wall pack - but the driver comes with little or no warranty while the new fixture comes with a
 > multi-year warranty. Real prices come from the office, never from this lesson.
 
-The result: on many building-mounted fixtures, **a new fixture is the better value for the
-customer.** That is the customer's decision, guided by the office - but the office can only offer
-it if your write-up includes what is needed to price both options.
+The result: on many fixtures, **a new fixture is the better value for the customer**, and our
+company's decision guide (taught in full in the Repair or Replace course) builds that in:
 
-> **Draft policy:** the company is deciding whether to stock a few standard, field-selectable
-> fixtures on the trucks so these swaps can be done on the first visit. Until that's final, use
-> the *Repair or Replace?* decision card in the Troubleshooting Library (LED category) to frame
-> the choice with your supervisor and the customer.
+| Failed LED driver in... | What you do |
+|---|---|
+| Interior 2x4 or 2x2 lay-in or surface-mount troffers, cans and downlights | **Replace the fixture, not the driver**, using the lay-in or can fixture stocked on your vehicle |
+| An interior fixture in a specialized setting (high-end retail, decorative fixture) | Gather photos and label information on both the driver and the fixture; the office decides |
+| Exterior wall packs and pole fixtures up to 150 W | Check for a **matching stocked driver** first; if there is none, replace the fixture with the one on your vehicle |
+| Decorative exterior fixtures, or any fixture you have no replacement for on the vehicle | Gather photos and information on both the driver and the fixture; the office decides |
+
+When the office decides, it can only offer the best option if your write-up includes what is needed
+to price both a driver and a fixture. Use the *Repair or Replace?* decision card in the
+Troubleshooting Library (LED category) on site.
 
 ## What to Capture When You Write Up a Driver
 
@@ -88,8 +93,9 @@ correctly:
 > overheat the fixture (Lesson 1).
 
 Programmable drivers and new fixtures overlap in price. Where a whole fixture costs about the same
-as a programmable driver and comes with a better warranty, our company may stock fixtures
-instead of drivers - another reason your write-ups must include fixture information.
+as a programmable driver and comes with a better warranty, a fixture is the better stock item -
+which is why our vehicles carry lay-in and can fixtures for interior driver failures, and why your
+write-ups must include fixture information.
 
 ## Diagnose Before You Replace
 
@@ -103,6 +109,7 @@ a fixture strobing.
 ## Key Takeaways
 
 - Replacement drivers are getting costlier and harder to match; new fixtures often come with five-year or longer warranties.
+- Interior troffers and cans with a failed driver get the fixture from your vehicle; exterior fixtures up to 150 W get a stocked driver if one matches, otherwise the fixture; everything else is written up for the office.
 - Every driver write-up needs the full part code, label photos, the output connector, fixture label, a full-elevation photo and a count of matching fixtures.
 - Check exterior wall packs for emergency battery units before anything is quoted.
 - Program programmable drivers unpowered, to the original output current, then mark and record the setting.

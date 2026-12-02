@@ -1,9 +1,9 @@
 code: LT2-C03
 title: Project Readiness
 order: 3
-estimated_hours: 4.5
+estimated_hours: 5
 description: |
-  Teaches technicians to shift gears from troubleshooting service calls to working retrofit and fixture-replacement projects. Built from the company's own project specifics sheets and project checklists, the course explains why projects are a different animal, walks through every section of a project specifics sheet and why it matters, lists the questions a tech should answer before kickoff without being reminded, sets out the kickoff-day and daily routine (game plan with the site contact, before photos, material counts, crew flow, production tracking, quality checks, documentation, customer communication, recycling and the daily recap), and covers closeout (final counts, leftover and recycle material, punch list, sign-off and feedback), and shows how to load the truck from the project specifics sheet and the company's load lists. Anonymized case studies from past company projects show what went wrong and how to prevent it. Group relamping is retired; lessons from older relamp jobs are applied to retrofits and fixture replacement. Crew leads continue in LT5-C07 Lesson 5 (Mobilizing a Large Job) and LT5-C04.
+  Teaches technicians to shift gears from troubleshooting service calls to working retrofit and fixture-replacement projects. Built from the company's own project specifics sheets and project checklists, the course explains why projects are a different animal, walks through every section of a project specifics sheet and why it matters, lists the questions a tech should answer before kickoff without being reminded, sets out the kickoff-day and daily routine (game plan with the site contact, before photos, material counts, crew flow, production tracking, quality checks, documentation, customer communication, recycling and the daily recap), and covers closeout (final counts, leftover and recycle material, punch list, sign-off and feedback), shows how to load the truck from the project specifics sheet and the company's load lists, and teaches when a technician may stop a job for safety without permission, when calling a job for efficiency or quality needs the manager's buy-off, and how to regroup without leaving a critical fixture out. Anonymized case studies from past company projects show what went wrong and how to prevent it. Group relamping is retired; lessons from older relamp jobs are applied to retrofits and fixture replacement. Crew leads continue in LT5-C07 Lesson 5 (Mobilizing a Large Job) and LT5-C04.
 objectives:
 - Explain how a project differs from a service call and what the project mindset requires
 - Describe each section of a project specifics sheet and why it matters
@@ -20,6 +20,9 @@ objectives:
 - >-
   Load the vehicle for a project from the project specifics sheet and the company load list, scaling quantities
   and following the recycling rules
+- >-
+  Stop a job for safety without permission, get the manager's buy-off before calling a job for efficiency
+  or quality, and regroup without leaving a critical fixture out
 lessons:
 - 01-projects-are-a-different-animal.md
 - 02-the-project-specifics-sheet.md
@@ -27,6 +30,7 @@ lessons:
 - 04-running-the-project-day.md
 - 05-closing-out-and-lessons-learned.md
 - 06-loading-for-the-job-company-load-lists.md
+- 07-calling-a-job-stop-for-safety-and-regroup.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
@@ -342,11 +346,52 @@ quiz:
       Knowing when a job needs a project-style vehicle or a trailer, with room for ladders, lifts, material
       and recycle, and arranging it in advance, is the critical point of planning the load.
     ref: LT2-C03 Lesson 6
-lessons_to_add:
-- title: 'Calling a Job: Stop for Safety, Regroup, and When You Need Your Manager''s OK'
-  hours: 0.5
-  covers: >-
-    Full authority to stop a job for a safety concern, no permission needed; for problems with efficiency
-    or quality (wrong labor, materials or equipment), get your manager's buy-off before calling the job,
-    then regroup so the next trip is productive. Never leave a critical fixture out without a plan agreed
-    with the site manager. Real examples from our safety meetings.
+  - id: LT2-C03-Q21
+    type: single
+    q: >-
+      During a store retrofit, you see shoppers walking under the lift basket at the entrance. What do you do?
+    choices:
+    - Call your manager and wait for permission to stop
+    - Keep working but move faster
+    - >-
+      Stop the work and make the area safe right away, then tell the site contact and your supervisor;
+      no permission is needed
+    - Ask the shoppers to be careful
+    answer: 2
+    explanation: >-
+      Anyone has full authority to stop a job for a safety reason, with no permission needed. Make it safe,
+      inform the site contact and supervisor, fix the cause, then restart.
+    ref: Our company policy
+  - id: LT2-C03-Q22
+    type: single
+    q: >-
+      The delivered kits do not match the fixtures and the crew cannot finish the area as planned. Before
+      sending the crew home, you should
+    choices:
+    - Send them home; anyone may call a job for any reason
+    - >-
+      Call your manager for buy-off, giving the whole picture and the work that can still be done
+    - Install the wrong kits anyway
+    - Leave without telling the site contact
+    answer: 1
+    explanation: >-
+      Calling a job for efficiency or quality reasons (wrong labor, materials or equipment) needs the
+      manager's buy-off first.
+    ref: Our company policy
+  - id: LT2-C03-Q23
+    type: single
+    q: >-
+      You are calling a job for the day, and one fixture over the store's entrance is still down. What
+      must happen before you leave?
+    choices:
+    - Nothing; it will be fixed on the return trip
+    - >-
+      Discuss a plan with the site manager, such as taking parts or a fixture from a less critical
+      location, and record it
+    - Leave a note on the door
+    - Tell the next crew
+    answer: 1
+    explanation: >-
+      Never leave the site with a critical fixture out unless you have discussed a plan with the site
+      manager.
+    ref: Our company policy

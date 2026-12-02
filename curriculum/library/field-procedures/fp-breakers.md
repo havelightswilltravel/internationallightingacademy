@@ -33,6 +33,8 @@ review_interval_months: 12
 
 ## Company troubleshooting procedure
 
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live. This includes clamp-meter readings on energized conductors.
+
 1. **Check the load against the breaker's amperage tolerance.** Add up the connected lighting load (fixture wattage or amps). A continuous lighting load should generally not exceed about 80% of the breaker rating (e.g., about 16 A on a 20 A breaker). Clamp-on measurement on the conductor requires opening the dead front - **qualified persons only**, under an electrician's supervision.
 2. **If the breaker trips intermittently while the load is within tolerance, replace the breaker under an electrician's supervision, or write it up for an electrician to replace it.**
 3. **Check for loose connections and overheating** of wire, breaker and panel - look and feel the outside of the panel cover; an infrared thermometer helps. Inside the panel is **qualified persons under an electrician's supervision only; otherwise write it up.**

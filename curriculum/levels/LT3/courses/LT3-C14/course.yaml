@@ -2,10 +2,145 @@ code: LT3-C14
 title: Traffic, Public Areas and Night Work
 order: 14
 estimated_hours: 2
-status: to be written
 description: >-
-  Cones and barricades, working in parking lots and drive lanes, spotters and flaggers, high-visibility
-  gear, lighting the work area at night, never leaving equipment unattended or ladders standing in a public
-  area, and keeping the public out from under the work.
-objectives: []
-lessons: []
+  Teaches technicians to control the work area where the public is: parking lots, drive lanes, store
+  entrances and lobbies, often at night. A short first lesson gives our company's traffic rule (we follow
+  the MUTCD, and if we park in the street the required traffic control must be in place) and the basic
+  parts of a street work zone. Most of the course covers public areas (cones and barricades, drop zones,
+  spotters, never leaving equipment unattended or ladders standing, keeping the public out from under the
+  work) and night work (lighting the work area, glare, high-visibility apparel, retroreflective devices,
+  energized exterior circuits and fatigue).
+objectives:
+- State our company's traffic rule and choose to stay out of the street when the work can be reached another way
+- Describe the parts of a short-duration street work zone and when permits, flaggers and Class 2 or 3 hi-vis are required
+- Plan and set up a parking-lot or store work zone that covers the full fall zone and leaves a clear path for the public
+- Apply the rules for unattended equipment, standing ladders and critical fixtures in public areas
+- Light a night work area without glaring drivers, and make the crew and zone visible with hi-vis and retroreflective devices
+- Recognize fatigue and act on it, including speaking up and stopping work
+lessons:
+- 01-parking-in-the-street-traffic-control-basics.md
+- 02-working-in-parking-lots-and-public-areas.md
+- 03-night-work-lighting-visibility-hi-vis-and-fatigue.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 8
+  questions:
+  - id: LT3-C14-Q01
+    type: single
+    q: What is our company's rule for parking a service truck in a public street to reach a pole light?
+    choices:
+    - Park with the beacons on; nothing else is needed for short jobs
+    - Follow the MUTCD; if you park in the street, the required traffic control measures must be in place, or you do not park there
+    - Only park in the street at night when traffic is light
+    - Ask a store employee to watch traffic
+    answer: 1
+    explanation: >-
+      Our company follows the general federal rules (MUTCD). If the required traffic control cannot be in
+      place, do not park in the street; call your supervisor.
+    ref: Our company policy; MUTCD Part 6
+  - id: LT3-C14-Q02
+    type: single
+    q: >-
+      A pole light at a property's edge can be reached either from the street or, with a lift that has more
+      outreach, from inside the parking lot. Which choice best applies the hierarchy of controls?
+    choices:
+    - Park in the street and add extra cones
+    - Use the lift with more outreach from the parking lot, keeping the crew out of the street
+    - Park in the street with a flagger
+    - Work from a ladder on the sidewalk
+    answer: 1
+    explanation: >-
+      Eliminating the exposure to street traffic beats any cone or sign.
+  - id: LT3-C14-Q03
+    type: single
+    q: What class of high-visibility apparel does the MUTCD require for workers in the right-of-way of a road?
+    choices:
+    - Any bright-colored shirt
+    - ANSI/ISEA 107 Class 1
+    - ANSI/ISEA 107 Class 2 or 3
+    - Hi-vis is optional on roads
+    answer: 2
+    explanation: >-
+      Workers in the right-of-way exposed to traffic wear Performance Class 2 or 3. Class 3 adds visibility
+      and is often recommended at night.
+    ref: MUTCD Part 6; ANSI/ISEA 107
+  - id: LT3-C14-Q04
+    type: single
+    q: >-
+      You are replacing a pole head from a lift in a busy lot. Where do the cones and caution tape need to
+      go?
+    choices:
+    - Only around the base of the lift
+    - Around the lift, the truck and the whole drop zone below the work, with a clear path for people to walk around
+    - Nowhere; the lift's lights are enough
+    - Only at the lot entrance
+    answer: 1
+    explanation: >-
+      The barricade covers everything that could fall or move, and drivers and walkers should never have
+      to guess where to go.
+  - id: LT3-C14-Q05
+    type: single
+    q: You need to step away from a ladder at a store entrance for two minutes to get a part. What do you do?
+    choices:
+    - Leave it standing; it is only two minutes
+    - Ask a customer to watch it
+    - Take the ladder down and stow it, and secure any other equipment
+    - Put a cone next to it
+    answer: 2
+    explanation: >-
+      Never leave equipment unattended in a public area unless secured, and never leave a ladder standing.
+    ref: Our company policy
+  - id: LT3-C14-Q06
+    type: single
+    q: You are setting work lights for a night repair in a parking lot. How should they be aimed?
+    choices:
+    - Toward the lot entrance so drivers can see the work zone
+    - Down at the work and the walking path, away from traffic
+    - Straight up so the light spreads
+    - At the crew's faces so they are visible
+    answer: 1
+    explanation: >-
+      Light the work, not the drivers. Glare can blind drivers and your own crew.
+  - id: LT3-C14-Q07
+    type: single
+    q: >-
+      Exterior lights on a photocontrol are on at night. You need to open a fixture. What de-energizes the
+      circuit?
+    choices:
+    - Covering the photocontrol so the lights turn off
+    - Pulling the photocontrol out of its receptacle
+    - Locking out the breaker or disconnect and verifying absence of voltage
+    - Waiting until the time clock turns the lights off
+    answer: 2
+    explanation: >-
+      Photocontrols, contactors and time clocks are control devices, not disconnects. Lock out and verify.
+  - id: LT3-C14-Q08
+    type: single
+    q: >-
+      At 4 am on a night job you notice you are rereading the same label and your eyes are closing. What is
+      the right action?
+    choices:
+    - Drink more coffee and finish the last pole quickly
+    - Say so, take a break, and if you are still unsafe, stop and call your supervisor; do not drive while impaired by fatigue
+    - Keep working; fatigue only matters when driving
+    - Let your partner do the work while you sleep in the lift
+    answer: 1
+    explanation: >-
+      Fatigue is a hazard. Speak up, rest, and stop for safety; no permission is needed to stop.
+  - id: LT3-C14-Q09
+    type: multi
+    q: >-
+      You are planning a 9 pm to 2 am pole repair in a shopping-center lot. Which belong in your plan before
+      you leave the shop? (Select all that apply.)
+    choices:
+    - Enough cones with retroreflective collars and work lights for the zone
+    - Class 2 or 3 hi-vis for everyone on the ground
+    - Who is spotting while the lift moves
+    - Deciding on site whether a critical fixture can be left out overnight without telling anyone
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Equipment, hi-vis and roles are planned ahead. A critical fixture is never left out without a plan
+      discussed with the site manager.

@@ -105,6 +105,8 @@ supervisor — the AHJ may care.
 - On the work order, record the old and new part numbers, settings (output current, DIP
   positions), and test results. Attach photos.
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## Common Mistakes
 | Mistake | Result |
 |---|---|

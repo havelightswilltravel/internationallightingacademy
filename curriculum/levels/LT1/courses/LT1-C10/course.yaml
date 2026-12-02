@@ -85,11 +85,11 @@ quiz:
     type: single
     q: Which wire is larger in diameter?
     choices:
+    - 12 AWG
     - 18 AWG
     - 14 AWG
-    - 12 AWG
     - They are all the same size
-    answer: 2
+    answer: 0
     explanation: In the AWG system, the smaller the number, the bigger the wire; 12 AWG is the largest here.
   - id: LT1-C10-Q05
     type: single
@@ -118,10 +118,10 @@ quiz:
     q: You are driving small sheet-metal screws into a fixture with a drill/driver. How should it be set?
     choices:
     - Speed 2, clutch on the drill symbol
-    - Speed 1, clutch on a low number so it slips before stripping the screw
     - Any speed, clutch on the highest number
     - Reverse, so the screw does not over-tighten
-    answer: 1
+    - Speed 1, clutch on a low number so it slips before stripping the screw
+    answer: 3
     explanation: >-
       Low speed gives more control and power for driving, and a low clutch setting slips before the
       screw strips or snaps. The drill symbol turns the clutch off for drilling holes.
@@ -155,11 +155,11 @@ quiz:
     type: single
     q: A ratchet strap has no readable tag. What do you do?
     choices:
-    - Use it for light loads only
     - Do not use it; without the tag you cannot know its working load limit
+    - Use it for light loads only
     - Use two of them to be safe
     - Tie a knot in it to make it stronger
-    answer: 1
+    answer: 0
     explanation: >-
       The tag shows the working load limit. No tag, no use. Knots weaken a strap and are never used to
       shorten or repair one.
@@ -217,11 +217,11 @@ quiz:
     type: single
     q: Which statement about a utility knife is correct?
     choices:
+    - Retract the blade every time you set it down, and cut away from your body
     - It is the fastest way to strip wire
     - Cut toward yourself for better control
-    - Retract the blade every time you set it down, and cut away from your body
     - A dull blade is safer because it cuts less
-    answer: 2
+    answer: 0
     explanation: >-
       Cut away from your body and retract the blade every time. Dull blades need more force and slip
       more. Never strip wire with a knife.

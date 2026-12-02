@@ -51,6 +51,8 @@ Why drivers fail (find the cause, or the new driver will fail too):
 
 ## Step-by-step diagnosis
 
+> **Our rule:** Before you replace a driver, check our repair-or-replace decision guide. Interior lay-in and surface-mount troffers and cans/downlights with a failed driver get the **fixture stocked on your vehicle**, not a new driver, unless the fixture is in a specialized setting (high-end retail, decorative). Exterior wall packs and pole fixtures up to 150 W get a **matching stocked driver** if there is one, otherwise the fixture on your vehicle. For anything else, gather photos and information on both the driver and the fixture and let the office decide.
+
 1. Confirm the driver is the problem: good input voltage, dim leads tested open
    (separated and capped), and no or abnormal output (see *LED Fixture Will Not Turn On*).
 2. **De-energize, LOTO, verify absence of voltage.** Photograph the driver label and the
@@ -82,6 +84,8 @@ Why drivers fail (find the cause, or the new driver will fail too):
    the LED load within the driver's range and stable; light output matches neighboring fixtures.
 7. Test dimming across the full range, and test the sensor/emergency function if present.
 8. If the old driver failed from heat, surge or water, correct or report that cause.
+
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
 
 ## When to escalate
 

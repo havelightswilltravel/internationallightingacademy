@@ -108,6 +108,8 @@ lamp type/quantity or LED emergency output power and voltage range.
   emergency units, and the replacements cost far more. Check each label or test button and list EM
   units separately.
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## When to Escalate
 
 - No line voltage at the unit and the circuit must be traced inside the panel or walls

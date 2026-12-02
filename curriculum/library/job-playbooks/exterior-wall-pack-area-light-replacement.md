@@ -75,6 +75,8 @@ whole lot on a project.
 - **Front-end swing.** One of our lift trucks was totaled when its bucket caught a structure during a
   turn. Watch your swing and use an observer to back (case study *Lift Truck Totaled on a Turn*).
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## Paperwork and photos at close-out
 
 - Measured voltage and location for every fixture; photocell disconnected (yes/no); function tested or

@@ -7,7 +7,7 @@ last_reviewed: 2026-11-05
 review_interval_months: 12
 ---
 
-> **DRAFT POLICY: pending company decision (Discussion 002).** Use this card to frame the conversation with your supervisor and the customer until the company sets its final rule.
+> **Our company decision guide.** This card follows our company's repair-or-replace rules (taught in the Repair or Replace course). A licensee sets its own rules.
 
 ## When to use this card
 An LED fixture has failed and you have **diagnosed the cause**: the driver, the LED board, the supply or the controls. You still need to decide whether to repair it (replace the driver or board) or replace the whole fixture.
@@ -22,20 +22,22 @@ Never swap a fixture without knowing why it failed. If the supply, a photocell, 
 | # | Question | If yes |
 |---|---|---|
 | 1 | Is the fixture under manufacturer warranty? | Follow the warranty process (record the model, date code and photos) |
-| 2 | Does the property have an **approved standard replacement** for this fixture type? | Install the standard model if the driver isn't on the truck or the fixture is past mid-life |
-| 3 | Is the right driver on the truck, the fixture in good condition, and matching the look important? | Replace the driver |
-| 4 | Would the driver cost more than about half of a standard replacement fixture, or does it need to be ordered (a return trip)? | Recommend replacing the fixture with the standard model, set to match output and color |
-| 5 | Still unsure? | Give the customer the choice on the spot, with both options and the return-trip impact. Record their answer as the property's standing preference |
+| 2 | Is it an **interior** 2x4 or 2x2 lay-in or surface-mount troffer, or a can/downlight, with a failed driver, and not in a specialized setting (high-end retail, decorative fixture)? | **Replace the fixture, not the driver**, with the lay-in or can fixture stocked on your vehicle |
+| 3 | Is it an **exterior** wall pack or pole fixture **up to 150 W**? | Check for a **matching stocked driver** first. If there is none, replace it with the fixture on your vehicle |
+| 4 | Is it decorative, in a specialized setting, larger, costly or delicate, discontinued, or something you have no replacement for on the vehicle? | Do not decide on site. Gather photos and label information on **both** the driver and the fixture, and let the office decide |
+| 5 | Is the property's software note or site manager asking for a specific standard product? | Use that product, and put a note in the service software for future service |
 
-*The "about half" threshold is a made-up starting point for discussion, not a company figure.*
+Unless you personally know the correct replacement for a discontinued fixture, do not assume: the office and sales decide.
 
 ## Step 3: Set and record the replacement
 - **Field-selectable fixtures:** set wattage or lumens and color temperature (CCT) to match the neighboring fixtures as closely as possible. Note the settings.
 - **Mounting:** confirm the arm, slip-fitter or bolt pattern matches. Measure first (see the bolt-pattern lesson in the Rigging & Pole Light Removal course).
 - **Record it:** fixture type, old model, new model, settings, location and photo, in the work order and the site's asset inventory (the LED-Era Maintenance & Retrofit/Replacement Planning course).
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## Talking to the customer
-- Lead with **total cost and time**: "I can fix it today with a new fixture, or order the driver and come back."
+- Lead with **total cost and time**: "I can fix it today with the fixture on my vehicle," or, when the office decides, "I've sent the details so the office can price the options."
 - Be honest about **appearance**: the new fixture may look different. Offer to plan a matching row or façade conversion.
 - Never make the swap without approval when the customer has brand or appearance standards.
 

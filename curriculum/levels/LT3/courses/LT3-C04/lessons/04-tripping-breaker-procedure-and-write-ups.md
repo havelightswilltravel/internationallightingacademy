@@ -80,6 +80,8 @@ following lockout/tagout.
 
 ### Stage 4 — Check the load against the rating (the "tolerance" check)
 
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live. This applies to clamp-meter readings on energized conductors too.
+
 11. **Without opening the dead front**, determine the load:
     - Total fixture input watts/VA from nameplates (Lesson 3), **or**
     - Measure current with a clamp meter **at an accessible point outside the panel** where a single

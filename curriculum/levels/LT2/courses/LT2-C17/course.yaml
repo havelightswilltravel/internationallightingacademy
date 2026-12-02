@@ -2,9 +2,129 @@ code: LT2-C17
 title: Professional Associations and Certifications (NALMCO, PLASMA, IES)
 order: 17
 estimated_hours: 1
-status: to be written
 description: >-
-  What the lighting industry associations are, what they offer technicians (certifications such as NALMCO
-  CLT/CLMC, training, events, standards), and how they fit a technician's own growth.
-objectives: []
-lessons: []
+  Introduces the lighting industry associations a technician is most likely to meet: NALMCO for lighting
+  management and maintenance companies and its individual certifications, PLASMA for lighting and sign
+  service companies, and IES as the technical society behind the Lighting Handbook, recommended practices
+  and test methods. Explains what a certification is and is not, how outside credentials fit this
+  program and a technician's own growth, and why technicians must check each association's website for
+  current requirements and fees.
+objectives:
+- Describe in general terms what NALMCO, PLASMA and IES are and what they offer
+- Recognize IES documents used in this program, such as LM-79, LM-80 and TM-21
+- Explain the difference between an association certification, a license and company qualification
+- Find current certification requirements on the association's own website rather than relying on memory
+- Plan a credential as part of personal growth, with the supervisor's input on company support
+lessons:
+- 01-the-lighting-industry-associations.md
+- 02-certifications-and-your-growth.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 8
+  questions:
+  - id: LT2-C17-Q01
+    type: single
+    q: Which association is made up mainly of lighting management and maintenance companies and offers individual certifications such as CLT?
+    choices:
+    - IES
+    - NALMCO
+    - NFPA
+    - DLC
+    answer: 1
+    explanation: >-
+      NALMCO serves lighting management and maintenance companies and offers certifications such as the
+      Certified Lighting Technician (CLT) and Certified Lighting Management Consultant (CLMC).
+    ref: LT2-C17 Lesson 1
+  - id: LT2-C17-Q02
+    type: single
+    q: Which organization publishes the Lighting Handbook and test methods such as LM-79 and LM-80?
+    choices:
+    - PLASMA
+    - OSHA
+    - IES (Illuminating Engineering Society)
+    - NALMCO
+    answer: 2
+    explanation: IES is the technical society that publishes the Lighting Handbook, recommended practices and test methods.
+    ref: LT2-C17 Lesson 1
+  - id: LT2-C17-Q03
+    type: single
+    q: PLASMA is best described as
+    choices:
+    - A federal safety agency
+    - An association of companies that service and maintain lighting and signs, often for multi-site customers
+    - A lamp manufacturer
+    - A state licensing board
+    answer: 1
+    explanation: PLASMA brings together lighting and sign service companies and the customers and contractors they work with.
+    ref: LT2-C17 Lesson 1
+  - id: LT2-C17-Q04
+    type: single
+    q: >-
+      A coworker says a certification costs a certain amount and needs two years of experience. What is the
+      best way to confirm?
+    choices:
+    - Trust the coworker
+    - Check the association's own website for current requirements and fees
+    - Use the numbers from an old training binder
+    - Assume it is free
+    answer: 1
+    explanation: Requirements and fees change. Always check the association's website for current details.
+    ref: LT2-C17 Lesson 1
+  - id: LT2-C17-Q05
+    type: single
+    q: >-
+      You earn an association lighting technician certification. Does it let you take live voltage readings
+      on your own at our company?
+    choices:
+    - Yes, the certification makes you qualified
+    - >-
+      No; your supervisor decides you are qualified after training and evaluation, and live readings follow
+      the qualified-person rules
+    - Yes, but only on exterior fixtures
+    - Only if the customer agrees
+    answer: 1
+    explanation: >-
+      An outside certificate does not make you qualified or authorized for a task at our company. Your
+      supervisor decides, and the PPE and CAT-rated meter rules still apply.
+    ref: Our company policy
+  - id: LT2-C17-Q06
+    type: single
+    q: Which statement about certifications and licenses is true?
+    choices:
+    - An association certification is the same as an electrician's license
+    - >-
+      An association certification does not change what local law allows; work reserved for licensed
+      electricians stays with them
+    - This program leads to a journeyman electrician license
+    - Licenses are issued by lighting associations
+    answer: 1
+    explanation: >-
+      Licenses are government requirements. Certifications do not change scope, and this program does not
+      lead to an electrician's license.
+    ref: LT2-C17 Lesson 2
+  - id: LT2-C17-Q07
+    type: single
+    q: You want to pursue a certification. Which first step fits our program's approach?
+    choices:
+    - Sign up and ask the company to pay later
+    - >-
+      Check what it covers and its current requirements, see how it fits your program level, and ask your
+      supervisor whether our company recommends or supports it
+    - Wait until someone tells you to do it
+    - Skip program courses that overlap with it
+    answer: 1
+    explanation: >-
+      Your growth is in your hands: research it, plan it with dates, and ask your supervisor about company
+      support rather than assuming.
+    ref: LT2-C17 Lesson 2
+  - id: LT2-C17-Q08
+    type: single
+    q: The DesignLights Consortium (DLC) is best known for
+    choices:
+    - Licensing lighting technicians
+    - A list of qualified LED products used by many utility incentive programs
+    - Inspecting aerial lifts
+    - Publishing the National Electrical Code
+    answer: 1
+    explanation: The DLC keeps a qualified products list that many utility incentive programs use.
+    ref: LT2-C17 Lesson 1

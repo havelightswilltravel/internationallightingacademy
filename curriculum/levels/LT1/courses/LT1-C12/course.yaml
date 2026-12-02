@@ -2,16 +2,313 @@ code: LT1-C12
 title: Vehicles, Trailers and Load Securement
 order: 12
 estimated_hours: 6
-status: to be written
 description: >-
-  Daily pre-trip inspection (DVIR) in the fleet app: license and medical card, logs, registration and
-  inspection sticker, registered weight greater than actual, horn, glass, wipers, mirrors, brakes, steering,
-  lights, tires, triangles, fire extinguisher, load covered and secured; the daily boom inspection on
-  lift trucks (battery, leaks and hoses, wiring, ground and platform controls, basket and door, ladder
-  steps, inspection stickers); hooking up, inspecting (coupler, crossed chains, breakaway cable and battery,
-  brake controller, lights) and backing a trailer, with a backing test and supervisor sign-off; knowing
-  vehicle and trailer weights; traffic awareness as part of safe driving; choosing and using the right
-  ratchet straps; minor maintenance (headlight and turn-signal bulbs, battery replacement); cleaning out
-  the vehicle at the end of each day and after each project.
-objectives: []
-lessons: []
+  Builds on the vehicle and driving basics from the Orientation, Safety Culture & PPE course. Technicians
+  learn to run the daily pre-trip and DVIR in the same order every day, do the daily boom inspection on
+  lift trucks, and know their vehicle and trailer weights. They learn the trailers we tow (utility, flatbed,
+  enclosed, scissor-lift, boom-lift and pole trailers), trailer brakes, brake controllers and breakaway
+  systems, how to hitch, inspect, tow, back and unhitch, and how to secure loads with ratchet straps by
+  working load limit and tiedown count. The course closes with defensive driving, the minor maintenance
+  technicians may do, the end-of-day clean-out and daily check-ins when traveling, and a driving and
+  towing test that the supervisor attends and decides.
+objectives:
+- >-
+  Perform and record a complete daily pre-trip inspection (DVIR) and the daily boom inspection on a lift
+  truck, and report defects before driving
+- >-
+  Identify vehicle and trailer weight ratings, keep tongue weight in range and stay within the lowest
+  rating in the towing chain
+- >-
+  Tell braked from unbraked trailers, set a brake controller and check the breakaway system, chains and
+  lights, checking the state rule for brakes with the supervisor
+- Hitch, inspect, tow, back with a spotter and unhitch a trailer safely
+- >-
+  Secure loads with inspected ratchet straps, meeting the working load limit and minimum tiedown rules
+  and the manufacturer's instructions for lifts
+- >-
+  Drive defensively: following distance, blind spots, distraction, fatigue, weather and backing
+- >-
+  Do only the minor maintenance our company allows, clean out the vehicle at the end of each day, and
+  check in with the supervisor daily when traveling
+lessons:
+- 01-the-daily-pre-trip-step-by-step.md
+- 02-daily-boom-inspection-on-lift-trucks.md
+- 03-knowing-your-weights.md
+- 04-trailer-types-and-trailer-brakes.md
+- 05-hitching-inspecting-and-unhitching.md
+- 06-towing-and-backing.md
+- 07-load-securement-and-ratchet-straps.md
+- 08-defensive-driving.md
+- 09-minor-maintenance-and-end-of-day.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT1-C12-Q01
+    type: single
+    q: During your pre-trip, you find a cracked trailer marker lens and a brake light out. What do you do first?
+    choices:
+    - Drive to the job and fix it at lunch
+    - >-
+      Record the defects in the fleet app and report them to your supervisor before the vehicle is used;
+      change the bulb if you can
+    - Ignore the marker lens; only the brake light matters
+    - Ask a coworker to follow you with flashers on
+    answer: 1
+    explanation: >-
+      Defects are reported to your supervisor before the vehicle is used. Bulb changes are minor maintenance
+      you may do; your supervisor decides whether the vehicle can go.
+    ref: Our company policy; 49 CFR 396.11, 396.13
+  - id: LT1-C12-Q02
+    type: single
+    q: On the daily boom inspection, the hydraulic fluid is below the mark. What is correct?
+    choices:
+    - Top it up from the shop's hydraulic oil
+    - Top it up with engine oil if no hydraulic oil is available
+    - Do not fill it; look for leaks, record it and report it to your supervisor and the shop
+    - Ignore it if the boom still works
+    answer: 2
+    explanation: >-
+      Technicians check but do not fill transmission and hydraulic fluid. Low hydraulic fluid usually means a
+      leak, and the lift may need to be red tagged.
+    ref: Our company policy
+  - id: LT1-C12-Q03
+    type: single
+    q: >-
+      Your truck can tow 10,000 lb, but the ball on the hitch is stamped with a 6,000 lb rating. The loaded
+      trailer weighs 7,000 lb. Can you tow it with this setup?
+    choices:
+    - Yes, because the truck is rated for 10,000 lb
+    - No; the lowest-rated part of the chain, here the ball, sets the limit
+    - Yes, if you drive slowly
+    - Yes, if the safety chains are rated for 10,000 lb
+    answer: 1
+    explanation: >-
+      Every part (truck, receiver, ball mount, ball, coupler, chains) has a rating, and the lowest one wins.
+      Use a properly rated ball and check the rest of the chain.
+  - id: LT1-C12-Q04
+    type: single
+    q: A loaded trailer weighs 5,000 lb. About what tongue weight should it have?
+    choices:
+    - 50 to 100 lb
+    - 500 to 750 lb
+    - 1,500 to 2,000 lb
+    - Tongue weight does not matter
+    answer: 1
+    explanation: >-
+      About 10 to 15 percent of the loaded trailer weight. Too little tongue weight (load too far back)
+      causes sway.
+  - id: LT1-C12-Q05
+    type: single
+    q: You are asked to tow a small utility trailer. How do you know whether it must have its own brakes?
+    choices:
+    - Small trailers never need brakes anywhere
+    - >-
+      It depends on the trailer's weight and the rules vary by state: check your state's rule and ask your
+      supervisor
+    - Only trailers carrying lifts need brakes
+    - If the truck has a brake controller, the trailer has brakes
+    answer: 1
+    explanation: >-
+      Brake requirements depend on trailer weight and differ from state to state. Know the loaded weight,
+      check your state's rule and ask your supervisor.
+  - id: LT1-C12-Q06
+    type: single
+    q: Where should the breakaway cable be attached?
+    choices:
+    - To the truck, separately from the safety chains
+    - To one of the safety chains
+    - To the hitch ball
+    - It is optional on short trips
+    answer: 0
+    explanation: >-
+      The breakaway cable attaches to the truck on its own so it pulls the switch only if the trailer really
+      separates, applying the trailer brakes from the breakaway battery.
+  - id: LT1-C12-Q07
+    type: multi
+    q: >-
+      Which must be done before a braked lift trailer moves, under our company rule? (Select all that apply.)
+    choices:
+    - Coupler latched and pinned
+    - Safety chains crossed under the tongue
+    - Brake controller gain set for this load
+    - Jack left down a little for support
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Latched and pinned, chains crossed, breakaway attached with a charged battery, lights working and the
+      controller set. The jack is raised fully and stowed.
+    ref: Our company policy
+  - id: LT1-C12-Q08
+    type: single
+    q: The trailer starts to sway on the highway. What should you do?
+    choices:
+    - Brake hard with the truck
+    - Steer sharply against the sway
+    - >-
+      Ease off the gas, hold the wheel straight, and apply the trailer brakes gently with the controller's
+      manual lever
+    - Speed up to pull the trailer straight
+    answer: 2
+    explanation: >-
+      Hard truck braking and sharp steering make sway worse. Off the gas, wheel straight, gentle trailer
+      braking; then stop and fix the cause.
+  - id: LT1-C12-Q09
+    type: single
+    q: When backing a trailer with your hand at the bottom of the steering wheel, which way do you move your hand?
+    choices:
+    - Opposite to the way you want the trailer to go
+    - In the direction you want the back of the trailer to go
+    - Always to the left first
+    - It does not matter; the trailer follows the truck
+    answer: 1
+    explanation: Hand at the bottom of the wheel, move it the way you want the trailer to go, in small, slow movements.
+  - id: LT1-C12-Q10
+    type: single
+    q: Your spotter disappears from your mirror while you are backing. What do you do?
+    choices:
+    - Keep backing slowly; they are probably fine
+    - Honk and keep going
+    - Back faster to finish before they come back
+    - Stop and do not move until you can see the spotter again
+    answer: 3
+    explanation: >-
+      If you lose sight of your spotter, stop. The spotter stands at the driver's-side rear corner, never
+      directly behind the vehicle.
+  - id: LT1-C12-Q11
+    type: single
+    q: Who decides whether you pass the driving and towing test?
+    choices:
+    - Your supervisor, who is present for the test
+    - Any senior technician
+    - You, once you feel ready
+    - The customer
+    answer: 0
+    explanation: The supervisor is present for the driving and towing test and decides pass or fail.
+    ref: Our company policy
+  - id: LT1-C12-Q12
+    type: single
+    q: >-
+      A pallet of fixtures weighs 1,600 lb. What is the minimum total working load limit (WLL) of the tiedowns
+      securing it?
+    choices:
+    - 400 lb
+    - 800 lb
+    - 1,600 lb
+    - 3,200 lb
+    answer: 1
+    explanation: >-
+      The aggregate WLL must be at least half the weight of the cargo: 1,600 / 2 = 800 lb. You still need
+      the minimum number of tiedowns.
+    ref: 49 CFR 393.106(d)
+  - id: LT1-C12-Q13
+    type: single
+    q: >-
+      You are hauling a bundle of 22-ft poles that is not blocked against a headboard. What is the minimum
+      number of tiedowns?
+    choices:
+    - 1
+    - 2
+    - 3
+    - 4
+    answer: 3
+    explanation: >-
+      Two tiedowns for the first 10 ft, plus one for each additional 10 ft or part of 10 ft. 22 ft is
+      10 + 10 + 2 ft, so 2 + 1 + 1 = 4.
+    ref: 49 CFR 393.110
+  - id: LT1-C12-Q14
+    type: single
+    q: A ratchet strap has a cut along one edge and a knot tied in it. What do you do?
+    choices:
+    - Use it on light loads only
+    - Untie the knot and use it
+    - Red tag it and remove it from service
+    - Wrap the cut with tape
+    answer: 2
+    explanation: >-
+      Cuts, burns, knots, broken stitching and damaged hooks or ratchets mean the strap has failed. Failed
+      equipment other than extension cords is red tagged and removed from service.
+    ref: Our company policy; 49 CFR 393.104
+  - id: LT1-C12-Q15
+    type: single
+    q: >-
+      You are towing a truck and trailer about 40 ft long at 55 mph in good weather. About what following
+      distance should you keep?
+    choices:
+    - 1 second
+    - 2 seconds
+    - 3 seconds
+    - About 5 seconds
+    answer: 3
+    explanation: >-
+      A guide for heavier vehicles: 1 second per 10 ft of length (4 s) plus 1 second above 40 mph = about 5
+      seconds. Add more in bad weather.
+  - id: LT1-C12-Q16
+    type: single
+    q: You start yawning and drifting in your lane on a long drive home. What is the right action?
+    choices:
+    - Pull over somewhere safe and rest; the only cure for fatigue is rest
+    - Open the window and turn up the radio
+    - Drink an energy drink and keep going
+    - Speed up to get home sooner
+    answer: 0
+    explanation: Coffee, cold air and music buy minutes, not safety. Pull over and rest, and tell your supervisor.
+  - id: LT1-C12-Q17
+    type: multi
+    q: Which maintenance tasks may a technician do under our company policy? (Select all that apply.)
+    choices:
+    - Change a burned-out tail-light bulb
+    - Check and fill engine oil
+    - Fill low transmission fluid
+    - Replace worn trailer brake pads
+    answer:
+    - 0
+    - 1
+    explanation: >-
+      Techs may change bulbs, check and fill engine oil, check (not fill) transmission and hydraulic fluid,
+      and do a few other small non-engine repairs the supervisor approves. Everything else goes to the shop.
+    ref: Our company policy
+  - id: LT1-C12-Q18
+    type: single
+    q: It is the end of a one-day job. What goes out of the vehicle?
+    choices:
+    - Only the trash
+    - Trash and recycling; tools can stay
+    - All trash, materials, tools and equipment
+    - Nothing; the next tech will sort it out
+    answer: 2
+    explanation: >-
+      Our rule is that everything comes out at the end of each day unless it is a multi-day job, and the
+      stock sheet goes to the supervisor.
+    ref: Our company policy
+  - id: LT1-C12-Q19
+    type: single
+    q: >-
+      You must unhitch a loaded lift trailer at a site where the only open spot is on a slope next to the
+      drive aisle. Using the hierarchy of controls, what comes first?
+    choices:
+    - Chock one wheel and unhitch quickly
+    - Wear gloves and a vest
+    - >-
+      Eliminate the hazard by finding level ground to unhitch; if you cannot make the trailer stable, do not
+      unhitch and call your supervisor
+    - Have a coworker hold the tongue while you pull away
+    answer: 2
+    explanation: >-
+      Elimination beats every other control. If level ground is not possible, chock both sides, use a jack
+      pad and keep people clear; if it cannot be made stable, stop and call your supervisor.
+  - id: LT1-C12-Q20
+    type: single
+    q: You are on a three-day out-of-town job. How often do you talk with your supervisor?
+    choices:
+    - Every day
+    - Only if something goes wrong
+    - At the end of the trip
+    - Only on the first day
+    answer: 0
+    explanation: >-
+      Traveling technicians talk with their supervisor every day: location, work, vehicle, problems and
+      tomorrow's plan.
+    ref: Our company policy

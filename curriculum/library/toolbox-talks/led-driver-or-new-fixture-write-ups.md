@@ -27,6 +27,10 @@ standard turned out to be emergency units (case study *Emergency Wall Packs Quot
 
 ## How we deal with it
 
+- **Follow the decision guide first.** Interior troffers and cans with a failed driver: replace the
+  fixture with the one on your vehicle (unless it is specialized or decorative). Exterior wall packs
+  and pole fixtures up to 150 W: a matching stocked driver if there is one, otherwise the fixture on
+  your vehicle. Everything else is written up for the office to decide, as below.
 - **Document enough for the office to price both options:** a label photo and full part code for
   the driver, a label photo and a full-elevation photo of the fixture, the count of matching
   fixtures in the area, and whether any are emergency units. For plug-in drivers, photograph the

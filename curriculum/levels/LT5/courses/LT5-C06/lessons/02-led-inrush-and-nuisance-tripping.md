@@ -63,6 +63,7 @@ job. Use this procedure (skill LT5-S02):
    - Wet weather → suspect ground fault in exterior wiring.
 2. **Risk assessment and PPE.** Determine the arc-flash PPE from the label or NFPA 70E tables before
    opening the panel cover.
+   > **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
 3. **Measure steady-state current** with a true-RMS clamp meter. Compare to 80% of breaker rating.
    If over, it is an overload – split the circuit; do not upsize the breaker unless the conductor and
    design permit it.

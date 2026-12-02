@@ -52,8 +52,12 @@ Use the same fields for every space so the data can be totaled later.
 **Input watts, not lamp watts:** A 3-lamp F32T8 fixture is not 96 W. Ballast losses and the
 ballast factor change the real input power. Use manufacturer input-watt tables or a
 standard fixture wattage table approved by your company or the utility program. Measuring a
-sample circuit with a clamp meter (in a closed panel with an accessible feeder or at a
-plug-in fixture) can confirm the table values.
+sample circuit with a clamp meter can confirm the table values. A clamp reading needs a single
+conductor inside the jaws, so it cannot be taken through a closed panel cover: it is taken at the
+panel with the cover open by a qualified person following our energized work rules, or at a plug-in
+fixture using a line splitter (clamping a whole cord reads near zero).
+
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
 
 ## Identifying Existing Equipment
 - **Look at the label first.** Ballast and driver labels give type, input voltage, lamp

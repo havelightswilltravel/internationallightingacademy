@@ -95,6 +95,8 @@ Documentation is part of the repair. Good records:
 - **Use the customer's language** for location (room numbers, landmarks), not just
   drawing references.
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## Closing With the Customer
 
 Before leaving:

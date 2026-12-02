@@ -5,7 +5,8 @@ video:
 video_suggestion: >
   an LT5 technician tabs a 2023 NEC code book while explaining how to find lighting articles, then moves
   to a training panel to walk through a nuisance-tripping case: gathering symptoms, measuring
-  current with a clamp meter (closed panel, approved method), reviewing fixture inrush data,
+  current with a clamp meter (a qualified person in the required PPE, following the company
+  energized work rules), reviewing fixture inrush data,
   and documenting root cause on a work order.
 ---
 

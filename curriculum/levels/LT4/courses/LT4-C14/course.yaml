@@ -1,17 +1,273 @@
 code: LT4-C14
-title: 'Large Tools: Rotary Hammer, Wire Tugger and Basic MIG Welding'
+title: 'Large Tools: Rotary Hammer, Wire Tugger and Minor Welding'
 order: 14
-estimated_hours: 4
-status: to be written
+estimated_hours: 5
 description: >-
-  Large-hole rotary hammer drilling in concrete (silica dust control), wire tugger setup and pulling,
-  minor MIG welding for brackets and bases; hot-work permits, fire watch and PPE. Techs are reminded to
-  invest in the tools their work needs.
-objectives: []
-lessons: []
-lessons_to_add:
-- title: 'Pole Installation Rigging: Slings, Shackles (Clevis) and Ratchet Straps'
-  hours: 1
-  covers: >-
-    Selecting sling type and size, shackles and ratchet straps for setting a pole, working load limits,
-    tag lines and signals for installs (not only removals).
+  Introduces the large tools technicians start using at this level, noting that the tools on hand vary by
+  office and customer base and that technicians should invest in their own tools as the need arises. The
+  course covers rotary hammer drilling in concrete with silica dust controlled under OSHA 29 CFR 1926.1153
+  and our rule that every silica-dust job needs a JSA approved by the foreman or safety supervisor; wire
+  tugger setup and safe pulling; and our welding rules (only very minor welding by people the supervisor
+  deems qualified, nothing structural ever welded in house) with hot work permits, fire watch and welding
+  hazards. It closes with rigging for pole installation: checking the base, choosing slings, shackles and
+  ratchet straps, standing a pole with a two-person crew and a boom truck, and when a crane service is used.
+objectives:
+- Select, inspect and use a rotary hammer to drill concrete, checking for post-tensioned slabs, conduit and rebar first
+- Apply Table 1 silica controls (shroud and extractor, HEPA cleanup, no dry sweeping or compressed air) and our approved-JSA rule
+- Set up a capstan wire tugger and complete a pull with correct rope, mounting, communication and body position
+- Distinguish very minor welding from structural welding and apply our rules for who may weld and what goes to a certified welder
+- Prepare a hot-work area with a permit, cleared combustibles, extinguisher, screens and a fire watch
+- Verify an anchor base and choose rated slings, shackles and tie-downs for moving and standing a pole
+- Stand a pole with a two-person crew and a boom truck, controlling the butt, landing and plumbing the pole before releasing the load
+- Name the hazards of each large-tool task and choose controls in hierarchy order
+lessons:
+- 01-large-tools-and-rotary-hammer-silica.md
+- 02-wire-tugger-setup-and-pulling.md
+- 03-minor-welding-and-hot-work.md
+- 04-pole-installation-rigging.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT4-C14-Q01
+    type: single
+    q: >-
+      You are scheduled to drill eight anchor holes in a concrete wall tomorrow. According to our company
+      rule, what must happen before the work starts?
+    choices:
+    - Nothing special; it is a short job
+    - A job safety analysis completed and approved by the foreman or safety supervisor
+    - The customer signs a waiver
+    - You bring a voluntary dust mask
+    answer: 1
+    explanation: >-
+      Any job involving silica dust needs a JSA completed and approved by the foreman or safety supervisor.
+    ref: Our company policy; OSHA 29 CFR 1926.1153
+  - id: LT4-C14-Q02
+    type: multi
+    q: >-
+      Which controls match the OSHA Table 1 approach for drilling concrete with a rotary hammer? (Select all
+      that apply.)
+    choices:
+    - A dust shroud connected to a dust extractor with a high-efficiency filter
+    - Cleaning holes with a HEPA-filtered vacuum
+    - Blowing dust out of holes and off clothing with compressed air
+    - Dry sweeping the dust when finished
+    answer:
+    - 0
+    - 1
+    explanation: >-
+      Table 1 calls for a shroud with a dust collection system and HEPA vacuum hole cleaning. Compressed
+      air and dry sweeping spread silica dust.
+    ref: OSHA 29 CFR 1926.1153
+  - id: LT4-C14-Q03
+    type: single
+    q: >-
+      You see "post-tensioned slab, do not drill or cut" stamped in a warehouse floor where you need to drill
+      anchors. What do you do?
+    choices:
+    - Drill carefully with a smaller bit
+    - Drill only shallow holes
+    - Stop; do not drill without written approval and a scan, and call your supervisor
+    - Move one foot over and drill
+    answer: 2
+    explanation: >-
+      Post-tensioned cables are under very high tension. Cutting one can injure people and damage the
+      structure. Never drill without approval and a scan.
+    ref: LT4-C14 Lesson 1
+  - id: LT4-C14-Q04
+    type: single
+    q: >-
+      Your rotary hammer suddenly binds on something metal halfway through a hole. What is the right
+      response?
+    choices:
+    - Push harder to get through it
+    - Release the trigger, stop and find out what you hit before continuing
+    - Switch to hammer-only mode and chisel through
+    - Keep drilling; it is probably rebar
+    answer: 1
+    explanation: >-
+      A bind can spin the tool and injure you, and the metal could be a live conduit or rebar that needs
+      approval to cut. Stop and check.
+    ref: LT4-C14 Lesson 1
+  - id: LT4-C14-Q05
+    type: single
+    q: >-
+      The JSA for a coring job requires a respirator. A technician says, "Dust masks are voluntary at our
+      company." What is correct?
+    choices:
+    - The technician is right; it is optional
+    - >-
+      When the JSA requires a respirator it is required, and the wearer must be covered by the respiratory
+      protection program
+    - Any paper mask meets the requirement
+    - Only the foreman needs one
+    answer: 1
+    explanation: >-
+      The voluntary rule covers nuisance dust above ceilings and in attics. A required respirator needs fit
+      testing, medical clearance and training under 29 CFR 1910.134.
+    ref: OSHA 29 CFR 1910.134; Our company policy
+  - id: LT4-C14-Q06
+    type: single
+    q: Where should the wire tugger operator stand during a pull?
+    choices:
+    - Directly in line with the rope to watch it
+    - Straddling the rope for better control
+    - To the side of the rope's line, hands back from the capstan, using the foot switch
+    - Next to the conduit entry to guide the conductors
+    answer: 2
+    explanation: >-
+      A failed rope or grip snaps back along its line. Stand to the side, never step over a loaded rope,
+      and keep hands clear of the capstan.
+    ref: LT4-C14 Lesson 2
+  - id: LT4-C14-Q07
+    type: single
+    q: During a pull, a wrap of rope crosses over another wrap on the capstan. What do you do?
+    choices:
+    - Keep pulling; it will straighten out
+    - Stop the puller immediately with the foot switch
+    - Grab the wrap and pull it free while it turns
+    - Add more wraps
+    answer: 1
+    explanation: >-
+      An overlapped wrap can lock the rope so the puller keeps pulling even when you let go of the tail.
+      Stop at once.
+    ref: LT4-C14 Lesson 2
+  - id: LT4-C14-Q08
+    type: single
+    q: >-
+      You are about to pull new conductors into a conduit that already holds another circuit. What must be
+      done first?
+    choices:
+    - Nothing; pulling wire is not electrical work
+    - Lock out and verify every circuit in the raceway and the boxes you work in
+    - Turn off the light switch
+    - Wear rubber gloves and pull with the circuit live
+    answer: 1
+    explanation: >-
+      Lock out and verify every circuit in the raceway and boxes before pulling.
+    ref: LT4-C14 Lesson 2
+  - id: LT4-C14-Q09
+    type: single
+    q: >-
+      A pole base plate on a site has a cracked weld. The pole is still standing. Your supervisor has deemed
+      you qualified for minor welding. What happens?
+    choices:
+    - You weld it, since you are qualified
+    - You tack it temporarily and report it
+    - >-
+      Make the area safe, document it and report it; it is structural, so our certified welder vendor
+      repairs it
+    - Leave it; it is still standing
+    answer: 2
+    explanation: >-
+      Nothing structural is ever welded in house. Barricade, photograph and report so the certified welder
+      vendor is scheduled.
+    ref: Our company policy
+  - id: LT4-C14-Q10
+    type: multi
+    q: Which of these are structural and are never welded in house? (Select all that apply.)
+    choices:
+    - A pole base plate
+    - A bracket that carries a sign
+    - A fall-protection anchor
+    - A trailer hitch
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Anything that holds weight, a person, a lifted load or a vehicle connection is structural and goes to
+      a certified welder. When unsure, treat it as structural.
+    ref: Our company policy
+  - id: LT4-C14-Q11
+    type: single
+    q: How long must a fire watch stay after hot work ends, at a minimum?
+    choices:
+    - No watch is needed once the arc stops
+    - At least 30 minutes, or longer if the permit requires it
+    - Five minutes
+    - Until the metal stops glowing
+    answer: 1
+    explanation: >-
+      OSHA requires a fire watch for at least 30 minutes after hot work; many permits and NFPA 51B require
+      longer. Follow the permit.
+    ref: OSHA 29 CFR 1910.252; NFPA 51B
+  - id: LT4-C14-Q12
+    type: single
+    q: >-
+      A site asks you to tack a loose steel bracket that holds a wall pack 14 ft up. You have not been deemed
+      qualified to weld. Which response follows the hierarchy of controls and our rules?
+    choices:
+    - Weld it quickly while the site watches for fire
+    - >-
+      Do not weld; consider bolting or replacing the bracket (elimination or substitution), and call your
+      supervisor to decide whether it is structural
+    - Ask the site manager to weld it
+    - Tape the bracket in place
+    answer: 1
+    explanation: >-
+      If you are not qualified, you do not weld. Avoiding hot work by bolting or replacing is the highest
+      control, and a bracket holding a fixture overhead may be structural.
+    ref: Our company policy
+  - id: LT4-C14-Q13
+    type: single
+    q: Which statement about ratchet straps on a pole job is correct?
+    choices:
+    - They may lift a pole if the WLL is high enough
+    - >-
+      They are tie-downs only; their combined WLL must be at least half the pole's weight, with enough straps
+      for its length
+    - One strap is enough for any pole
+    - They do not need inspection
+    answer: 1
+    explanation: >-
+      Ratchet straps are never used for lifting. Cargo rules generally require total tie-down WLL of at least
+      half the cargo weight and more tie-downs for longer items.
+    ref: 49 CFR 393 Subpart I
+  - id: LT4-C14-Q14
+    type: single
+    q: >-
+      A new pole has a base plate slot pattern that does not match the anchor bolts the excavation contractor
+      set. What do you do?
+    choices:
+    - Bend the bolts to fit
+    - Enlarge the slots with a torch
+    - Stop and call your supervisor before any lift
+    - Set the pole on two bolts
+    answer: 2
+    explanation: >-
+      A mismatched base is a stop. Check the pattern before the lift, and never cut or weld structural parts
+      in house.
+    ref: LT4-C14 Lesson 4
+  - id: LT4-C14-Q15
+    type: single
+    q: >-
+      You and one other tech are standing a 25 ft pole with the boom truck. When is the load released and
+      the sling removed?
+    choices:
+    - As soon as the base plate touches the bolts
+    - >-
+      After the pole is landed on the leveling nuts, nuts installed, the pole plumbed and the nuts tightened;
+      then the sling is removed from a lift, never by climbing the pole
+    - Before plumbing, so the pole can settle
+    - Whenever the operator decides, by climbing the pole to unhook it
+    answer: 1
+    explanation: >-
+      Keep the boom holding the pole until it is secured on its nuts and plumbed, then release and remove the
+      sling from a lift.
+    ref: LT4-C14 Lesson 4
+  - id: LT4-C14-Q16
+    type: single
+    q: A pole is about 40 ft tall and weighs about 900 lb. How does our company usually set it?
+    choices:
+    - With our boom truck at full reach
+    - With a subcontracted crane service
+    - By hand with four techs
+    - With a scissor lift
+    answer: 1
+    explanation: >-
+      Boom-truck poles are usually under 300 lb and under 30 ft. Larger poles are set by a subcontracted
+      crane service.
+    ref: Our company policy

@@ -68,6 +68,8 @@ controlled by time clocks and photocells that make a sign look "out" when it is 
 - **Working above the public.** Cone the whole area below, not just the truck (case study *Bucket Over a
   Store Entrance*).
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## Paperwork and photos at close-out
 
 - What was out, what you checked in order, what you found and replaced.

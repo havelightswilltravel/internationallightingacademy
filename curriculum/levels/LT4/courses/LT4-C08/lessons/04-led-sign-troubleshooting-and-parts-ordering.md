@@ -108,6 +108,8 @@ failure**. Many of these signs are still under the manufacturer's warranty, so *
 face (showing the dark LEDs) and the label** (make, model, serial) and write it up. The office can
 then claim the warranty instead of paying for a repair.
 
+> **Our rule:** Never leave the site with a critical fixture out unless you have discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical location (a back room or a corner).
+
 ## When to Escalate or Write It Up
 - No line voltage, repeated breaker trips, damaged branch-circuit wiring or a missing/inoperable
   sign disconnect.

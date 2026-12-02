@@ -105,6 +105,8 @@ checklist (preventive).
 > arc-flash label. Where possible, install loggers with the circuit de-energized under LOTO, close
 > covers, then re-energize. Keep failed parts – but discharge and handle them safely.
 
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
+
 ## Key Takeaways
 - Troubleshooting finds the failed part; root-cause analysis finds why it failed so it doesn't recur.
 - Write a specific problem statement and gather evidence before forming conclusions.

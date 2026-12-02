@@ -1,0 +1,131 @@
+code: MGR-C12
+title: "Inventory and Truck Stock"
+order: 12
+estimated_hours: 3
+description: >
+  For operations managers and purchasing staff. Covers what to stock and why (following our repair-or-replace guide and
+  favoring items also used in upgrades), setting min/max levels that differ by office, customer base and utility incentive
+  programs, the daily truck stock process (a paper sheet today, to be digitized), and keeping counts accurate with cycle
+  counts, recorded returns, separate recycle material and secure storage.
+objectives:
+  - Choose shop and truck stock that supports the repair-or-replace guide and first-trip completion.
+  - Explain why our company tends to stock items that are also used in upgrades.
+  - Set and adjust min/max levels for an office using usage, lead time and safety stock.
+  - Run the daily truck stock process and enforce the pull-sheet rules, ready for the move to a digital form.
+  - Use cycle counts to find and fix the causes of inventory differences.
+  - Handle project leftovers, returns, recycle material, failed equipment and discontinued parts correctly.
+lessons:
+  - 01-what-to-stock-and-why.md
+  - 02-setting-min-max-levels.md
+  - 03-the-daily-truck-stock-process.md
+  - 04-counts-accuracy-and-shrink.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 9
+  questions:
+    - id: MGR-C12-Q01
+      type: single
+      q: Why does our company tend to stock items that are also used in upgrade projects?
+      choices:
+        - Suppliers require it
+        - They move faster, stay fresh, can be bought in larger quantities and keep sites consistent
+        - Upgrade items never fail
+        - It is required by code
+      answer: 1
+      explanation: It is easier to stock items also used in upgrades, so we tend to do that.
+      ref: Our company practice
+    - id: MGR-C12-Q02
+      type: single
+      q: Which statement best describes our company's min/max levels?
+      choices:
+        - One number set company-wide for every office
+        - An ever-moving target that differs by office, customer base and needs, and at times by utility incentive programs
+        - Set by the supplier
+        - Never changed once set
+      answer: 1
+      explanation: Min/max is local and changes as the work changes.
+      ref: Our company practice
+    - id: MGR-C12-Q03
+      type: single
+      q: "Hypothetical: an office uses 5 photocells a week, lead time is 2 weeks, and safety stock is 4. Using min = usage x lead time + safety stock, what is the min?"
+      choices:
+        - "9"
+        - "11"
+        - "14"
+        - "20"
+      answer: 2
+      explanation: 5 x 2 + 4 = 14. Example figures only.
+    - id: MGR-C12-Q04
+      type: single
+      q: What is our current truck stock process?
+      choices:
+        - Techs restock whenever they remember
+        - A paper stock sheet is turned in to the supervisor at the end of each day, and the next tech on the vehicle usually pulls the parts and restocks
+        - The supplier restocks trucks directly
+        - A monthly count replaces daily sheets
+      answer: 1
+      explanation: The sheet is turned in daily on paper; the step will be digitized soon, and the habits stay the same.
+      ref: Our company policy
+    - id: MGR-C12-Q05
+      type: single
+      q: Which items should be on a service vehicle because of our repair-or-replace guide? (Choose the best answer.)
+      choices:
+        - Magnetic ballasts and HID lamps only
+        - Lay-in and can fixtures, some exterior drivers and fixtures, LED corn lamps and Type B tubes
+        - Only wire and tape
+        - Decorative fixtures for every customer
+      answer: 1
+      explanation: The guide relies on these being on the vehicle so techs can finish on the first trip.
+      ref: Our company repair-or-replace guide
+    - id: MGR-C12-Q06
+      type: single
+      q: A cycle count finds six more drivers on the shelf than the system shows. What should be done first?
+      choices:
+        - Change the system number and move on
+        - Find the cause (for example, project leftovers returned without being recorded) and fix the process
+        - Discipline the stockroom
+        - Ignore extra stock
+      answer: 1
+      explanation: Find the cause of each difference before fixing the number, then fix the process.
+    - id: MGR-C12-Q07
+      type: single
+      q: A tech returns a damaged extension cord and a cracked fiberglass ladder at the end of the day. What happens to each?
+      choices:
+        - Both go back on the shelf
+        - The cord has both ends cut off and the wire recycled; the ladder is red-tagged and removed from service
+        - Both are thrown in the dumpster
+        - The cord is taped and reused; the ladder is red-tagged
+      answer: 1
+      explanation: Cords are never repaired; both ends are cut off and the wire recycled. All other failed equipment is red-tagged.
+      ref: Our company policy
+    - id: MGR-C12-Q08
+      type: single
+      q: During a truck spot-check, the OM finds loose boxes of fluorescent lamps and a ladder sliding on the floor. What is the best response?
+      choices:
+        - Nothing; only the parts count matters
+        - Have the load secured so nothing can shift in a sudden stop, and coach on loading as part of restocking
+        - Remove all lamps from trucks
+        - Write the tech up without explanation
+      answer: 1
+      explanation: Restocking is a load-securing job; loose loads and broken mercury lamps in a closed van are hazards.
+    - id: MGR-C12-Q09
+      type: multi
+      q: Which events should trigger a review of min/max levels? (Select all that apply.)
+      choices:
+        - A new utility incentive program in the office's area
+        - A large new customer
+        - A supplier's lead time doubling
+        - A new paint color in the shop
+      answer: [0, 1, 2]
+      explanation: Incentives, customers and lead times all change usage or reorder points.
+    - id: MGR-C12-Q10
+      type: single
+      q: Where does removed recycle material belong?
+      choices:
+        - Back on the stock shelves
+        - In the warehouse area management designates, palletized, covered and stable for the recycling vendor, separate from good stock
+        - In the site dumpster
+        - On the truck until it fills up
+      answer: 1
+      explanation: All recycling must be palletized, covered and stable; the recycling vendor handles the rest. Recycle material is not inventory.
+      ref: Our company policy

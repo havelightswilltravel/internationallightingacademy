@@ -1,14 +1,16 @@
 code: LT4-C07
 title: Neon & Cold-Cathode Signage
 order: 7
-estimated_hours: 6
+estimated_hours: 6.5
 description: >-
   How neon and cold-cathode signs work and how to troubleshoot them safely: gas-discharge tubes, neon
   sign transformers and electronic power supplies, secondary ground-fault protection (SGFP), GTO cable,
   electrode boots, PK housings, tube supports and tie wire, exposed vs channel-letter neon, enclosures,
   flex and the NEC Article 600 sign disconnect. Covers the company neon troubleshooting procedure rewritten
   for safety (observe and listen only, de-energized bypass and split-half isolation), parts ordering,
-  and LED neon alternatives and retrofits. High-voltage neon work is restricted to qualified persons or
+  and LED neon alternatives and retrofits. A closing lesson covers induction lighting: how electrodeless
+  lamps and their generators work, where they are found, failure symptoms, safe handling and repair or
+  replace with LED. High-voltage neon work is restricted to qualified persons or
   sign specialists in many jurisdictions.
 objectives:
 - Explain how a cold-cathode gas tube strikes and runs and why neon units are wired in series
@@ -27,11 +29,15 @@ objectives:
 - >-
   Gather correct parts-ordering data and describe LED neon alternatives, listed retrofit kits and the
   retrofit marking requirement
+- >-
+  Explain how induction lamps and generators work, recognize their failure symptoms and gather the
+  information the office needs to decide repair or LED replacement
 lessons:
 - 01-how-neon-and-cold-cathode-work.md
 - 02-transformers-sgfp-gto-and-installation-hardware.md
 - 03-safe-neon-troubleshooting-procedure.md
 - 04-repairs-parts-ordering-and-led-neon-retrofits.md
+- 05-induction-lighting.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
@@ -248,10 +254,53 @@ quiz:
     explanation: >-
       A tube that is dim, flickers or changes color while its neighbors are normal is typically losing
       gas. Confirm by bypassing it (locked out) and observing; glass is replaced by a neon fabricator.
-lessons_to_add:
-- title: Induction Lighting
-  hours: 0.5
-  covers: >-
-    How induction lamps work (no electrodes, a generator powers the lamp), where they are found (high-bay,
-    parking, tunnels and signs), long life and failure symptoms, safe replacement of the generator or
-    the whole system, and repair or replace with LED.
+  - id: LT4-C07-Q16
+    type: single
+    q: What makes an induction lamp different from a fluorescent lamp?
+    choices:
+    - It has no mercury
+    - >-
+      It has no electrodes; a high-frequency generator drives a coil whose magnetic field excites the gas
+      inside the glass
+    - It runs directly on line voltage with no ballast or generator
+    - It uses a filament like an incandescent lamp
+    answer: 1
+    explanation: >-
+      Induction lamps are electrodeless. A generator and coil excite mercury vapor, and phosphor turns the
+      ultraviolet into visible light. They still contain mercury and are recycled.
+    ref: LT4-C07 Lesson 5
+  - id: LT4-C07-Q17
+    type: single
+    q: >-
+      An induction high-bay over a garage drive aisle is out. The lamp and generator are from a brand you do
+      not recognize. What is the correct approach?
+    choices:
+    - Install any induction lamp of the same wattage on the old generator
+    - >-
+      Gather photos and data on the lamp, generator and fixture and let the office decide; discuss a plan
+      with the site manager if it is a critical area
+    - Run the generator with the lamp disconnected to test it
+    - Leave it and close the work order
+    answer: 1
+    explanation: >-
+      Lamp and generator are a matched set and often discontinued. Gather full information and let the
+      office decide, and never leave a critical fixture out without a plan agreed with the site manager.
+    ref: Our company policy
+  - id: LT4-C07-Q18
+    type: multi
+    q: >-
+      You are replacing induction fixtures from a lift above a garage drive aisle. Which controls are correct
+      for this task? (Select all that apply.)
+    choices:
+    - Ask whether the aisle can be closed to traffic while you work
+    - Lock out and verify, since a photocell or time clock may turn the circuit on
+    - Box and recycle the old lamps because they contain mercury
+    - Disconnect the generator-to-lamp cable with the fixture energized to check for output
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Closing the aisle is elimination, lockout and verification protect against controls turning the
+      circuit on, and all lamps are recycled. Never handle the high-frequency lamp cable energized.
+    ref: LT4-C07 Lesson 5

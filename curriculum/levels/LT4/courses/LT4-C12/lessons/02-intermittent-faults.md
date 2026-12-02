@@ -35,6 +35,9 @@ conditions.
 A **recording meter** or **power quality analyzer** monitors voltage and current continuously and
 records minimums, maximums, sags, swells and events with time stamps.
 
+
+> **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live. This includes connecting current clamps to energized conductors.
+
 Procedure:
 1. Choose the measurement point – usually the branch circuit at the panel, or the supply at an affected
    luminaire.
