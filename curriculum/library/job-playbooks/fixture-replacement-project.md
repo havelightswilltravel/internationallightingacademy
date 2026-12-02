@@ -99,8 +99,8 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT2-C03 Project Readiness; LT2-C09 Lesson 5 (company install standards)
-- LT2-C02 Lesson 8 (bucket trucks, scissor floors and lessons learned)
+- The Project Readiness course; the LED Retrofit Fundamentals course, lesson "Our Company's Install Standards for Retrofits and Replacement Fixtures" (company install standards)
+- The Aerial Work Platforms course, lesson "Bucket Trucks, Scissor Floors & Lift Lessons Learned" (bucket trucks, scissor floors and lessons learned)
 - Toolbox talks: *Mounting Fixtures in Drywall and Finished Ceilings*, *Scissor Lifts - Floors, Doors
   and Chargers*, *Lifting, Carrying and Team Lifts*
 - Library: *Project Specifics Sheet Template*, *Project Kickoff Checklist*

@@ -2,10 +2,176 @@ code: LT4-C10
 title: Basic Utility Incentive Programs
 order: 10
 estimated_hours: 2
-status: to be written
 description: >-
-  What utility incentives (rebates) are, why they can lower the cost of an upgrade a lot, the basic information
-  sales needs from the field (fixture counts, wattages, burn hours, photos, nameplates), and why techs
-  always ask whether a quote for an upgrade is wanted.
-objectives: []
-lessons: []
+  Explains what utility incentives (rebates) are, why utilities offer them and why they can lower the cost
+  of a lighting upgrade a lot. Technicians learn to recognize the common types of programs and their
+  shared requirements (qualified products, pre-approval, installation as approved, proof and inspection),
+  while understanding that programs vary by utility and year and that only sales and the office quote
+  amounts. The course teaches the field information sales needs (counts, wattages, nameplates, burn hours,
+  controls and photos), the basic kWh math, and our company rule to ask the site manager whether a sales
+  rep may quote an upgrade and to record and flag declines.
+objectives:
+- Explain why utilities offer incentives and how an incentive, energy savings and maintenance savings together affect an upgrade's cost
+- Recognize common incentive program types and their typical requirements without promising any amount or eligibility
+- Collect accurate field survey information, including counts, wattages, nameplates, operating hours, controls and photos
+- Calculate annual kWh from watts and operating hours and explain why burn hours drive savings
+- Apply our company rule to ask about an upgrade quote and record declines with a 3 to 6 month follow-up flag
+- Install an incentive project as approved, stopping to call the office before any product or quantity change
+lessons:
+- 01-how-utility-incentives-work.md
+- 02-field-information-sales-needs.md
+- 03-incentives-on-the-job.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT4-C10-Q01
+    type: single
+    q: Why do many utilities pay customers to upgrade their lighting?
+    choices:
+    - Because LED fixtures are made by the utilities
+    - Because reducing energy use can cost them less than building more power supply
+    - Because the NEC requires it
+    - Because customers pay a fee to join every program
+    answer: 1
+    explanation: >-
+      Paying for efficiency can be cheaper for a utility than building new plants and lines, so many offer
+      incentives for measures such as LED lighting.
+    ref: LT4-C10 Lesson 1
+  - id: LT4-C10-Q02
+    type: single
+    q: >-
+      A customer asks you how much the utility will pay toward an LED upgrade. What is the best answer?
+    choices:
+    - Give your best estimate based on the last job you did
+    - Say incentives are usually about half the cost
+    - >-
+      Explain that it depends on their utility and this year's program, and offer to have a sales rep check
+      and quote it
+    - Tell them incentives no longer exist
+    answer: 2
+    explanation: >-
+      Programs vary by utility and year. Technicians never promise amounts or eligibility; sales quotes
+      them with the current rules.
+    ref: Our company policy
+  - id: LT4-C10-Q03
+    type: single
+    q: >-
+      You are installing an approved incentive project and the boxes contain a different fixture model than
+      the order. What do you do?
+    choices:
+    - Install them; they look the same
+    - Stop, photograph the labels and call the office before installing
+    - Install half and wait for the rest
+    - Return them to the distributor yourself
+    answer: 1
+    explanation: >-
+      A look-alike product may not be on the qualified list and can void the incentive. Do not substitute
+      without office approval.
+    ref: Our company policy
+  - id: LT4-C10-Q04
+    type: single
+    q: >-
+      Many programs require pre-approval. What can happen if work starts before the application is approved?
+    choices:
+    - Nothing; approval is only a formality
+    - The customer may lose the incentive
+    - The utility pays double
+    - The inspector does the installation
+    answer: 1
+    explanation: >-
+      Many programs only pay for projects approved before products are bought or installed. Starting early
+      can cost the whole incentive.
+    ref: LT4-C10 Lesson 1
+  - id: LT4-C10-Q05
+    type: single
+    q: >-
+      Fixtures drawing a total of 2,000 W run 4,000 hours a year. How many kWh do they use per year?
+    choices:
+    - 800 kWh
+    - 8,000 kWh
+    - 80,000 kWh
+    - 2,000 kWh
+    answer: 1
+    explanation: 2,000 W x 4,000 h / 1,000 = 8,000 kWh.
+    ref: LT4-C10 Lesson 2
+  - id: LT4-C10-Q06
+    type: single
+    q: >-
+      Two identical sites get the same LED upgrade. One runs 12 hours a day; the other runs 24/7. Which
+      saves more energy, and why?
+    choices:
+    - They save the same; savings depend only on watts
+    - The 12-hour site, because LEDs last longer when switched
+    - The 24/7 site, because savings are watts saved times operating hours
+    - Neither saves energy
+    answer: 2
+    explanation: >-
+      kWh saved = watts saved x hours / 1,000, so more operating hours mean more savings. That is why you
+      always ask about hours.
+    ref: LT4-C10 Lesson 2
+  - id: LT4-C10-Q07
+    type: multi
+    q: >-
+      Which items belong in a field survey you send to sales? (Select all that apply.)
+    choices:
+    - Fixture counts by type and area
+    - Lamp type, lamps per fixture and ballast nameplate photos
+    - Operating hours for each area
+    - A promised rebate amount for the customer
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Sales needs counts, wattage data, nameplates, hours, controls and photos. Rebate amounts are never
+      promised by technicians.
+    ref: LT4-C10 Lesson 2
+  - id: LT4-C10-Q08
+    type: single
+    q: >-
+      You finish a service call at an all-fluorescent site with no notes in the service software. The manager
+      declines a quote. What do you record?
+    choices:
+    - Nothing, since they declined
+    - >-
+      The date, directions for future service and the manager's name, and a flag for sales to follow up in
+      3 to 6 months
+    - Only the word "declined"
+    - A note to never offer again
+    answer: 1
+    explanation: >-
+      Our rule: record the date, directions and the manager's name, and flag a sales follow-up in 3 to 6
+      months.
+    ref: Our company policy
+  - id: LT4-C10-Q09
+    type: single
+    q: >-
+      You need the ballast nameplate data from an energized troffer in an occupied office for the survey.
+      What is the correct approach?
+    choices:
+    - Open the fixture energized; it is only a survey
+    - Lock out and verify the circuit by our procedure, then open the fixture and photograph the label
+    - Guess the ballast from the lamp type
+    - Ask the site manager to read it
+    answer: 1
+    explanation: >-
+      A survey is not a reason to take a shortcut. Follow lockout and verification before opening a fixture.
+    ref: LT4-C10 Lesson 2
+  - id: LT4-C10-Q10
+    type: single
+    q: >-
+      Your crew is behind on an incentive project that must be finished before the program deadline. The
+      lead suggests skipping lockout on the last row because "the breaker is already off." What is right?
+    choices:
+    - Skip it to make the deadline
+    - >-
+      Lock out and verify as always; the deadline never justifies skipping a step, and anyone may stop work
+      for safety
+    - Let only the newest tech skip it
+    - Call the utility for an extension first, then skip it
+    answer: 1
+    explanation: >-
+      A deadline does not change the hazards or the controls. Anyone may stop work for safety without
+      permission.
+    ref: Our company policy

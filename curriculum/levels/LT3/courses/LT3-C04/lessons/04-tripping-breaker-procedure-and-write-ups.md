@@ -100,7 +100,7 @@ following lockout/tagout.
 13. If a short or ground fault is suspected, **lock out** the circuit (breaker off, lock and tag),
     **verify absence of voltage** live-dead-live at the fixtures or boxes you will open, and inspect
     for pinched whips, damaged cords, water in fixtures, burned splices and failed ballasts or drivers.
-    Disconnecting fixtures one section at a time (half-splitting, LT2-C16) helps isolate the fault.
+    Disconnecting fixtures one section at a time (half-splitting, the Troubleshooting Methodology course) helps isolate the fault.
 14. Repair within your scope (replace a shorted fixture whip, failed driver, wet fixture
     components), restore and observe.
 

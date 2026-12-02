@@ -59,7 +59,7 @@ Some of our lift trucks have a material-handling **jib and winch**:
 - Never exceed the jib's rated load at the extension you are using.
 - **Stow the jib before you drive.** Left up, it is the highest point on the truck.
 
-Rigging the load itself is covered in LT3-C17.
+Rigging the load itself is covered in the Rigging & Pole Light Removal course.
 
 ## When the Truck Won't Cooperate
 

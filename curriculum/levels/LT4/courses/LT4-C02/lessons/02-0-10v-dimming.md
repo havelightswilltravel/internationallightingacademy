@@ -65,7 +65,7 @@ Set your meter to **DC volts** and measure between violet (+) and gray (−):
 
 **Isolating a short:** Disconnect the dimming pair at the control. If the voltage at the
 fixtures comes back to about 10V, the control is at fault. If it stays near zero, separate the
-zone at junction points (half-split, as in LT2-C16) until the shorted section or driver is
+zone at junction points (half-split, as in the Troubleshooting Methodology course) until the shorted section or driver is
 found. You can also disconnect each driver's dimming leads one at a time.
 
 **Open vs short summary:**

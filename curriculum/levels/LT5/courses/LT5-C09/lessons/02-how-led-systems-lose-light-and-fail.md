@@ -20,11 +20,11 @@ program has to manage both. Start by sorting every loss into one of two groups:
   sources, yellowed optics, the luminaire design) and only a component or luminaire replacement
   brings it back.
 
-LT5-C02/01 introduced light loss factors for design. This lesson looks at the same losses from the
+The Photometry & Lighting Quality course introduced light loss factors for design. This lesson looks at the same losses from the
 service side: what you will see in the field and what fixes it.
 
 ## Lumen Maintenance: What the Ratings Promise
-LT2-C13/04 explained L70, LM-80 and TM-21. For planning, remember what the published numbers do
+the LED Technology & Drivers course, lesson "Flicker, Lumen Maintenance (L70) & LED Failure Modes" explained L70, LM-80 and TM-21. For planning, remember what the published numbers do
 and do **not** tell you:
 
 | The rating says | What it does not say |
@@ -36,20 +36,20 @@ and do **not** tell you:
 
 **Practical rule:** a luminaire running about 12 hours a day accumulates roughly 4,400 hours per
 year. At that rate a 50,000-hour rating is reached in about 11 years; a 24-hour site reaches it
-in under 6. Put the operating hours from the audit (LT5-C04/01) next to the rating before you
+in under 6. Put the operating hours from the audit (the Lighting Audits, Project Planning & Estimating course, lesson "Conducting a Lighting Audit") next to the rating before you
 promise anything.
 
 ## How LED Systems Fail in the Field
 
 | Cause | What you see | Typical fix |
 |---|---|---|
-| **Driver failure** (electrolytic capacitors drying out, worse when hot) | Dark, flicker, cycling, low output | Replace driver (match per LT2-C13/03) |
+| **Driver failure** (electrolytic capacitors drying out, worse when hot) | Dark, flicker, cycling, low output | Replace driver (match per the LED Technology & Drivers course, lesson "Matching & Replacing an LED Driver") |
 | **Thermal stress** (fixture in insulation, hot ceiling, blocked heat sink, high ambient) | Early driver failure, thermal foldback (dims when hot), discolored boards | Correct the installation or choose a product rated for the ambient |
 | **Surge** (lightning, utility switching, large motor loads) | Outdoor and parking fixtures failing in clusters after storms | Replace driver; recommend surge protection; check grounding with an electrician |
 | **LED board failure** (open string, solder cracks from thermal cycling) | Section of the fixture dark, or whole fixture dark with good driver output | Replace board/module or luminaire |
 | **Connector and wiring faults** | Intermittent flashing, dark after vibration | Re-terminate under LOTO |
 | **Moisture intrusion** (failed gaskets, wrong wet rating) | Condensation inside lens, corrosion, tripping | Replace gaskets or luminaire; correct the location rating |
-| **Controls failures** (sensor dead or mis-set, 0-10V wiring open or shorted, network node offline, photocell failed) | Lights stuck on, stuck off, stuck dim, day-burning | Diagnose controls first (LT4-C02, LT4-C03) |
+| **Controls failures** (sensor dead or mis-set, 0-10V wiring open or shorted, network node offline, photocell failed) | Lights stuck on, stuck off, stuck dim, day-burning | Diagnose controls first (the Dimming Systems course, the Lighting Controls I course) |
 | **Optical degradation** (yellowed or crazed lens, UV exposure, chemical attack) | Lower output, color shift, visible yellowing | Replace lens or luminaire |
 | **Dirt** on lenses, reflectors and room surfaces | Gradual loss across an area | Clean (Lesson 05) |
 
@@ -78,7 +78,7 @@ possible, and record the date code of every replacement (Lesson 03).
 ## What Cleaning Can and Cannot Fix
 Use this sorting before you recommend a fix:
 
-1. **Measure** the light in the area (see LT5-C02/02 for the survey method).
+1. **Measure** the light in the area (see the Photometry & Lighting Quality course for the survey method).
 2. **Inspect** a sample of fixtures: lens clarity, yellowing, cracks, dirt film, condensation.
 3. **Clean one test fixture** (or a small group) and re-measure under it.
 4. **Compare:**

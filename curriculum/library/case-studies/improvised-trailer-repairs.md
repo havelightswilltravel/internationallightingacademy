@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Towing Trailers Safely*; LT1-C02 Lesson 7.
+**Source:** toolbox talk *Towing Trailers Safely*; the Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety".
 
 ## What happened
 
@@ -36,4 +36,4 @@ The tech was trying to keep working with the equipment he had. The bent jack loo
 
 ## Related training
 
-LT1-C02 Lesson 7; toolbox talks *Towing Trailers Safely* and *The Daily Pre-Trip Inspection (DVIR) and Vehicle Care*
+The Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"; toolbox talks *Towing Trailers Safely* and *The Daily Pre-Trip Inspection (DVIR) and Vehicle Care*

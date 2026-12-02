@@ -21,7 +21,7 @@ toward the power source. Below, the same steps are written out with the safety s
 and with all de-energized work grouped together so you do not switch power on and off more
 than necessary.
 
-> **Safety:** At LT1 you work de-energized. Voltage measurements on a live circuit ("check
+> **Safety:** Until your supervisor has deemed you qualified for energized testing, you work de-energized. Voltage measurements on a live circuit ("check
 > power") are done only by a person qualified under the company's NFPA 70E electrical safety
 > program, wearing the required PPE. If you are not qualified for energized testing, the
 > de-energized checks below still find most problems, and the rest is written up.
@@ -74,7 +74,7 @@ If the fixture is still dark with a good lamp and a good-looking socket:
    circuit **locked out and verified dead**, remove the switch and check continuity across
    its terminals in the ON and OFF positions (closed when on, open when off). Look for loose
    terminal screws and burned or backstabbed connections. Switch replacement is covered in
-   LT3-C03.
+   the Outlets & Switches course.
 
 If there is no voltage at the switch either, stop. Breakers, panels and branch-circuit wiring
 are written up for an electrician.

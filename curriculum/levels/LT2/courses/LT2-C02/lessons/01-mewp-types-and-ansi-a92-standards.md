@@ -20,8 +20,8 @@ platforms (MEWPs). It does **not** authorize you to operate one. Under ANSI A92.
 2. **Familiarization** on the specific make and model — controls, safety devices, decals,
    manual, and any special features — before first use.
 
-Your employer documents both. LT3 skills LT1-S18 and LT1-S19 are signed off only after that
-authorized training.
+Your employer documents both. The MEWP inspection and operation skill sign-offs happen only after
+that authorized training.
 
 ## What Is a MEWP?
 "MEWP" is the ANSI term for machines that lift people to a working position on a platform:

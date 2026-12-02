@@ -63,7 +63,7 @@ accessible place, with the center of the operating handle in its highest positio
 | General-use dimmer switches (404.14(E)) | Only permanently installed incandescent luminaires, **unless listed** for the control of other loads and installed accordingly |
 
 For LED loads, use dimmers and switches listed and rated for LED/electronic driver loads and check the
-luminaire manufacturer's compatibility list (LT4-C02). Inrush (LT5-C06) can weld switch contacts that
+luminaire manufacturer's compatibility list (the Dimming Systems course). Inrush (the Power Quality & Advanced Electrical course) can weld switch contacts that
 are under-rated for electronic loads.
 
 ### Damp and wet locations (404.4)

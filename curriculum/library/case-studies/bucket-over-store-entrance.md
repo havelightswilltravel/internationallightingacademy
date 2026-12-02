@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Control the Area Below You*; LT2-C02 Lesson 8.
+**Source:** toolbox talk *Control the Area Below You*; the Aerial Work Platforms course, lesson "Bucket Trucks, Scissor Floors & Lift Lessons Learned".
 
 ## What happened
 
@@ -36,4 +36,4 @@ The work zone was set up for the truck, not for what was under the bucket. There
 
 ## Related training
 
-LT2-C02 Aerial Work Platforms (Lesson 8); toolbox talk *Control the Area Below You*; playbooks for exterior replacement, canopy and sign service
+The Aerial Work Platforms course, lesson "Bucket Trucks, Scissor Floors & Lift Lessons Learned"; toolbox talk *Control the Area Below You*; playbooks for exterior replacement, canopy and sign service

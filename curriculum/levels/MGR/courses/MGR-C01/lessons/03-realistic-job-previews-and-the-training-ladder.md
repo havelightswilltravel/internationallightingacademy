@@ -40,7 +40,7 @@ typically include:
 
 > **Legal:** Describe the conditions, then ask every candidate the same question: "Can you perform
 > these functions, with or without reasonable accommodation?" Do not ask why someone might not be
-> able to, and do not ask about medical conditions. See MGR-C04.
+> able to, and do not ask about medical conditions. See the Legal & Fair Hiring course.
 
 ## How to Deliver an RJP
 

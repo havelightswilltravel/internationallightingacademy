@@ -54,7 +54,7 @@ The checklist mixes three kinds of items. Sorting them tells you **how** to asse
 > **Legal:** Two items on the current list need careful handling. "Healthy" is not a job
 > requirement and invites disability-related judgments; assess the specific physical functions
 > instead. Physical, schedule, and travel requirements should always be framed as essential
-> functions that the candidate can perform "with or without reasonable accommodation." MGR-C04
+> functions that the candidate can perform "with or without reasonable accommodation." The Legal & Fair Hiring course
 > covers the compliant wording. Have HR and counsel review the final checklist.
 
 ## Turning the Profile Into Interview Targets

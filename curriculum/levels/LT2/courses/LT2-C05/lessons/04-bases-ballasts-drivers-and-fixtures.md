@@ -61,9 +61,9 @@ Every ballast and driver has a label with critical information:
 - **Lamp type and quantity** (e.g., "(2) F32T8") or LED output (current/voltage ranges)
 - **Input current and watts**
 - **Wiring diagram** with wire colors
-- Start method (instant, rapid, programmed; covered in LT2-C07)
+- Start method (instant, rapid, programmed; covered in the Fluorescent Systems course)
 - Listing mark (UL, ETL, CSA), class P thermal protection, sound rating, and date code
-- For older ballasts: whether it contains **PCBs** (LT1-C09)
+- For older ballasts: whether it contains **PCBs** (the Lamp Recycling, Universal Waste and PCB Ballasts course)
 
 When you replace a ballast or driver, the new one must match the lamps, the number of lamps, and
 the supply voltage. **Photograph the old label and wiring** before removing it.
@@ -82,10 +82,10 @@ optics, sockets, ballast or driver, and lamps or LEDs.
 | **High-bay / low-bay** | Warehouses, gyms, manufacturing | High-bay generally for mounting heights over about 20 ft |
 | **Vapor-tight** | Car washes, parking garages, cold storage | Sealed and gasketed for wet or dusty locations |
 | **Wall pack** | Building exteriors | Mounted on walls for perimeter lighting |
-| **Area / pole ("shoebox")** | Parking lots | On poles; often photocell controlled (LT3-C13) |
+| **Area / pole ("shoebox")** | Parking lots | On poles; often photocell controlled (the Exterior, Site & Pole Lighting course) |
 | **Flood** | Building facades, signs, sports | Aimable |
 | **Track** | Retail, galleries | Adjustable heads on a powered track |
-| **Exit sign / emergency unit** | Egress paths | Life-safety equipment; tested on schedule (LT3-C12) |
+| **Exit sign / emergency unit** | Egress paths | Life-safety equipment; tested on schedule (the Emergency & Egress Lighting course) |
 
 ### Ratings to Look For
 - **Listing mark** (UL, ETL, CSA): the fixture was tested to the applicable safety standard

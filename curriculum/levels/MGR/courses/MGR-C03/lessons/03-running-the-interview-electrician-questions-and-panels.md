@@ -43,7 +43,7 @@ and preparation. They are not scored 1–9, so take notes and connect them to th
 
 Some background questions in the current kits need rewording or should move to a later stage. For
 example, the questions about how much weight a candidate can lift, prior absences, being fired,
-and current pay. Use the compliant versions taught in MGR-C04 and listed in your job profile.
+and current pay. Use the compliant versions taught in the Legal & Fair Hiring course and listed in your job profile.
 
 ## Technical Questions for Electricians
 
@@ -59,7 +59,7 @@ The electrician kit adds questions that check license and real-world competence:
 | Tell me about a safe work experience. What made it safe? | Planning, job briefing, LOTO, verification of absence of voltage, PPE | "Who led the briefing? What did you check?" |
 | Tell me about an unsafe work experience. What made it unsafe? | Recognized the hazard; ideally stopped work or raised it | "What did you do about it? What happened next?" |
 | Have you worked out of booms/lifts? Any issues with heights? | Equipment types and training | Reword "issues with heights" to: "This job requires regular work from ladders, scissor lifts, and boom lifts. Can you perform that, with or without reasonable accommodation?" |
-| What electrical tools do you have? | Reasonable kit for their level | Be careful not to make tool ownership a barrier if the company provides tools; see MGR-C04 |
+| What electrical tools do you have? | Reasonable kit for their level | Be careful not to make tool ownership a barrier if the company provides tools; see the Legal & Fair Hiring course |
 
 > **Tip:** The unsafe-experience question is one of the most revealing in the kit. A candidate who
 > describes working hot "because the customer couldn't lose power" without any discomfort is a
@@ -75,7 +75,7 @@ Two or three interviewers improve accuracy and reduce individual bias. To run a 
 3. **Everyone takes notes and scores every answer**, not just their own questions.
 4. **Score independently.** No discussion until every interviewer has finished their own scores and notes (the lead
    interviewer records the agreed scores on the candidate's scorecard in the app).
-5. **Debrief later** in a calibration meeting (MGR-C05), not in the hallway.
+5. **Debrief later** in a calibration meeting (the Reference Checks, Selection & the Offer course), not in the hallway.
 
 Include a current senior technician on panels when possible; they spot technical bluffing and give
 the candidate an honest view of the work.

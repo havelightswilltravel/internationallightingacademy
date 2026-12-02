@@ -1,99 +1,124 @@
 code: LT1-C13
 title: Professionalism, Customer Service & Work Orders
 order: 13
-estimated_hours: 8
+estimated_hours: 8.5
 description: |
-  Prepares lighting technicians to represent the company professionally on customer sites. Covers job-site conduct, communicating clearly with customers in plain language, handling difficult situations, completing accurate work orders with useful photos, and recognizing, documenting, and escalating problems found on the job.
+  Prepares lighting technicians to represent our company professionally on customer sites and, above all, to complete every work order correctly, because the work order is how we maintain customers. The first part covers job-site conduct, customer site rules (badging, escorts, security and photos), communicating in plain language, escalating problems and our company's job-site standards. The second part teaches our work order app (BuildOps) section by section: setup and offline mode, reading the work order before you roll, running the clock, the Report section, choosing the right parts and logging them, writing the visit summary, internal notes and recommendations (including our repair-or-replace, upgrade and critical-fixture notes), and finishing with the signature and flags. The course ends with 7 practice work orders completed on your own and scored by a supervisor; sign-off requires 6 of 7 passing with zero critical errors. A licensee that uses different work order software swaps in its own app steps.
 objectives:
-- Demonstrate professional conduct before, during, and after a service call
-- Communicate with customers using active listening, plain language, and clear expectations
-- Refer pricing questions and extra-work requests to the office instead of committing the company
-- Complete a work order with accurate locations, findings, materials, waste, and recommendations
-- Take clear, purposeful documentation photos that follow site rules
-- Recognize hazards and out-of-scope problems and escalate them at the right level
-- >-
-  Follow the company's job-site standards - finishing paperwork on site, separating work orders from return
-  sheets, respecting NTEs and leaving the site clean
+- Demonstrate professional conduct and follow customer site rules for check-in, badges, escorts, security, confidentiality
+  and photos
+- Communicate with customers in plain language, refer pricing to the office and escalate problems at the right level
+- Read a work order before rolling (property instructions, past jobs, NTE, visit description) and plan parts, tools,
+  equipment, manpower and hazard controls
+- Run the visit clock and timesheet accurately and complete every Report section in the work order app top to bottom
+- Choose the right replacement part by matching every spec on the old part's label and following our repair-or-replace
+  guide
+- Log every part correctly as an inventory item or on a field order, with the right item, quantity and unit, and
+  never both
+- Write a professional visit summary, internal notes and recommendations, including product, upgrade and critical-fixture
+  notes
+- Collect the signature last, finish with the correct answer and flag, and complete 7 practice work orders to the
+  sign-off standard
 lessons:
 - 01-job-site-conduct.md
-- 02-communicating-with-customers.md
-- 03-work-orders-documentation-and-photos.md
+- 02-customer-site-rules-badging-escorts-security-photos.md
+- 03-communicating-with-customers.md
 - 04-reporting-problems-and-escalation.md
 - 05-company-job-site-standards.md
+- 06-why-work-orders-matter-and-photos.md
+- 07-app-setup-and-offline-mode.md
+- 08-reading-the-work-order-before-you-roll.md
+- 09-running-the-clock.md
+- 10-the-report-section-top-to-bottom.md
+- 11-picking-the-right-part.md
+- 12-logging-parts-inventory-and-field-orders.md
+- 13-visit-summary-internal-notes-and-recommendations.md
+- 14-signature-finishing-and-flags.md
+- 15-the-15-most-common-mistakes.md
+- 16-practice-work-orders-and-sign-off.md
 quiz:
   pass_score: 80
-  questions_per_attempt: 10
+  questions_per_attempt: 15
   questions:
   - id: LT1-C13-Q01
     type: single
     q: You are running 30 minutes late for a scheduled service call. What should you do?
     choices:
     - Arrive late and apologize when you get there
-    - >-
-      Call the site contact (or have dispatch call) before the appointment time with a realistic arrival
-      estimate
+    - Call the site contact (or have dispatch call) before the appointment time with a realistic arrival estimate
     - Skip the call and reschedule it for another day without notice
     - Send a text after you arrive
     answer: 1
-    explanation: >-
-      Notify the customer before the appointment time with a realistic estimate. Advance notice shows
+    explanation: Notify the customer before the appointment time with a realistic estimate. Advance notice shows
       respect for their schedule.
   - id: LT1-C13-Q02
     type: single
-    q: What is the first thing you should do when arriving at a customer site?
+    q: You are working above the ceiling at a site that requires an escort. Your escort says they must leave for
+      20 minutes. What should you do?
     choices:
-    - Set up your ladder at the first fixture you see
-    - Turn off the lighting breakers to save time
-    - Check in with the site contact or security and confirm the scope of work
-    - Start removing old lamps
-    answer: 2
-    explanation: Check in, follow site access rules, confirm scope, and learn site-specific rules before
-      starting.
+    - Keep working; you already know where the fixtures are
+    - Stop work, make the area safe (ladder attended or taken down, tools picked up) and wait with your escort's
+      instructions or at the check-in point
+    - Ask a passing employee to watch you instead
+    - Prop the door so you can get back in after the escort leaves
+    answer: 1
+    explanation: At an escorted site, the escort is your permission to be there. Stop, make the area safe and wait;
+      never prop doors or wander alone.
+    ref: Our company policy
   - id: LT1-C13-Q03
     type: single
-    q: >-
-      A customer insists you change lamps without turning off the power because their meeting starts soon.
-      What is the most professional response?
+    q: The property instructions say the site does not allow photos. How do you handle the before and after photos
+      for the work order?
     choices:
-    - >-
-      Explain that you must lock out the circuit for safety, offer to work around their schedule, and
-      call your supervisor if they object
+    - Take them anyway; the work order requires photos
+    - Take them on your personal phone and delete them later
+    - Do not take photos; describe the conditions in the visit summary and write "site does not allow photos" in
+      the internal notes
+    - Skip the photo sections and say nothing
+    answer: 2
+    explanation: Site photo rules come first. Describe the work in words and tell the office why there are no photos
+      so it does not look like you skipped them.
+    ref: Our company policy
+  - id: LT1-C13-Q04
+    type: single
+    q: A customer insists you change lamps without turning off the power because their meeting starts soon. What
+      is the most professional response?
+    choices:
+    - Explain that you must lock out the circuit for safety, offer to work around their schedule, and call your
+      supervisor if they object
     - Do it energized just this once to keep the customer happy
     - Leave the site without saying anything
     - Ask the customer to sign a waiver and proceed energized
     answer: 0
-    explanation: >-
-      Customer pressure never overrides safety. Explain the requirement politely, look for a scheduling
+    explanation: Customer pressure never overrides safety. Explain the requirement politely, look for a scheduling
       solution, and involve your supervisor.
-  - id: LT1-C13-Q04
+  - id: LT1-C13-Q05
     type: single
-    q: >-
-      The facility manager asks how much it would cost to replace all the fixtures in the warehouse with
-      LED. What should an LT1 do?
+    q: On a site that is all older fluorescent lighting, with no upgrade notes in the work order history, the facility
+      manager asks what LED would cost. What should you do?
     choices:
     - Estimate a price from memory
     - Promise a discount to win the job
     - Say the company does not do that kind of work
-    - Note the request on the work order and tell the customer the office will follow up
+    - Ask whether a sales rep may give them a quote (utility incentives can lower the cost), then record their answer
+      in the app
     answer: 3
-    explanation: >-
-      LT1 technicians do not quote prices or change scope. Record the request and have the office follow
-      up.
-  - id: LT1-C13-Q05
+    explanation: Technicians at this level do not quote prices. On all-old-technology sites, our rule is to ask
+      whether a sales rep may quote an upgrade and record the answer for the office.
+    ref: Our company policy
+  - id: LT1-C13-Q06
     type: single
     q: Which explanation to a customer uses plain language best?
     choices:
     - The mag ballast on that T12 is cooked.
     - I need to LOTO the circuit and swap the ballast.
-    - >-
-      The part inside the fixture that powers the lamps has failed, so I'll replace it. The lights in
-      this room will be off for about 30 minutes.
+    - The part inside the fixture that powers the lamps has failed, so I'll replace it. The lights in this room
+      will be off for about 30 minutes.
     - It's a ground fault on the branch.
     answer: 2
-    explanation: >-
-      Plain language explains what is wrong, what you will do, and how it affects the customer, without
+    explanation: Plain language explains what is wrong, what you will do, and how it affects the customer, without
       trade jargon.
-  - id: LT1-C13-Q06
+  - id: LT1-C13-Q07
     type: single
     q: In the LAST approach to handling an upset customer, what does the "A" stand for?
     choices:
@@ -102,10 +127,9 @@ quiz:
     - Apologize for the company's mistakes
     - Assign blame
     answer: 0
-    explanation: >-
-      Listen, Acknowledge, Solve, Thank. Acknowledging the customer's frustration shows you understand
+    explanation: Listen, Acknowledge, Solve, Thank. Acknowledging the customer's frustration shows you understand
       the impact on them.
-  - id: LT1-C13-Q07
+  - id: LT1-C13-Q08
     type: single
     q: You accidentally scratch a customer's desk while moving a ladder. What should you do?
     choices:
@@ -114,65 +138,21 @@ quiz:
     - Mention it only if the customer notices
     - Offer the customer cash to keep it quiet
     answer: 1
-    explanation: >-
-      Report damage immediately. Honesty protects the company's reputation; hiding damage is far worse
+    explanation: Report damage immediately. Honesty protects the company's reputation; hiding damage is far worse
       than the damage itself.
-  - id: LT1-C13-Q08
-    type: single
-    q: Which work order entry is the best description of the work performed?
-    choices:
-    - Fixed lights.
-    - Did relamp, all good.
-    - Lights OK now per customer.
-    - 'Rm 214: replaced (3) F32T8/835 lamps in 2x4 troffer at grid C-4. All lamps operating.'
-    answer: 3
-    explanation: >-
-      Good entries include the exact location, quantities, part descriptions, and the result, so anyone
-      can understand what was done.
   - id: LT1-C13-Q09
-    type: multi
-    q: >-
-      Which photos are most useful to include with a ballast replacement work order? (Select all that
-      apply.)
-    choices:
-    - A wide shot showing the fixture's location
-    - The old ballast label and existing wiring before disconnecting
-    - The completed fixture operating after the repair
-    - A close-up of the customer's computer screen
-    answer:
-    - 0
-    - 1
-    - 2
-    explanation: >-
-      Location, label, wiring, and after photos document the work. Avoid photographing screens, documents,
-      or people.
-  - id: LT1-C13-Q10
     type: single
-    q: When should a work order be completed and submitted?
-    choices:
-    - At the end of the week from memory
-    - Only when the office asks for it
-    - As the work is done, and submitted the same day
-    - Within 30 days
-    answer: 2
-    explanation: >-
-      Completing work orders as you go and submitting them the same day ensures accurate times, materials,
-      and billing.
-  - id: LT1-C13-Q11
-    type: single
-    q: >-
-      While relamping, you find an open junction box with exposed copper on a splice above the ceiling.
-      What should an LT1 do?
+    q: While relamping, you find an open junction box with exposed copper on a splice above the ceiling. What should
+      a new technician do?
     choices:
     - Push the wires back into the box and put a cover on it
     - Do not touch it, keep people away, call your supervisor, inform the site contact, and document it
     - Ignore it because it is not on the work order
     - Re-make the splice with a new wire connector while the circuit is energized
     answer: 1
-    explanation: >-
-      Make the area safe from a distance, do not attempt repairs beyond your training, escalate by phone,
+    explanation: Make the area safe from a distance, do not attempt repairs beyond your training, escalate by phone,
       and document.
-  - id: LT1-C13-Q12
+  - id: LT1-C13-Q10
     type: multi
     q: Which conditions should be reported as life-safety concerns? (Select all that apply.)
     choices:
@@ -184,104 +164,35 @@ quiz:
     - 0
     - 1
     - 2
-    explanation: >-
-      Exit signs, emergency lighting, and exits are life-safety items. A yellowed lens is an equipment-condition
+    explanation: Exit signs, emergency lighting, and exits are life-safety items. A yellowed lens is an equipment-condition
       note.
     ref: NFPA 101 Life Safety Code
-  - id: LT1-C13-Q13
+  - id: LT1-C13-Q11
     type: single
-    q: Where should job-site photos be uploaded?
-    choices:
-    - To your personal social media to show your work
-    - To a group chat with friends
-    - To the company's work order system only, following site photo rules
-    - To any cloud storage account
-    answer: 2
-    explanation: Customer sites may have security and privacy requirements. Photos go only into the company
-      system.
-  - id: LT1-C13-Q14
-    type: single
-    q: >-
-      You notice that several fixtures in a stairwell are corroded and the lenses are cracked, but they
-      still work. How should this be handled?
-    choices:
-    - Document it with photos on the work order and report it to your supervisor before leaving
-    - Replace the fixtures yourself without approval
-    - Say nothing because the lights still work
-    - Tell the customer they are in violation of code
-    answer: 0
-    explanation: >-
-      Non-urgent equipment conditions are documented and reported the same day so the office can follow
-      up. Avoid making code claims you are not qualified to make.
-  - id: LT1-C13-Q15
-    type: single
-    q: Which of these is appropriate conduct on a customer site?
-    choices:
-    - Parking in the fire lane to save time unloading
-    - Moving a customer's computer without asking to set up a ladder
-    - Taking leftover lamps the customer paid for
-    - Keeping walkways, exits, and fire equipment clear while you work
-    answer: 3
-    explanation: >-
-      Keep exits, walkways, and fire equipment clear. Park legally, ask before moving property, and leave
-      customer-owned materials with the customer.
-  - id: LT1-C13-Q16
-    type: single
-    q: Under company policy, when should the work order, photos, return sheet and signatures be completed?
+    q: Under our company policy, when should the work order, photos, return information and signature be completed?
     choices:
     - At the end of the week
     - Back at the shop the next morning
     - On site, while still clocked in to the job, before you put the truck in drive
     - Whenever the office asks for them
     answer: 2
-    explanation: >-
-      Everything about the service is finished on site and on the clock. Only time and pre-pulled parts
-      may be completed later.
-  - id: LT1-C13-Q17
-    type: single
-    q: What belongs on the work order versus the return sheet?
-    choices:
-    - Both list everything, so the customer sees it twice
-    - Work order = what you did; return sheet = what is still needed (parts, equipment, people, time)
-    - Work order = what is needed; return sheet = what you did
-    - Only the return sheet is used for service calls
-    answer: 1
-    explanation: >-
-      Keeping them separate makes the customer's record clean and lets the office turn the return sheet
-      into a quote quickly. End the work order with "see return."
-  - id: LT1-C13-Q18
+    explanation: Everything about the service is finished in the app on site and on the clock, before you put the
+      truck in drive.
+  - id: LT1-C13-Q12
     type: single
     q: You are close to the NTE and need another hour to finish. What does company policy say?
     choices:
     - Finish the work and let the office ask for more money later
-    - >-
-      Stop, call from the site for an NTE increase, and get the approver's name and an emailed approval
-      before continuing
+    - Stop, call from the site for an NTE increase, and get the approver's name and an emailed approval before continuing
     - Leave and write a quote
     - Reduce the hours on your timecard
     answer: 1
-    explanation: >-
-      A blown NTE can never be billed afterward. Requests made from the site get answered faster, and
-      the name and email protect the company.
-  - id: LT1-C13-Q19
-    type: single
-    q: What is the company procedure for ceiling tiles when replacing troffers?
-    choices:
-    - Remove tiles as you go with whatever hands you have
-    - >-
-      Lift all tiles with clean hands first, do the dirty work, wipe the new fixtures, wash your hands,
-      then replace the tiles
-    - Clean the tiles with spray cleaner afterward
-    - Leave the tiles out for the customer to replace
-    answer: 1
-    explanation: >-
-      Tiles show fingerprints and do not clean well, so they are handled only with clean hands. Photograph
-      any tiles that were dirty before you started.
-  - id: LT1-C13-Q20
+    explanation: A blown NTE can never be billed afterward. Requests made from the site get answered faster, and
+      the name and emailed approval protect the company. If it is not approved, stop and flag NTE Exceeded.
+  - id: LT1-C13-Q13
     type: multi
-    q: >-
-      Which of these must be recorded on the work order so the customer is charged correctly? (Select
-      all that apply.)
+    q: Which of these must be recorded on the work order so the customer is charged correctly? (Select all that
+      apply.)
     choices:
     - A rented lift or circuit tracer used on the job
     - Job supplies such as caulk, rags or spray paint
@@ -291,24 +202,218 @@ quiz:
     - 0
     - 1
     - 2
-    explanation: >-
-      Equipment beyond standard ladders and tools, job supplies and recycling are only billed if they
-      are written on the work order.
+    explanation: Equipment beyond standard ladders and tools, job supplies and recycling are billed only if they
+      are on the work order.
+  - id: LT1-C13-Q14
+    type: multi
+    q: Which photos belong on a ballast replacement work order? (Select all that apply.)
+    choices:
+    - A wide shot showing the fixture's location, taken before you touch anything
+    - The old ballast label and existing wiring before disconnecting
+    - The completed fixture operating, with the new ballast label
+    - A close-up of the customer's computer screen
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: Location, label, wiring and after photos document the work. Leave out people, screens and documents.
+  - id: LT1-C13-Q15
+    type: single
+    q: You are working in a parking garage basement with no signal. What is the right way to handle the work order?
+    choices:
+    - Stop filling it out and do it from memory back at the shop
+    - Keep working in the app (reports, photos and items work offline), then open the app in signal and let it sync
+      before you leave the area
+    - Delete and reinstall the app to force it to connect
+    - Write it on paper and give it to the office
+    answer: 1
+    explanation: The app saves your work on the phone and syncs when you have signal. Never delete or reinstall
+      the app with unsynced work on it.
+  - id: LT1-C13-Q16
+    type: single
+    q: You arrive on site and try to log a lamp in Inventory Items, but the section is locked. What is the most
+      likely cause?
+    choices:
+    - You have not tapped Travel and then Work, so the visit is not active
+    - The office has not approved the lamp
+    - Inventory Items only opens after the customer signs
+    - Lamps are logged only on field orders
+    answer: 0
+    explanation: 'You cannot log parts, photos or time until the visit is active: Travel when you leave, Work when
+      you arrive.'
+  - id: LT1-C13-Q17
+    type: single
+    q: Your visit was to replace one failed wall pack. You replaced it, but found 5 more wall packs with burned
+      housings that need replacing. How do you finish?
+    choices:
+    - 'No, then Other: "more wall packs bad"'
+    - Yes, Finish without note; it is in the summary
+    - Yes, Finish with note, Quotes Needed, with a Recommendation for the 5 fixtures with photos
+    - Do not finish the visit until the 5 fixtures are replaced
+    answer: 2
+    explanation: The question asks about this visit's assigned work, which is done. Extra work outside scope goes
+      in a Recommendation, flagged Quotes Needed so the office can price it.
+  - id: LT1-C13-Q18
+    type: single
+    q: You replaced lamps in parking lot poles P4 and P7. In Assets Worked On, what should you select?
+    choices:
+    - The "Pole Light" asset type header, because both are pole lights
+    - Expand the type and check P4 and P7 only
+    - No Asset Worked On, because lamps are not assets
+    - Every asset on the property, to be safe
+    answer: 1
+    explanation: Checking the type header selects every asset in it and ruins their service history. Select only
+      the specific assets you worked on.
+  - id: LT1-C13-Q19
+    type: single
+    q: You bought a photocell and a receptacle at the supply house on a field order, and used 3 wire connectors
+      from your truck. How should the parts be logged?
+    choices:
+    - Everything in Inventory Items
+    - Everything on the field order
+    - Photocell and receptacle on the field order only; the 3 connectors in Inventory Items
+    - Photocell and receptacle on both the field order and Inventory Items, so nothing is missed
+    answer: 2
+    explanation: Bought parts go on the field order; truck parts go in Inventory Items; never both. Logging a part
+      twice bills the customer twice.
+  - id: LT1-C13-Q20
+    type: single
+    q: You used about 12 feet of 18 AWG fixture wire. The item's unit of measure is Feet. What do you enter?
+    choices:
+    - '1'
+    - '12'
+    - 0, because wire is a shop supply
+    - 1 roll
+    answer: 1
+    explanation: Enter the quantity in the unit shown. Wire logged as 1 is one of the most common critical parts
+      mistakes.
   - id: LT1-C13-Q21
     type: single
-    q: You upload completion photos to a customer's work-order portal. What must you check?
+    q: You installed a sign power supply from your truck that is not in the item list. What is the correct entry?
     choices:
-    - That the photos are marked visible to the customer, not internal only
-    - That the photos are in black and white
-    - That they are uploaded after you leave the site
-    - Nothing; any upload is fine
-    answer: 0
-    explanation: >-
-      Notes and photos saved as internal-only never reach the customer, and some customers deny payment
-      when completion photos are missing.
-lessons_to_add:
-- title: 'Customer Site Rules: Badging, Escorts, Security and Photos'
-  hours: 0.5
-  covers: >-
-    Checking in and out, badges and escorts, restricted areas, alarm and door security, confidentiality,
-    and when photos are and are not allowed.
+    - Skip it; it cannot be logged
+    - Pick a similar power supply that is in the list
+    - Pick the catch-all item, clear its description, type the full specs (for example, "LED sign power supply 12V
+      60W, 120V input") and enter the quantity
+    - Pick the catch-all item and leave the default description
+    answer: 2
+    explanation: The catch-all item is only for parts not in the list, and only with a full spec description, so
+      the cost lands on the job and the office knows what to restock.
+  - id: LT1-C13-Q22
+    type: single
+    q: Which statement about a Type B LED tube is correct?
+    choices:
+    - It runs on the existing fluorescent ballast
+    - The ballast is bypassed and line voltage is wired to the sockets, so the fixture is rewired and labeled as
+      modified
+    - It needs a separate remote driver
+    - It can be installed in any fluorescent fixture without changes
+    answer: 1
+    explanation: Type A runs on the ballast, Type B bypasses it (line voltage to the sockets) and Type C uses a
+      remote driver. Our company replaces aging fluorescent with Type B for the most part.
+  - id: LT1-C13-Q23
+    type: multi
+    q: Which specs must match when you pick a replacement fluorescent ballast? (Select all that apply.)
+    choices:
+    - Lamp type and number of lamps
+    - Input voltage
+    - Start type (instant or programmed)
+    - The color of the ballast case
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: Match lamp type and count, input voltage, start type and the wattage range. One wrong spec is the
+      wrong part, and the wrong ballast is a safety and callback problem.
+  - id: LT1-C13-Q24
+    type: single
+    q: The LED driver in a standard 2x4 lay-in troffer in an office has failed. You have a matching troffer on your
+      vehicle. Under our repair-or-replace guide, what do you do?
+    choices:
+    - Order a matching driver and come back
+    - Replace the fixture with the one on your vehicle and log the fixture
+    - Leave it for the office to decide
+    - Install any driver from the truck that fits in the housing
+    answer: 1
+    explanation: For most interior troffers and cans with a failed LED driver, our company replaces the fixture
+      with the one on the vehicle, unless it is a specialized or decorative setting.
+    ref: Our company policy
+  - id: LT1-C13-Q25
+    type: single
+    q: Which of these belongs in the internal notes rather than the customer-facing visit summary?
+    choices:
+    - Replaced 2 lamps in poles P4 and P7; all heads operating
+    - Waited 40 minutes for an escort; the roof hatch key is kept at the front desk; bring the 8-ft ladder next
+      time
+    - Found 3 heads out on the north row
+    - Work complete
+    answer: 1
+    explanation: Access problems, waits and what to bring next time are for the office. Found, did and result go
+      in the summary.
+  - id: LT1-C13-Q26
+    type: multi
+    q: On an all-fluorescent site with no notes, the site manager declines an upgrade quote. What should you record?
+      (Select all that apply.)
+    choices:
+    - The date
+    - Directions for future service
+    - The name of the manager who declined
+    - A flag for a sales rep to follow up in 3-6 months
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: 'Our rule: if an upgrade is declined, note the date, directions for future service and the manager''s
+      name, and flag it for sales follow-up in 3-6 months.'
+    ref: Our company policy
+  - id: LT1-C13-Q27
+    type: single
+    q: A stairwell fixture is out and the driver you need is not on the truck. What must happen before you leave
+      the site?
+    choices:
+    - Nothing; flag Parts Needed and go
+    - Discuss a plan with the site manager, such as taking parts or a fixture from a less critical location, and
+      write the plan in the internal notes
+    - Leave a note on the stairwell door
+    - Tell the customer the office will call
+    answer: 1
+    explanation: Never leave the site with a critical fixture out unless you have discussed a plan with the site
+      manager. Offer parts or a fixture from a less critical location.
+    ref: Our company policy
+  - id: LT1-C13-Q28
+    type: single
+    q: Why must the customer signature be the last section you complete?
+    choices:
+    - The app will not save photos after it
+    - The signature captures a snapshot of the report; anything added later is not in the signed record
+    - The customer has to leave right after signing
+    - It does not matter when it is collected
+    answer: 1
+    explanation: The signature is a snapshot. Complete every other section, review the report, then collect the
+      signature.
+  - id: LT1-C13-Q29
+    type: single
+    q: You will replace a ballast in a flickering troffer. Which control is highest in the hierarchy of controls
+      for the shock hazard?
+    choices:
+    - Wearing insulated gloves
+    - Posting a warning sign under the ladder
+    - Locking out the circuit and verifying it is dead, so the hazard is removed
+    - Working quickly to limit exposure
+    answer: 2
+    explanation: De-energizing (an electrically safe work condition) eliminates the shock hazard, the top of the
+      hierarchy. Signs are administrative controls and gloves are PPE, the last line of defense.
+    ref: NFPA 70E 110.5(H); OSHA 29 CFR 1910.333
+  - id: LT1-C13-Q30
+    type: single
+    q: A practice work order has every Critical item correct and 3 Standard misses. How is it scored?
+    choices:
+    - Pass, because no Critical item was missed
+    - Fail, because a pass allows no more than 2 Standard misses
+    - Pass, if the supervisor likes the summary
+    - It does not count toward sign-off
+    answer: 1
+    explanation: Pass = all Critical items correct and no more than 2 Standard misses. Sign-off = 6 of 7 practice
+      work orders pass.
+    ref: Our company policy

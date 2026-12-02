@@ -60,4 +60,4 @@ multiply that risk, and our trucks are heavy - a loaded bucket truck can weigh 1
 
 - FMCSA and state DOT winter driving guidance; your state's chain/traction law
 - NHTSA winter driving tips
-- Program courses: LT1-C02 Lesson 7 (Company Vehicles & Driving Safety); LT1-C05 (winter: slips, lifts, vehicles and equipment)
+- Program courses: the Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"; the Working Safely in Heat, Cold & with Hazardous Materials course (winter: slips, lifts, vehicles and equipment)

@@ -2,11 +2,207 @@ code: LT1-C03
 title: General First Aid and Emergency Response
 order: 3
 estimated_hours: 3
-status: to be written
 description: >-
-  The duty to help someone who is injured and how far to go; calling 911 and directing help; bleeding,
-  burns, eye injuries, falls, electrical shock first response, heat and cold illness; where the first-aid
-  kit and fire extinguisher are; our incident reporting. CPR and AED are a separate certified course and
-  are not taught here.
-objectives: []
-lessons: []
+  Prepares a new technician to be the first help on the scene until professional help arrives. Technicians
+  learn how far first aid should go, how to check the scene so they do not become a second victim, and how
+  to protect themselves from blood. They learn where the vehicle's standard first-aid kit (usually a mounted
+  metal box about 4 x 9 x 6 inches) and fire extinguisher are, how to keep them ready, and how to call 911
+  and direct help to the patient. The course covers electrical shock first response (never touch someone
+  still in contact), falls, bleeding, burns, eye injuries, heat and cold illness and sudden illness, and
+  ends with our company's incident reporting, cleanup and restocking. CPR and AED use are a separate
+  certified course and are not taught here.
+objectives:
+- Check the scene for hazards before giving care and describe the limits of general first aid
+- Locate, inspect and restock the vehicle first-aid kit, and locate and inspect the vehicle fire extinguisher
+- Make a 911 call that gives the exact location, what happened and a call-back number, and direct responders to the patient
+- Respond to an electrical shock without touching a person who may still be in contact, and de-energize or call for the utility
+- Give first aid for falls, bleeding, burns, eye injuries, heat and cold illness and sudden illness, and recognize when to call 911
+- Follow our company's injury and near-miss reporting procedure, clean up blood safely and get the vehicle ready again
+lessons:
+- 01-your-role-when-someone-is-hurt.md
+- 02-the-kit-the-extinguisher-and-calling-911.md
+- 03-electrical-shock-and-falls.md
+- 04-bleeding-burns-and-eye-injuries.md
+- 05-heat-cold-and-sudden-illness.md
+- 06-after-the-emergency-reporting-and-restocking.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT1-C03-Q01
+    type: single
+    q: >-
+      Your partner is lying against a metal ladder at the base of a fixture, twitching, with one hand on a
+      dangling fixture whip. What do you do first?
+    choices:
+    - Grab his belt and pull him away from the wire
+    - Do not touch him; shut off the circuit at the breaker if you can do it quickly and safely, and have someone call 911
+    - Pour water on him to break the contact
+    - Climb the ladder and cut the whip with insulated cutters
+    answer: 1
+    explanation: >-
+      Never touch a person who may still be in contact with an electrical source; the current can pass into
+      you. De-energize first, call 911, and go to him only once the power is off.
+    ref: LT1-C03 Lesson 3
+  - id: LT1-C03-Q02
+    type: single
+    q: >-
+      A tech gets a brief shock while changing a ballast. He feels fine and wants to keep working. Under our
+      company procedure, what happens?
+    choices:
+    - Nothing; no symptoms means no report
+    - He finishes the job and mentions it at the next safety meeting
+    - He stops work and tells the supervisor right away, the shock is reported the same day, and the supervisor decides on medical evaluation with him
+    - He goes home without telling anyone
+    answer: 2
+    explanation: >-
+      Shock effects on the heart can appear later, and any shock means a control failed. Any shock with
+      symptoms is a 911 or ER case; a shock without symptoms is still reported the same day.
+    ref: Our company policy
+  - id: LT1-C03-Q03
+    type: single
+    q: Where is the first-aid kit usually found on our service vehicles?
+    choices:
+    - In a standard-size metal box mounted in the vehicle, about 4 x 9 x 6 inches
+    - In the glove box, in a soft pouch
+    - Only at the shop; vehicles do not carry one
+    - Wherever the last driver left it
+    answer: 0
+    explanation: >-
+      Our vehicles carry a standard-size kit, typically in a mounted metal container about 4 x 9 x 6 inches.
+      Know where it is in every vehicle you drive, and report what you use so it is restocked.
+    ref: Our company policy; OSHA 29 CFR 1910.151(b)
+  - id: LT1-C03-Q04
+    type: single
+    q: You are calling 911 from a large retail site. Which information helps responders the most?
+    choices:
+    - The store's name only
+    - The street address and city, exactly where on the site you are, what happened, how many are hurt, and a call-back number
+    - Your supervisor's name and the work order number
+    - A description of the injury; the dispatcher can trace your phone for the rest
+    answer: 1
+    explanation: >-
+      Give the full address and the exact spot (rear dock, roof, northeast lot), what happened, the number
+      and condition of injured people, and a call-back number. Stay on the line and send someone to meet the
+      ambulance.
+    ref: LT1-C03 Lesson 2
+  - id: LT1-C03-Q05
+    type: single
+    q: >-
+      A coworker falls about 8 feet from a ladder, hits his head and says his neck hurts. What is the right
+      response?
+    choices:
+    - Help him walk to the truck so he can sit down
+    - Call 911, do not move him unless he is in danger, and hold his head and neck still
+    - Give him water and let him rest for 10 minutes before deciding
+    - Drive him to the clinic yourself
+    answer: 1
+    explanation: >-
+      A fall from height with a head strike and neck pain may be a spine injury. Moving him can cause
+      paralysis. Call 911 and keep the head and neck still.
+    ref: LT1-C03 Lesson 3
+  - id: LT1-C03-Q06
+    type: single
+    q: >-
+      A cut on your partner's forearm from a fixture housing is bleeding heavily, and blood soaks through
+      the first gauze pad. What should you do?
+    choices:
+    - Remove the soaked pad and replace it with a clean one
+    - Add more gauze on top and keep pressing firmly, with gloves on, and call 911 if it does not slow
+    - Rinse it under running water until the bleeding stops
+    - Let it bleed to clean the wound
+    answer: 1
+    explanation: >-
+      Removing the first layer pulls away the clot. Add gauze on top and keep firm direct pressure. Always
+      wear gloves for blood.
+    ref: LT1-C03 Lesson 4
+  - id: LT1-C03-Q07
+    type: single
+    q: You touch an HID lamp that just shut off and burn two fingertips. What is the correct first aid?
+    choices:
+    - Hold an ice cube on it
+    - Put burn ointment or butter on it right away
+    - Cool it under cool running water for at least 10 minutes, then cover loosely
+    - Pop the blisters so it heals faster
+    answer: 2
+    explanation: >-
+      Cool running water for at least 10 minutes (up to 20) is the first aid for a minor heat burn. Ice,
+      butter and ointment can make it worse, and blisters are left intact.
+    ref: LT1-C03 Lesson 4
+  - id: LT1-C03-Q08
+    type: single
+    q: A cleaning chemical splashes into a coworker's eye. What should you do?
+    choices:
+    - Use the small eyewash bottle from the kit for a few seconds
+    - Have them rub the eye and blink
+    - Flush with clean running water for at least 15 minutes, holding the eyelids open, then get medical care and bring the SDS
+    - Cover the eye and wait to see if it improves
+    answer: 2
+    explanation: >-
+      Chemical splashes need at least 15 minutes of flushing with running water (a plumbed eyewash, sink or
+      hose). The small kit bottle is for dust only.
+    ref: LT1-C03 Lesson 4; OSHA 29 CFR 1910.151(c)
+  - id: LT1-C03-Q09
+    type: single
+    q: >-
+      On a hot parking-lot job, your partner comes down from the bucket confused and slurring his words, with
+      very hot skin. What do you do?
+    choices:
+    - Have him sit in the truck with the windows up to rest
+    - Call 911 and start cooling him fast with water, fanning and cold packs at the neck, armpits and groin
+    - Give him a large bottle of water to drink quickly and keep working
+    - Wait an hour to see if he improves
+    answer: 1
+    explanation: >-
+      Confusion and very hot skin point to heat stroke, a life-threatening emergency. Call 911 and cool him
+      fast while you wait; do not give fluids to someone who is confused.
+    ref: LT1-C03 Lesson 5; OSHA heat illness guidance
+  - id: LT1-C03-Q10
+    type: multi
+    q: >-
+      Your partner cut his hand badly and went to the clinic for stitches. Before the vehicle goes out again,
+      what must happen? (Select all that apply.)
+    choices:
+    - The company incident investigation form is filled out the same day
+    - The list of kit items used is given to the supervisor so the kit is restocked
+    - The bloody gauze and gloves are bagged and the surfaces cleaned with gloves on
+    - Nothing, because stitches count as first aid
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Stitches are medical treatment beyond first aid, so the incident investigation form is completed the
+      same day. Clean up blood safely and restock the kit so it is ready for the next time.
+    ref: Our company policy
+  - id: LT1-C03-Q11
+    type: single
+    q: >-
+      You are about to start a high-bay ballast job in a warehouse. Which plan best applies the hierarchy of
+      controls to the shock and fall hazards before anything goes wrong?
+    choices:
+    - Wear gloves and safety glasses and work carefully on the energized fixture from a tall ladder
+    - Lock out and verify the circuit, use a lift with guardrails instead of a tall ladder, know where the breaker and the first-aid kit are, then add gloves, glasses and hard hat
+    - Rely on the first-aid kit if something happens
+    - Ask the site manager to stand by while you work
+    answer: 1
+    explanation: >-
+      Eliminate the shock hazard first (lockout and verification), use engineering controls (a lift with
+      guardrails), then administrative steps (knowing the breaker, kit and 911 address) and PPE last. First aid
+      is the backup, not the plan.
+    ref: The Foundation course (hierarchy of controls); LT1-C03 Lesson 3
+  - id: LT1-C03-Q12
+    type: single
+    q: >-
+      An injury ends your job early, and the only stairwell light you were repairing is still out. What do
+      you do before leaving?
+    choices:
+    - Leave and come back tomorrow; the customer will understand
+    - Talk with the site manager and agree on a plan, such as taking parts or a fixture from a less critical location
+    - Leave a note on the stairwell door
+    - Tell the next technician to handle it
+    answer: 1
+    explanation: >-
+      Never leave the site with a critical fixture out unless you have discussed a plan with the site
+      manager. Offer to take parts or a whole fixture from a less critical location.
+    ref: Our company policy

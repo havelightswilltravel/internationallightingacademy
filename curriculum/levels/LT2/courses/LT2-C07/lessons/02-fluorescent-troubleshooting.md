@@ -25,12 +25,12 @@ tools.
 | Lamps pink or dim, then fail | End of life; sometimes low voltage |
 | Fixture cycles on and off | Ballast thermal protector tripping (overheating), loose connection, or failing ballast |
 | Loud hum or buzz | Magnetic ballast (normal to some degree), loose mounting, failing ballast |
-| Burning smell, tar leaking | Failed magnetic ballast — de-energize and replace; check for PCBs if old (LT1-C09) |
+| Burning smell, tar leaking | Failed magnetic ballast — de-energize and replace; check for PCBs if old (the Lamp Recycling, Universal Waste and PCB Ballasts course) |
 | Lights fail in cold weather | Ballast minimum starting temperature too high for the location |
 
 ## Systematic Procedure for a Dark or Misbehaving Fluorescent Fixture
 
-This follows the general method in LT2-C16, applied to fluorescent fixtures.
+This follows the general method in the Troubleshooting Methodology course, applied to fluorescent fixtures.
 
 1. **Verify the complaint.** Operate the switch or control. Look at neighboring fixtures on
    the same circuit — if all are out, suspect the circuit or control, not the fixture.
@@ -50,7 +50,7 @@ This follows the general method in LT2-C16, applied to fluorescent fixtures.
    fixture.
 5. **Lock out again** before touching anything inside.
 6. **Check sockets.** With power off, check continuity from each ballast output lead to its
-   socket contact. Check that shunted/non-shunted sockets match the ballast type (LT2-C07
+   socket contact. Check that shunted/non-shunted sockets match the ballast type (the Fluorescent Systems course
    Lesson 1). Replace damaged sockets with the correct type.
 7. **Evaluate the ballast.** If supply voltage is correct, sockets and wiring are good, and
    known-good lamps don't light, the ballast is the likely cause. Electronic ballasts
@@ -87,7 +87,7 @@ Use it as your checklist on every fluorescent and compact fluorescent (CF) call:
 5. **No power → check for a switch** (wall switch, sensor, fixture-mounted switch, or a
    switch-controlled emergency feed). If the switch isn't the problem, **trace the circuit back
    to the first junction box** feeding the fixture and look for a loose, burnt or opened splice.
-   Use the lighting plan or a circuit tracer (LT2-C11) rather than opening boxes at random.
+   Use the lighting plan or a circuit tracer (the Test Instruments & Measurement course) rather than opening boxes at random.
 6. **T5 and other program-start fixtures:** if lamps were removed and replaced and still won't
    light, **reset the ballast power** (see below).
 
@@ -143,7 +143,7 @@ Before ordering a fluorescent ballast, ask:
   suggests the system is at end of life (recommend a retrofit or fixture replacement) or that a
   voltage/heat problem exists.
 - **Is the ballast PCB-containing?** Pre-1979 ballasts without a "No PCBs" marking must be
-  treated as PCB-containing (LT1-C09).
+  treated as PCB-containing (the Lamp Recycling, Universal Waste and PCB Ballasts course).
 - **Correct replacement:** same lamp type and quantity, same starting method (or one
   appropriate for the controls), same or approved ballast factor, correct voltage.
 
@@ -151,7 +151,7 @@ Before ordering a fluorescent ballast, ask:
 
 Fluorescent lamps contain mercury and are managed as universal waste (or per state rules,
 which may be stricter). Pack spent lamps in their boxes or approved containers, label and
-date containers, and clean up breakage per company procedure (LT1-C09).
+date containers, and clean up breakage per company procedure (the Lamp Recycling, Universal Waste and PCB Ballasts course).
 
 ## Key Takeaways
 - Read the symptom first; most fluorescent calls are solved with known-good lamp substitution.

@@ -10,7 +10,7 @@ video_suggestion: >
 ---
 
 ## Where You Will Find Contactors
-LT4-C03 introduced contactors as the device that lets a small control signal switch large lighting
+the Lighting Controls I course introduced contactors as the device that lets a small control signal switch large lighting
 loads. This course goes deeper, because contactors are behind a large share of "whole area out" and
 "lights stay on all day" calls. You will find lighting contactors:
 

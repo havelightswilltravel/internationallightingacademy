@@ -2,10 +2,224 @@ code: LT2-C14
 title: 'Repair or Replace: Our Decision Guide'
 order: 14
 estimated_hours: 3
-status: to be written
 description: >-
-  What our company does in common situations: failed LED driver, MH400 ballast (corn-cob lamp vs ballast
-  and lamp vs new fixture), aging fluorescent, discontinued parts, standard fixtures on the truck. Built
-  on the mA and voltage basics; licensees can adapt it.
-objectives: []
-lessons: []
+  Teaches our company's rules for deciding, on a service call, whether to repair a failed fixture,
+  replace it with the fixture or lamp stocked on the vehicle, convert it to LED, or gather information
+  and let the office decide. Covers failed LED drivers in interior and exterior fixtures, failed HID
+  ballasts up to and over 400 W, aging fluorescent (including mixed sites, service-order notes and
+  asking the site manager about an upgrade quote), HO sign lamps, and discontinued, costly, delicate
+  and critical fixtures. Technicians practice with a decision flow table and field scenarios, and learn
+  the labels, measurements and photos the office needs. Licensees set their own rules.
+objectives:
+- >-
+  Apply our company's repair-or-replace rules to failed LED drivers in interior and exterior fixtures,
+  including the exceptions that go to the office
+- >-
+  Choose the correct action for a failed HID ballast up to 400 W and larger than 400 W
+- >-
+  Handle aging fluorescent using Type B LED tubes, the service-order notes and the site manager's
+  direction, and replace sign HO lamps with Type B tubes or an LED retrofit bar
+- >-
+  Ask the site manager about an upgrade quote on an all-old-technology site and record a decline
+  with the date, directions and manager's name, flagged for sales follow-up in 3 to 6 months
+- >-
+  Recognize discontinued, costly and delicate fixtures and gather information instead of guessing
+- >-
+  Agree a plan with the site manager before leaving any critical fixture out, including offering parts
+  or a fixture from a less critical location
+- >-
+  Gather the labels, model, wattage, measured voltage, mounting details and photos the office needs
+  to decide
+lessons:
+- 01-why-we-have-a-decision-guide.md
+- 02-failed-led-drivers-interior-and-exterior.md
+- 03-hid-fluorescent-and-sign-lamps.md
+- 04-asking-about-an-upgrade-and-recording-a-decline.md
+- 05-discontinued-costly-delicate-and-critical-fixtures.md
+- 06-gathering-info-and-photos-for-the-office.md
+- 07-practice-scenarios.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT2-C14-Q01
+    type: single
+    q: >-
+      A 2x4 lay-in LED troffer in an ordinary office has a failed driver. Your van has a 2x4 lay-in
+      fixture. What does our company's rule say to do?
+    choices:
+    - Order a matching driver and come back
+    - Replace the fixture with the one on your vehicle
+    - Gather info and let the office decide
+    - Give the customer a price for both options on the spot
+    answer: 1
+    explanation: >-
+      For most interior troffers and cans with a failed driver, our company replaces the fixture with the
+      one stocked on the vehicle, unless the fixture is in a specialized setting or is decorative.
+    ref: Our company policy
+  - id: LT2-C14-Q02
+    type: single
+    q: >-
+      A 2x2 troffer with a special lens in a high-end retail showroom has a failed driver. What do you do?
+    choices:
+    - Replace it with the 2x2 fixture on your vehicle
+    - Replace only the driver with the closest one on the vehicle
+    - Gather photos and info on both the driver and the fixture and let the office decide
+    - Leave it and tell the customer it cannot be fixed
+    answer: 2
+    explanation: >-
+      A specialized setting such as high-end retail is an exception to the troffer rule. Gather info on the
+      driver and the fixture; the office decides.
+    ref: Our company policy
+  - id: LT2-C14-Q03
+    type: single
+    q: >-
+      An 80 W LED wall pack has a failed driver. Your vehicle has a matching exterior driver and a
+      replacement wall pack. Which do you use?
+    choices:
+    - The matching driver, because our company checks for a stocked driver first on exterior fixtures
+    - The wall pack, because fixtures are always replaced
+    - Neither; exterior fixtures always go to the office
+    - Whichever is faster to install
+    answer: 0
+    explanation: >-
+      For exterior wall packs and pole fixtures up to 150 W, check for a matching driver on the vehicle
+      first; if there is none, use the fixture on the vehicle.
+    ref: Our company policy
+  - id: LT2-C14-Q04
+    type: single
+    q: >-
+      A 250 W metal halide wall pack has a failed ballast. The service-order notes say nothing against
+      ballast-bypass lamps, and your van has a corn-cob lamp that fits. What do you do?
+    choices:
+    - Replace the ballast and the metal halide lamp
+    - Install the LED ballast-bypass corn-cob lamp, following its instructions and labeling the fixture
+    - Gather info and measured voltage for the office
+    - Put a Type A LED lamp on the existing ballast
+    answer: 1
+    explanation: >-
+      HID up to 400 W with a failed ballast gets the LED ballast-bypass corn-cob lamp stocked on the
+      vehicle, installed per its instructions with the required labels.
+    ref: Our company policy
+  - id: LT2-C14-Q05
+    type: single
+    q: >-
+      A 1000 W metal halide sports light has a failed ballast. Which information must your write-up include
+      that you may never copy from a label or panel schedule?
+    choices:
+    - The color temperature
+    - The line voltage, measured with a meter by a qualified person
+    - The age of the pole
+    - The customer's budget
+    answer: 1
+    explanation: >-
+      For HID larger than 400 W, gather fixture and ballast info, including line voltage measured with a
+      meter by a qualified person. The office decides. Always measure voltage; never rely on labels or
+      schedules.
+    ref: Our company policy
+  - id: LT2-C14-Q06
+    type: single
+    q: >-
+      An office has a mix of LED and fluorescent fixtures. A fluorescent fixture fails, and a note in the
+      software says to use Type B LED tubes. What do you do?
+    choices:
+    - Install new fluorescent lamps to match the rest
+    - Follow the note and replace the old technology with Type B LED tubes
+    - Ask the site manager for a quote approval first
+    - Leave it for a project crew
+    answer: 1
+    explanation: >-
+      Follow a clear note in the software. On mixed sites, in most cases replace the old technology with
+      new.
+    ref: Our company policy
+  - id: LT2-C14-Q07
+    type: multi
+    q: >-
+      A store is all fluorescent and the service order has no notes. What should you do? (Select all that
+      apply.)
+    choices:
+    - Ask the site manager which product to use and put a note in the software
+    - Ask the site manager if a sales rep may give them a quote for an upgrade
+    - Tell the manager the exact price of an upgrade and the incentive amount
+    - If they decline, record the date, directions for future service and the manager's name, and flag it for sales follow-up in 3 to 6 months
+    answer: [0, 1, 3]
+    explanation: >-
+      On an all-old-technology site with no notes, ask the site manager and note the answer, and always ask
+      if a sales rep may quote an upgrade. Record a decline with the date, directions and name, and flag it
+      for follow-up in 3 to 6 months. Technicians never quote prices or incentives.
+    ref: Our company policy
+  - id: LT2-C14-Q08
+    type: single
+    q: A pylon sign has failed F96T12/HO fluorescent lamps. What is our company's rule?
+    choices:
+    - Replace them with new HO lamps if the ballast still works
+    - Always replace them with Type B LED tubes or an LED retrofit bar
+    - Gather info and let the office decide
+    - Ask the site manager whether they prefer fluorescent
+    answer: 1
+    explanation: HO fluorescent lamps in signs are always replaced with Type B LED tubes or an LED retrofit bar.
+    ref: Our company policy
+  - id: LT2-C14-Q09
+    type: single
+    q: >-
+      A linear fixture that looks only three years old has a failed driver. You think a similar fixture is
+      sold at the supply house, but you have never installed it. What do you do?
+    choices:
+    - Buy the similar fixture and install it
+    - Order the driver that looks closest
+    - Gather full fixture info and photos and let the office and sales decide
+    - Tell the customer newer fixtures are never discontinued
+    answer: 2
+    explanation: >-
+      Even newer-looking fixtures can be discontinued. Unless you personally know the replacement, do not
+      assume; gather full info and photos for the office and sales.
+    ref: Our company policy
+  - id: LT2-C14-Q10
+    type: single
+    q: >-
+      The only light over a pharmacy counter is out and the part must be ordered. The stock room has the
+      same fixture. What is the right next step?
+    choices:
+    - Leave and schedule a return when the part arrives
+    - >-
+      Ask the site manager whether they want you to take parts or the whole fixture from the stock room,
+      and agree on a plan before you leave
+    - Move the stock room fixture without asking anyone
+    - Take parts from the exit sign fixture nearby
+    answer: 1
+    explanation: >-
+      For a critical fixture you cannot fix, offer to take parts or a fixture from a less critical location.
+      Never leave the site with a critical fixture out unless you have discussed a plan with the site
+      manager. Emergency and exit fixtures are never parts donors.
+    ref: Our company policy
+  - id: LT2-C14-Q11
+    type: single
+    q: >-
+      You are about to replace a 120 W pole head from a boom lift in a parking lot that stays open. Which
+      control should come first in your plan?
+    choices:
+    - Wearing gloves and safety glasses
+    - Locking out the circuit and verifying absence of voltage, then barricading the drop zone
+    - Asking a coworker to watch the lot
+    - Working quickly to reduce exposure time
+    answer: 1
+    explanation: >-
+      Controls follow the hierarchy: eliminate the electrical hazard first with lockout and verification,
+      use engineering controls such as barricades for the drop zone, then administrative controls, and
+      PPE last.
+    ref: OSHA 29 CFR 1910.147; Our company policy
+  - id: LT2-C14-Q12
+    type: multi
+    q: >-
+      A decorative exterior fixture has a failed driver and there is no replacement on your vehicle. Which
+      items belong in the write-up for the office? (Select all that apply.)
+    choices:
+    - Readable photos of the fixture label and the driver label
+    - A full-elevation photo showing the fixture and its mounting
+    - The count of matching fixtures and any emergency units
+    - A price you think the customer would accept
+    answer: [0, 1, 2]
+    explanation: >-
+      Gather info on both the driver and the fixture: labels, model, wattage, measured voltage, mounting,
+      photos and the count of matching fixtures, including emergency units. Pricing is the office's job.
+    ref: Our company policy

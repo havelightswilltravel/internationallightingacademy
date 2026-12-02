@@ -51,7 +51,7 @@ Our safety manual boils safe work down to ten rules:
   often, and keep walkways, exits, **electrical panels and fire equipment** clear.
 - **Stay in your scope.** Lighting technicians work **inside the lighting fixture**. Anything
   beyond that (the branch circuit, the panel, the building wiring) needs supervisor or management
-  approval and the right qualification (LT4-C13 covers what electricians may do).
+  approval and the right qualification (the Electrical Safety and Arc-Flash Protection, Part 2 course covers what electricians may do).
 - **Steer clear of equipment you do not recognize.** Our crews have come across industrial
   equipment with radiation warning labels on job sites. Do not touch, move or work next to it
   until the site contact tells you it is safe.
@@ -65,7 +65,7 @@ Our safety manual boils safe work down to ten rules:
 - **Lead and asbestos:** any demolition or remodel work (drywall, painted surfaces, grinding) is
   assessed **before** work starts. If you suspect asbestos in old ceiling tile or insulation,
   stop and call your supervisor (29 CFR 1926.1101, 1926.62).
-- **Chemicals: no SDS, no use.** Label every secondary container (LT1-C05 Lesson 5 covers HazCom).
+- **Chemicals: no SDS, no use.** Label every secondary container (the Working Safely in Heat, Cold & with Hazardous Materials course, lesson "Hazardous Materials Communication & Transport" covers HazCom).
 - **Fire extinguishers** in every vehicle and in the shop are visible, accessible, inspected and
   charged (29 CFR 1910.157). Know where yours is.
 - Flammable liquids over one gallon go in **approved safety cans**. Keep combustibles away from
@@ -97,7 +97,7 @@ career. Our rules:
 - **Sore or stiff? Tell your supervisor before the shift** so your dispatch can be changed. We
   would rather move a job than send you to a lifting job hurt.
 - **Hoists, slings and chains:** use only gear that is maintained and rated for the load, inspect
-  it before the lift, and report defects to your supervisor and the maintenance lead (LT3-C17
+  it before the lift, and report defects to your supervisor and the maintenance lead (the Rigging & Pole Light Removal course
   covers rigging).
 
 ## How Our Rules Are Enforced

@@ -42,7 +42,7 @@ generic claims.
 
 ## Verifying Results: Light Levels
 Verification turns a service visit into evidence. Use the same method before and after (see
-LT5-C02/02 for meter use and survey basics).
+the Photometry & Lighting Quality course for meter use and survey basics).
 
 1. **Plan the grid.** Mark measurement points on the floor plan for each sample area (for example,
    a regular grid at the work surface height, plus key task points). Record exact locations so the

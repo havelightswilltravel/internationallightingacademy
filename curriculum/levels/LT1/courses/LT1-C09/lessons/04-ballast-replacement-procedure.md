@@ -13,7 +13,7 @@ video_suggestion: >
 ## Your Role at LT1
 
 At LT1 you replace ballasts **only under direct supervision**. Your supervisor or a qualified
-technician inspects your work before power is restored. In LT2-C07 you will learn ballast types and
+technician inspects your work before power is restored. In the Fluorescent Systems course you will learn ballast types and
 troubleshooting in depth. Here the focus is doing the replacement **safely and correctly** once a
 failed ballast has been identified.
 
@@ -36,7 +36,7 @@ The new ballast must match:
 | Lamp type | e.g., F32T8, F54T5HO; check the existing lamps and fixture |
 | Number of lamps | 1, 2, 3, or 4 lamps |
 | Input voltage | 120 V, 277 V, or 120–277 V UNV; confirm the circuit voltage |
-| Start type | Instant start, rapid start, or programmed start, as specified (LT2-C07) |
+| Start type | Instant start, rapid start, or programmed start, as specified (the Fluorescent Systems course) |
 | Physical size and mounting | Fits the channel and mounting holes |
 | Special features | Dimming, emergency compatibility, low-temperature rating |
 

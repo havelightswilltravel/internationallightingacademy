@@ -9,7 +9,7 @@ video_suggestion: >
   and demonstrates 0-10V dimming with correct polarity and a reversed-polarity fault.
 ---
 
-## Light Source Basics (LT1, LT2)
+## Light Source Basics (LT2)
 | Term | Meaning |
 |---|---|
 | Lumens (lm) | Total visible light output |
@@ -28,7 +28,7 @@ video_suggestion: >
   vapor (obsolete). End-of-life signs: cycling on and off (HPS), color shift, failure to start.
   Ignitors are used with pulse-start MH and HPS.
 
-## LED Technology (LT3)
+## LED Technology (LT2)
 - LEDs are semiconductors driven by **DC current**. Light output is proportional to current;
   heat reduces life and output.
 - **Thermal management** (heat sinks, housings, airflow) is critical. Most LED failures are
@@ -59,7 +59,7 @@ set to the original current. Always LOTO and verify before replacing.
 Retrofit kits are evaluated under **UL 1598C** and must be installed per the kit instructions
 with the required labels.
 
-## Dimming (LT3)
+## Dimming (LT4)
 | Method | How it works | Notes |
 |---|---|---|
 | Forward phase (leading-edge, TRIAC) | Cuts the front of each AC half-cycle | Common wall dimmers; compatible with magnetic low-voltage transformers; check LED compatibility lists |

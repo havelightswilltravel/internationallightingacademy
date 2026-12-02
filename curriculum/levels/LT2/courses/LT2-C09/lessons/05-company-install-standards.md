@@ -21,7 +21,7 @@ center, exposed splices, a new fixture hanging by its wire nuts, ruined fixtures
 voltage, and exterior upgrades nobody checked after dark.
 
 > **Safety:** Every step in this lesson is done with the circuit locked out and verified dead
-> (LT1-C09), except the voltage and function checks, which are taken by a qualified person in
+> (the Lockout/Tagout & Safe Relamping course), except the voltage and function checks, which are taken by a qualified person in
 > the PPE the company requires.
 
 ## Step 1: Measure Before You Mount
@@ -30,7 +30,7 @@ voltage, and exterior upgrades nobody checked after dark.
 
 Before installing any replacement fixture or retrofit kit - and always on exterior jobs -
 **measure the supply voltage** (L-N, L-L, L-G) and compare it with the new product's label
-(LT2-C11). Our company has destroyed many new fixtures by assuming. If the reading does not match
+(the Test Instruments & Measurement course). Our company has destroyed many new fixtures by assuming. If the reading does not match
 the label, stop.
 
 ## Mounting in Drywall: The Company Procedure
@@ -59,7 +59,7 @@ Drywall (gypsum board) has almost no holding power for screws.
 - **Straight rows.** Sales may write "one for one." If the existing fixtures are crooked and the
   new ones could easily go in a straight line, ask before you install.
 - **Grid ceilings:** lift tiles with clean hands, do the dirty work, wipe the new fixtures, wash
-  up, then replace tiles (LT1-C13).
+  up, then replace tiles (the Professionalism, Customer Service & Work Orders course).
 
 ## HID Conversions: Company Notes
 

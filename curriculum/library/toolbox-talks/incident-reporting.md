@@ -54,4 +54,4 @@ crew talked through the right ladder choice. A near miss that is never reported 
 
 - OSHA 29 CFR 1904 (recording and reporting occupational injuries and illnesses); 1904.39 (reporting fatalities and severe injuries to OSHA)
 - OSHA 29 CFR 1904.35-.36 (employee involvement; no retaliation for reporting)
-- Program courses: LT1-C02 Orientation, Safety Culture & PPE
+- Program courses: the Orientation, Safety Culture & PPE course

@@ -20,9 +20,9 @@ procedure in Lesson 3 ends with "use the 3-way switching diagram to trace power 
 diagram it means. (The original drawing is a third-party reference sheet; the description below is
 in our words.)
 
-Remember the company's view: 3-way work is **higher-level tech work**. At LT2 you learn to read the
+Remember the company's view: 3-way work is **higher-level tech work**. While you are learning, you read the
 diagram and recognize both versions. Finding and correcting a miswired 3-way without supervision
-is LT3-and-up work, and correcting a code violation like the illegal version may need an
+is for signed-off techs at LT3 and above, and correcting a code violation like the illegal version may need an
 electrician.
 
 ## The Legal Version
@@ -78,7 +78,7 @@ Why it is illegal and dangerous:
 | Lamp connected between two switch legs, with no neutral splice at the fixture | Lamp between the two commons |
 | De-energized continuity: the fixture neutral traces back to a switch instead of the source neutral | Switched neutral |
 
-At LT2, the **de-energized continuity trace** from Lessons 2 and 3 is your tool: with the circuit
+While you are learning, the **de-energized continuity trace** from Lessons 2 and 3 is your tool: with the circuit
 locked out and verified dead, follow each conductor and compare it to the legal sketch. Do not
 work energized to "prove" it — that is for a qualified person.
 
@@ -86,7 +86,7 @@ work energized to "prove" it — that is for a qualified person.
 1. **Stop** and make the fixture safe — leave the circuit locked out.
 2. **Tell your lead or supervisor** and photograph the wiring with each conductor labeled.
 3. **Write it up**: "3-way switching wired with neutral switched — fixture energized with
-   switches off. Needs rewiring to code." An LT3+ tech or an electrician corrects it, depending on
+   switches off. Needs rewiring to code." A signed-off LT3-and-above tech or an electrician corrects it, depending on
    whether new conductors are needed.
 4. **Tell the customer** the fixture is hazardous to service from the switch, and don't leave the
    site without the issue documented.
@@ -99,4 +99,4 @@ re-identified hot, and a black wire may be a neutral someone ran wrong. Trace, l
 - Illegal: hot and neutral on the travelers and the lamp between the commons — it switches normally but the neutral is switched (NEC 404.2).
 - An illegally wired 3-way can leave the fixture fully energized with the light off.
 - Never use the wall switch as your disconnect: LOTO and live-dead-live at the fixture.
-- LT2 learns and recognizes; LT3+ troubleshoots 3-way circuits unsupervised; write up code violations.
+- Learn and troubleshoot with a lead first; signed-off techs at LT3 and above troubleshoot 3-way circuits unsupervised; write up code violations.

@@ -98,7 +98,7 @@ or refrigeration contractor**.
 | Burned smell, melted socket | Moisture arcing, loose contact | LOTO, replace, write up wiring needs |
 
 ### Flashing LED door sticks
-Our flashing-fixture procedure (LT2-C16) applies to case lighting too: **a single LED stick in a
+Our flashing-fixture procedure (the Troubleshooting Methodology course) applies to case lighting too: **a single LED stick in a
 cooler door counts as a fixture**. If the manager reports flashing but cannot show you which doors,
 ask them to mark the exact doors and call in a new ticket rather than replacing parts on a guess.
 **Never leave a stick strobing**: if you cannot fix it on this trip, lock out, disconnect that stick

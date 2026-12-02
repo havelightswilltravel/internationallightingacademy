@@ -49,7 +49,7 @@ often apply to smaller employers. Treat all of them as off limits for hiring dec
   and is not job-related and consistent with business necessity. (A 75-lb lifting test when the job
   rarely exceeds 40 lbs; a car-ownership requirement for a job that doesn't drive.)
 
-That is why every requirement should trace back to the job analysis in MGR-C01.
+That is why every requirement should trace back to the job analysis in the Defining the Role & the Ideal Technician course.
 
 ## Questions to Avoid and Better Alternatives
 
@@ -79,7 +79,7 @@ them you'll connect them with HR and let HR manage the interactive process.
 
 ## Consistency Is Protection
 
-The structured interview from MGR-C03 is also your best legal protection:
+The structured interview from the Behavior-Based Interviewing course is also your best legal protection:
 
 1. The **same questions** for every candidate for the opening.
 2. **Scores against anchors**, with **evidence notes**.

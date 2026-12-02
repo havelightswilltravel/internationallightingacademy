@@ -56,7 +56,7 @@ pulling slack in energized panel conductors.
 
 ## True-RMS Matters Here Too
 
-LED drivers and electronic ballasts draw distorted current (LT2-C10). An average-responding
+LED drivers and electronic ballasts draw distorted current (the Electrical Fundamentals II course). An average-responding
 clamp can read significantly low on these loads. Use a **true-RMS** clamp meter for all
 lighting load measurements.
 
@@ -70,7 +70,8 @@ when investigating:
 - Relay or contactor contacts welding
 - Occupancy sensors or switches failing early on large LED loads
 
-LT4 covers diagnosis of inrush and nuisance tripping in detail. At LT2, recognize the
+The Power Quality & Advanced Electrical course covers diagnosis of inrush and nuisance tripping in
+detail. At this level, recognize the
 symptom and capture the data for your lead.
 
 ## Using Load Readings
@@ -100,7 +101,7 @@ can indicate harmonic loading — report it.
 A fixture that is dark but drawing near-normal current points to an internal problem (lamp,
 LED board, or driver output). A fixture drawing zero current with correct voltage at its
 input points to an open input (driver, connection, or control). This is a fast,
-non-invasive troubleshooting step (LT2-C16).
+non-invasive troubleshooting step (the Troubleshooting Methodology course).
 
 > **Safety:** Clamping a conductor in a panel is still energized work. Wear PPE per the
 > equipment label, keep your hands behind the clamp's tactile barrier, and do not force jaws

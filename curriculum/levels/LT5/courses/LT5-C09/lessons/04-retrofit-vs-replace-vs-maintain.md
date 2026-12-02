@@ -19,7 +19,7 @@ what do we do next?
 | **Retrofit** | Keep the housing; install a listed retrofit kit or TLEDs per instructions | Sound housings, good layout, legacy fluorescent or older LED in good fixtures |
 | **Replace** | Remove the luminaire and install a new one | Damaged or obsolete housings, wrong distribution, poor layout, high failure rates, code triggers |
 
-Group relamping is not one of the options; the company retrofits or replaces instead. LT5-C04/02
+Group relamping is not one of the options; the company retrofits or replaces instead. The Lighting Audits, Project Planning & Estimating course, lesson "Writing Retrofit Scopes and Material Takeoffs"
 covers how to choose a retrofit type and write the scope. This lesson covers **when** and
 **whether** to act, using service data.
 
@@ -27,7 +27,7 @@ covers how to choose a retrofit type and write the scope. This lesson covers **w
 For the area, collect:
 
 1. **Failure history** from the log (Lesson 03): failures per year, trend, causes.
-2. **Light levels and uniformity** compared with the customer's target (LT5-C02/02).
+2. **Light levels and uniformity** compared with the customer's target (the Photometry & Lighting Quality course).
 3. **Physical condition:** housing corrosion, cracked or yellowed lenses, damaged
    gaskets, failed supports.
 4. **Remaining legacy sources:** fluorescent or HID still in service and parts availability.
@@ -74,7 +74,7 @@ The choice is not only economic.
 > the work until the customer clears them.
 
 ## Step 3: Compare Life-Cycle Cost
-Simple payback (LT5-C04/04) compares energy savings to project cost. For service decisions you also
+Simple payback (the Lighting Audits, Project Planning & Estimating course, lesson "Energy Savings, Simple Payback and ROI") compares energy savings to project cost. For service decisions you also
 need **life-cycle cost (LCC)**: first cost + energy + maintenance labor, access and parts − incentives,
 over the same period for every option.
 

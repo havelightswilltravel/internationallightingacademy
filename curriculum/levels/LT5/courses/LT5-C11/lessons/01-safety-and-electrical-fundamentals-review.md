@@ -9,11 +9,11 @@ video_suggestion: >
   120 V line-to-neutral, and a voltage drop estimate).
 ---
 
-This review covers the most important LT1-LT4 safety and electrical fundamentals. The LT5
+This review covers the most important safety and electrical fundamentals from across the program. The LT5
 certification exam draws heavily on these topics. If anything here feels unfamiliar, go back
 to the original course.
 
-## Safety Foundations (LT1, LT3)
+## Safety Foundations (LT1, LT3, LT4)
 ### Electrical hazards
 - **Shock:** current through the body. As little as a few milliamps is felt; tens of milliamps
   across the chest can cause loss of muscle control and ventricular fibrillation.
@@ -62,7 +62,7 @@ energized work is justified. The core steps:
   procedures.
 - Pre-1979 ballasts not marked "No PCBs" are treated as potentially PCB-containing.
 
-## Electrical Fundamentals (LT1, LT2, LT4)
+## Electrical Fundamentals (LT1, LT2, LT5)
 ### Core formulas
 | Formula | Use |
 |---|---|
@@ -91,13 +91,13 @@ Example: a 277 V lighting circuit carries 12 LED fixtures at 50 W each, PF near 
 - The **equipment grounding conductor (EGC)** carries fault current only, providing a path to
   trip the breaker. Never use it as a neutral.
 
-### Multiwire branch circuits (LT4)
+### Multiwire branch circuits (LT5)
 Two or three ungrounded conductors from different phases share one neutral. All ungrounded
 conductors must be disconnected simultaneously at the panel (handle ties or common-trip
 breaker; NEC 210.4(B)). An open shared neutral can put unbalanced voltage on loads and expose
 workers to shock. With nonlinear loads, triplen harmonic currents add in the shared neutral.
 
-### Voltage drop (LT4)
+### Voltage drop (LT2, LT5)
 Single-phase estimate: **VD = (2 x K x I x L) / CM** where K is about 12.9 for copper, L is
 one-way length in feet, and CM is circular mils (for example, 12 AWG = 6,530 CM).
 

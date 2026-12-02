@@ -37,7 +37,7 @@ driver.
 5. Wire the driver output to the sockets exactly per the diagram. Output conductors may be
    polarity-sensitive (+/−) — reversed polarity may prevent operation.
 6. Connect dimming leads (often violet/gray for 0–10 V) if used, or cap them per
-   instructions. LT4-C02 covers 0–10 V dimming.
+   instructions. The Dimming Systems course covers 0–10 V dimming.
 7. Apply kit labels (modified luminaire; use only specified lamps).
 8. Install tubes, restore power, verify, document.
 

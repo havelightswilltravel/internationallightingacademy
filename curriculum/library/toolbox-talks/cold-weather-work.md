@@ -7,7 +7,7 @@ last_reviewed: 2026-11-05
 review_interval_months: 12
 ---
 
-> **DRAFT - pending SME review.** See LT1-C05 for the full heat and cold course.
+> **DRAFT - pending SME review.** See the Working Safely in Heat, Cold & with Hazardous Materials course for the full heat and cold course.
 
 *Toolbox talk (about 10 minutes) - adapted from our company's November and December safety meetings.*
 
@@ -58,4 +58,4 @@ warm up in the cab, change into dry gloves, and finish when he can work safely.)
 
 - OSHA Cold Stress Guide (osha.gov/emergency-preparedness/guides/cold-stress)
 - NIOSH Cold Stress topic page
-- Program courses: LT1-C05 (heat and cold stress)
+- Program courses: the Working Safely in Heat, Cold & with Hazardous Materials course (heat and cold stress)

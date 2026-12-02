@@ -44,7 +44,7 @@ From our handbook's sign and pole lighting practices:
 3. **Never work within 10 feet of lines that have not first been covered ("booted") by the
    power company.** If you cannot keep your margin, stop and call your supervisor.
 4. **Even when lines are covered, treat them as if they are not** and stay well clear.
-5. **De-energize the sign or pole** whenever possible, and **lock and tag** the circuit (LT1-C09).
+5. **De-energize the sign or pole** whenever possible, and **lock and tag** the circuit (the Lockout/Tagout & Safe Relamping course).
 6. **Wear your harness, with the lanyard attached** to the aerial equipment, before going aloft.
 7. **Protect people below** from falling objects; cone off the work area.
 

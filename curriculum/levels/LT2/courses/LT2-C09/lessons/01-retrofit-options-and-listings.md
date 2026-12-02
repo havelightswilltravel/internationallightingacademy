@@ -15,7 +15,7 @@ LED retrofits are now a large share of lighting service work. A retrofit changes
 fixture was originally listed to operate. Done correctly, it is safe, efficient and
 code-compliant. Done carelessly, it can leave **line voltage on lamp sockets** with no
 warning, void the fixture's safety listing, or create a fire hazard. This course gives you
-the knowledge to do retrofits right; LT2-C13 covers LED technology and drivers in depth.
+the knowledge to do retrofits right; the LED Technology & Drivers course covers LED technology and drivers in depth.
 
 ## The Main Options
 
@@ -78,7 +78,7 @@ The **DesignLights Consortium (DLC)** maintains a Qualified Products List of LED
 that meet performance criteria (efficacy, lumen maintenance, warranty). Many utility rebate
 programs require DLC-qualified products. When a customer is participating in a rebate
 program, install **exactly** the approved model — substitutions can cost the customer the
-incentive. LT4-C09 covers energy codes and incentives.
+incentive. The Energy Codes & Standards course covers energy codes and incentives.
 
 ## Choosing an Option — First Pass
 
@@ -88,7 +88,7 @@ incentive. LT4-C09 covers energy codes and incentives.
 | Ballasts are old, failing or incompatible; customer wants lowest long-term maintenance | Type B (or Type C) |
 | Dimming or controls required, best efficiency, or highest-quality result | Type C or a full retrofit kit |
 | Fixture housings are in poor condition (rusted, broken sockets, yellowed lenses) | Retrofit kit or new fixture rather than tubes |
-| Emergency battery ballast present | Requires a compatible LED emergency solution (LT3-C12) — plan before converting |
+| Emergency battery ballast present | Requires a compatible LED emergency solution (the Emergency & Egress Lighting course) — plan before converting |
 
 ## Key Takeaways
 - Retrofit options: Type A, Type B, Type C, dual-mode, retrofit kits, and screw-base LED replacement lamps.

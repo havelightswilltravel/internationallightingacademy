@@ -11,7 +11,7 @@ review_interval_months: 12
 
 *Company checklist, generalized from the company's past project checklists. The crew leader fills it in
 and hands it to the supervisor with the completed paperwork. Use it with the **Project Specifics Sheet
-Template**. Taught in LT2-C03 Lessons 3-5.*
+Template**. Taught in the Project Readiness course-5.*
 
 Project / service order: ____________ Crew leader: ____________ Start date: ____________
 

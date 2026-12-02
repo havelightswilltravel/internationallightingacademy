@@ -15,11 +15,11 @@ inventory and failure log let you batch repairs, order the right parts the first
 warranty claims, spot bad batches and defend retrofit or replacement recommendations. Without
 them, a service program is just reactive work on a schedule.
 
-LT2-C12 covered reading labels and filing a single warranty return. This lesson scales that up to a
+The Parts Knowledge & Sourcing course covered reading labels and filing a single warranty return. This lesson scales that up to a
 whole site.
 
 ## Building the Asset Inventory
-Start from the audit data if one exists (LT5-C04/01), then add the service fields. Give every
+Start from the audit data if one exists (the Lighting Audits, Project Planning & Estimating course, lesson "Conducting a Lighting Audit"), then add the service fields. Give every
 luminaire, or every identical group in a room, an **asset ID** that is marked on a floor plan.
 
 | Field | Example | Why it matters |
@@ -27,7 +27,7 @@ luminaire, or every identical group in a room, an **asset ID** that is marked on
 | Asset ID and location | 2F-OPEN-014; floor plan grid C4 | Finds the fixture and links its history |
 | Luminaire make and catalog number | From the label | Parts, photometry, warranty |
 | Date code / install date | From label or project records | Warranty window, batch tracking |
-| Driver make, model, output current, dimming type | From driver label | Correct replacement (LT2-C13/03) |
+| Driver make, model, output current, dimming type | From driver label | Correct replacement (the LED Technology & Drivers course, lesson "Matching & Replacing an LED Driver") |
 | Source data | Wattage, lumens, CCT, CRI | Matching replacements |
 | Retrofit status | Original LED, retrofit kit, TLED type, legacy fluorescent/HID | Listing and planning |
 | Controls | Sensor, zone, network address, daylight zone | Controls checks and troubleshooting |

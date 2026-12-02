@@ -61,7 +61,7 @@ often in the cold, on circuits that a defrost cycle or a case switch can bring b
   connectors and a leftover bracket. A tech had to go back (case study *LED Cooler Strips Hanging by
   Their Wires*).
 - **Flashing door sticks nobody can point to.** A single LED stick counts as a fixture. Ask the manager to
-  mark the exact doors and call in a new ticket; never leave a stick strobing (LT4-C06 Lesson 3).
+  mark the exact doors and call in a new ticket; never leave a stick strobing (the Refrigerated Case Lighting course, lesson "Troubleshooting a Case Lighting Outage").
 - **"Outage" that was a defrost cycle.** Mark it and come back in about 30 minutes before replacing parts.
 - **Discontinued case ballasts.** Whole product lines have disappeared. Collect what the office needs to
   find an LED option (toolbox talk *Driver Replacement or New Fixture? Writing It Up Right*).
@@ -93,8 +93,8 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT4-C06 Refrigerated Case Lighting (all lessons); LT2-C16 Troubleshooting Methodology
-- LT1-C09 Lesson 5 (lamp breakage, universal waste and PCBs); LT1-C05 (working in heat and cold)
-- LT2-C03 Lesson 5 (case study 3)
+- The Refrigerated Case Lighting course (all lessons); the Troubleshooting Methodology course
+- The Lamp Recycling, Universal Waste and PCB Ballasts course (lamp breakage, universal waste and PCBs); the Working Safely in Heat, Cold & with Hazardous Materials course (working in heat and cold)
+- The Project Readiness course (case study 3)
 - Library: *Field Procedure: Case Lighting*; toolbox talks *Flashing, Strobing and Flickering LED
   Fixtures* and *Working in the Cold*

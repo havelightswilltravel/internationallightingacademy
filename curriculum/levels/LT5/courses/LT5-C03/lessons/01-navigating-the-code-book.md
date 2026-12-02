@@ -3,7 +3,7 @@ title: Navigating the NEC
 minutes: 30
 video:
 video_suggestion: >
-  A licensed electrician sits with a tabbed NEC and an LT4 tech and works three real field
+  A licensed electrician sits with a tabbed NEC and a senior tech and works three real field
   questions live ("Can I put this fixture in a closet?", "Does this outdoor pole need a
   handhole?", "Can two 277 V switches share a box?"), narrating how they use the index, table of
   contents, article scope and exceptions to reach the answer.
@@ -11,7 +11,7 @@ video_suggestion: >
 
 ## Why Senior Techs Need the Code Book
 
-At LT1–LT3 you were told what the code requires for the tasks you performed. At LT4 you are expected
+Earlier in the program you were told what the code requires for the tasks you performed. At this level you are expected
 to **find and read the requirement yourself**, apply it to the situation in front of you, and know
 when to escalate to the licensed electrician in charge, the engineer or the inspector. This course
 focuses on the NEC articles that matter most for lighting work. Code work outside lighting

@@ -34,7 +34,7 @@ cause an arc flash **only when all of these are true**:
   bound parts, visible damage or deterioration.
 
 If any one of those is false, operating the device is an arc-flash exposure, and it belongs to a
-qualified person in the right PPE (LT4-C13). OSHA also forbids reclosing a circuit after a protective
+qualified person in the right PPE (the Electrical Safety and Arc-Flash Protection, Part 2 course). OSHA also forbids reclosing a circuit after a protective
 device opens until it is determined that it is **safe to do so** (29 CFR 1910.334(b)(2)). That is the
 basis for the one-reset rule.
 
@@ -50,7 +50,7 @@ basis for the one-reset rule.
 
 **May operate**, after checking the three conditions above:
 - A **lighting branch-circuit breaker** in a panelboard with the **door closed and dead front
-  intact**, to lock out or to restore power (LT1-C09).
+  intact**, to lock out or to restore power (the Lockout/Tagout & Safe Relamping course).
 - A **lighting disconnect switch or fixture disconnect** you have identified, in good condition.
 - **One reset attempt** on a tripped lighting branch breaker, standing to the side of the panel,
   face turned away, after the Lesson 4 checks and only if nothing looks, smells or sounds wrong.
@@ -83,7 +83,7 @@ basis for the one-reset rule.
 
 If the breaker or disconnect you need is on the "may not" list, the answer is the same as for
 energized work: **stop, photograph the equipment and its label, and call your supervisor.** A
-qualified electrician (LT4-C13) or the customer's facility staff can operate it, or the job is
+qualified electrician (the Electrical Safety and Arc-Flash Protection, Part 2 course) or the customer's facility staff can operate it, or the job is
 rescheduled.
 
 ## Key Takeaways

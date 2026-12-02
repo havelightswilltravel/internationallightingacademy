@@ -120,7 +120,7 @@ breakaway types that separate if a vehicle strikes the pole.
 4. Inspect the holder and splices for corrosion, water and burn marks.
 5. Restore power and confirm the fixture lights. **A fuse that blows again** indicates a fault —
    a shorted ballast, damaged pole wiring or an underground ground fault. Do not upsize the fuse;
-   write it up (LT3-C13 covers pole circuits and ground-fault location).
+   write it up (the Exterior, Site & Pole Lighting course covers pole circuits and ground-fault location).
 
 ## Parts and Ordering
 

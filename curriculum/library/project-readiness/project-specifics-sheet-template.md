@@ -11,7 +11,7 @@ review_interval_months: 12
 
 *Company template, generalized from the company's past project specifics sheets. Supervisors fill it
 in for each retrofit or fixture-replacement project; techs read it, with the survey and service order,
-before leaving the shop. Taught in LT2-C03 Lesson 2.*
+before leaving the shop. Taught in the Project Readiness course.*
 
 **TECH: READ ME BEFORE YOU LEAVE THE SHOP. Make sure you understand the attached survey before you go.
 Contact your supervisor if any part of these instructions does not make sense.**

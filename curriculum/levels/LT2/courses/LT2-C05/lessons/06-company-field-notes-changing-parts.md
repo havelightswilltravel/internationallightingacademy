@@ -16,9 +16,9 @@ video_suggestion: >
 The light sources you learned in Lessons 1 to 4 are not standing still. At our company's
 monthly meetings, a regular agenda item is **"what changed in our stock this month"** - which
 lamps and ballasts are gone, what replaces them, and what the office needs from you to order
-the right thing. This lesson collects those field notes. At LT1 your job is mostly to
+the right thing. This lesson collects those field notes. In this course your job is mostly to
 **recognize** these parts and **write them up well**; the conversion work itself is taught in
-LT2-C09.
+the LED Retrofit Fundamentals course.
 
 ## HID Is Being Phased Out
 
@@ -28,7 +28,7 @@ Our company is working through its remaining HID ballasts and will not restock t
 forward, a failed HID system is fixed with:
 
 1. **An LED HID-replacement lamp** - usually a ballast-bypass lamp - when the fixture can take it
-   and the customer allows it (LT2-C09), or
+   and the customer allows it (the LED Retrofit Fundamentals course), or
 2. **A new LED fixture.**
 
 What this means for you on an HID call:
@@ -44,7 +44,7 @@ What this means for you on an HID call:
   customer's standard from your supervisor; when in doubt, write it up rather than convert.
 
 > **Safety:** Converting a fixture to a ballast-bypass lamp means rewiring the fixture to line
-> voltage. That is LT2 work, done locked out, and the fixture must be labeled as converted.
+> voltage. It is taught in the LED Retrofit Fundamentals course, done locked out, and the fixture must be labeled as converted.
 
 ## When a Product Line Disappears
 

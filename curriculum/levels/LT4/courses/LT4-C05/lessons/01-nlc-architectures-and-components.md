@@ -11,7 +11,7 @@ video_suggestion: >
 
 ## From Standalone Controls to Networks
 
-In LT3 you installed standalone controls: an occupancy sensor wired to a power pack, a photocell
+In the Lighting Controls I and Dimming Systems courses you installed standalone controls: an occupancy sensor wired to a power pack, a photocell
 switching a contactor, a 0–10V dimmer driving a few drivers. Each device made its own decisions
 and talked to nobody. A **networked lighting control (NLC) system** connects luminaires, sensors,
 wallstations and a central brain so that every device can be addressed individually, grouped in

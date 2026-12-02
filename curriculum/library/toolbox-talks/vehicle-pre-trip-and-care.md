@@ -65,4 +65,4 @@ under DOT rules.
 - FMCSA 49 CFR 396.11 (driver vehicle inspection reports) and 396.13 (driver inspection)
 - FMCSA 49 CFR 390.5 (commercial motor vehicle definition)
 - Company Safe Driving policy (safety manual appendix)
-- Program courses: LT1-C02 Lesson 7 (Company Vehicles & Driving Safety)
+- Program courses: the Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"

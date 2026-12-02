@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *What to Do After a Vehicle Accident*; LT1-C02 Lesson 7.
+**Source:** toolbox talk *What to Do After a Vehicle Accident*; the Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety".
 
 ## What happened
 
@@ -36,4 +36,4 @@ With no visible damage and no police response, it felt like there was nothing to
 
 ## Related training
 
-LT1-C02 Lesson 7; toolbox talk *What to Do After a Vehicle Accident*
+The Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"; toolbox talk *What to Do After a Vehicle Accident*

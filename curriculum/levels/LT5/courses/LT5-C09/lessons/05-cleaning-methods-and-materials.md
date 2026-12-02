@@ -49,7 +49,7 @@ apply:
 | LED board and optics | Usually do not clean; only per manufacturer, often a gentle air blow-off | Touching, wiping or spraying anything onto the LEDs |
 
 Read the **SDS** for every cleaner you bring on site. It lists the hazards, PPE and incompatible
-materials, and it is part of the HazCom requirements covered in LT1-C02. Never mix cleaners.
+materials, and it is part of the HazCom requirements covered in the Orientation, Safety Culture & PPE course. Never mix cleaners.
 
 ## Step 3: Clean Safely
 > **Safety:** Cleaning puts water and hands inside an electrical device at height. Lock out the

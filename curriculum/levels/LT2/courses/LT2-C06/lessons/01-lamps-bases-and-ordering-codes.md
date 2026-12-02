@@ -43,7 +43,7 @@ eighths of an inch**. A PAR38 is 38/8 = 4.75 in across. An A19 is 19/8 = about 2
 | B, CA, F (B10, CA10, F15) | Bullet, candle, flame tips | Chandeliers and sconces |
 | G25, G40 | Globe | Vanity and decorative |
 | T3, T4 | Tubular halogen capsules | Floodlights, torchieres, under-cabinet |
-| MR16 | Multifaceted reflector, usually 12 V | Covered in LT2 (low-voltage systems) |
+| MR16 | Multifaceted reflector, usually 12 V | Covered in the Low-Voltage Lighting Systems course |
 
 PAR lamps also come in **short neck (SN)** and **long neck (LN)** versions, especially PAR30.
 Ordering the wrong neck length means the lamp sits too deep or sticks out of the trim.
@@ -62,7 +62,7 @@ diameter in millimeters.
 | G9 | Looped two-pin capsule (line voltage) | Small decorative and pendant fixtures |
 | R7s | Recessed single contact, double-ended | T3 linear halogen floodlights and torchieres |
 | GU10 | Twist-lock two-pin (line voltage) | Track and recessed, mostly European style |
-| Bi-pin (G4, GY6.35) | Small straight pins, usually low voltage | Low-voltage capsules (LT2) |
+| Bi-pin (G4, GY6.35) | Small straight pins, usually low voltage | Low-voltage capsules (the Low-Voltage Lighting Systems course) |
 
 R7s halogen lamps are ordered by **overall length**: the common sizes are 78 mm (about 3 in)
 and 118 mm (about 4-5/8 in). Always measure the old lamp or the space between the socket

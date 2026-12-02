@@ -9,7 +9,7 @@ video_suggestion: >
   UL 924 transfer device. Ends with a 30-second test on an emergency unit and a test log entry.
 ---
 
-## Standalone Controls (LT3)
+## Standalone Controls (LT4)
 ### Occupancy and vacancy sensors
 | Technology | Detects | Strengths | Weaknesses |
 |---|---|---|---|
@@ -40,7 +40,7 @@ video_suggestion: >
 - **High-end trim (task tuning):** reducing maximum output to the level actually needed; saves
   energy and is often a commissioning step.
 - **BMS integration:** commonly through BACnet; shares schedules, occupancy and energy data.
-- **Commissioning:** addressing, grouping, zoning, sequences, and documentation (LT5-C05).
+- **Commissioning:** addressing, grouping, zoning, sequences, and documentation (the Commissioning & Functional Testing course).
 
 ## Energy Code Control Requirements (LT4)
 ASHRAE 90.1, the IECC and state codes (such as California Title 24) include **mandatory

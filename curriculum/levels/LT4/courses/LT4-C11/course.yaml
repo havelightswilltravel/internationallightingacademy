@@ -2,10 +2,182 @@ code: LT4-C11
 title: 'Spotting Opportunities: Sales and Upsell for Technicians'
 order: 11
 estimated_hours: 2
-status: to be written
 description: >-
-  The technician's role in sales without being a salesperson: noticing old technology and failing equipment,
-  recommendations on the work order, asking the site manager if a sales rep may quote an upgrade, handing
-  leads to sales, what not to promise.
-objectives: []
-lessons: []
+  Teaches the technician's part in sales without becoming a salesperson: noticing old and mixed technology,
+  repeat failures, aging fixtures, wasted energy and sign problems, while reporting safety issues
+  immediately rather than saving them as leads. Technicians learn to write strong work-order
+  recommendations, to apply our company's upgrade rules (ask the site manager whether a sales rep may
+  quote an upgrade on all-old-technology sites, and record and flag declines for follow-up in 3 to 6
+  months), and to ask without pressure after the service work is done. The course closes with handing
+  complete leads to sales and the list of things a technician never promises.
+objectives:
+- Explain the technician's role in sales as noticing, recording, asking and handing off, not quoting
+- Identify upgrade, repair and controls opportunities on a site and separate them from safety issues that are reported immediately
+- Write a factual work-order recommendation with location, counts, condition, a suggested next step and photos
+- Apply our company's rules for mixed sites, missing product notes and all-old-technology sites
+- Ask the site manager about an upgrade quote at the right time and record every answer, including declines with a 3 to 6 month follow-up flag
+- Send a complete lead to sales and refer every question about prices, rebates, savings, dates, products and warranties to the sales rep
+lessons:
+- 01-your-role-and-what-to-notice.md
+- 02-recommendations-and-the-upgrade-question.md
+- 03-handing-off-leads-and-what-not-to-promise.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT4-C11-Q01
+    type: single
+    q: Which best describes a technician's role in sales at our company?
+    choices:
+    - Quote prices on site to close the sale quickly
+    - Notice opportunities, write them down, ask the right question and hand the lead to sales
+    - Avoid any mention of upgrades
+    - Choose the replacement products and offer discounts
+    answer: 1
+    explanation: >-
+      Technicians notice, record, ask and hand off. Sales and the office quote prices, products and
+      incentives.
+    ref: LT4-C11 Lesson 1
+  - id: LT4-C11-Q02
+    type: single
+    q: >-
+      You are finishing a relamp at a site that is all fluorescent, and the service software has no notes
+      about products or upgrades. What does our company rule say to do?
+    choices:
+    - Nothing; relamp and leave
+    - Install LED tubes everywhere without asking
+    - Ask the site manager whether a sales rep may give them a quote for an upgrade
+    - Tell the manager the fluorescent fixtures are illegal
+    answer: 2
+    explanation: >-
+      On all-old-technology sites with no notes, always ask whether a sales rep may quote an upgrade;
+      utility incentives can lower the cost a lot.
+    ref: Our company policy
+  - id: LT4-C11-Q03
+    type: multi
+    q: >-
+      The site manager declines an upgrade quote. What must you record in the service software? (Select
+      all that apply.)
+    choices:
+    - The date
+    - Directions for future service
+    - The name of the manager who declined
+    - A flag for a sales rep to follow up in 3 to 6 months
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Our rule: record the date, directions for future service and the manager's name, and flag a sales
+      follow-up in 3 to 6 months.
+    ref: Our company policy
+  - id: LT4-C11-Q04
+    type: single
+    q: >-
+      A store already has LED in the front and fluorescent in the back. The software has no product note
+      for the back. What is the correct approach?
+    choices:
+    - Always relamp fluorescent like for like
+    - >-
+      In most cases replace the old technology with new; ask the site manager which product to use and add
+      a note for future service
+    - Leave it for sales and do nothing
+    - Use whatever LED product is cheapest at the supply house
+    answer: 1
+    explanation: >-
+      On mixed sites, in most cases replace old with new. With no clear product note, ask the site manager
+      and record a note.
+    ref: Our company policy
+  - id: LT4-C11-Q05
+    type: single
+    q: Which work-order recommendation is the most useful to sales?
+    choices:
+    - '"Lights old, needs LED."'
+    - '"Customer should upgrade; I told them it would cost about $2,000 (example figure)."'
+    - >-
+      "Back hallway: 14 two-lamp T12 strips, 3 out, lenses yellowed, third call this year; manager agreed to
+      a rep call; photos attached."
+    - '"Everything here is bad."'
+    answer: 2
+    explanation: >-
+      A strong recommendation gives location, counts, condition, why it matters, a next step and photos,
+      with no prices.
+    ref: LT4-C11 Lesson 2
+  - id: LT4-C11-Q06
+    type: single
+    q: >-
+      A property manager asks, "Ballpark, what will the upgrade cost and how much will the utility give
+      back?" What is the best response?
+    choices:
+    - Give a rough number so she can budget
+    - Say rebates usually cover half
+    - >-
+      Say you want her to have the right answer, so the sales rep will provide it, and put the questions in
+      the lead
+    - Tell her incentives are not worth it
+    answer: 2
+    explanation: >-
+      Technicians never promise prices, rebate amounts or eligibility. Refer the questions to sales.
+    ref: Our company policy
+  - id: LT4-C11-Q07
+    type: single
+    q: >-
+      While counting pole heads for a lead, you see a pole leaning toward the store entrance. What do you
+      do first?
+    choices:
+    - Add it to the lead as an upgrade opportunity
+    - >-
+      Keep people and cars out of the fall zone, tell the site manager and call your supervisor, then
+      document it
+    - Finish counting and mention it at the end of the week
+    - Push the pole back to plumb
+    answer: 1
+    explanation: >-
+      Safety issues are reported and controlled immediately, never saved for a sales conversation. Use the
+      highest controls you can (keep people out of the fall zone) and escalate.
+    ref: LT4-C11 Lesson 3
+  - id: LT4-C11-Q08
+    type: single
+    q: When is the best time to ask the site manager about an upgrade quote?
+    choices:
+    - Before you start work, so you can sell first
+    - After reporting the work you came to do, when the manager has a moment and no critical fixture is still out
+    - In front of the store's customers
+    - During the store's busiest hour
+    answer: 1
+    explanation: >-
+      Report your work first, ask without pressure, and never let the conversation come before fixing
+      critical fixtures.
+    ref: LT4-C11 Lesson 2
+  - id: LT4-C11-Q09
+    type: single
+    q: >-
+      You cannot fix a critical entrance fixture today because the part is on order. The manager is
+      interested in an upgrade. What comes first?
+    choices:
+    - The upgrade conversation
+    - >-
+      A plan with the site manager for the critical fixture, such as taking parts or a fixture from a less
+      critical location, before you leave
+    - Leaving the fixture out until the upgrade is installed
+    - Asking sales to call the manager about the fixture
+    answer: 1
+    explanation: >-
+      Never leave the site with a critical fixture out unless you have discussed a plan with the site
+      manager.
+    ref: Our company policy
+  - id: LT4-C11-Q10
+    type: single
+    q: >-
+      An office's LED fixtures were installed two years ago and work well, but the manager asks if they
+      should replace them. What is the honest answer?
+    choices:
+    - Recommend replacement to create a lead
+    - Say the existing system is in good shape and does not need replacing now
+    - Tell them LED wears out after two years
+    - Suggest they ask another contractor
+    answer: 1
+    explanation: >-
+      Never recommend work the customer does not need. Honesty is what makes your recommendations trusted.
+    ref: LT4-C11 Lesson 3

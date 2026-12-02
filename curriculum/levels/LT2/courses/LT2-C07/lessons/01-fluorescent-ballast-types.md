@@ -32,7 +32,7 @@ them correctly you need to know **how** they work. A fluorescent ballast:
 
 You will still find magnetic T12 systems in older buildings. Most T12 lamps and magnetic
 ballasts for them are no longer manufactured for general use because of U.S. DOE efficiency
-standards. When a T12 magnetic ballast fails, the usual answer is an LED retrofit (LT2-C09)
+standards. When a T12 magnetic ballast fails, the usual answer is an LED retrofit (the LED Retrofit Fundamentals course)
 or a T8 conversion — discuss options with your lead and the customer.
 
 ## The Three Electronic Starting Methods
@@ -73,7 +73,7 @@ or a T8 conversion — discuss options with your lead and the customer.
 
 > **Safety:** Ballast output voltage can exceed 600 V at the sockets during starting, even
 > on a 120 V circuit. Never touch sockets or lamp pins with the circuit energized, and lock
-> out before relamping when the work order or company procedure requires it (LT1-C09).
+> out before relamping when the work order or company procedure requires it (the Lockout/Tagout & Safe Relamping course).
 
 ### Preheat (starter) systems
 
@@ -93,7 +93,7 @@ candidates.
 | Input watts and current | Use for circuit-load estimates |
 | Minimum starting temperature | Standard ≈ 50°F (10°C); cold-weather ballasts start lower (often 0°F / −18°C) |
 | Wiring diagram | Follow it exactly — colors vary between manufacturers |
-| Sound rating, Class P, "No PCBs" | Class P = internal thermal protection. "No PCBs" marking (or absence on pre-1979 units) — see LT1-C09 |
+| Sound rating, Class P, "No PCBs" | Class P = internal thermal protection. "No PCBs" marking (or absence on pre-1979 units) — see the Lamp Recycling, Universal Waste and PCB Ballasts course |
 
 **Ballast factor matters**: replacing a normal-BF ballast with a low-BF one reduces light
 output (and watts) by about 10%. Replacing with high BF increases both. Match the original

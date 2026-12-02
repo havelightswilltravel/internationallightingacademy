@@ -67,7 +67,7 @@ head. Checking the selector is one of the first things to do on an outage call.
 | Monorail | Usually 12 V or 24 V; some 120 V | A single bendable rail, often hand-shaped, suspended on standoffs |
 | Cable (wire) systems | 12 V or 24 V | Two tensioned bare or insulated cables carry current; heads clip across both |
 
-Low-voltage rail and cable systems are covered in more depth in LT3-C10.
+Low-voltage rail and cable systems are covered in more depth in the Low-Voltage Lighting Systems course.
 
 ## Track Components
 
@@ -90,7 +90,7 @@ Low-voltage rail and cable systems are covered in more depth in LT3-C10.
 The track itself has a current rating, commonly **20 A** for line-voltage commercial track (check
 the label). The branch circuit feeding it may be 15 A or 20 A. The total wattage of the heads on
 each circuit of the track must stay within **both** the track rating and the branch circuit's
-capacity, applying the 80% continuous-load concept (LT3-C04). Lesson 3 shows how to check this.
+capacity, applying the 80% continuous-load concept (the Breakers & Overcurrent Protection for Technicians course). Lesson 3 shows how to check this.
 
 ## Key Takeaways
 - Track lighting = powered channel + movable heads; it is common in retail, galleries and restaurants.

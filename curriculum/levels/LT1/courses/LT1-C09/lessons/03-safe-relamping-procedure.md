@@ -22,7 +22,7 @@ video_suggestion: >
 schedule) is an older practice that is no longer used. It has been replaced by retrofitting or replacing fixtures with LED,
 which removes the need for routine relamping altogether. When you relamp a failing fluorescent
 or HID fixture, note it on the work order: repeated failures in an area are a sign the customer
-should be offered a retrofit or replacement (see LT2-C09 and LT5-C04). Whatever the approach,
+should be offered a retrofit or replacement (see the LED Retrofit Fundamentals course and the Lighting Audits, Project Planning & Estimating course). Whatever the approach,
 the safety steps are the same.
 
 ## Before You Go Up the Ladder
@@ -33,8 +33,8 @@ the safety steps are the same.
    - Length and base (G13, G5, Fa8, R17d, etc.)
    - CCT and CRI (match the rest of the space)
    - Ballast compatibility (the ballast label lists approved lamps)
-   - For LED lamps or TLEDs: the exact type the fixture is set up for (LT2-C09)
-2. **Inspect your ladder** and set it up correctly (LT1-C04).
+   - For LED lamps or TLEDs: the exact type the fixture is set up for (the LED Retrofit Fundamentals course)
+2. **Inspect your ladder** and set it up correctly (the Ladders & Fall Protection course).
 3. **Plan the waste:** bring an empty lamp box or approved recycling container.
 4. **Barricade** the area below the fixture.
 
@@ -80,7 +80,7 @@ lamps can cause serious burns.
 2. Turn the fixtures on and check that every lamp lights fully. A lamp that does not light, or only
    glows at the ends, may not be seated, may be the wrong type, or may indicate a ballast problem.
 3. If new lamps do not solve the problem, **do not keep swapping parts.** Report it on the work order
-   for troubleshooting (LT2-C07 and LT2-C16).
+   for troubleshooting (the Fluorescent Systems course and the Troubleshooting Methodology course).
 
 ## Relamping Other Lamp Types
 

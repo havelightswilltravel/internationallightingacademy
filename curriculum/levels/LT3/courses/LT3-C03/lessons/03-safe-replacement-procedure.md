@@ -10,10 +10,10 @@ video_suggestion: >
   neatly into the box, mount and plate, remove LOTO, and test with a plug-in tester.
 ---
 
-## Scope: What an LT1 May Do
+## Scope: What You May Do at This Level
 
 Replacing a switch or receptacle is common work, but it is still work on a branch circuit.
-At LT1:
+At this level:
 
 - You may replace a switch or receptacle **like-for-like** only when **your company has
   trained and authorized you** for that task, and under supervision until you are signed off
@@ -115,7 +115,7 @@ The replacement itself is always done with the circuit locked out and verified d
 | GFCI | GFCI of same rating | Wire LINE/LOAD to match the original protection |
 | Single-pole switch, 20 A 120/277 V | Same rating | Check 277 V rating in commercial buildings |
 | Dimmer | Dimmer rated for the load type and wattage | Check LED compatibility and derating when ganged |
-| 3-way switch | Write it up at LT1 | Company guide allows tracing with a diagram or write-up |
+| 3-way switch | Write it up until trained in the 3-Way & 4-Way Switching course | Company guide allows tracing with a diagram or write-up |
 
 ## Key Takeaways
 - Replace devices only if you are authorized, and always with the circuit locked out and verified dead.

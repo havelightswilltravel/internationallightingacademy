@@ -47,7 +47,7 @@ levels they've already mastered. Use the **placement process**:
 | No lighting or electrical experience | LT1 |
 | Some lighting maintenance experience (relamping, ballast swaps) | Assessment for LT2 |
 | Experienced fixture and controls troubleshooter | Assessment for LT3 or LT4 |
-| Licensed electrician joining the lighting team | Assessment for the appropriate grade; licensing verified (MGR-C05 Lesson 1) |
+| Licensed electrician joining the lighting team | Assessment for the appropriate grade; licensing verified (the Reference Checks, Selection & the Offer course, lesson "Reference Checks That Get Real Answers & License Verification") |
 
 > **Tip:** When in doubt, place one grade lower and set clear 30/60/90-day goals to earn the next
 > grade quickly. Placing too high puts a new hire on tasks they can't yet do safely and hurts

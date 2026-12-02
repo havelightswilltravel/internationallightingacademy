@@ -9,11 +9,12 @@ video_suggestion: >
   explains how heat shortens LED and driver life.
 ---
 
-## From LT1 to LT3: What Changes
-In LT1 you learned that an LED is a light source with a driver instead of a ballast, and in LT2
-you installed TLEDs and retrofit kits. At LT3 you are expected to understand *why* LED systems
-behave the way they do, so you can choose the right replacement parts and diagnose failures
-instead of just swapping fixtures.
+## What Changes in This Course
+In the Light Sources & Fixture Basics course you learned that an LED is a light source with a driver
+instead of a ballast, and in the LED Retrofit Fundamentals course you installed TLEDs and retrofit kits.
+Now you are expected to understand *why* LED systems behave the way they do, so you can diagnose
+failures, choose the right replacement part or fixture, and follow our company's repair-or-replace
+decision guide with confidence.
 
 ## The LED Chip in Plain Language
 An LED (light-emitting diode) is a semiconductor. When current flows through it in the forward
@@ -75,7 +76,7 @@ up as a fixture that **cycles on and off** every few minutes. Before you condemn
 ask: is this fixture overheating?
 
 > **Safety:** Before touching the inside of any luminaire, apply LOTO and verify absence of
-> voltage at the fixture with a tested meter (live-dead-live), as covered in LT1-C09. Heat
+> voltage at the fixture with a tested meter (live-dead-live), as covered in the Lockout/Tagout & Safe Relamping course. Heat
 > sinks and drivers on fixtures that just shut off can be hot enough to burn — let them cool or
 > wear gloves.
 

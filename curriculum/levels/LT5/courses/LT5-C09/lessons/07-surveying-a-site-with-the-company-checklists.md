@@ -22,7 +22,7 @@ category:
 - **Exterior Lighting Survey Checklist** — the company Lighting Survey Worksheet, used for exterior
   inspections and retrofit quotes.
 - **Emergency Lighting Inspection Checklist** — the company 90-minute inspection spreadsheet
-  (taught in LT3-C12, Lesson 6). Add it to any survey that includes egress lighting.
+  (taught in the Emergency & Egress Lighting course, lesson "Our Emergency Lighting Inspection Procedure"). Add it to any survey that includes egress lighting.
 
 ## Planning the Survey
 1. **Scope:** inspection only (lights out, damage, controls), a retrofit quote, or baseline data

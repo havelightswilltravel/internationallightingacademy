@@ -42,4 +42,4 @@ blamed for.
 ## References
 
 - Company customer-service standards
-- Program courses: LT1-C13 Professionalism, Customer Service & Work Orders
+- Program courses: the Professionalism, Customer Service & Work Orders course

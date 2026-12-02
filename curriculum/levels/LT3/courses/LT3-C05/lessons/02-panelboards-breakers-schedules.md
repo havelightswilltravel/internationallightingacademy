@@ -59,8 +59,8 @@ An MWBC uses two or three hots that share one neutral (for example, circuits 1, 
 sharing a neutral). The NEC requires a means to simultaneously disconnect all ungrounded
 conductors of an MWBC at the panel — a multi-pole breaker or listed handle ties. If you see
 single-pole breakers feeding circuits that share a neutral **without** handle ties, report
-it. Opening that shared neutral with any of the circuits on is a serious shock hazard. LT4
-covers MWBC troubleshooting.
+it. Opening that shared neutral with any of the circuits on is a serious shock hazard. The
+Power Quality & Advanced Electrical course covers MWBC troubleshooting.
 
 ## Panel Schedules and Circuit Directories
 
@@ -88,7 +88,7 @@ The NEC requires every circuit and circuit modification to be legibly identified
 - **Before** shutting off a breaker, confirm what else is on it. Turning off "Corridor East"
   may also kill emergency fixtures or a server room's lights.
 - **Never trust the directory alone.** Directories are wrong often. Confirm with a circuit
-  tracer and live-dead-live verification (LT2-C11).
+  tracer and live-dead-live verification (the Test Instruments & Measurement course).
 - **When you find an error, fix it or report it.** Update the directory neatly in ink or with
   a label maker and note the change on the work order. The next tech's safety depends on it.
 

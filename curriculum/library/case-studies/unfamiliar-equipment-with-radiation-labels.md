@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT1-C02 Lesson 6.
+**Source:** the Orientation, Safety Culture & PPE course, lesson "Our Company's Safety Rules, Enforcement & Incident Handling".
 
 ## What happened
 
@@ -36,4 +36,4 @@ Lighting work takes us into industrial spaces where equipment we do not know may
 
 ## Related training
 
-LT1-C02 Lesson 6; LT1-C05 (hazardous materials); toolbox talk *Chemicals, Dust, Noise and Fire on the Job*
+The Orientation, Safety Culture & PPE course, lesson "Our Company's Safety Rules, Enforcement & Incident Handling"; the Working Safely in Heat, Cold & with Hazardous Materials course (hazardous materials); toolbox talk *Chemicals, Dust, Noise and Fire on the Job*

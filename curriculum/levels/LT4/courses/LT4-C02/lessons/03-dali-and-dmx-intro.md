@@ -13,8 +13,8 @@ video_suggestion: >
 With 0–10V, every fixture on a pair gets the same signal. Digital protocols give each driver an
 **address**, so one pair of control wires can control fixtures individually, in groups, or in
 scenes — and drivers can report status (lamp failure, energy use) back to the controller. At
-LT3 you need to recognize these systems, avoid damaging them, and handle basic wiring
-troubleshooting. Deeper programming and networked controls come in LT4-C05.
+this point you need to recognize these systems, avoid damaging them, and handle basic wiring
+troubleshooting. Deeper programming and networked controls come in the Networked Lighting Controls course.
 
 ## DALI (Digital Addressable Lighting Interface)
 DALI is an international standard (IEC 62386). DALI-2 is the current certified generation and

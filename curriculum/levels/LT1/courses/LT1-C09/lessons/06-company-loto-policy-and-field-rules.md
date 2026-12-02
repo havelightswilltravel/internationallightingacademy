@@ -49,7 +49,7 @@ Our written method for locking and tagging equipment follows these steps.
 5. **Safety review.** Before work starts, inspect to make sure the breaker is physically
    inoperative and stored energy (capacitors, battery packs) is discharged or isolated.
 6. **Verify.** Try the switch, return it to off, then test for absence of voltage at the work
-   location with a meter, live-dead-live (LT1-C11).
+   location with a meter, live-dead-live (the Tools & Basic Meter Use course).
 7. **Keep your lock and tag on** until your work is finished, then follow the removal sequence
    in Lesson 7.
 
@@ -64,7 +64,7 @@ circuits in the fixture (Lesson 1). If the breaker cannot be locked (no device f
 locked and no one has the key), **stop and call your supervisor.** Lock out only at a lighting
 branch breaker or disconnect you are allowed to operate; which panels and disconnects a technician
 may operate, and which to stay away from (switchgear, main breakers), is set by company policy
-(LT3-C04 Lesson 5). When in doubt, call.
+(the Breakers & Overcurrent Protection for Technicians course, lesson "Which Breakers and Disconnects You May Operate"). When in doubt, call.
 
 ### Our Locks and Tags
 

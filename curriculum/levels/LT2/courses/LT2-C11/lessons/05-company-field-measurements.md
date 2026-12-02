@@ -23,7 +23,7 @@ and again because skipping them has cost us fixtures, callbacks and breakdowns.
 > **Safety:** Every voltage reading on an exposed energized circuit is energized work under
 > NFPA 70E. Only qualified persons take these readings, with the PPE your company program
 > requires and a CAT-rated meter verified on a known source (Lesson 1). Approach-boundary and
-> energized-work requirements are covered in depth in LT4-C13.
+> energized-work requirements are covered in depth in the Electrical Safety and Arc-Flash Protection, Part 2 course.
 
 > **Scope varies by state and city.** In some areas a lighting technician may take energized voltage
 > and current measurements under the company's license; in others it must be done by, or under the
@@ -64,9 +64,9 @@ the same answer: **put your meter across the hot and the neutral.**
 - **No voltage at the fixture?** The fault is upstream - breaker, switch, sensor, photocell,
   contactor, a loose splice or an open neutral. A new driver will not fix it.
 - **Correct voltage present?** Now lock out, verify dead live-dead-live, and move on to the
-  driver and the LED boards (LT2-C16, LT2-C13).
+  driver and the LED boards (the Troubleshooting Methodology course, the LED Technology & Drivers course).
 - **Voltage present hot to ground but not hot to neutral?** Suspect an open neutral (Lesson 2 of
-  LT2-C16 covers using readings this way).
+  the Troubleshooting Methodology course covers using readings this way).
 
 ## Measurement 3: DC Checks on Equipment Batteries
 

@@ -86,7 +86,7 @@ When we fix a hazard, we try the most effective option first:
 4. **Administrative controls** – procedures, training, signs, scheduling work after hours.
 5. **PPE** – the last line of defense, not the first.
 
-Notice that de-energizing is at the top. That is why lockout/tagout (covered in LT1-C09) is
+Notice that de-energizing is at the top. That is why lockout/tagout (covered in the Lockout/Tagout & Safe Relamping course) is
 the foundation of everything we do.
 
 ## Stop-Work Authority
@@ -103,7 +103,7 @@ How to do it: say clearly and calmly, "Stop, I have a safety concern." Make the 
 you can do so without risk, explain what you saw, and contact your supervisor. Then the team
 fixes the issue before restarting. **For safety, you do not need anyone's permission to stop.**
 Calling a job for efficiency or quality reasons (the wrong labor, materials or equipment) is
-different: you get your manager's buy-off first (LT1-C01 Lesson 2).
+different: you get your manager's buy-off first (the Foundation course, lesson "Safety Is the Foundation: A Tour of the Safety Training Ahead").
 
 ## Key Takeaways
 - Electricity, falls, and people or vehicles below you are the big three lighting hazards.

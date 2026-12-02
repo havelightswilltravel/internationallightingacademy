@@ -70,7 +70,7 @@ NFPA 70E defines distances around exposed energized parts:
 A **qualified person** has the training and demonstrated skill to recognize and avoid the
 electrical hazards of specific equipment and tasks. At LT1 you are **unqualified** for
 energized work. Your work is done only after circuits are placed in an electrically safe work
-condition (LOTO, LT1-C09).
+condition (LOTO, the Lockout/Tagout & Safe Relamping course).
 
 ## Reading an Arc-Flash Label
 

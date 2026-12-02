@@ -74,7 +74,7 @@ There are **three limits** to check, and the lowest one controls:
 | Dimmer or control rating | Device label | e.g., 600 W, 1000 W; LED derating |
 
 Lighting that stays on for three hours or more is a **continuous load**. A practical rule used in
-lighting work: keep continuous load at or below **80%** of the breaker rating (see LT3-C04).
+lighting work: keep continuous load at or below **80%** of the breaker rating (see the Breakers & Overcurrent Protection for Technicians course).
 
 ### Example
 

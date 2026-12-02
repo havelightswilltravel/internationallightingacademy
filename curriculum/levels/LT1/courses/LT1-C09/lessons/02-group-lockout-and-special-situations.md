@@ -70,7 +70,7 @@ in the fixture.
 Fixtures with battery packs, central inverter circuits, or generator-fed emergency circuits may stay
 energized when the normal breaker is off. Emergency circuits are often in a **separate panel**.
 Before taking emergency lighting out of service, notify the building owner. This affects life
-safety, and the work may require alternate measures (LT3-C12).
+safety, and the work may require alternate measures (the Emergency & Egress Lighting course).
 
 ### Lighting Contactors and Control Panels
 A contactor or relay panel may turn circuits on automatically by time clock, photocell, or building
@@ -81,7 +81,7 @@ circuit, not the control.
 Several circuits may share one neutral. Opening only one breaker can leave the shared neutral
 carrying current from the others. The NEC requires a means to simultaneously disconnect all
 ungrounded conductors of a multiwire branch circuit (handle ties or multi-pole breakers), but older
-installations may not comply. If you find a shared neutral, stop and get your supervisor (LT5-C06).
+installations may not comply. If you find a shared neutral, stop and get your supervisor (the Power Quality & Advanced Electrical course).
 
 ### Tag-Only Situations
 If a lock truly cannot be applied, the written procedure will require additional protection, such

@@ -37,7 +37,7 @@ points you must know:
   anything that could affect it.
 - Workers who erect, move or use the scaffold must be **trained** in its hazards.
 - **Company practice:** we use a scaffold only when a lift or ladder can't do the job safely, and
-  only people trained by a competent person erect, move or take one down. LT1 technicians do not
+  only people trained by a competent person erect, move or take one down. New technicians do not
   erect scaffolds. Anyone whose work shows they've lost the skill is retrained.
 - Each scaffold and component must support its own weight plus **at least four times** the maximum
   intended load. Never exceed the manufacturer's rated load – people, tools and material together.

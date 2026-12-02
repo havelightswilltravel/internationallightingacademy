@@ -58,4 +58,4 @@ What should have been done? (Prop the door yourself and cone it, or find another
 - OSHA 29 CFR 1910.334(a) and 1926.405(g) (flexible cords: inspection, use, prohibited uses)
 - OSHA 29 CFR 1926.404(b)(1) (GFCI or assured equipment grounding conductor program)
 - NFPA 70E Article 110 (use of cord-and-plug equipment)
-- Program courses: LT1-C11 Tools & Basic Meter Use
+- Program courses: the Tools & Basic Meter Use course

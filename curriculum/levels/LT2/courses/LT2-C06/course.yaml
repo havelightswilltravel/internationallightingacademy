@@ -174,7 +174,7 @@ quiz:
   - id: LT2-C06-Q11
     type: single
     q: >-
-      An LT1 who is not qualified for energized testing needs to "check power" at a socket. What is the
+      A technician who is not yet qualified for energized testing needs to "check power" at a socket. What is the
       right approach?
     choices:
     - Have a qualified person perform the voltage test with the required PPE, or write it up
@@ -190,7 +190,7 @@ quiz:
     type: single
     q: >-
       With a good lamp and good socket, a qualified person finds no voltage at the switch feeding a single
-      fixture. What should the LT1 do next?
+      fixture. What should the technician do next?
     choices:
     - Replace the fixture
     - Remove the panel dead front and reset breakers

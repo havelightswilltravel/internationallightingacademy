@@ -64,4 +64,4 @@ they all come down to: **know what you are working with.**
 - OSHA 29 CFR 1910.1200 / 1926.59 (Hazard Communication - SDSs and labels)
 - OSHA 29 CFR 1926.1101 (asbestos), 1926.62 (lead), 1910.95 / 1926.52 (noise)
 - OSHA 29 CFR 1926.150-.152 (fire protection; flammable liquids), 1910.157 (portable extinguishers)
-- Program courses: LT1-C02; LT5-C07 (hazardous materials on lighting projects)
+- Program courses: the Orientation, Safety Culture & PPE course; the Leadership, Mentoring & Crew Safety course (hazardous materials on lighting projects)

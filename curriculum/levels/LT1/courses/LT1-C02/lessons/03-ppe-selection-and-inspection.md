@@ -121,10 +121,10 @@ technicians the company has trained and authorized to use them.
 These are required when someone works on or near exposed parts that are, or might be,
 energized, including **testing for absence of voltage**, because a circuit is treated as live
 until it is proven dead. An LT1 never performs energized repair work. As part of your LT1
-training you will learn to verify absence of voltage on lighting circuits (LT1-C11 and
-LT1-C09), and you will do it **only after you have been trained, issued the PPE required by
+training you will learn to verify absence of voltage on lighting circuits (the Tools & Basic Meter Use course and
+the Lockout/Tagout & Safe Relamping course), and you will do it **only after you have been trained, issued the PPE required by
 our electrical safety program, and while working under the direct supervision of a qualified
-person.** The full qualified-worker rules come at LT4 (LT4-C13). Until then: if a
+person.** The full qualified-worker rules come at LT4 (the Electrical Safety and Arc-Flash Protection, Part 2 course). Until then: if a
 task calls for rubber gloves or arc-rated PPE, it is not your task to do alone.
 
 Our company's specific rule for when to wear hot gloves ("if you did not personally lock and

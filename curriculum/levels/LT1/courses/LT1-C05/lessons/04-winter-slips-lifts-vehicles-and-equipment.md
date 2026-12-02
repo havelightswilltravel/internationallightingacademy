@@ -112,7 +112,7 @@ winter, but the conditions do.
   Do your live-dead-live check on a known source as always; never assume a cold meter is accurate.
 
 Winter **driving** (icy roads, our canyon-road policy, keeping diesels at least half full, and what
-to do if you are stranded) is covered in LT1-C02 Lesson 7, Company Vehicles & Driving Safety.
+to do if you are stranded) is covered in the Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety".
 
 ## Heaters and Carbon Monoxide
 

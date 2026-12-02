@@ -36,4 +36,4 @@ Our records do not give more detail than this. The gaps were small: a portal vis
 
 ## Related training
 
-LT1-C13 Lesson 3; toolbox talk *Finish It On Site - Paperwork, Photos and Return Sheets*
+The Professionalism, Customer Service & Work Orders course; toolbox talk *Finish It On Site - Paperwork, Photos and Return Sheets*

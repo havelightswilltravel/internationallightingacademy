@@ -11,7 +11,7 @@ video_suggestion: >
 
 ## Outdoor Lighting Pulls in Several Articles
 
-Site and pole lighting (LT3-C13) involves more code articles than indoor work. This lesson covers the
+Site and pole lighting (the Exterior, Site & Pole Lighting course) involves more code articles than indoor work. This lesson covers the
 NEC rules senior techs most often need for outdoor branch circuits, underground wiring, poles and
 grounding. Always confirm with the AHJ-adopted edition and the project drawings.
 

@@ -11,7 +11,7 @@ video_suggestion: >
 
 ## Beyond "Fix the Fixture"
 
-In LT2-C16 you learned a systematic troubleshooting method: gather information, define the symptom,
+In the Troubleshooting Methodology course you learned a systematic troubleshooting method: gather information, define the symptom,
 half-split, test, repair, verify and document. That method finds **the failed part**. Senior
 technicians must also answer **why it failed** – because replacing the third driver in the same
 fixture this year is not a fix; it is a subscription.

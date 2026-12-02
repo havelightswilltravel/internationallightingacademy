@@ -11,7 +11,7 @@ review_interval_months: 12
 > names vary a little by region and supply house; when in doubt, describe it and attach a photo.
 
 *Company reference: adapted from the company commercial fixture chart and "Lighting 101" product
-training. Taught in LT2-C05 Lesson 7.*
+training. Taught in the Light Sources & Fixture Basics course, lesson "Commercial Fixture Types: Indoor & Exterior".*
 
 ## How to use this guide
 

@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Bucket Trucks, Jibs and the No-Modification Rule*; LT2-C02 Lesson 8.
+**Source:** toolbox talk *Bucket Trucks, Jibs and the No-Modification Rule*; the Aerial Work Platforms course, lesson "Bucket Trucks, Scissor Floors & Lift Lessons Learned".
 
 ## What happened
 
@@ -36,4 +36,4 @@ Both were well-meant "improvements" made to save time or deal with rain, without
 
 ## Related training
 
-LT2-C02 Lessons 6 and 8; toolbox talk *Bucket Trucks, Jibs and the No-Modification Rule*
+The Aerial Work Platforms course, lessons "Company Lift Policies I: Operators, Inspection & Tie-Off" and "Bucket Trucks, Scissor Floors & Lift Lessons Learned"; toolbox talk *Bucket Trucks, Jibs and the No-Modification Rule*

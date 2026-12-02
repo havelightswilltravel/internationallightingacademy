@@ -39,8 +39,8 @@ Use a pre-start checklist so the new hire's first impression is "these people we
    injuries, and near misses, and the stop-work expectation. Make clear that new technicians never
    work on energized equipment and always follow lockout/tagout.
 4. **Tour:** shop, stock, trucks, where things are.
-5. **App walk-through:** their starting level, the first courses (the LT1 orientation and safety
-   courses for entry hires), how hours and skill sign-offs work, and the grade ladder.
+5. **App walk-through:** their starting level, the first courses (the Foundation course, then the LT1
+   orientation and safety courses for entry hires), how hours and skill sign-offs work, and the grade ladder.
 6. **Meet the mentor** and the crew.
 7. **Review the 30/60/90-day plan** together (below).
 8. **End-of-day check-in:** "What questions do you have? What surprised you?"
@@ -61,7 +61,7 @@ Write specific, measurable goals tied to the program. Example for an entry-level
 
 | Milestone | Goals | Check-in |
 |---|---|---|
-| **30 days** | Complete LT1 safety, PPE, ladder, and LOTO courses; demonstrate PPE inspection and ladder setup to the mentor; ride along on 15+ service calls; complete work orders correctly with mentor review | 30-day review with manager: progress, concerns, support needed |
+| **30 days** | Complete the Foundation course and the LT1 safety, PPE, ladder, and LOTO courses; demonstrate PPE inspection and ladder setup to the mentor; ride along on 15+ service calls; complete work orders correctly with mentor review | 30-day review with manager: progress, concerns, support needed |
 | **60 days** | Complete most LT1 courses; perform relamps and supervised ballast replacements; log verified OJT hours; begin skill sign-offs with an evaluator | 60-day review: skills progress, customer feedback, fit with schedule and on call |
 | **90 days** | All LT1 courses passed; on track for the LT1 final exam and remaining skills; handling routine calls with mentor nearby; joins on-call rotation if policy allows | 90-day review: confirm the path to LT2, set the next 90 days |
 

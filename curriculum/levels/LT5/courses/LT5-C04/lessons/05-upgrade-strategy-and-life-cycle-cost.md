@@ -20,7 +20,7 @@ There are three strategy paths:
 | Strategy | What it means | When it fits |
 |---|---|---|
 | **Match the light** | Deliver about the same light levels with far less power | Levels already meet the target and occupants are happy |
-| **Right-size down** | Deliver less light, because the space is over-lit today | Audit readings are well above the target (see LT5-C02) |
+| **Right-size down** | Deliver less light, because the space is over-lit today | Audit readings are well above the target (see the Photometry & Lighting Quality course) |
 | **Deliver high, then trim** | Install enough lumens for end-of-life, then use high-end trim to set today's level | You want headroom for lumen loss and future layout changes |
 
 Some readers will remember group relamping, where every lamp was replaced on a schedule. That
@@ -60,7 +60,7 @@ they add to cost and savings. Lesson 06 covers which controls fit which spaces.
   matching LED emergency driver or a separate unit. Record battery age; old batteries are a
   service cost.
 - **Disposal.** Count lamps, ballasts (and PCB suspects), batteries and housings. Disposal is a
-  real cost; LT5-C07 lesson 06 covers the paperwork.
+  real cost; the Leadership, Mentoring & Crew Safety course, lesson "Hazardous Materials on Lighting Projects" covers the paperwork.
 
 ## Trial Installs and Mock-Ups
 Before ordering 2,000 kits, install a **mock-up**: 4-10 fixtures of each option in a real space.
@@ -110,7 +110,7 @@ involve your estimator or sales lead; keep the field version simple and transpar
 
 ### Incentives
 Utility programs often require DLC or ENERGY STAR listed products, pre-approval before purchase,
-and sometimes controls. Show incentives as **estimated** until approved (see LT4-C09 lesson 04).
+and sometimes controls. Show incentives as **estimated** until approved (see the Energy Codes & Standards course, lesson "DLC Qualified Products & Utility Incentives").
 
 ## Presenting Good / Better / Best
 1. Restate the customer's goals in their words (budget, quality, maintenance, sustainability).

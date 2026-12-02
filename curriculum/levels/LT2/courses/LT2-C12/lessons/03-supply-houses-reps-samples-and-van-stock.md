@@ -44,7 +44,7 @@ Reps can:
 - Help with warranty claims and return authorizations
 - Answer technical questions about compatibility (driver with dimmer, retrofit kit with fixture)
 
-At LT1, contact reps through your supervisor or office unless you have been told otherwise.
+At this level, contact reps through your supervisor or office unless you have been told otherwise.
 Keep notes on who helped and how to reach them.
 
 ## Bringing and Requesting Samples
@@ -63,7 +63,7 @@ Get approval before taking anything from a customer's site, and note it on the w
 the job name and fixture location so it is not lost or mixed up. Do not carry broken lamps
 or leaking ballasts as samples; photograph them instead and follow waste procedures. A
 ballast that may contain PCBs (older magnetic ballasts without a "No PCBs" label) stays on
-site and is handled per LT1-C09.
+site and is handled per the Lamp Recycling, Universal Waste and PCB Ballasts course.
 
 ### Requesting a sample of a new product
 

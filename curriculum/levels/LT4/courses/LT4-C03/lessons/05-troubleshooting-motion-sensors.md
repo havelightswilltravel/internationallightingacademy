@@ -98,8 +98,8 @@ time delay and sensitivity settings so the replacement can be set the same way.
 ## When to Escalate
 - No line voltage at the device or pack and the circuit must be traced at the panel
 - Missing neutral in the box (requires pulling a new conductor — electrician)
-- Sensors tied into a relay panel, BAS or networked control system (LT4-C05)
-- Emergency lighting passing through the sensor relay without a UL 924 device (LT3-C12)
+- Sensors tied into a relay panel, BAS or networked control system (the Networked Lighting Controls course)
+- Emergency lighting passing through the sensor relay without a UL 924 device (the Emergency & Egress Lighting course)
 
 ## Key Takeaways
 - Not sensitive enough → check settings and placement before replacing anything.

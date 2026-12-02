@@ -75,7 +75,7 @@ the field.
 11. **LED heads:** no continuity test through the driver. If a known good head works in the same
     spot and this one does not, replace the head (or driver/module where available).
 12. **Low-voltage heads:** check the lamp, the bi-pin socket for burned or loose pins, then the
-    integral transformer (see LT3-C10).
+    integral transformer (see the Low-Voltage Lighting Systems course).
 
 ### Stage 3 — Track-level checks
 

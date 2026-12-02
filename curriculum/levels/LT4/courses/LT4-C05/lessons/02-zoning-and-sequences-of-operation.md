@@ -40,7 +40,7 @@ Energy codes define daylight zones geometrically. In general terms:
 - **Toplit zone** – the area under and around a skylight or roof monitor.
 
 The exact definitions, depths and exemptions are in the governing energy code (ASHRAE 90.1, IECC or
-Title 24 – covered in LT4-C09). Your job in the field is to confirm the luminaires actually installed
+Title 24 – covered in the Energy Codes & Standards course). Your job in the field is to confirm the luminaires actually installed
 in each daylight zone match the drawings, and that **primary and secondary zones are controlled
 separately** when the code or design requires it.
 
@@ -82,7 +82,7 @@ project manager or engineer before you program**, not after the owner complains.
    or switched off during a power failure. This is a life-safety deficiency.
 
 > **Safety:** Emergency and egress lighting is a life-safety system governed by NFPA 101 and NEC
-> Article 700 (reviewed in LT3-C12). Never reprogram, rezone or bypass emergency luminaires to
+> Article 700 (reviewed in the Emergency & Egress Lighting course). Never reprogram, rezone or bypass emergency luminaires to
 > "fix" a controls issue without the design engineer's direction and a documented test afterward.
 
 ## Naming Conventions

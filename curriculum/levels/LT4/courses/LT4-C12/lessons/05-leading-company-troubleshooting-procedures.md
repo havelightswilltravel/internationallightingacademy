@@ -24,7 +24,7 @@ cause callbacks, and where the written procedure needs a safety correction.
 |---|---|---|
 | 1 — Seen it | Can name the system and its components on site | Show the parts on a live job; have them identify each from the component list |
 | 2 — Understands it | Can explain the procedure in order and what each reading means | Ask "what would you check next if…?" questions; whiteboard the logic |
-| 3 — Performs it | Completes the procedure safely and correctly with you observing | Supervised calls; hands-on skill sign-offs (LT2-S10, LT3-S14 to S22 and others) |
+| 3 — Performs it | Completes the procedure safely and correctly with you observing | Supervised calls; hands-on skill sign-offs (for example HID diagnosis, emergency lighting diagnosis and pole light removal) |
 | 4 — Can teach it | Explains it to a newer tech, catches their errors, knows the escalation points | Have them lead a ride-along while you observe |
 
 Rate on evidence, not years on the job. Record ratings in the tech's training file so gaps

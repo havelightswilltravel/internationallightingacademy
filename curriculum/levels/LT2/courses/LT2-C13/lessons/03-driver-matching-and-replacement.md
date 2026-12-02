@@ -15,7 +15,7 @@ overdrive the LEDs (early failure, voided warranty), underdrive them (dim fixtur
 match its neighbors), refuse to dim with the existing control, or fail to start at all.
 
 ## Step 1 — Confirm the Driver Is Actually the Problem
-Follow the LT2-C16 troubleshooting method before buying parts:
+Follow the troubleshooting method from the Troubleshooting Methodology course before buying parts:
 
 1. Verify the complaint. Is it one fixture or the whole zone? (A whole zone usually points to
    the circuit or control, not a driver.)

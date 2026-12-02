@@ -64,7 +64,7 @@ you service each one.
 > **Safety:** Fixture type tells you access before you arrive. High bays, area lights, street
 > lights and many floods need a lift or bucket truck and a lift-trained tech; canopy and parking
 > lot work needs traffic control. Every fixture is serviced locked out and verified dead
-> (LT1-C02), and HID fixtures need time to cool.
+> (the Orientation, Safety Culture & PPE course), and HID fixtures need time to cool.
 
 ## How to Tell Similar Fixtures Apart
 

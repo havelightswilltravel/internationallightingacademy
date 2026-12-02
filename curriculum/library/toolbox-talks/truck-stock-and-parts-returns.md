@@ -43,4 +43,4 @@ for. Extra material also hides what you need and turns inventory day into a long
 ## References
 
 - Company pull sheet, inventory and parts-return procedures
-- Program courses: LT2-C12 Parts Knowledge & Sourcing
+- Program courses: the Parts Knowledge & Sourcing course

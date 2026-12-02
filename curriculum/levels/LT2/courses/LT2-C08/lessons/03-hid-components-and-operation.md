@@ -12,7 +12,7 @@ video_suggestion: >
 ## The HID Family
 
 High-intensity discharge (HID) lamps make light from an arc inside a small, high-pressure arc
-tube. You met the types in LT1; here is what matters for service.
+tube. You met the types in the Light Sources & Fixture Basics course; here is what matters for service.
 
 | Lamp | Light color | Typical use | Notes |
 |---|---|---|---|
@@ -22,7 +22,7 @@ tube. You met the types in LT1; here is what matters for service.
 | High-pressure sodium (HPS) | Golden/orange | Roadways, parking, warehouses | Uses an ignitor; long life |
 | Mercury vapor (MV) | Bluish-white | Very old installations | Manufacture/import of MV ballasts was banned under the Energy Policy Act of 2005 (effective 2008) |
 
-All HID lamps contain mercury and are managed as universal waste (LT1-C09).
+All HID lamps contain mercury and are managed as universal waste (the Lamp Recycling, Universal Waste and PCB Ballasts course).
 
 ## Warm-Up and Restrike
 
@@ -132,7 +132,7 @@ the lamp must come out. Air reaching the hot parts ruins the lamp, and broken gl
    under it and turn the fixture off. Don't look at the lamp while you do it.
 2. Lock out and verify absence of voltage. Let the lamp cool for at least 10 minutes, then
    remove it with cut-resistant gloves and safety glasses. Put it in a container for broken
-   lamps (LT1-C09).
+   lamps (the Lockout/Tagout & Safe Relamping course).
 3. Replace it with the **same ANSI code**, and the same open/enclosed and T/R rating the
    fixture label requires. Do not put an "R" or "E" lamp in an open fixture.
 4. Replace any cracked or missing lens or guard. In gyms and other areas where things get hit,

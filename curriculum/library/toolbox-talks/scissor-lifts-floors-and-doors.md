@@ -58,4 +58,4 @@ with a few minutes of planning and a phone camera.
 
 - ANSI A92.20/A92.22/A92.24 (MEWP design, safe use and training)
 - OSHA 29 CFR 1926.451-.454 (scaffolds and aerial lifts)
-- Program courses: LT2-C02 Aerial Work Platforms
+- Program courses: the Aerial Work Platforms course

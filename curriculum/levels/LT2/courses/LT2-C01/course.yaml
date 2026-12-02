@@ -2,10 +2,121 @@ code: LT2-C01
 title: Job Mindset Refresher (LT2)
 order: 1
 estimated_hours: 0.5
-status: to be written
 description: >-
-  A short refresher of the Foundation course habits (safety first and the hierarchy of controls, plan
-  the whole job, think ahead, no idle hands, never caught off guard) applied to LT2 work: lifts, light
-  sources and troubleshooting.
-objectives: []
-lessons: []
+  A short refresher of the Foundation course habits: safety first and the hierarchy of controls, plan
+  the whole job, think ahead, no idle hands and never caught off guard. It applies each habit to the
+  work technicians start at this level: aerial lifts, HID, fluorescent and LED light sources, and
+  troubleshooting calls. It restates when to stop for safety, when a manager's buy-off is needed, and
+  the rule that a critical fixture is never left out without a plan agreed with the site manager.
+objectives:
+- Apply the hierarchy of controls to lift, light-source and troubleshooting tasks, with PPE last
+- Plan a lift job before leaving the shop, including parts for the worst case and enough people
+- Describe the light-source hazards of hot HID lamps, capacitors, mercury and ballast-bypass sockets
+- >-
+  State when a technician may stop a job without permission, when a manager's buy-off is needed, and
+  the critical-fixture rule
+lessons:
+- 01-the-job-mindset-at-this-level.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 7
+  questions:
+  - id: LT2-C01-Q01
+    type: single
+    q: >-
+      You are about to change a parking lot pole head from a boom lift while the lot is open. Which control
+      is highest in the hierarchy of controls?
+    choices:
+    - Wearing a hard hat and safety glasses
+    - Locking out the circuit and verifying it is dead
+    - Asking customers to walk around the lift
+    - Working faster to finish before the lot gets busy
+    answer: 1
+    explanation: >-
+      Lockout and verification eliminate the electrical hazard. Barricades (engineering) and procedures
+      (administrative) come next, and PPE is last.
+    ref: OSHA 29 CFR 1910.147; Hierarchy of controls (NIOSH)
+  - id: LT2-C01-Q02
+    type: single
+    q: The lift delivered to your job is a model you have never been familiarized on. What do you do?
+    choices:
+    - Read the decals and start working carefully
+    - Ask the delivery driver to show you the joystick
+    - Stop, do not operate it, and call your supervisor about familiarization or another plan
+    - Use it only for short lifts
+    answer: 2
+    explanation: >-
+      Only operate lifts you have been trained and familiarized on. A different model is a reason to stop
+      and call.
+    ref: Our company policy; OSHA 29 CFR 1910.67 / ANSI A92
+  - id: LT2-C01-Q03
+    type: single
+    q: You need to know the voltage of a circuit before installing a replacement driver. What does our company require?
+    choices:
+    - Read it from the panel schedule
+    - Ask the site manager
+    - Measure it with a meter, as a qualified person
+    - Use the driver label from the old part
+    answer: 2
+    explanation: >-
+      Always measure voltage with a meter; never rely on a panel schedule, labels or someone's word. Live
+      readings are taken only by a qualified person with the required PPE and a verified CAT-rated meter.
+    ref: Our company policy
+  - id: LT2-C01-Q04
+    type: single
+    q: >-
+      A metal halide fixture you just turned off needs a new lamp. Which hazards should you plan for before
+      touching it?
+    choices:
+    - None once the breaker is off
+    - A hot lamp and a capacitor that may still hold a charge
+    - Only the risk of a dirty lens
+    - Only the weight of the lens
+    answer: 1
+    explanation: >-
+      HID lamps stay hot after they go off, and capacitors can hold a charge. Let the lamp cool and
+      discharge the capacitor as trained.
+    ref: LT2-C01 Lesson 1
+  - id: LT2-C01-Q05
+    type: single
+    q: >-
+      Your partner is in the lift basket finishing a fixture. What should you be doing on the ground?
+    choices:
+    - Waiting until they come down
+    - Checking your phone
+    - Staging the next fixture's parts, keeping the drop zone clear and cleaning up
+    - Standing directly under the basket to hand up tools
+    answer: 2
+    explanation: >-
+      No idle hands: think ahead and stage the next step so nobody waits, while keeping the drop zone clear.
+    ref: LT2-C01 Lesson 1
+  - id: LT2-C01-Q06
+    type: single
+    q: >-
+      The material delivered for a project is the wrong fixture, and you want to send the crew home. What
+      do you need first?
+    choices:
+    - Nothing; any tech may call a job for any reason
+    - Your manager's buy-off, because this is an efficiency or quality reason
+    - The site manager's signature
+    - A written safety report
+    answer: 1
+    explanation: >-
+      Anyone may stop a job for safety without permission. Calling a job for efficiency or quality reasons
+      (wrong labor, materials or equipment) needs the manager's buy-off.
+    ref: Our company policy
+  - id: LT2-C01-Q07
+    type: single
+    q: >-
+      You cannot fix the light over a store's cash registers today because the part must be ordered. What
+      must happen before you leave?
+    choices:
+    - Nothing; the office will schedule a return
+    - >-
+      Discuss a plan with the site manager, such as taking parts or a fixture from a less critical location
+    - Leave a note on the register
+    - Tell the cashier on duty
+    answer: 1
+    explanation: >-
+      Never leave the site with a critical fixture out unless you have discussed a plan with the site manager.
+    ref: Our company policy

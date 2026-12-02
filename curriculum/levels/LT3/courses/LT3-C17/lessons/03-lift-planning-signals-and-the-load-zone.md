@@ -30,7 +30,7 @@ machine with a rated lifting attachment.
 **Company jib rules.** If the job uses a lift truck's jib and winch: only technicians trained on that
 jib use it; **inspect the winch line before each use** and replace it if frayed; keep the load within
 the jib's rating at that extension; **coil the line under tension** (a loose wrap under a tight one
-can let the load drop suddenly); and **stow the jib before driving** (LT2-C02 Lesson 8).
+can let the load drop suddenly); and **stow the jib before driving** (the Aerial Work Platforms course, lesson "Bucket Trucks, Scissor Floors & Lift Lessons Learned").
 
 > **Safety:** Company policy, from our lift training: **a lift is never used as a crane unless the
 > manufacturer designed it to lift loads that way.** Never hang a pole from a scissor or boom
@@ -51,11 +51,11 @@ part of it** (and the boom, load line and sling) outside the clearance distance 
 **tag-line holder** is touching the load: if the pole or boom contacts a line, the person on the tag
 line is in the path to ground. Use a dry, non-conductive tag line, keep it as long as practical, and
 stop the lift if the load drifts toward a line. Our full overhead and underground line rules, and
-what to do after a contact, are in LT3-C13 Lesson 5 (Overhead & Underground Power Lines on Site Work).
+what to do after a contact, are in the Exterior, Site & Pole Lighting course, lesson "Overhead & Underground Power Lines on Site Work".
 
 A MEWP still has a job here: technicians use one to reach the heads and the top of the pole. In the
 boom basket you are **tied off to the platform anchor at all times**, never to the pole you are
-rigging (LT2-C02).
+rigging (the Aerial Work Platforms course).
 
 ## One Signal Person
 - Name **one signal person** before the lift. The operator takes movement signals from that person

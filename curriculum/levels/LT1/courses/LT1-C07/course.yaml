@@ -2,11 +2,162 @@ code: LT1-C07
 title: Public-Site and Biological Hazards
 order: 7
 estimated_hours: 1.5
-status: to be written
 description: >-
-  Working where the public is: never leave equipment unattended in a public space unless it is secured
-  and every ladder is stowed; keeping people out from under the work. Needles and sharps, bird and rodent
-  droppings (histoplasmosis), wasps and insects in fixtures and poles; cleanup PPE and when to stop and
-  report.
-objectives: []
-lessons: []
+  Teaches a new technician to keep the public safe from the work and to protect themselves from biological
+  hazards found in and around lighting fixtures. Technicians learn our rule that equipment is never left
+  unattended in a public space unless it is secured and every ladder is stowed, how to set up a drop zone that
+  keeps people out from under the work, and the basics of working in parking lots and streets. They learn to
+  look before they reach, what to do when they find needles and sharps or are stuck, how to handle small
+  amounts of bird, bat and rodent droppings with the wet method, and when to stop and report large
+  accumulations, nests and stinging insects.
+objectives:
+- Apply our rule that equipment is never left unattended in a public space unless it is secured and every ladder is stowed
+- Set up a barricaded drop zone and choose the work time to keep the public out from under the work
+- Look before reaching into hand holes, cabinets and ceilings, and respond correctly to found needles and sharps
+- Respond to a needlestick or blood exposure by washing, reporting immediately and getting medical evaluation
+- Clean small amounts of droppings with the wet method, and stop and report large accumulations, bat roosts and dead animals
+- Recognize and safely handle wasp nests and other insects, especially when working at height
+lessons:
+- 01-working-where-the-public-is.md
+- 02-needles-sharps-and-body-fluids.md
+- 03-droppings-nests-and-stinging-insects.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 8
+  questions:
+  - id: LT1-C07-Q01
+    type: single
+    q: >-
+      You are relamping in a store aisle and need a part from the truck. Your partner is on break. What do you
+      do with the ladder?
+    choices:
+    - Leave it standing; you will only be gone a minute
+    - Ask a store employee to watch it
+    - Take it down and stow or secure it, and secure tools and parts, before you leave
+    - Put a cone next to it
+    answer: 2
+    explanation: >-
+      Never leave equipment unattended in a public space unless it is secured and every ladder is stowed.
+    ref: Our company policy
+  - id: LT1-C07-Q02
+    type: single
+    q: >-
+      Which is the most effective way to keep shoppers out from under overhead work in a busy store?
+    choices:
+    - Ask shoppers to be careful
+    - Do the work before opening or after closing, when the public is not there
+    - Wear a hard hat
+    - Work faster
+    answer: 1
+    explanation: >-
+      Removing the public from the work area is elimination, the top of the hierarchy of controls. When that is
+      not possible, barricade a drop zone wide enough for anything that could fall and post a ground person.
+    ref: The Foundation course (hierarchy of controls)
+  - id: LT1-C07-Q03
+    type: single
+    q: >-
+      You have to park the bucket truck in the street to reach a pole light. What must happen before work starts?
+    choices:
+    - Turn on the hazard flashers; that is enough
+    - The required traffic control measures must be in place, following the MUTCD and any local rules
+    - Ask a passer-by to wave traffic around
+    - Nothing, if the job takes less than an hour
+    answer: 1
+    explanation: >-
+      If you park in the street, the required traffic control measures must be in place. The MUTCD is the federal
+      standard, and states and cities may add requirements or permits.
+    ref: Our company policy; MUTCD Part 6
+  - id: LT1-C07-Q04
+    type: single
+    q: >-
+      You shine a flashlight into a pole hand hole and see a used syringe on top of the wires. What do you do?
+    choices:
+    - Pull it out quickly with your gloved hand
+    - Push it aside with your fingers and keep working
+    - Do not touch it; mark the area, keep people away, and tell the site contact and your supervisor
+    - Recap it and throw it in the trash
+    answer: 2
+    explanation: >-
+      No work glove reliably stops a needle. Do not handle sharps unless you are trained and equipped with tongs
+      and a sharps container; report it so the site or a trained person can remove it.
+    ref: OSHA 29 CFR 1910.1030; LT1-C07 Lesson 2
+  - id: LT1-C07-Q05
+    type: single
+    q: >-
+      A needle you did not see sticks your finger while you reach behind a fixture. What is the right order of
+      actions?
+    choices:
+    - Finish the job, then wash it at the end of the day
+    - Wash right away with soap and water, report to your supervisor immediately, and get medical evaluation right away
+    - Squeeze the wound and pour bleach on it, then keep working
+    - Wait to see if you get sick before reporting
+    answer: 1
+    explanation: >-
+      Wash immediately, report immediately, and get medical evaluation within hours, because preventive treatment
+      works best when started early.
+    ref: OSHA 29 CFR 1910.1030; CDC guidance
+  - id: LT1-C07-Q06
+    type: single
+    q: >-
+      You open a gas-station canopy fixture and find a thick layer of dried pigeon droppings and old nesting
+      material. What do you do?
+    choices:
+    - Brush it out with a broom so you can work
+    - Blow it out with compressed air from a distance
+    - Stop, do not disturb it, close it if you can do so without stirring it up, and call your supervisor
+    - Put on a dust mask and vacuum it
+    answer: 2
+    explanation: >-
+      Large accumulations can release histoplasmosis spores when disturbed and need planned cleanup by trained,
+      equipped people. Stop and call.
+    ref: LT1-C07 Lesson 3; CDC/NIOSH histoplasmosis guidance
+  - id: LT1-C07-Q07
+    type: multi
+    q: >-
+      You find a few mouse droppings on top of a troffer you need to replace. Which steps are correct? (Select all
+      that apply.)
+    choices:
+    - Wear gloves and safety glasses; a dust mask is available and encouraged
+    - Wet the droppings with disinfectant and let it soak about 5 minutes
+    - Sweep them off the fixture into the ceiling
+    - Wipe up with paper towels, bag everything, and wash your hands
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Use the wet method. Never sweep, blow or vacuum dry droppings. Dust masks are voluntary at our company and
+      come with the OSHA Appendix D information.
+    ref: CDC hantavirus cleanup guidance; Our company policy
+  - id: LT1-C07-Q08
+    type: single
+    q: >-
+      You are in a lift bucket 20 feet up and open a wall pack. Wasps start flying out. What do you do?
+    choices:
+    - Swat them away and finish the job quickly
+    - Jump back in the bucket to get away
+    - Close the fixture calmly if you can, lower the platform calmly, and deal with the nest from the ground
+    - Spray it with whatever cleaner is in the bucket
+    answer: 2
+    explanation: >-
+      At height, a fall is the bigger danger. Stay calm, close it if possible, and lower the platform before
+      treating the nest with a wasp spray from a distance or calling pest control.
+    ref: LT1-C07 Lesson 3
+  - id: LT1-C07-Q09
+    type: single
+    q: >-
+      Before a pole job in a large shopping-center lot, which plan best names the hazards and chooses controls in
+      hierarchy order?
+    choices:
+    - Wear gloves and get it done
+    - >-
+      Hazards: traffic, sharps and insects in hand holes, falling objects. Controls: schedule for low traffic and have
+      the site clear the area, cone off the lift and drop zone, look before reaching and open covers with a tool, then
+      vest, cut-resistant gloves and safety glasses
+    - Ask the customer to watch the lift while you work
+    - Rely on the first-aid kit if something happens
+    answer: 1
+    explanation: >-
+      Name the hazards first, then choose controls in order: elimination and scheduling, engineering (barriers,
+      tools), work practices, and PPE last.
+    ref: The Foundation course (hierarchy of controls)

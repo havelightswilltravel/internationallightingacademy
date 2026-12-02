@@ -24,7 +24,7 @@ goal of these laws is to stop past pay gaps from following people from job to jo
 | "Can I see a pay stub?" | (Don't request it) |
 
 The kit's question "How much do you want to make?" is the right approach. Base the actual starting
-pay on our **pay-by-grade scale** and the candidate's **placement grade** (MGR-C05), not on what they
+pay on our **pay-by-grade scale** and the candidate's **placement grade** (the Reference Checks, Selection & the Offer course), not on what they
 earned before. Many jurisdictions also now require employers to **post a pay range** in job ads or
 provide it on request. Follow HR's guidance.
 

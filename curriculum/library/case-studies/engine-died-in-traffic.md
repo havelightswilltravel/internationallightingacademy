@@ -41,4 +41,4 @@ helps if the driver keeps firm, steady pressure on the pedal.
 
 ## Related training
 
-LT1-C02 Lesson 7; toolbox talks *Vehicle Breakdowns and Roadside Safety* and *The Daily Pre-Trip Inspection (DVIR) and Vehicle Care*
+The Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"; toolbox talks *Vehicle Breakdowns and Roadside Safety* and *The Daily Pre-Trip Inspection (DVIR) and Vehicle Care*

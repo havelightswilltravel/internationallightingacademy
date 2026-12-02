@@ -44,7 +44,7 @@ safer than CAT III 600 V in a panelboard.
 | Feature | Why it matters |
 |---|---|
 | Third-party certification mark (UL, CSA, ETL, etc.) | Confirms the meter was independently tested to the standard — not just "designed to" it |
-| True-RMS | Accurate readings on electronic ballasts and LED drivers (LT2-C10) |
+| True-RMS | Accurate readings on electronic ballasts and LED drivers (the Electrical Fundamentals II course) |
 | High-energy (HRC) fuses on current inputs | Contain the energy if the meter is accidentally connected across voltage in amps mode |
 | Recessed input jacks and shrouded leads | Reduce chance of accidental contact |
 | Low-impedance (LoZ) mode | Eliminates "ghost" voltage readings (Lesson 2) |
@@ -79,7 +79,7 @@ electrical safety program defines who may do it and how. At LT2:
   them. Gloves must be periodically retested per OSHA 29 CFR 1910.137.
 - Respect **approach boundaries** — the distances inside which shock protection and
   qualification are required. Keep everything but the probe tips outside the restricted
-  approach boundary. LT4-C13 (NFPA 70E & Qualified Worker Safety) covers boundaries in depth.
+  approach boundary. The Electrical Safety and Arc-Flash Protection, Part 2 course covers boundaries in depth.
 - **Connect the reference lead first**, then the hot lead; remove the hot lead first.
 - Hold probes like pencils behind the finger guards. Stand to the side of the panel, not
   directly in front of it, where practical.

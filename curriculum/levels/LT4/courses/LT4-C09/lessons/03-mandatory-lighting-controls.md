@@ -69,7 +69,7 @@ A practical functional test checklist:
 | Daylight control | Daylight zone dims in response to daylight; non-daylight zones do not |
 | Exterior | Photocell/astronomic off in daylight; late-night reduction occurs |
 
-These tests overlap heavily with NLC commissioning (LT4-C05). Do them once and document them in a
+These tests overlap heavily with NLC commissioning (the Networked Lighting Controls course). Do them once and document them in a
 way that satisfies both the commissioning record and the energy-code requirement.
 
 ## Retrofit Field Scenarios

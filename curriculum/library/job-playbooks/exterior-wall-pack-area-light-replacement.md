@@ -10,7 +10,7 @@ review_interval_months: 12
 > **DRAFT - pending SME review.**
 
 *Company job-type playbook. Most of these rules exist because our company paid for a mistake: blown
-new fixtures, a second trip, or an argument about damage we did not cause (LT3-C13 Lesson 6).*
+new fixtures, a second trip, or an argument about damage we did not cause (the Exterior, Site & Pole Lighting course, lesson "Our Company's Exterior Upgrade & Replacement Rules").*
 
 ## What this job is
 
@@ -40,7 +40,7 @@ whole lot on a project.
 - Plan around trees and shrubs: if access needs trimming, it needs the right tool, training and the
   customer's permission. A branch within 10 ft of an overhead power line is work for a line-clearance
   trimmer or the utility, not us. A chainsaw is for trained techs only, with chaps and face
-  protection, and never from a ladder (LT3-C13 Lesson 6).
+  protection, and never from a ladder (the Exterior, Site & Pole Lighting course, lesson "Our Company's Exterior Upgrade & Replacement Rules").
 
 ## On site
 
@@ -104,10 +104,10 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT3-C13 Exterior, Site & Pole Lighting (Lessons 3, 5 and 6); LT4-C03 Lesson 2 (photocells and time
+- The Exterior, Site & Pole Lighting course (Lessons 3, 5 and 6); the Lighting Controls I course, lesson "Photocells & Time Clocks" (photocells and time
   clocks)
-- LT2-C11 Lesson 5 (company field measurements); LT2-C02 Aerial Work Platforms
-- LT3-C12 Emergency & Egress Lighting (EM wall packs)
+- The Test Instruments & Measurement course, lesson "Company Field Measurements: Lessons Learned" (company field measurements); the Aerial Work Platforms course
+- The Emergency & Egress Lighting course (EM wall packs)
 - Toolbox talks: *Meter First - Every Time*, *Control the Area Below You*, *Bucket Trucks, Jibs and the
   No-Modification Rule*
 - Library: *Exterior Lighting Survey Checklist*, *Photocell Problems - Lights On During the Day / Off at

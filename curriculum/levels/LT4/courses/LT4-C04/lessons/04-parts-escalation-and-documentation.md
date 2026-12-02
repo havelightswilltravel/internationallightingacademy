@@ -8,8 +8,8 @@ video_suggestion: >
   electrician, reading each field aloud and explaining why it matters.
 ---
 
-## Your Role at LT3
-At the LT3 level you are the person who **finds the problem and describes it accurately**. In most
+## Your Role in Control Panel Work
+In control panel work you are the person who **finds the problem and describes it accurately**. In most
 companies, replacing a contactor, a coil or a relay card, working behind a panel dead front, and
 changing branch-circuit wiring belong to an electrician — unless your employer has trained and
 qualified you for that specific task. At our company, you may remove a panel's dead front and
@@ -90,7 +90,7 @@ A good write-up answers **what, where, what you measured, and what is needed.**
 > before you leave.
 
 ## Key Takeaways
-- At LT3 you diagnose and document; hardware replacement is usually electrician work.
+- In control panel work you diagnose and document; hardware replacement is usually electrician work.
 - Record the full catalog number, holding type, poles, coil voltage and load rating every time.
 - Use lighting-rated contactors for lighting, especially LED loads.
 - Write up failed contacts, non-pulling coils, burned wiring and relay-panel faults.

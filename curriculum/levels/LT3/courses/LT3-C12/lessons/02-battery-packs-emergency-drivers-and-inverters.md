@@ -29,7 +29,7 @@ range from a few years (lead-acid, hot locations) to longer for NiCd and lithium
 the unit fails its 90-minute test or according to the manufacturer.
 
 ## Emergency LED Drivers — Compatibility
-An emergency driver must be matched to the LED module, just like an AC driver (LT2-C13):
+An emergency driver must be matched to the LED module, just like an AC driver (the LED Technology & Drivers course):
 - Its **output voltage range** must cover the LED module's forward voltage.
 - Its **emergency output power** (e.g., 7 W, 10 W, 18 W) determines how much light you get on
   battery. A fixture that runs 40 W normally may produce only a fraction of its normal lumens

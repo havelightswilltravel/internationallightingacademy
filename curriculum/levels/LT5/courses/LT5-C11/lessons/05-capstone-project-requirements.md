@@ -118,7 +118,7 @@ a safety fail requires a full retake of the field portion.
 
 ## Planning Tips
 - Start early: the capstone typically takes several weeks alongside regular work.
-- Use the templates and forms from LT5-C04 through LT5-C07.
+- Use the templates and forms from the Lighting Audits, Project Planning & Estimating course, the Commissioning & Functional Testing course, the Power Quality & Advanced Electrical course and the Leadership, Mentoring & Crew Safety course.
 - Keep everything in one organized folder (digital or binder) with a table of contents.
 - Ask your mentor or supervisor to review drafts before submission.
 

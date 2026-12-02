@@ -2,9 +2,132 @@ code: LT5-C01
 title: Job Mindset Refresher (LT5)
 order: 1
 estimated_hours: 0.5
-status: to be written
 description: >-
-  Opens the level: the five Job Mindset habits applied to the work in this level, with a scenario from
-  this level's tasks.
-objectives: []
-lessons: []
+  Opens the level by applying the five Job Mindset habits (safety first, plan the whole job, think several
+  steps ahead, no idle hands, never caught off guard) to a technician who now leads several crews and
+  multi-day projects. Technicians learn to delegate planning to crew leads and review it with questions,
+  to look for the system cause when habits slip, to protect every person's right to stop work, and to
+  keep their own habits sharp on routine tasks. A three-day retrofit, controls and sign-install scenario
+  ties it together.
+objectives:
+- Describe what each of the five Job Mindset habits looks like across a team and a multi-day project
+- Delegate job planning to a crew lead and review the plan with questions about worst cases
+- Identify system causes (staging, stock, assignments, training) behind slipping habits and correct them
+- Support stop-work so the newest people on site will use it
+- Plan days ahead for inspections, rentals, deliveries and subcontractors
+- Apply the critical-fixture rule on jobs where several people talk to the site manager
+lessons:
+- 01-building-the-job-mindset-into-your-crew.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 7
+  questions:
+  - id: LT5-C01-Q01
+    type: single
+    q: >-
+      You are assigning a sign install to a crew lead. Which approach best builds planning skill on the
+      team?
+    choices:
+    - Write the full plan yourself and hand it over
+    - >-
+      Give the scope, ask the crew lead to bring the steps, crew, equipment, parts and worst cases, then
+      review it with questions
+    - Let the crew figure it out on site
+    - Have the newest tech plan it alone with no review
+    answer: 1
+    explanation: >-
+      Delegate the plan, then review it with questions and explain the reasons behind your corrections.
+    ref: LT5-C01 Lesson 1
+  - id: LT5-C01-Q02
+    type: single
+    q: >-
+      For the third morning in a row, two helpers stand idle at the lift for 30 minutes. What is the best
+      first step?
+    choices:
+    - Tell them to look busy
+    - Send one of them home
+    - >-
+      Look for the system cause, such as staging, delivery times or the lift sequence, and fix the plan
+      with the crew lead
+    - Do nothing; some waiting is normal
+    answer: 2
+    explanation: >-
+      A repeated problem usually has a system cause. Fix the plan so no one is idle.
+    ref: LT5-C01 Lesson 1
+  - id: LT5-C01-Q03
+    type: single
+    q: >-
+      A first-year tech stops work when a forklift enters the barricade. The forklift was moving slowly
+      and turned away. How should you respond?
+    choices:
+    - Tell them they overreacted
+    - Thank them in front of the crew and review the barricade with the site
+    - Say nothing
+    - Tell them to ask the crew lead before stopping next time
+    answer: 1
+    explanation: >-
+      Anyone may stop work for safety without permission. People only use that right if they see it
+      respected.
+    ref: Our company policy
+  - id: LT5-C01-Q04
+    type: single
+    q: >-
+      On day one of a three-day project, which item is the best example of thinking several steps ahead
+      at this level?
+    choices:
+    - Checking that the day-three sign inspection is scheduled and planning what the crew does if it slips
+    - Choosing lunch for day three
+    - Waiting until day three to check the lift rental
+    - Asking the customer on day three what they want
+    answer: 0
+    explanation: >-
+      At this level you plan days ahead for inspections, rentals, deliveries and subcontractors.
+    ref: LT5-C01 Lesson 1
+  - id: LT5-C01-Q05
+    type: multi
+    q: >-
+      Your crew lead plans a high-bay retrofit in a working warehouse. Which controls are in the correct
+      hierarchy category? (Select all that apply.)
+    choices:
+    - Scheduling the aisle work when the warehouse is closed to forklifts is elimination of that hazard
+    - Barricades around the lift are an engineering control
+    - A spotter and a pre-task brief are administrative controls
+    - A hard hat is the first control to choose
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Choose controls in order: elimination, substitution, engineering, administrative, then PPE last.
+    ref: LT5-C01 Lesson 1
+  - id: LT5-C01-Q06
+    type: single
+    q: >-
+      Two crew leads both talk to the site manager on a large job. A critical fixture at the entrance
+      cannot be fixed today. What should already be decided?
+    choices:
+    - Nothing; whoever is closest handles it
+    - >-
+      Who speaks for the company on site, so a plan is discussed with the site manager before anyone
+      leaves with the critical fixture out
+    - That critical fixtures wait for the next visit
+    - That the office calls the customer next week
+    answer: 1
+    explanation: >-
+      Never leave the site with a critical fixture out unless a plan has been discussed with the site
+      manager. Agree in advance who speaks for the company.
+    ref: Our company policy
+  - id: LT5-C01-Q07
+    type: single
+    q: >-
+      You have done hundreds of fixture replacements. Which statement about your own habits is correct
+      at this level?
+    choices:
+    - Experienced techs may skip live-dead-live on routine work
+    - You follow the same hazard brief, lockout and verification steps you require of everyone
+    - Only new techs need hazard briefs
+    - Routine tasks are the lowest risk, so steps can be shortened
+    answer: 1
+    explanation: >-
+      Routine work is where experienced people get hurt. Leaders follow every step they require.
+    ref: LT5-C01 Lesson 1

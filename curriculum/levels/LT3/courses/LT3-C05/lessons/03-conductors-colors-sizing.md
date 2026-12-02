@@ -90,13 +90,13 @@ Ampacity must be **adjusted** when more than three current-carrying conductors r
 in a raceway or cable (common with lighting homeruns), and **corrected** for high ambient
 temperatures (attics, rooftops, near hot equipment). This is where the 90°C rating of THHN
 is useful — derating starts from the 90°C value. The calculations themselves are licensed-electrician
-work, beyond the scope of this program. At LT2,
+work, beyond the scope of this program. At this level,
 know that **you cannot just keep adding circuits to a conduit** without someone checking the
 derating.
 
 ### Upsizing for voltage drop
 
-If conductors are upsized for voltage drop (LT2-C10), the equipment grounding conductor
+If conductors are upsized for voltage drop (the Electrical Fundamentals II course), the equipment grounding conductor
 must be upsized proportionally (Article 250). Mention this to your lead if you are pulling
 upsized conductors.
 

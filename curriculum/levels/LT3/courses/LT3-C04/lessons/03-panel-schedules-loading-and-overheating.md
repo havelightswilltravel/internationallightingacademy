@@ -13,7 +13,7 @@ video_suggestion: >
 ## Reading the Panel Directory and Schedule
 
 Every panelboard should have a **circuit directory** — the card on the inside of the door that
-says what each breaker feeds. The drawings may also include a **panel schedule** (LT3-C07). On a
+says what each breaker feeds. The drawings may also include a **panel schedule** (the Print Reading I course). On a
 tripping-breaker call, the directory tells you where the load is.
 
 | Directory problem | What to do |

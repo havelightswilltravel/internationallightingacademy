@@ -63,4 +63,4 @@ used on anything electrical again, and it is replaced within 30 days.)
 - OSHA 29 CFR 1910.132 (PPE general requirements), 1910.135 (head protection; ANSI Z89.1 Class E)
 - OSHA 29 CFR 1910.242 (hand and portable powered tools; compressed air under 30 psi)
 - OSHA 29 CFR 1910.137 and ASTM D120 (rubber insulating gloves)
-- Program courses: LT1-C02; LT1-C11 Tools & Basic Meter Use
+- Program courses: the Orientation, Safety Culture & PPE course; the Tools & Basic Meter Use course

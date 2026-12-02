@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT1-C09 Lesson 6.
+**Source:** the Lockout/Tagout & Safe Relamping course, lesson "Our Company's Lockout/Tagout Policy".
 
 ## What happened
 
@@ -36,4 +36,4 @@ The causes our company has found: other circuits passing through the fixture or 
 
 ## Related training
 
-LT1-C09 Lockout/Tagout & Safe Relamping (Lesson 6); toolbox talk *Our Lockout/Tagout Method*
+The Lockout/Tagout & Safe Relamping course, lesson "Our Company's Lockout/Tagout Policy"; toolbox talk *Our Lockout/Tagout Method*

@@ -95,7 +95,7 @@ dimmer. Things to check on a dimmer:
 - **Heat and buzzing.** A dimmer that is very hot, discolored, or makes loud buzzing is
   overloaded or failing and should be replaced.
 
-Switches and dimmers are covered in depth in LT3-C03 Outlets & Switches.
+Switches and dimmers are covered in depth in the Outlets & Switches course.
 
 ## Key Takeaways
 - Components: fixture, lamp, socket, wire, switch and thermal protector; learn how each fails.

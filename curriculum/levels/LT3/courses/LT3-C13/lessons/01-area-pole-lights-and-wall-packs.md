@@ -50,7 +50,7 @@ Exterior LED fixtures use precise optics. When replacing or re-aiming:
 ## Typical Service Calls
 | Complaint | First suspects |
 |---|---|
-| Whole lot dark | Contactor/control (LT4-C03), breaker, photocontrol, time clock |
+| Whole lot dark | Contactor/control (the Lighting Controls I course), breaker, photocontrol, time clock |
 | One pole dark | Pole fuse, luminaire driver/SPD, photocontrol on that fixture, broken conductor between poles |
 | Several poles at the end of the run dark | Open conductor or fault between poles; tripped breaker if all dark |
 | Lights on during the day | Failed-on photocontrol, contactor HOA in HAND, welded contacts, shorting cap installed where a photocontrol should be |
@@ -59,7 +59,7 @@ Exterior LED fixtures use precise optics. When replacing or re-aiming:
 | Water inside lens | Failed gasket, wrong mounting orientation, cracked lens |
 
 ## Working on Exterior Fixtures Safely
-High fixtures require a MEWP (LT2-C02) or bucket truck with trained operators. Additional
+High fixtures require a MEWP (the Aerial Work Platforms course) or bucket truck with trained operators. Additional
 exterior hazards:
 
 - **Traffic:** Parking lots and driveways — set up cones and barricades, wear high-visibility

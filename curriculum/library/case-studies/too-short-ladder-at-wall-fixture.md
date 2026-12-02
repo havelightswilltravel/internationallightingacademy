@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talks *Right Ladder, Right Setup* and *Reporting Injuries, Incidents and Near Misses*; LT1-C04 Lesson 1.
+**Source:** toolbox talks *Right Ladder, Right Setup* and *Reporting Injuries, Incidents and Near Misses*; the Ladders & Fall Protection course.
 
 ## What happened
 
@@ -36,4 +36,4 @@ The ladder was too short for the reach, so the tech had to over-extend to get to
 
 ## Related training
 
-LT1-C04 Ladders & Fall Protection (Lesson 1); LT1-C02 Lesson 2 (incident and near-miss reporting); Library: *Ladder Pre-Use Inspection Checklist*
+The Ladders & Fall Protection course; the Orientation, Safety Culture & PPE course, lesson "OSHA Basics & Incident / Near-Miss Reporting" (incident and near-miss reporting); Library: *Ladder Pre-Use Inspection Checklist*

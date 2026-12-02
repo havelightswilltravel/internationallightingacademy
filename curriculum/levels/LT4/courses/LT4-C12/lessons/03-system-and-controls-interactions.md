@@ -34,7 +34,7 @@ result depends on priority rules.
 source should be in charge and remove or reprioritize the other.
 
 ### 2. Dimming compatibility
-Driver, dimmer/controller and wiring must match (LT4-C02). Interaction symptoms:
+Driver, dimmer/controller and wiring must match (the Dimming Systems course). Interaction symptoms:
 
 - Flicker or "popcorn" (lights turning on at different levels) at low end
 - Lights don't turn fully off (glow) – often 0–10V drivers without a switching relay, or phase dimmers
@@ -55,7 +55,7 @@ length/voltage drop on the control pair, and whether every fixture on the zone u
 
 ### 4. Electrical system interactions
 - LED flicker when elevators, compressors or HVAC start – voltage sag shared on a feeder.
-- Neutral problems on MWBCs causing different behavior on different circuits (LT5-C06).
+- Neutral problems on MWBCs causing different behavior on different circuits (the Power Quality & Advanced Electrical course).
 - **Induced or "ghost" voltage** on long control or switch-leg runs – a high-impedance meter reads
   voltage on an "off" conductor because of capacitive coupling. LED drivers may glow or flicker. Use a
   low-impedance (LoZ) meter function to distinguish ghost voltage from a real backfeed.

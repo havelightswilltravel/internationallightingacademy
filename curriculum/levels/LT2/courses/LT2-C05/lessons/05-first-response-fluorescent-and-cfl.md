@@ -12,8 +12,8 @@ video_suggestion: >
 
 ## Your Job on a Fluorescent Call
 
-At LT1 you relamp, inspect and report. Deeper testing (ballast diagnosis, energized
-measurements) belongs to a qualified technician (LT2-C07). But the company's fluorescent
+In this course you relamp, inspect and report. Deeper testing (ballast diagnosis, energized
+measurements) comes in the Fluorescent Systems course and is done by a qualified technician. But the company's fluorescent
 procedure starts with steps you can do on day one, and doing them in the right order solves
 most calls before anyone opens a ballast channel.
 
@@ -40,9 +40,9 @@ most calls before anyone opens a ballast channel.
 > **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
 
 3. **If the ends are not black,** the lamps may still be bad, but the next question is
-   whether power is reaching the fixture. A **voltage check with a meter** is required. At
-   LT1, that reading is taken by a qualified technician unless your employer has trained and
-   authorized you; you can assist and record it.
+   whether power is reaching the fixture. A **voltage check with a meter** is required. Until
+   your supervisor has deemed you qualified, that reading is taken by a qualified technician; you can
+   assist and record it.
 4. **Power present and all lamps out:** the ballast (or on some CFL and HID fixtures, the
    igniter) is the likely cause. Write it up for ballast replacement, or do it supervised if
    you are signed off on LT2-S02.
@@ -50,17 +50,17 @@ most calls before anyone opens a ballast channel.
    lamps. A cracked socket or a pin not seated is common, especially after a careless relamp.
 6. **No power:** check for a **switch** — wall switch, occupancy sensor, or a switch on the
    fixture itself. If the switch is on and there is still no power, the problem is between the
-   fixture and the **first junction box** upstream. That tracing is LT2 work; report what you
-   found.
+   fixture and the **first junction box** upstream. That tracing is taught in the Troubleshooting
+   Methodology course; until then, report what you found.
 7. **T5 fixtures relamped but still dark:** many T5 ballasts shut themselves off when a lamp
    fails or is removed, and they won't restart until their power is turned off and back on.
    Turn the fixture off at its switch or disconnect, wait as the ballast label says, and turn it
    back on. Ask your lead before turning off any breaker that feeds other areas.
 
 > **Safety:** Relamp with the fixture switched off and locked out per company relamping
-> procedure (LT1-C09). Wear eye protection — lamps can break. Never touch socket contacts or
+> procedure (the Lockout/Tagout & Safe Relamping course). Wear eye protection — lamps can break. Never touch socket contacts or
 > open a ballast channel on a fixture you have not locked out and verified dead with a tested
-> meter (live-dead-live, LT1-C11).
+> meter (live-dead-live, the Tools & Basic Meter Use course).
 
 ## Compact Fluorescent Notes
 
@@ -93,6 +93,6 @@ Write down what the next tech needs to bring:
 ## Key Takeaways
 - Check what else is out first, then look at the lamp ends — blackened ends mean change the lamps.
 - Power present with all lamps out points to the ballast or igniter; some lamps out points to sockets or wiring.
-- No power means check the switch, then the circuit back to the first junction box (report it at LT1).
+- No power means check the switch, then the circuit back to the first junction box (report it until you are trained to trace it).
 - T5 ballasts often need their power cycled after relamping.
 - Record lamp codes, ballast label details and socket types so the right parts arrive.

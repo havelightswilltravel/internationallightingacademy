@@ -98,11 +98,11 @@ all mix-ups.
 - **Ends glowing, middle dark:** usually a ballast or lamp issue; report it.
 - **Pink or dim output:** often an end-of-life lamp.
 
-At LT1, you replace lamps; if new lamps do not fix the problem, report it for ballast or
-socket troubleshooting (LT2-C07).
+In this course you replace lamps; if new lamps do not fix the problem, report it for ballast or
+socket troubleshooting, which the Fluorescent Systems course teaches.
 
 > **Safety:** Fluorescent and CFL lamps contain mercury. Handle them so they do not break,
-> and recycle them as universal waste (LT1-C09).
+> and recycle them as universal waste (the Lamp Recycling, Universal Waste and PCB Ballasts course).
 
 ## Key Takeaways
 - Incandescent and halogen lamps are inefficient and hot; most general-service incandescent lamps are no longer sold.

@@ -12,10 +12,10 @@ video_suggestion: >
 ## Why Voltage Drop Matters in Lighting
 
 Every conductor has resistance. Current flowing through it causes a **voltage drop** (Ohm's law, E =
-I × R, from LT1-C14). Long lighting runs – parking lots, warehouses, long corridors, site lighting –
+I × R, from the Electrical Fundamentals I course). Long lighting runs – parking lots, warehouses, long corridors, site lighting –
 can lose enough voltage to cause:
 
-- HID lamps that won't start or restrike (LT2-C07)
+- HID lamps that won't start or restrike (the HID Systems course)
 - Fluorescent ballasts running poorly
 - LED drivers operating near the bottom of their input range, drawing more current (constant-power
   behavior) – which increases the drop further

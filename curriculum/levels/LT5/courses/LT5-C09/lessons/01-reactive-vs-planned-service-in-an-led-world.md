@@ -44,8 +44,8 @@ in a later lesson or in the course referenced.
    loose or missing lenses, and damaged supports.
 3. **Failure response:** repairs under agreed response tiers (below).
 4. **Controls health check:** sensors responding, time delays and schedules correct, daylight
-   zones not stuck dim, photocells not causing day-burning (see LT5-C05 for test methods).
-5. **Emergency lighting testing and records** on the schedule the code requires (see LT3-C12).
+   zones not stuck dim, photocells not causing day-burning (see the Commissioning & Functional Testing course for test methods).
+5. **Emergency lighting testing and records** on the schedule the code requires (see the Emergency & Egress Lighting course).
 6. **Cleaning** at an interval set by the environment and measured light loss (Lesson 05).
 7. **Warranty administration:** claims, RMAs and credit tracking (Lesson 03).
 8. **Matched attic stock** so replacements match in color and output.

@@ -46,7 +46,7 @@ The pattern of what works and what doesn't tells you which link failed.
 |---|---|
 | Lamp at end of life (fluorescent/HID) | Most common for fluorescent |
 | Loose connection anywhere in the path | Flicker that changes when you tap the fixture or move the whip is a strong clue |
-| Incompatible dimmer or control | Common with LED; LT4-C02 covers dimming |
+| Incompatible dimmer or control | Common with LED; the Dimming Systems course covers dimming |
 | Failing driver or ballast | Especially with heat |
 | Voltage fluctuation | Flicker that correlates with large equipment starting; use MIN/MAX to capture |
 | Type A TLED / ballast incompatibility | Check compatibility list |
@@ -58,8 +58,8 @@ The pattern of what works and what doesn't tells you which link failed.
 |---|---|
 | HPS lamp end of life | Classic cycling |
 | Ballast/driver thermal protection | Overheating — check for insulation, blocked vents, high ambient |
-| Photocell seeing its own light | Exterior fixtures — LT3-C13 |
-| Occupancy sensor timeout too short or poorly placed | LT4-C03 |
+| Photocell seeing its own light | Exterior fixtures — the Exterior, Site & Pole Lighting course |
+| Occupancy sensor timeout too short or poorly placed | The Lighting Controls I course |
 | Intermittent connection | Heat expands and breaks the connection, cooling restores it |
 
 ### Breaker trips

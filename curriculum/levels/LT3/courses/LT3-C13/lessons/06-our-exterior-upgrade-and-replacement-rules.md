@@ -39,7 +39,7 @@ on.
   voltage with a sniffer.**
 - Write the reading on the work order ("277 V L-N, pole 4").
 
-Then lock out and verify absence of voltage before you touch conductors (Lesson 1; LT1-C09).
+Then lock out and verify absence of voltage before you touch conductors (Lesson 1; the Lockout/Tagout & Safe Relamping course).
 
 ## Rule 2: Write Up Replacements So the Office Can Order Once
 
@@ -58,7 +58,7 @@ When a pole or area light needs a new fixture rather than a repair, the office n
 
 Exterior **emergency (battery) wall packs** look like standard ones from the ground. Check each
 label or test button and **count EM units separately** before anything is quoted. On one of our
-jobs, 13 of 20 wall packs sold as standard turned out to be emergency units (LT3-C12).
+jobs, 13 of 20 wall packs sold as standard turned out to be emergency units (the Emergency & Egress Lighting course).
 
 ## Rule 4: Disconnect the Redundant Factory Photocell
 
@@ -119,7 +119,7 @@ our first choices are an **LED HID-replacement lamp** sized to fit the fixture (
 envelope, for example a larger BT-shape versus a smaller ED-shape, before choosing) or a **new
 fixture**. Some customers do not allow ballast-bypass lamps in exterior fixtures; know the
 customer's standard. On color-selectable lamps, set and record the color. The wiring details are
-in LT2-C09.
+in the LED Retrofit Fundamentals course.
 
 > **Safety:** Exterior work stacks hazards: 277 V or 480 V circuits, height, traffic and weather.
 > Meter first, lock out and verify, cone off the work zone, and keep your distance from overhead

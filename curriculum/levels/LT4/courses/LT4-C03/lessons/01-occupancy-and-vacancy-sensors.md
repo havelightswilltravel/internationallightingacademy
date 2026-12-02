@@ -20,7 +20,7 @@ The difference is how the lights come **on**:
 | Partial-on | Auto-on to a reduced level; occupant raises to full | Automatically | Spaces where codes require reduced auto-on |
 
 Energy codes often specify which mode, maximum time delay, and where sensors are required
-(covered in LT4-C09). Always follow the project specification or the customer's direction —
+(covered in the Energy Codes & Standards course). Always follow the project specification or the customer's direction —
 don't change the mode without approval.
 
 ## Sensing Technologies

@@ -95,7 +95,7 @@ measures resistance between a conductor and ground in megohms.
    - Low readings (low megohms) — deteriorating insulation or moisture.
    - Near zero — solid fault.
 6. **Sectionalize:** open the run at a hand hole near the middle. Test both directions. The low
-   reading follows the faulted section. Keep halving (the half-splitting method from LT2-C16)
+   reading follows the faulted section. Keep halving (the half-splitting method from the Troubleshooting Methodology course)
    until the fault is between two hand holes or in one splice.
 7. Inspect splices in the suspect hand holes first — they are the most common failure point.
 8. If the fault is in the buried conductors between hand holes, the fix is usually to **pull new

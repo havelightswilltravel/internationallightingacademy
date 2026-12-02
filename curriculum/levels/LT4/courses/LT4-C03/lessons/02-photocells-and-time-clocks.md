@@ -16,15 +16,15 @@ often, switching a relay or contactor coil (Lesson 3).
 
 ## Photocells (Photocontrols)
 A photocell senses ambient daylight and closes its contact at dusk (lights on) and opens at dawn
-(lights off). At LT3, focus on the building-mounted and in-line types used to switch circuits;
-twist-lock fixture photocontrols on area lights are covered in LT3-C13.
+(lights off). In this course, focus on the building-mounted and in-line types used to switch circuits;
+twist-lock fixture photocontrols on area lights are covered in the Exterior, Site & Pole Lighting course.
 
 **Types you will meet:**
 | Type | Where | Notes |
 |---|---|---|
 | Stem/swivel mount | Screws into a 1/2-inch knockout on a box | Common for building/wall-pack circuits and contactor control |
 | Button | Built into a wall pack or fixture | Controls that fixture only |
-| Twist-lock (locking-type) | Receptacle on top of an area light or on a box | ANSI C136.10 receptacles; LT3-C13 |
+| Twist-lock (locking-type) | Receptacle on top of an area light or on a box | ANSI C136.10 receptacles; the Exterior, Site & Pole Lighting course |
 | Remote low-voltage sensor | Feeds a lighting control panel input | Used with relay panels and time clocks |
 
 **Typical three-wire photocell leads:** black = line (hot) in, red = load (switched out),
@@ -68,7 +68,7 @@ Time clocks switch loads on a schedule. Types:
 | Mechanical (dial) | Motor-driven dial with on/off trippers; needs resetting after outages unless it has a carry-over spring; drifts with seasons |
 | Digital (7-day/365-day) | Programmed events by day; battery or supercapacitor backup holds the program |
 | Astronomical digital | Calculates sunrise/sunset from location (latitude/longitude or ZIP) and date; adjusts automatically through the year; offsets available |
-| Lighting control panel scheduling | Software schedules in relay panels or networked systems (LT4) |
+| Lighting control panel scheduling | Software schedules in relay panels or networked systems (the Networked Lighting Controls course) |
 
 **Programming checklist for a digital/astronomical clock:**
 1. Set the current date and time, and **time zone and daylight-saving rules**.

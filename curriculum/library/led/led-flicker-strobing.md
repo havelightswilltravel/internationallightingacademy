@@ -33,7 +33,7 @@ review_interval_months: 12
 - CAT III multimeter (true-RMS) with min/max recording
 - Clamp meter
 - Phone camera (slow-motion video makes flicker visible) or a flicker meter, if available
-- Power quality recorder (for intermittent / building-wide problems - usually LT4 or escalation)
+- Power quality recorder (for intermittent / building-wide problems - usually a senior technician or escalation)
 - Dimmer and driver compatibility lists from the manufacturers
 
 ## Likely causes

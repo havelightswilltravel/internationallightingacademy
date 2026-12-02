@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT3-C13 Lesson 6; toolbox talk *Leave It Cleaner - Fingerprints, Bugs and Professionalism*.
+**Source:** the Exterior, Site & Pole Lighting course, lesson "Our Company's Exterior Upgrade & Replacement Rules"; toolbox talk *Leave It Cleaner - Fingerprints, Bugs and Professionalism*.
 
 ## What happened
 
@@ -36,4 +36,4 @@ He looked at the base, anchor bolts and pole before working, as our exterior rul
 
 ## Related training
 
-LT3-C13 Lessons 3 and 6; LT3-C17 Lesson 4; playbook *Pole Light Removal (With Rigging)*
+The Exterior, Site & Pole Lighting course, lessons "Pole, Base & Hand-Hole Inspection" and "Our Company's Exterior Upgrade & Replacement Rules"; the Rigging & Pole Light Removal course, lesson "Removing a Pole Light - Our Company Procedure"; playbook *Pole Light Removal (With Rigging)*

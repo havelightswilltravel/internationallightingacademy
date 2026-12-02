@@ -72,7 +72,7 @@ holes per side, or part numbers) help but are not proof. **Test.**
    the ballast leads going to the sockets.
 5. **Remove the ballast.** Cut ballast leads close to the ballast or disconnect at
    connectors, leaving enough length on socket wires if you will reuse them. Check older
-   ballasts for "No PCBs" labeling (LT1-C09). Removing the ballast entirely is preferred over
+   ballasts for "No PCBs" labeling (the Lamp Recycling, Universal Waste and PCB Ballasts course). Removing the ballast entirely is preferred over
    leaving a disconnected ballast in the fixture; if the instructions allow leaving it, cap
    and secure all leads.
 6. **Test and replace sockets as required.** For single-ended tubes, install **non-shunted**
@@ -112,7 +112,7 @@ any Type B fixture**.
 | Mixed wiring in one fixture (some positions bypassed, some on ballast) | Confusion, damaged lamps, shock hazard |
 | Ballast left in place with exposed lead ends | Contact with energized leads, heat |
 | Wrong tube type installed later (Type A in a bypassed fixture) | Lamp damage, possible failure |
-| Emergency battery ballast left connected to bypassed sockets | Emergency function lost or damaged; possible hazard — see LT3-C12 |
+| Emergency battery ballast left connected to bypassed sockets | Emergency function lost or damaged; possible hazard — see the Emergency & Egress Lighting course |
 
 ## Key Takeaways
 - Type B puts line voltage on the sockets; the fixture can never again take fluorescent lamps.

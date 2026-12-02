@@ -65,4 +65,4 @@ paperwork, recycling, truck stock) into the agenda-items slot as problems show u
 ## References
 
 - OSHA Recommended Practices for Safety and Health Programs (2016) - worker participation and training
-- Program courses: LT5-C07 Leadership, Mentoring & Crew Safety
+- Program courses: the Leadership, Mentoring & Crew Safety course

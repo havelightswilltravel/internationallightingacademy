@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Leave It Cleaner - Fingerprints, Bugs and Professionalism*; LT2-C05 Lesson 6; LT5-C09 Lesson 5.
+**Source:** toolbox talk *Leave It Cleaner - Fingerprints, Bugs and Professionalism*; the Light Sources & Fixture Basics course, lesson "Company Field Notes: Changing Parts and What to Write Up"; the LED-Era Maintenance & Retrofit/Replacement Planning course, lesson "Cleaning Methods & Materials for Luminaires".
 
 ## What happened
 
@@ -36,4 +36,4 @@ Fixtures were opened for service but not cleaned, or cleaning was done but not w
 
 ## Related training
 
-LT2-C05 Lesson 6; LT5-C09 Lesson 5 (cleaning methods); toolbox talk *Leave It Cleaner - Fingerprints, Bugs and Professionalism*
+The Light Sources & Fixture Basics course, lesson "Company Field Notes: Changing Parts and What to Write Up"; the LED-Era Maintenance & Retrofit/Replacement Planning course, lesson "Cleaning Methods & Materials for Luminaires" (cleaning methods); toolbox talk *Leave It Cleaner - Fingerprints, Bugs and Professionalism*

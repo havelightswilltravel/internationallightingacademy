@@ -39,8 +39,8 @@ Precautions you will see in the field and in manufacturer literature:
 
 ## Troubleshooting a Dark HID Fixture
 
-HID fixtures are often mounted high. Plan access first: ladder (LT1-C04) or MEWP operated by
-an authorized operator (LT2-C02). Lowering fixtures with built-in hoists is ideal where
+HID fixtures are often mounted high. Plan access first: ladder (the Ladders & Fall Protection course) or MEWP operated by
+an authorized operator (the Aerial Work Platforms course). Lowering fixtures with built-in hoists is ideal where
 available.
 
 > **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
@@ -101,8 +101,8 @@ This is skill LT2-S08.
 A failed HID ballast kit plus lamp is often a significant fraction of the cost of an LED
 replacement or retrofit, which also eliminates restrike delay, reduces energy use and
 supports controls. Many utilities offer incentives for DLC-qualified LED products. Mention
-the option to your lead and the customer — that's part of good service (LT2-C09 and
-LT5-C04).
+the option to your lead and the customer — that's part of good service (the LED Retrofit Fundamentals course and
+the Lighting Audits, Project Planning & Estimating course).
 
 ## Key Takeaways
 - HPS end of life = cycling; MH end of life = lumen loss, color shift, and a small rupture risk.

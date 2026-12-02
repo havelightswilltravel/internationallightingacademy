@@ -11,7 +11,7 @@ review_interval_months: 12
 
 *Company checklist — mirrors the company Lighting Survey Worksheet (exterior survey form). Use it
 as the checklist for an exterior inspection and as the data sheet for a retrofit or fixture
-replacement quote. Lesson: LT5-C09, "Surveying a Site with the Company Checklists."*
+replacement quote. Lesson: the LED-Era Maintenance & Retrofit/Replacement Planning course, "Surveying a Site with the Company Checklists."*
 
 ## When to use it
 

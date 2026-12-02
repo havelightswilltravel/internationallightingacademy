@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT2-C03 Lesson 5 (past company project files).
+**Source:** the Project Readiness course (past company project files).
 
 ## What happened
 
@@ -36,4 +36,4 @@ The site had a safety expectation the crew had not planned for.
 
 ## Related training
 
-LT2-C03 Lesson 5; LT2-C02 Lesson 7 (spotters for interior lift work)
+The Project Readiness course; the Aerial Work Platforms course, lesson "Company Lift Policies II: Travel, Scissors, Booms & Power Lines" (spotters for interior lift work)

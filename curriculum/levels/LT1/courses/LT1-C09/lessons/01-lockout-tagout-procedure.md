@@ -88,7 +88,7 @@ packs if they affect the work (follow manufacturer instructions).
 ### 7. Verify
 - **Try:** operate the wall switch or control to confirm the fixtures do not come on. Then return
   the switch to OFF.
-- **Test:** verify absence of voltage at the work location using live-dead-live (LT1-C11), testing
+- **Test:** verify absence of voltage at the work location using live-dead-live (the Tools & Basic Meter Use course), testing
   every conductor.
 
 Only after verification is the equipment in an **electrically safe work condition.**

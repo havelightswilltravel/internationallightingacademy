@@ -9,7 +9,7 @@ video_suggestion: >
   and waiting through the delay.
 ---
 
-## Building on LT4-C03
+## Building on the Lighting Controls I course
 In Lighting Controls I you learned how stem-mount photocells and time clocks switch contactors.
 Exterior luminaires add **fixture-mounted photocontrols** — usually twist-lock — that switch each
 fixture individually. Knowing which control scheme a site uses is the first step in every
@@ -19,7 +19,7 @@ exterior troubleshooting call.
 |---|---|
 | **Individual photocontrols** on each fixture | Twist-lock photocontrol on top of each head; circuit is energized 24/7 |
 | **Contactor control** (photocell and/or time clock at the building) | Fixtures have **shorting caps** (or no receptacle); circuit is dead in daytime |
-| **Networked / wireless node** | 7-pin receptacle with a control node; programmed schedules and dimming (LT4) |
+| **Networked / wireless node** | 7-pin receptacle with a control node; programmed schedules and dimming (the Networked Lighting Controls course) |
 | **Button photocell** | Small sensor built into a wall pack |
 
 ## Twist-Lock Receptacles

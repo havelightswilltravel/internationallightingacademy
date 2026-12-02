@@ -1,0 +1,153 @@
+code: MGR-C10
+title: "Scheduling, Dispatch and Production"
+order: 10
+estimated_hours: 4
+description: >
+  How the operations manager builds the schedule, dispatches for first-trip completion and keeps production and
+  billable hours healthy without cutting safety steps. Covers balancing projects, maintenance and service calls,
+  setting priorities, matching people and equipment to work, the dispatch pre-check, where time is lost, re-sequencing
+  when the day goes sideways, and running on-call, night and traveling work fairly and safely.
+objectives:
+  - Build a weekly schedule that blocks projects, spreads maintenance and keeps realistic capacity for service calls.
+  - Set priorities by rule, starting with safety hazards and critical fixtures.
+  - Match technicians to work by training, authorization, experience, license scope and fairness.
+  - Run a dispatch pre-check that sets up first-trip completion using past jobs and the repair-or-replace guide.
+  - Identify where production and billable time are lost and fix the setup causes.
+  - Re-sequence a disrupted day while supporting safety stop-work and communicating changes before customers notice.
+  - Plan on-call, night and traveling work, including the daily check-in and driving limits.
+lessons:
+  - 01-building-the-schedule.md
+  - 02-dispatching-for-first-trip-completion.md
+  - 03-production-and-billable-hours.md
+  - 04-when-the-day-goes-sideways.md
+  - 05-after-hours-on-call-and-traveling-crews.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+    - id: MGR-C10-Q01
+      type: single
+      q: Which scheduling order is recommended for filling the weekly board?
+      choices:
+        - Service calls first, then whatever fits
+        - Projects, then contract maintenance, then service calls with realistic open capacity kept each day
+        - Whatever customer called most recently
+        - Maintenance only
+      answer: 1
+      explanation: Projects have promised dates, maintenance is predictable, and service calls need open capacity.
+    - id: MGR-C10-Q02
+      type: single
+      q: Three requests come in at once. Which should normally be handled first?
+      choices:
+        - A routine relamp request at an office
+        - A fixture hanging by its wires over a store aisle
+        - A quote request
+        - A maintenance visit due next week
+      answer: 1
+      explanation: Safety hazards come first; make safe before routine work.
+    - id: MGR-C10-Q03
+      type: single
+      q: A job needs a 45-foot boom. Two techs are free; only one has been familiarized on that boom model. What should the OM do?
+      choices:
+        - Send either; booms are all the same
+        - Send the tech who is familiarized and authorized, or arrange familiarization first
+        - Send both and let them figure it out
+        - Send the newer tech for the experience, alone
+      answer: 1
+      explanation: Schedule the person, not just the hours. Techs without the training are taught to stop and call; do not put them in that position.
+      ref: OSHA 29 CFR 1910.67; ANSI A92.24
+    - id: MGR-C10-Q04
+      type: single
+      q: A service call reports a failed 2x4 LED troffer driver in an ordinary office. What should dispatch confirm is on the truck?
+      choices:
+        - A matching driver only
+        - The stocked lay-in fixture, since our guide replaces the fixture rather than the driver for most interior troffers
+        - Nothing; the tech will order parts
+        - A fluorescent ballast
+      answer: 1
+      explanation: Interior troffers and cans with a failed LED driver are replaced with the fixture on the vehicle unless specialized or decorative.
+      ref: Our company repair-or-replace guide
+    - id: MGR-C10-Q05
+      type: single
+      q: A parking lot pole has a failed 250 W metal halide ballast. What does our guide have the tech install?
+      choices:
+        - A new 250 W ballast
+        - An LED ballast-bypass ("corn cob") lamp stocked on the vehicle
+        - Nothing; the office decides
+        - A new pole
+      answer: 1
+      explanation: HID up to 400 W gets an LED ballast-bypass lamp; larger than 400 W, the office decides.
+      ref: Our company repair-or-replace guide
+    - id: MGR-C10-Q06
+      type: single
+      q: A retrofit crew keeps falling behind the bid rate. Recaps show they wait for the one scissor lift. What is the best OM response?
+      choices:
+        - Tell the crew to skip lift inspections to save time
+        - Add a lift or resequence so no one waits, and record the cause for the next bid
+        - Cut the crew size
+        - Ignore it until the end
+      answer: 1
+      explanation: Idle hands are usually a planning problem. Fix the setup cause; never close a gap by cutting safety steps.
+    - id: MGR-C10-Q07
+      type: single
+      q: A tech is paid for 40 hours in a week and 32 are billable (hypothetical). What is the billable share?
+      choices:
+        - 60 percent
+        - 75 percent
+        - 80 percent
+        - 125 percent
+      answer: 2
+      explanation: 32 / 40 = 0.80, or 80 percent. Example figures only.
+    - id: MGR-C10-Q08
+      type: single
+      q: The morning pre-use check finds a boom with a damaged platform control. A customer is waiting. What happens?
+      choices:
+        - Use it carefully just this once
+        - Red-tag it, remove it from service and swap, rent or reschedule
+        - Let the tech decide whether to use it
+        - Tape the control and continue
+      answer: 1
+      explanation: All failed equipment is red-tagged and removed from service.
+      ref: Our company policy
+    - id: MGR-C10-Q09
+      type: single
+      q: A tech stops an exterior lift job because gusts exceed the lift's wind rating. What does the OM do?
+      choices:
+        - Require the tech to get permission before stopping next time
+        - Support the call, move the tech to indoor work if available, and reschedule with the forecast checked
+        - Send another tech to try
+        - Mark the tech late
+      answer: 1
+      explanation: Anyone may stop a job for safety without permission. Check wind forecasts and lift ratings the day before.
+    - id: MGR-C10-Q10
+      type: single
+      q: A two-person crew is working out of state for two weeks. What is the minimum contact our company requires?
+      choices:
+        - A weekly email
+        - A daily conversation with their supervisor
+        - Only if there is a problem
+        - Once at the start and once at the end
+      answer: 1
+      explanation: Traveling technicians talk with their supervisor every day.
+      ref: Our company policy
+    - id: MGR-C10-Q11
+      type: single
+      q: Before a night service call to a dark parking lot that fronts a busy street, which plan best applies the hierarchy of controls?
+      choices:
+        - Tell the tech to be careful
+        - Work from inside the lot where possible (avoid the street); if the truck must park in the street, set the required traffic control; add work lighting, high-visibility clothing and an arrive/leave check-in
+        - High-visibility vest only
+        - Wait until morning in all cases
+      answer: 1
+      explanation: Remove the exposure first, then engineering and administrative controls, then PPE. Parking in the street requires traffic control measures.
+      ref: MUTCD; Our company policy
+    - id: MGR-C10-Q12
+      type: single
+      q: Which is the best way to reduce failed visits when the schedule changes the same day?
+      choices:
+        - Tell only the tech
+        - Tell only the customer
+        - Update the board, confirm the tech has seen it, and call the customer before they notice
+        - Wait until the next day
+      answer: 2
+      explanation: A change that reaches only one side causes failed visits.

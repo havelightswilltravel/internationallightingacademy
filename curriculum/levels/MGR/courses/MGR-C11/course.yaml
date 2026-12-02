@@ -1,0 +1,128 @@
+code: MGR-C11
+title: "Purchasing and Vendor Management"
+order: 11
+estimated_hours: 3
+description: >
+  For operations managers and purchasing staff. Covers buying right, from exact specs through purchase orders,
+  receiving and closing; separating job purchases from stock purchases; choosing and continually reviewing parts
+  suppliers; qualifying and working safely with subcontractors and service vendors such as crane services, certified
+  welders and the certified outside vendor that inspects our booms; and the annual vendor spend review.
+objectives:
+  - Follow the purchasing steps from exact specifications to a closed purchase order, separating job and stock purchases.
+  - Review technicians' field orders for accuracy and for parts that should be stocked.
+  - Judge parts suppliers on more than price and review them continually with a simple scorecard.
+  - Keep qualified subcontractors and service vendors for the work our company sends out, with documents current.
+  - Coordinate hazards and work areas when subcontractors work alongside our crews.
+  - Lead an annual vendor spend review that ends in owned actions.
+lessons:
+  - 01-the-purchasing-process.md
+  - 02-choosing-and-managing-parts-suppliers.md
+  - 03-subcontractors-and-service-vendors.md
+  - 04-reviewing-vendor-spend.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 9
+  questions:
+    - id: MGR-C11-Q01
+      type: single
+      q: How often does our company review vendor spending and parts suppliers?
+      choices:
+        - Vendor spend every five years; suppliers never
+        - Vendor spend at least annually; parts suppliers continually
+        - Both only when there is a problem
+        - Monthly for both, by law
+      answer: 1
+      explanation: Vendor spending is reviewed at least annually; parts suppliers are reviewed continually.
+      ref: Our company policy
+    - id: MGR-C11-Q02
+      type: single
+      q: Material for a specific retrofit is bought on a stock PO instead of a job PO. What is the main problem?
+      choices:
+        - None
+        - The cost never lands on the job, so job costing is wrong and stock counts are inflated
+        - The supplier will refuse it
+        - It voids the warranty
+      answer: 1
+      explanation: Job purchases are tied to the job so the cost lands there; stock purchases keep stock at min/max.
+    - id: MGR-C11-Q03
+      type: single
+      q: Material for a project arrives at the site with two cartons crushed. What should happen?
+      choices:
+        - Install it and see if it works
+        - Count against the order, photograph the damage and report it immediately
+        - Throw the cartons away
+        - Wait until the end of the project to report
+      answer: 1
+      explanation: Missing or damaged material is photographed and reported immediately.
+    - id: MGR-C11-Q04
+      type: single
+      q: Supplier A is the cheapest on your most-used parts but ships the wrong driver about once a week. What is the best approach?
+      choices:
+        - Stay with A because price is all that matters
+        - Document the errors, tell the rep, track improvement and move volume if it does not improve
+        - Stop buying drivers
+        - Say nothing until the annual review
+      answer: 1
+      explanation: Suppliers are judged on accuracy and lead time as well as price, and reviewed continually.
+    - id: MGR-C11-Q05
+      type: single
+      q: A project needs a structural bracket welded to a steel pole base. Who does it?
+      choices:
+        - Any tech with a welder
+        - A tech the supervisor deems qualified
+        - A certified welder; nothing structural is ever welded in house
+        - The customer's maintenance staff
+      answer: 2
+      explanation: Only very minor welding is done in house by those deemed qualified; structural welding goes to a certified welder.
+      ref: Our company policy
+    - id: MGR-C11-Q06
+      type: single
+      q: Who performs the annual safety inspection on our booms and lifts?
+      choices:
+        - The tech who uses it most
+        - The OM
+        - A certified outside vendor (certified equipment repair facility)
+        - No annual inspection is needed
+      answer: 2
+      explanation: An outside certified vendor maintains the booms and does the annual safety inspection.
+      ref: Our company policy; ANSI A92 standards
+    - id: MGR-C11-Q07
+      type: multi
+      q: Which documents are commonly kept on file before a subcontractor works on our jobs? (Select all that apply.)
+      choices:
+        - Current insurance certificates
+        - Licenses or certifications for the work
+        - Safety program information
+        - Their home address and family details
+      answer: [0, 1, 2]
+      explanation: Insurance, licenses or certifications and safety information are standard; personal details are not.
+    - id: MGR-C11-Q08
+      type: single
+      q: A crane service is setting poles while our crew pulls wire nearby. Which control is highest in the hierarchy?
+      choices:
+        - Hard hats for our crew
+        - Scheduling so our crew is not working in the lift area or under the load at all during picks
+        - A warning sign
+        - Telling everyone to watch out
+      answer: 1
+      explanation: Eliminating exposure beats barricades, procedures and PPE.
+    - id: MGR-C11-Q09
+      type: single
+      q: The annual spend review shows the same LED driver bought at the counter 40 times last year. What is the likely action?
+      choices:
+        - Ban counter purchases
+        - Add the driver to stock at a sensible min/max and buy it on stock POs
+        - Change suppliers
+        - Nothing
+      answer: 1
+      explanation: Repeated counter buys usually mean an item should be stocked.
+    - id: MGR-C11-Q10
+      type: single
+      q: Rental spend shows a scissor lift billed for two weeks after a project ended. Which process change prevents this?
+      choices:
+        - Never rent lifts
+        - Put the rental call-off (with call-off number) on the close-out checklist and check it before closing the job
+        - Ask the crew to remember
+        - Pay the bill and move on
+      answer: 1
+      explanation: Forgotten rentals keep billing; the close-out checklist records the call-off number.

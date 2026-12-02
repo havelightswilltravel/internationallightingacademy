@@ -19,9 +19,9 @@ ballasts we remove, and the chemicals we find at customer sites. Physical hazard
 lifts, fall protection, scaffolds) are covered in their own training.
 
 This lesson adds what a field tech needs to know about **hauling** those materials in a company
-vehicle under the U.S. Department of Transportation (DOT) rules. LT1-C09 lesson 05 covers
+vehicle under the U.S. Department of Transportation (DOT) rules. The Lamp Recycling, Universal Waste and PCB Ballasts course covers
 **how to pack** spent lamps, clean up a broken lamp and identify PCB ballasts; review it with this
-lesson. LT5-C07 covers running the waste stream on large projects.
+lesson. The Leadership, Mentoring & Crew Safety course covers running the waste stream on large projects.
 
 ## The Rule: OSHA Hazard Communication (29 CFR 1910.1200)
 
@@ -74,7 +74,7 @@ van is how people get hurt. Never put chemicals in drink bottles.
 
 ## Lamps and Ballasts Are Materials Hazards Too
 
-These points from our hazmat class build on LT1-C09 lesson 05:
+These points from our hazmat class build on the Lamp Recycling, Universal Waste and PCB Ballasts course:
 
 - **Intact lamps are safe to handle.** Some lamps contain hazardous materials such as **mercury,
   sodium or lead**.
@@ -86,7 +86,7 @@ These points from our hazmat class build on LT1-C09 lesson 05:
   or drum**. **Always use gloves and safety glasses** when handling broken lamps.
 - Ballasts are generally safe to handle, but older ones may contain **PCBs**, a probable
   cancer-causing chemical used until 1979. Treat any ballast without a "No PCBs" label as PCB.
-  Every removed magnetic ballast goes to the recycler (see LT1-C09 lesson 05).
+  Every removed magnetic ballast goes to the recycler (see the Lamp Recycling, Universal Waste and PCB Ballasts course).
 - **Write the count of suspect PCB ballasts on the service order** so the office knows what is
   coming back.
 
@@ -135,7 +135,7 @@ or sign shipments; the office and the recycler do that. What you do need to know
   supervisor. Keep spent batteries in their own container (they are universal waste too).
 - **Lamps and ballasts.** Carry spent lamps in **closed, sturdy boxes** secured so they cannot slide
   or be crushed. Carry ballasts in a closed container. Suspect PCB ballasts and broken lamps are kept
-  separate, as LT1-C09 lesson 05 describes. Bring them straight back to the shop; do not leave them in
+  separate, as the Lamp Recycling, Universal Waste and PCB Ballasts course describes. Bring them straight back to the shop; do not leave them in
   the van overnight or drop them anywhere else.
 - If something spills or breaks in the van, stop in a safe place, ventilate, and call your supervisor.
 

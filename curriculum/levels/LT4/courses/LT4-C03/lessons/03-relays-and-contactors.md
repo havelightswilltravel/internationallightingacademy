@@ -79,7 +79,7 @@ The question is always: **is the coil getting voltage, and are the contacts pass
    voltage. Line present but no voltage on the load side of a closed pole = **burned/pitted
    contact**.
 4. If line and load voltage are both good at the contactor, the problem is in the branch
-   circuit or fixtures downstream (go to LT3-C13 for site circuits).
+   circuit or fixtures downstream (go to the Exterior, Site & Pole Lighting course for site circuits).
 
 **Lights won't turn off:**
 1. Put the HOA in OFF. If the lights go off, the AUTO control is holding the coil on (failed

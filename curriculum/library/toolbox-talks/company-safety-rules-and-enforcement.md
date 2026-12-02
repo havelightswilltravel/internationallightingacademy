@@ -63,4 +63,4 @@ optional - and that the company takes your safety as seriously as you should.
 
 - OSHA Recommended Practices for Safety and Health Programs (2016)
 - OSHA 29 CFR 1926.25 (housekeeping) and 1910.22 (walking-working surfaces)
-- Program courses: LT1-C02 Orientation, Safety Culture & PPE
+- Program courses: the Orientation, Safety Culture & PPE course

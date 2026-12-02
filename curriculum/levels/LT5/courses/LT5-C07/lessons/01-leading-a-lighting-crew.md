@@ -44,8 +44,8 @@ deliberately.
 | Crew member | Good assignments | Should not be assigned |
 |---|---|---|
 | LT1 | Material staging, ground support, relamping under supervision, cleanup, documentation photos | Unsupervised electrical work; operating a MEWP before authorized training |
-| LT2 | TLED conversions, fixture whips, de-energized retrofits after LOTO verification | Controls programming without guidance |
-| LT3/LT4 | Driver replacements, sensor install and adjustment, emergency drivers, troubleshooting | Tasks outside their documented qualifications |
+| LT2 | TLED conversions, driver and fixture replacements, de-energized retrofits after LOTO verification, MEWP operation once authorized | Controls programming without guidance |
+| LT3/LT4 | Switches and outlets, emergency drivers, exterior and pole troubleshooting (LT3); sensor install and adjustment, dimming and controls troubleshooting (LT4) | Tasks outside their documented qualifications |
 
 Tell each person **what** to do, **why** it matters, **how** you want it done, and **when** you
 will check back. Then check back.

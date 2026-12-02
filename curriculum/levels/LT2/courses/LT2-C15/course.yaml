@@ -2,12 +2,185 @@ code: LT2-C15
 title: Truck Stock, Parts ID and Defective Equipment
 order: 15
 estimated_hours: 3
-status: to be written
 description: >-
-  Built around our daily stock sheet: recording job time, travel and initialed non-job time; parts used
-  on each service order; the van or lift-truck standard stock by category (lamps, ballasts, drivers, sockets,
-  emergency lighting, misc.) so it can be replenished; each region sets its own standard stock. Inspecting,
-  red-tagging and reporting defective tools, ladders and equipment, and listing vehicle and equipment
-  concerns on the sheet.
-objectives: []
-lessons: []
+  Built around our daily stock sheet: recording job time, travel and initialed non-job time, the parts
+  used on each service order, shortages and vehicle and equipment concerns, turned in to the supervisor
+  at the end of each day so the next technician on the vehicle can restock it. Covers the vehicle's
+  standard stock by category (each region sets its own), identifying parts by matching every spec,
+  keeping the vehicle organized and secured, and red-tagging and reporting defective equipment, with
+  failed extension cords cut at both ends and the wire recycled. The stock-sheet method is being
+  digitized, so the course teaches the purpose and tells technicians to follow the current method.
+objectives:
+- >-
+  Complete the daily stock sheet with job time, travel, initialed non-job time, parts used by service
+  order, shortages and vehicle and equipment concerns, and turn it in by the current method
+- Restock a vehicle from the previous technician's stock sheet and report shortages before leaving
+- Describe the standard stock categories and follow our company's stock habits for special parts and shared stock
+- >-
+  Identify replacement lamps, ballasts, drivers, sockets, photocells, emergency units and fixtures by
+  matching every spec on the old part's label
+- Organize and secure vehicle stock so parts are found quickly and loads cannot shift
+- >-
+  Red-tag, remove and report failed equipment, and cut both ends off a failed extension cord and recycle
+  the wire
+lessons:
+- 01-the-daily-stock-sheet.md
+- 02-standard-stock-and-restocking.md
+- 03-parts-identification-in-the-field.md
+- 04-keeping-stock-organized.md
+- 05-defective-equipment-red-tag-and-report.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT2-C15-Q01
+    type: single
+    q: Under our company's current method, what happens to the daily stock sheet?
+    choices:
+    - It is kept in the vehicle until the end of the week
+    - It is turned in on paper to your supervisor at the end of each day
+    - It is mailed to the customer with the invoice
+    - It is only filled in when you run out of a part
+    answer: 1
+    explanation: >-
+      Today the stock sheet goes to the supervisor on paper at the end of each day, and the next tech on
+      the vehicle usually restocks it. The method will be digitized; follow the current method your
+      supervisor gives you.
+    ref: Our company policy
+  - id: LT2-C15-Q02
+    type: single
+    q: >-
+      You take the van this morning. The last tech's stock sheet lists two drivers and a socket used. Who
+      usually restocks the van?
+    choices:
+    - The customer
+    - You, as the next tech using the vehicle, pulling the parts used from the shop shelves
+    - Nobody; the van is restocked once a month
+    - The last tech, next week
+    answer: 1
+    explanation: The technician who uses the vehicle next usually pulls the parts used and restocks the truck.
+    ref: Our company policy
+  - id: LT2-C15-Q03
+    type: single
+    q: Which stock sheet entry is written well?
+    choices:
+    - '"Used some lamps and a driver today."'
+    - '"SO 4471: (2) F32T8/841 lamps; (1) programmable LED driver set to 700 mA."'
+    - '"Parts: see van."'
+    - '"Tape."'
+    answer: 1
+    explanation: >-
+      Parts are recorded by service order with exact descriptions and quantities, matching the work order,
+      so the customer is billed correctly and the vehicle is restocked with the same part.
+    ref: Our company policy
+  - id: LT2-C15-Q04
+    type: single
+    q: >-
+      You pulled three special-order drivers for a job but used none, and you are not going back tomorrow.
+      What do you do?
+    choices:
+    - Leave them on the van in case they are useful
+    - Take them home
+    - >-
+      Put them on the parts-return shelf, or return them with a tag to the shelf they came from if the job
+      still needs them
+    - Throw them away
+    answer: 2
+    explanation: >-
+      Special parts do not ride around for days. Return them to the parts-return shelf, or tag them back to
+      their shelf if still needed; keep them only if you are certain you are going back the next day, with
+      a note to your dispatcher.
+    ref: Our company policy
+  - id: LT2-C15-Q05
+    type: single
+    q: >-
+      You need a replacement for a failed photocell on a parking lot circuit. Which detail is most likely to
+      destroy the new photocell if you get it wrong?
+    choices:
+    - The color of the housing
+    - The brand name
+    - The voltage rating compared with the measured circuit voltage
+    - The date on the box
+    answer: 2
+    explanation: >-
+      Match every spec, and voltage first: a photocell, driver or fixture rated for a lower voltage fails
+      when energized on a higher-voltage circuit. Always measure the voltage; never rely on labels or
+      schedules alone.
+    ref: LT2-C15 Lesson 3; Our company policy
+  - id: LT2-C15-Q06
+    type: single
+    q: >-
+      You are converting a fixture to single-ended Type B tubes and have two tombstone sockets that look the
+      same. What should you do?
+    choices:
+    - Use either one; they are interchangeable
+    - >-
+      Check that the powered end uses a non-shunted socket, testing a loose socket with your meter's
+      continuity setting if you are not sure
+    - Use the shunted one because it is newer
+    - Skip the socket and wire the tube directly
+    answer: 1
+    explanation: >-
+      Single-ended ballast-bypass tubes need non-shunted sockets at the powered end. Shunted and non-shunted
+      sockets look alike, so test before installing; never guess.
+    ref: LT2-C15 Lesson 3
+  - id: LT2-C15-Q07
+    type: single
+    q: An extension cord has a cut through its outer jacket. What does our company require?
+    choices:
+    - Tape it and keep using it
+    - Red-tag it and send it to the shop for repair
+    - Cut off both ends and recycle the wire; cords are never repaired
+    - Put it back on the truck and mention it later
+    answer: 2
+    explanation: >-
+      Failed extension cords get both ends cut off and the wire goes to recycling (scrap copper). Cords are
+      never repaired. All other failed equipment is red-tagged.
+    ref: Our company policy
+  - id: LT2-C15-Q08
+    type: multi
+    q: >-
+      During your morning check you find a stepladder with a cracked rail. Which steps are correct? (Select
+      all that apply.)
+    choices:
+    - Red tag it "DO NOT USE" at the damaged spot
+    - Remove it from the vehicle to the out-of-service area
+    - Report it to your supervisor and list it under equipment concerns on the stock sheet
+    - Use it carefully for today's first job, then report it
+    answer: [0, 1, 2]
+    explanation: >-
+      Failed equipment is red-tagged and removed from service immediately, reported and listed on the stock
+      sheet, and replaced before the job. Red-tagged equipment is never used.
+    ref: Our company policy; OSHA 29 CFR 1910.23(b)(10)
+  - id: LT2-C15-Q09
+    type: single
+    q: >-
+      Boxes of fluorescent lamps and fixtures are loose in the back of your van. Which control does the most
+      to prevent lamps from breaking and parts from flying in a hard stop?
+    choices:
+    - Driving more slowly
+    - Wearing safety glasses while driving
+    - Securing the load with shelving, latched bins, straps and lamp racks
+    - Telling the next tech to be careful
+    answer: 2
+    explanation: >-
+      An engineering control (securing the load) works every time without relying on behavior. Administrative
+      measures and PPE are lower in the hierarchy of controls.
+    ref: Hierarchy of controls (NIOSH)
+  - id: LT2-C15-Q10
+    type: single
+    q: >-
+      A new driver from the shelf never lights, although you confirmed good input voltage and correct wiring.
+      What do you do with it?
+    choices:
+    - Put it back on the shelf for someone else to try
+    - Throw it in the trash
+    - >-
+      Tag it as defective with the date, job and problem, record it on the stock sheet and tell your
+      supervisor so it can be returned and replaced
+    - Keep it in your tool bag as a spare
+    answer: 2
+    explanation: >-
+      Defective new parts are never returned to stock or thrown away. Tag, record and report them so the
+      office can handle the warranty return and the vehicle is restocked.
+    ref: LT2-C15 Lesson 3

@@ -8,7 +8,7 @@ description: >-
   jacks and patch panels, and testing with wiremap, continuity and length testers. Introduces PoE and
   why it matters for lighting, RJ45-based lighting control networks and BACnet MS/TP twisted pair, separation
   from power conductors and labeling, and follows the company's data-cable troubleshooting procedure.
-  PoE lighting system design continues in LT5-C08.
+  PoE lighting system design continues in the Emerging Lighting Technology course.
 objectives:
 - Identify Cat5e, Cat6 and Cat6A cable, jacket ratings and the 100 m channel limit
 - Terminate cable to T568A or T568B from memory and explain straight-through versus crossover cables
@@ -138,7 +138,7 @@ quiz:
     - PoE only works with crossover cables
     answer: 2
     explanation: >-
-      In PoE lighting the category cable is the luminaire's power source. PoE design details are in LT5-C08.
+      In PoE lighting the category cable is the luminaire's power source. PoE design details are in the Emerging Lighting Technology course.
   - id: LT3-C11-Q10
     type: single
     q: A lighting control system uses RJ45 connectors between room controllers. What is an important rule?

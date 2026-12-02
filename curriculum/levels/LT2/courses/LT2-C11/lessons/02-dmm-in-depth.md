@@ -30,7 +30,7 @@ means understanding what the meter is telling you — and when it is misleading 
 
 3. Measure hot-to-neutral, hot-to-ground and neutral-to-ground.
 4. Verify on the known source again if you were confirming absence of voltage.
-5. Interpret: compare to nominal (LT2-C10).
+5. Interpret: compare to nominal (the Electrical Fundamentals II course).
 
 ## Ghost (Phantom) Voltage
 
@@ -78,7 +78,7 @@ Useful lighting measurements:
 Continuity mode beeps when resistance is below a threshold (often around 30–50 Ω). It is fast
 for checking:
 - Whether a socket is **shunted** (both contacts connected) or **non-shunted** — essential
-  for LED retrofits (LT2-C09).
+  for LED retrofits (the LED Retrofit Fundamentals course).
 - Whether a switch opens and closes.
 - Whether a fuse is good (removed from the circuit).
 - Which conductor at one end matches a conductor at the other (with one end shorted to a
@@ -90,7 +90,7 @@ low-resistance connection. Use the ohms function when the value matters.
 ## Capacitance
 
 Many meters measure capacitance (µF). Use it to test HID capacitors and some driver or motor
-capacitors (LT2-C07).
+capacitors (the HID Systems course).
 1. Lock out, verify, and **discharge the capacitor** safely with an insulated tool or
    discharge resistor.
 2. Disconnect at least one lead from the capacitor.

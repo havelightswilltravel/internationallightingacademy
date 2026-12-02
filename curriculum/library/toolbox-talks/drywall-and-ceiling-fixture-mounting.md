@@ -56,4 +56,4 @@ the last turn.
 
 - NFPA 70 (NEC, 2023) Article 410, Part IV (luminaire supports) and Article 314 (outlet boxes)
 - Manufacturer installation instructions (mounting and support requirements)
-- Program courses: LT2-C09 LED Retrofit Fundamentals (installation standards)
+- Program courses: the LED Retrofit Fundamentals course (installation standards)

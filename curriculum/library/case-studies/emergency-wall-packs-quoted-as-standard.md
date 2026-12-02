@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT3-C12 Lesson 5; LT3-C13 Lesson 6; LT2-C13 Lesson 5; toolbox talk *Driver Replacement or New Fixture? Writing It Up Right*.
+**Source:** the Emergency & Egress Lighting course, lesson "Troubleshooting Battery-Backup Ballasts, Bug Eyes & Exit Signs"; the Exterior, Site & Pole Lighting course, lesson "Our Company's Exterior Upgrade & Replacement Rules"; the LED Technology & Drivers course, lesson "Company Field Notes: Programmable Drivers, Repair-or-Replace and Write-Ups"; toolbox talk *Driver Replacement or New Fixture? Writing It Up Right*.
 
 ## What happened
 
@@ -36,4 +36,4 @@ Exterior emergency wall packs look like standard ones from the ground. Nobody ch
 
 ## Related training
 
-LT3-C12 Emergency & Egress Lighting (Lesson 5); LT3-C13 Lesson 6; LT5-C09 Lesson 7
+The Emergency & Egress Lighting course, lesson "Troubleshooting Battery-Backup Ballasts, Bug Eyes & Exit Signs"; the Exterior, Site & Pole Lighting course, lesson "Our Company's Exterior Upgrade & Replacement Rules"; the LED-Era Maintenance & Retrofit/Replacement Planning course, lesson "Surveying a Site with the Company Checklists"

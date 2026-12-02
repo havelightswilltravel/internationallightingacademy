@@ -30,7 +30,7 @@ hours — and a lot of ladder moves.
 - A breaker trips immediately, and you need to find the short or ground fault on a long
   circuit
 - A string of fixtures flickers and you suspect a loose connection somewhere along it
-- A long underground or conduit run with several pull points (exterior lighting, LT3-C13)
+- A long underground or conduit run with several pull points (exterior lighting, the Exterior, Site & Pole Lighting course)
 
 ## Example 1: Open Circuit (Fixtures Out Downstream)
 

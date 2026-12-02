@@ -29,7 +29,7 @@ Chapters 1–4).
 ### Sign retrofit best practice
 1. Verify the retrofit kit is **listed** for the sign type and follow the instructions exactly.
 2. Remove the old ballasts/neon transformers per the instructions; dispose of fluorescent lamps and
-   ballasts per universal waste and PCB rules (LT1-C09).
+   ballasts per universal waste and PCB rules (the Lamp Recycling, Universal Waste and PCB Ballasts course).
 3. Apply the **retrofit label(s)** supplied with the kit.
 4. Confirm the **sign disconnect** is present and within sight, or lockable.
 
@@ -43,7 +43,7 @@ Chapters 1–4).
 
 **Article 700** covers emergency systems legally required by codes or government agencies to supply
 illumination and power automatically when normal power fails – including **egress and exit lighting**
-required by NFPA 101 (LT3-C12 covered the NFPA 101 illumination and testing requirements). Article 700
+required by NFPA 101 (the Emergency & Egress Lighting course covered the NFPA 101 illumination and testing requirements). Article 700
 is a Chapter 7 article and modifies the general rules.
 
 ### Rules lighting techs must protect

@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT2-C03 Lesson 5 (past company project files).
+**Source:** the Project Readiness course (past company project files).
 
 ## What happened
 
@@ -36,4 +36,4 @@ Some of the existing housings were not the sizes the kit's mounting instructions
 
 ## Related training
 
-LT2-C03 Lesson 5; playbook *LED Canopy Replacement*
+The Project Readiness course; playbook *LED Canopy Replacement*

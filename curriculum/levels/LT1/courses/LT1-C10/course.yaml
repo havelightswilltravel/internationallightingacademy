@@ -2,11 +2,226 @@ code: LT1-C10
 title: Tool Fundamentals (test-out available)
 order: 10
 estimated_hours: 4
-status: to be written
 description: >-
-  Built for someone who has never used tools: tool identification, drills and impact drivers (batteries,
-  clutch, bits), hand tools, measuring (imperial and metric), ratchet straps, cords and chargers; what
-  a concrete saw, pipe bender and rotary hammer are for (awareness only). Covers our published LT1 tool
-  list. Techs who pass a hands-on test-out can skip it.
-objectives: []
-lessons: []
+  Built for someone who has never used tools. Covers every tool on our published LT1 tool list, which is
+  the base minimum every technician builds on by investing in more tools as the need comes up: screwdrivers,
+  nut drivers, pliers, cutters, strippers and knives; reading a tape measure in inches and millimeters;
+  drill/drivers and impact drivers (batteries, clutch, bits); ratchet straps, extension cords and chargers;
+  and an awareness-only look at the rotary hammer, concrete saw and pipe bender. Technicians who already
+  have the skills can skip the course by passing a hands-on test-out with an evaluator, scheduled through
+  their supervisor.
+objectives:
+- >-
+  Name each tool on the LT1 tool list, choose the right one for a task, and inspect it before use
+- >-
+  Explain that the LT1 tool list is the base minimum and plan how to grow your own tool kit
+- >-
+  Use screwdrivers, nut drivers, pliers, cutters, wire strippers and utility knives safely and correctly
+- Read a tape measure to 1/16 in. and convert between inches and millimeters
+- >-
+  Set up and use a drill/driver and impact driver (battery, direction, speed, clutch, bit) with the
+  hazards controlled
+- >-
+  Use and inspect ratchet straps, extension cords, batteries and chargers, and remove failed ones from
+  service by company rules
+- >-
+  Describe what a rotary hammer, concrete saw and pipe bender are for and why they need training, a supervisor's
+  OK and, for silica dust, an approved JSA
+lessons:
+- 01-your-tool-kit-and-the-test-out.md
+- 02-hand-tools-101.md
+- 03-measuring-imperial-and-metric.md
+- 04-drills-and-impact-drivers.md
+- 05-ratchet-straps-cords-and-chargers.md
+- 06-big-tools-awareness.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT1-C10-Q01
+    type: single
+    q: What does our company mean when it calls the LT1 tool list the "base minimum"?
+    choices:
+    - It is the only set of tools you will ever need
+    - >-
+      It is the starting kit; technicians are expected to invest in themselves and buy more tools as
+      they come across the need
+    - You may skip any tool on it that you do not like
+    - The company buys every tool you ask for
+    answer: 1
+    explanation: >-
+      The LT1 list is where every tech starts. Technicians who keep adding tools as they find the need
+      keep growing; those who do not, stall.
+    ref: Our company policy
+  - id: LT1-C10-Q02
+    type: single
+    q: You have trade experience and want to skip Tool Fundamentals. What do you do?
+    choices:
+    - Tell the trainer you already know tools
+    - Take the written quiz only
+    - >-
+      Ask your supervisor to schedule a hands-on test-out, where an evaluator checks you using real
+      tools
+    - Skip it; it is optional
+    answer: 2
+    explanation: >-
+      The test-out is hands-on with an evaluator. Pass and the course is marked complete; if not yet,
+      the evaluator tells you which lessons to focus on.
+    ref: Our company policy
+  - id: LT1-C10-Q03
+    type: single
+    q: A Phillips screw on a painted fixture cover keeps slipping and starting to strip. What is the best fix?
+    choices:
+    - Use a smaller screwdriver so it fits more easily
+    - >-
+      Use the tip size that fills the recess fully and push firmly while turning
+    - Tap the screwdriver with a hammer
+    - Switch to pliers on the screw head
+    answer: 1
+    explanation: >-
+      Most stripped screws come from the wrong tip size or not enough push. Match the tip and push while
+      you turn.
+  - id: LT1-C10-Q04
+    type: single
+    q: Which wire is larger in diameter?
+    choices:
+    - 18 AWG
+    - 14 AWG
+    - 12 AWG
+    - They are all the same size
+    answer: 2
+    explanation: In the AWG system, the smaller the number, the bigger the wire; 12 AWG is the largest here.
+  - id: LT1-C10-Q05
+    type: single
+    q: >-
+      On a tape measure you count 6 whole inches and then 6 of the smallest (1/16 in.) marks. What is the
+      measurement?
+    choices:
+    - 6 1/6 in.
+    - 6 3/8 in.
+    - 6 6/8 in.
+    - 6 1/4 in.
+    answer: 1
+    explanation: Six sixteenths reduces to three eighths, so the reading is 6 3/8 in.
+  - id: LT1-C10-Q06
+    type: single
+    q: A replacement lens is listed as 610 mm long. About how long is that in inches?
+    choices:
+    - About 12 in.
+    - About 24 in.
+    - About 36 in.
+    - About 61 in.
+    answer: 1
+    explanation: 610 mm ÷ 25.4 mm per inch is about 24 in. (2 ft).
+  - id: LT1-C10-Q07
+    type: single
+    q: You are driving small sheet-metal screws into a fixture with a drill/driver. How should it be set?
+    choices:
+    - Speed 2, clutch on the drill symbol
+    - Speed 1, clutch on a low number so it slips before stripping the screw
+    - Any speed, clutch on the highest number
+    - Reverse, so the screw does not over-tighten
+    answer: 1
+    explanation: >-
+      Low speed gives more control and power for driving, and a low clutch setting slips before the
+      screw strips or snaps. The drill symbol turns the clutch off for drilling holes.
+  - id: LT1-C10-Q08
+    type: single
+    q: When is a step bit most likely to grab and twist the drill?
+    choices:
+    - When you first touch the surface
+    - As the bit breaks through the material
+    - Only when the battery is low
+    - Never, step bits cannot grab
+    answer: 1
+    explanation: >-
+      Bits grab at breakthrough. Clamp the work, use the side handle if there is one, and ease off as
+      the bit comes through.
+  - id: LT1-C10-Q09
+    type: single
+    q: Your drill battery is swollen and warm. What do you do?
+    choices:
+    - Put it on the charger to cool down
+    - Throw it in the dumpster
+    - >-
+      Remove it from service, set it outside or in a metal container away from anything that burns,
+      and tell your supervisor so it is recycled
+    - Keep using it until it stops working
+    answer: 2
+    explanation: >-
+      A damaged lithium-ion battery can catch fire. Take it out of service, isolate it safely, and follow
+      the company's battery recycling steps. Never trash it.
+  - id: LT1-C10-Q10
+    type: single
+    q: A ratchet strap has no readable tag. What do you do?
+    choices:
+    - Use it for light loads only
+    - Do not use it; without the tag you cannot know its working load limit
+    - Use two of them to be safe
+    - Tie a knot in it to make it stronger
+    answer: 1
+    explanation: >-
+      The tag shows the working load limit. No tag, no use. Knots weaken a strap and are never used to
+      shorten or repair one.
+  - id: LT1-C10-Q11
+    type: multi
+    q: >-
+      An extension cord on your truck has a cut jacket. What does company policy require? (Select all
+      that apply.)
+    choices:
+    - Cut off both ends
+    - Recycle the wire as scrap copper
+    - Tape the cut and use it only indoors
+    - Tell the shop so it is replaced
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Failed cords are never repaired. Both ends come off and the wire is recycled, and the shop replaces
+      the cord. All other failed equipment is red tagged.
+    ref: Our company policy; OSHA 29 CFR 1910.334(a)(2)
+  - id: LT1-C10-Q12
+    type: single
+    q: >-
+      A crew lead asks you to drill anchor holes in a concrete wall with the rotary hammer. You have never
+      been trained on it, and no one has mentioned dust. What is the right response?
+    choices:
+    - Do it carefully and wear a dust mask
+    - >-
+      Say you are not trained on it, ask whether a JSA for the silica dust has been approved, and call
+      your supervisor
+    - Do it, because the crew lead asked
+    - Let a customer employee do it instead
+    answer: 1
+    explanation: >-
+      Large tools need training and authorization. Silica-dust work needs a JSA approved by the foreman or
+      safety supervisor. Anyone can stop work for safety; call your supervisor and suggest the training you
+      need.
+    ref: Our company policy; OSHA 29 CFR 1926.1153
+  - id: LT1-C10-Q13
+    type: single
+    q: >-
+      You need to drill a hole in a fixture housing while on a stepladder. Using the hierarchy of controls,
+      which control should you consider first?
+    choices:
+    - Wear thicker gloves
+    - Have a coworker watch you
+    - Take the housing down and drill it on the ground or a bench, with the circuit locked out
+    - Drill faster to finish sooner
+    answer: 2
+    explanation: >-
+      Removing the hazard (no drilling at height, no live circuit) comes before engineering controls,
+      procedures and PPE, which still apply after.
+  - id: LT1-C10-Q14
+    type: single
+    q: Which statement about a utility knife is correct?
+    choices:
+    - It is the fastest way to strip wire
+    - Cut toward yourself for better control
+    - Retract the blade every time you set it down, and cut away from your body
+    - A dull blade is safer because it cuts less
+    answer: 2
+    explanation: >-
+      Cut away from your body and retract the blade every time. Dull blades need more force and slip
+      more. Never strip wire with a knife.

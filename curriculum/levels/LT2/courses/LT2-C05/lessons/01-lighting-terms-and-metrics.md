@@ -64,7 +64,7 @@ efficiency is already built into the number on the spec sheet.
 
 The **DesignLights Consortium (DLC)** publishes lists of qualified commercial LED products that
 meet efficacy and quality requirements. Many utility rebate programs require DLC-listed products.
-LT4-C09 covers this in detail.
+The Energy Codes & Standards course covers this in detail.
 
 ## Color Temperature (CCT)
 
@@ -100,7 +100,7 @@ temperature. Use it to compare lamps, not as a percentage of "true" color.
 | Below 70 | Poor | Mercury vapor, HPS (about 20–25) |
 
 CRI and CCT are separate: a 4000 K lamp can have a CRI of 70 or 95. A newer metric, **TM-30**,
-gives a more detailed picture of color quality (LT5-C02).
+gives a more detailed picture of color quality (the Photometry & Lighting Quality course).
 
 ## Lamp Life and Lumen Maintenance
 
@@ -110,7 +110,7 @@ gives a more detailed picture of color quality (LT5-C02).
   conditions. (CFLs, for example, often fell short of their rated life in enclosed or hot
   fixtures because heat shortens the life of their built-in electronics.)
 - **LEDs** rarely "burn out"; they slowly dim. LED life is often given as **L70**, the hours until
-  output falls to 70% of its initial lumens (LT2-C13).
+  output falls to 70% of its initial lumens (the LED Technology & Drivers course).
 - **L70 is a service opportunity.** LED fixtures installed years ago may still be "working" but
   are noticeably dimmer than when they were new. Customers see the change so gradually that
   they forget how bright the space used to be. When you see aging LED fixtures that look dim

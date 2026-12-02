@@ -86,7 +86,7 @@ Hands are a lighting tech's tools, and they are the first thing to go numb.
 - **Never touch cold metal with bare skin.** Fixture housings, poles, ladders and tools in freezing
   weather can cause frostbite on contact. Wear proper gloves when handling fuel too; spilled
   gasoline evaporating on skin freezes it fast.
-- Carry **spare dry gloves**. Our electrical rule from LT1-C02 still applies: **wet gloves stop
+- Carry **spare dry gloves**. Our electrical rule from the Orientation, Safety Culture & PPE course still applies: **wet gloves stop
   electrical work.**
 - If your hands go numb, warm them under your clothes (armpits) or in the heated cab before you
   continue.

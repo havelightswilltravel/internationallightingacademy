@@ -2,18 +2,32 @@ code: LT1-C06
 title: Lamp Recycling, Universal Waste and PCB Ballasts
 order: 6
 estimated_hours: 3
-status: to be written
 description: >-
-  A stand-alone recycling module, separate from lockout/tagout and relamping: which lamps contain mercury
-  and why every lamp is recycled; broken-lamp cleanup; packing, labeling, storing and logging lamps, batteries
-  and ballasts; identifying PCB ballasts (no "No PCBs" label, pre-1979, date codes), leaking ballasts,
-  separate packaging and special disposal paperwork; lithium batteries.
-objectives: []
+  A stand-alone recycling course covering everything a technician removes from a fixture. Technicians learn
+  which lamps contain mercury, why our company recycles every lamp and never crushes one, and how to pack,
+  label, date, haul and palletize lamps so every pallet is covered and stable for the recycling vendor. They
+  practice the broken-lamp cleanup, learn to identify suspect PCB ballasts (no "No PCBs" label, unreadable,
+  pre-1979) and DEHP ballasts, and keep every removed magnetic ballast recycled, separated and counted, with
+  leaking ballasts treated as a stop-work condition. The course closes with batteries (including lithium),
+  drivers, breakers, failed extension cords and the end-of-day clean-out.
+objectives:
+- Identify which lamps contain mercury and explain why our company recycles all lamps and never crushes them
+- Pack, label, date, count and secure spent lamps, and build a palletized, covered and stable recycling load
+- Clean up a broken mercury lamp following EPA guidance and our procedure, and know when to stop and call
+- Identify non-PCB, suspect PCB and leaking ballasts from labels, age and condition
+- Keep every removed magnetic ballast separate from suspect PCB ballasts, counted on the work order and recycled
+- Respond to a leaking ballast as a stop-work condition
+- Recycle emergency batteries with chemistry and weight recorded, handle lithium batteries safely, and dispose of breakers and failed cords correctly
 lessons:
-- 05-lamp-breakage-universal-waste-and-pcbs.md
+- 01-why-every-lamp-is-recycled.md
+- 02-packing-labeling-and-palletizing-lamps.md
+- 03-broken-lamp-cleanup.md
+- 04-identifying-pcb-and-dehp-ballasts.md
+- 05-handling-counting-and-storing-ballasts.md
+- 06-batteries-drivers-cords-and-everything-else.md
 quiz:
   pass_score: 80
-  questions_per_attempt: 5
+  questions_per_attempt: 10
   questions:
   - id: LT1-C06-Q01
     type: single
@@ -53,7 +67,7 @@ quiz:
     - Turn the HVAC fan to high to clear the air
     answer: 1
     explanation: >-
-      Clear people, ventilate to the outdoors for 5-10 minutes, and shut off forced-air HVAC if possible.
+      Clear people, ventilate to the outdoors for 5 to 10 minutes, and shut off forced-air HVAC if possible.
       Do not vacuum or sweep for the initial cleanup.
     ref: EPA broken CFL / fluorescent lamp cleanup guidance
   - id: LT1-C06-Q04
@@ -84,4 +98,121 @@ quiz:
     explanation: >-
       Many "No PCBs" ballasts contain DEHP, which is also regulated. Company rule is that every removed
       magnetic ballast goes to the recycler, separated by type and counted.
-    ref: LT1-C09 Lesson 5 — DEHP ballasts
+    ref: Our company policy; LT1-C06 Lesson 4
+  - id: LT1-C06-Q06
+    type: single
+    q: >-
+      A building's fluorescent lamps have green end caps marked low-mercury, and a coworker says they can go in
+      the dumpster. What is our company rule?
+    choices:
+    - They may go in the dumpster because they are low-mercury
+    - All lamps are recycled, including low-mercury lamps
+    - Only broken low-mercury lamps are recycled
+    - Ask the customer whether they want them recycled
+    answer: 1
+    explanation: >-
+      Our company recycles all lamps, including low-mercury lamps. It is one simple rule that meets stricter
+      state rules and avoids guessing on the job.
+    ref: Our company policy
+  - id: LT1-C06-Q07
+    type: single
+    q: >-
+      Near the end of a long relamp, your lamp boxes are full and you still have 12 spent lamps. A coworker
+      suggests breaking them into a drum to save space. What do you do?
+    choices:
+    - Break them into the drum; it is only 12 lamps
+    - Tape them into a bundle and lay them in the truck bed
+    - Keep them intact and get another proper container, and plan more boxes next time
+    - Leave them in the customer's dumpster
+    answer: 2
+    explanation: >-
+      Lamps are never crushed or broken on purpose, and never taped together. Get a proper container, and plan
+      enough boxes for every lamp before you leave the shop.
+    ref: Our company policy; EPA Universal Waste Rule (40 CFR 273)
+  - id: LT1-C06-Q08
+    type: single
+    q: You are bringing a day's lamp boxes and ballast containers into the shop. How must they be stored for pickup?
+    choices:
+    - Stacked on the floor near the door, uncovered, so the vendor can count them
+    - Palletized, covered and stable, with types kept together and labels facing out
+    - Left on the truck until the vendor arrives
+    - Stacked as high as possible to save floor space
+    answer: 1
+    explanation: >-
+      All recycling must be palletized, covered and stable. The recycling vendor handles the rest.
+    ref: Our company policy
+  - id: LT1-C06-Q09
+    type: multi
+    q: >-
+      During a retrofit you remove magnetic ballasts. Which practices follow our company rules? (Select all that
+      apply.)
+    choices:
+    - Put "No PCBs" ballasts in their own recycling container, separate from suspect PCB ballasts
+    - Count each type on the work order as it comes out
+    - Throw "No PCBs" ballasts in the dumpster since they are not PCB
+    - Treat an unlabeled ballast from an old T12 fixture as a suspect PCB ballast
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Every removed magnetic ballast is recycled, kept separate from suspect PCB ballasts and counted. A ballast
+      with no "No PCBs" statement is assumed to contain PCBs.
+    ref: Our company policy; EPA TSCA PCB regulations (40 CFR 761)
+  - id: LT1-C06-Q10
+    type: single
+    q: >-
+      You remove an exit sign battery. What must you record on the work order when it goes in the recycle bin?
+    choices:
+    - Nothing; batteries are not tracked
+    - The battery chemistry and weight, for example "3.5 lb Li-ion"
+    - Only the exit sign's model number
+    - The date the battery was installed
+    answer: 1
+    explanation: >-
+      Emergency batteries never go in the trash. Record chemistry and weight because the recycler bills by type
+      and weight.
+    ref: Our company policy
+  - id: LT1-C06-Q11
+    type: single
+    q: >-
+      A lithium emergency battery you just removed is swollen and warm. What should you do?
+    choices:
+    - Put it in the battery recycling container with the others
+    - Toss it in the truck and deal with it at the shop
+    - Set it on a non-combustible surface away from anything that burns, keep people back and call your supervisor
+    - Puncture it to let the pressure out
+    answer: 2
+    explanation: >-
+      A damaged, swollen or hot lithium battery is a fire hazard. Isolate it on a non-combustible surface and
+      call your supervisor; if it smokes or burns, get away and call 911.
+    ref: LT1-C06 Lesson 6
+  - id: LT1-C06-Q12
+    type: single
+    q: An extension cord fails inspection on the job. What happens to it?
+    choices:
+    - It is repaired with electrical tape and red-tagged
+    - It is thrown in the dumpster
+    - Both ends are cut off and the wire is recycled as scrap copper
+    - It is put back on the truck for someone else to check
+    answer: 2
+    explanation: >-
+      Cords are never repaired. Both ends are cut off so no one can reuse it, and the wire is recycled. Other
+      failed equipment is red-tagged and removed from service.
+    ref: Our company policy
+  - id: LT1-C06-Q13
+    type: single
+    q: >-
+      You are planning a retrofit of 60 old T12 troffers in a 1975 building. Which plan best applies the
+      hierarchy of controls to the recycling and PCB hazards?
+    choices:
+    - Wear gloves and sort everything at the shop at the end of the day
+    - Lock out the circuits; bring enough lamp boxes, separate labeled containers for "No PCBs" and suspect PCB ballasts, leak supplies and a cart; assign who reads labels and tallies; then wear gloves and glasses
+    - Bring one large bin for all removed parts to save time
+    - Ask the customer to dispose of the old ballasts
+    answer: 1
+    explanation: >-
+      Plan the whole job before leaving the shop: eliminate and control hazards first (lockout, the right
+      containers so lamps are never handled loose, a cart instead of carrying), set the work practices (label
+      reading, tallies, stop if one leaks), and use PPE last.
+    ref: The Foundation course (hierarchy of controls); LT1-C06 Lessons 2 and 4

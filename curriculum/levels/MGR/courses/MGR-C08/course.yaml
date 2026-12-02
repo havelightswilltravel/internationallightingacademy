@@ -1,0 +1,163 @@
+code: MGR-C08
+title: "Following the Work Order Workflows Exactly"
+order: 8
+estimated_hours: 4
+description: >
+  The work order is how we keep customers, and the operations manager is the person who makes sure it is done
+  exactly right, every visit. This course covers the OM's side of the BuildOps workflow: setting required Report
+  sections and other company settings, writing visits a technician can plan from, reviewing and scoring completed
+  work orders with the company checklist, answering flags, and keeping parts, truck stock and billing accurate. It
+  matches the technician training in the Professionalism, Customer Service & Work Orders course.
+objectives:
+  - Explain how the work order drives billing, job costing, restocking, sales follow-up and the next technician's visit.
+  - Decide with leadership which Report sections are required and record the company's answers to the open setup decisions.
+  - Write a visit description, property instructions and notes that let a technician plan the whole job, including safety needs.
+  - Score a technician work order with the checklist, separating critical from standard items, and coach on the results.
+  - Route each flag type to its owner and set a response standard.
+  - Keep Inventory Items, the daily stock sheet and the truck in agreement, and record office decisions in the service software.
+lessons:
+  - 01-the-work-order-is-how-we-keep-customers.md
+  - 02-setting-up-work-orders-before-dispatch.md
+  - 03-reviewing-and-scoring-technician-work-orders.md
+  - 04-flags-and-the-dispatch-response.md
+  - 05-parts-truck-stock-and-billing-accuracy.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+    - id: MGR-C08-Q01
+      type: single
+      q: What is the sign-off standard for a technician's seven practice work orders?
+      choices:
+        - 7 of 7 with no misses at all
+        - 6 of 7 pass, with zero critical errors
+        - 5 of 7 pass
+        - Any 4 pass if the supervisor agrees
+      answer: 1
+      explanation: Sign-off is 6 of 7 passing with zero critical errors; the parts section must be correct on every one.
+      ref: Our company work order training
+    - id: MGR-C08-Q02
+      type: single
+      q: A work order has all critical items correct but three standard misses (no task notes, short summary, timesheet not submitted). How is it scored?
+      choices:
+        - Pass
+        - Fail, because a pass allows no more than 2 standard misses
+        - Pass with a warning
+        - Not scored
+      answer: 1
+      explanation: Pass requires all critical items correct and no more than 2 standard misses.
+      ref: Our company work order training
+    - id: MGR-C08-Q03
+      type: multi
+      q: Which checklist items are critical? (Select all that apply.)
+      choices:
+        - Every part used is logged
+        - Quantity and unit of measure correct
+        - Assigned tasks each have a task note
+        - Finish answer correct with the right flag and a clear note to dispatch
+      answer: [0, 1, 3]
+      explanation: Task notes are a standard item. Parts logged, quantity and unit, and the Finish answer are critical.
+      ref: Our company work order training
+    - id: MGR-C08-Q04
+      type: single
+      q: A tech logged 1 foot of wire, but the summary says about 12 feet were run. What should the reviewer do?
+      choices:
+        - Ignore it; wire is cheap
+        - Score it as a critical miss, show the tech the line and the consequence, and retrain before the next work order
+        - Fix it quietly without telling the tech
+        - Score it as a standard miss
+      answer: 1
+      explanation: Quantity and unit of measure are critical. Retrain on any critical miss before the next work order.
+    - id: MGR-C08-Q05
+      type: single
+      q: Who decides which Report sections are required on a visit?
+      choices:
+        - Each technician
+        - The customer
+        - The office (with company decisions from leadership)
+        - BuildOps sets them and they cannot change
+      answer: 2
+      explanation: The office controls which sections show and which are required. Required sections cannot be skipped at Finish.
+    - id: MGR-C08-Q06
+      type: single
+      q: A tech was sent to replace one wall pack, did it, and found five more with burned housings. Which Finish path is correct?
+      choices:
+        - No, with Parts Needed
+        - Yes, Finish without note
+        - Yes, Finish with note, Quotes Needed, with a Recommendation and photos
+        - No, with Other
+      answer: 2
+      explanation: The assigned work was done, so the answer is Yes. The extra fixtures need a Recommendation and a Quotes Needed flag for sales.
+      ref: Our company work order training
+    - id: MGR-C08-Q07
+      type: single
+      q: A tech flags NTE Exceeded on a repair. What should the office do?
+      choices:
+        - Tell the tech to finish anyway
+        - Contact the customer for approval of a higher NTE before more work is done
+        - Cancel the job
+        - Bill the extra without asking
+      answer: 1
+      explanation: The NTE is the customer's approved limit. Work past it needs the customer's approval.
+    - id: MGR-C08-Q08
+      type: single
+      q: A site manager declined an upgrade quote on an all-fluorescent site. What does our rule require?
+      choices:
+        - Nothing further
+        - Record the date, directions for future service and the manager's name, and flag for sales follow-up in 3 to 6 months
+        - Ask again on the next visit and every visit after
+        - Remove the site from service
+      answer: 1
+      explanation: Declined upgrades are recorded and flagged for a sales rep to follow up in 3 to 6 months.
+      ref: Our company policy
+    - id: MGR-C08-Q09
+      type: single
+      q: A tech bought a photocell at a supply house on a field order and also logged it in Inventory Items. What is the problem?
+      choices:
+        - None; more records are better
+        - The part is double-logged, which double-bills or double-costs it; purchased parts go only on the field order
+        - The field order should be deleted
+        - Photocells are never logged
+      answer: 1
+      explanation: Truck parts go in Inventory Items and purchased parts on a Field Order, never both.
+    - id: MGR-C08-Q10
+      type: single
+      q: Three different techs logged the same "Misc. material - 12V 60W sign power supply" catch-all this month. What is the best OM action?
+      choices:
+        - Tell techs to stop using the catch-all
+        - Add a real item for that power supply to the item list (and consider stocking it)
+        - Nothing; the catch-all worked
+        - Delete those lines
+      answer: 1
+      explanation: A catch-all description that repeats means the item list is missing a real item.
+    - id: MGR-C08-Q11
+      type: single
+      q: Before dispatching a visit to replace a pole head in a street-side parking lane, what should the OM make sure is in the visit notes and on the truck?
+      choices:
+        - Nothing; the tech will figure it out on site
+        - The lift or bucket truck needed, a second person if needed, and the traffic control measures required when parking in the street
+        - Only the gate code
+        - A note to work fast
+      answer: 1
+      explanation: Plan the safe way before dispatch. If the vehicle parks in the street, the required traffic control measures must be in place. Never let a tech discover on site that equipment was needed.
+      ref: MUTCD; Our company policy
+    - id: MGR-C08-Q12
+      type: single
+      q: Which three records should match at the end of a tech's day?
+      choices:
+        - Timesheet, fuel receipt, mileage
+        - Inventory Items on the work orders, the daily stock sheet, and what is missing from the truck
+        - The customer's PO, the invoice and the quote
+        - Before photos, after photos and signature
+      answer: 1
+      explanation: If they do not match, a part was not billed, not restocked, or both.
+    - id: MGR-C08-Q13
+      type: single
+      q: When should the customer signature be collected, and why does it matter to the reviewer?
+      choices:
+        - First, so the customer cannot leave
+        - Last, because it captures a snapshot of the report; anything added later is not in the signed record
+        - Any time
+        - Only on projects
+      answer: 1
+      explanation: Signature is always last. A signature collected before the report is complete is a critical miss.

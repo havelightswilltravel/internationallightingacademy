@@ -44,4 +44,4 @@ problem that had not been fixed before the truck left on an out-of-town job.
 
 ## Related training
 
-LT1-C02 Lesson 7; toolbox talks *Vehicle Breakdowns and Roadside Safety* and *The Daily Pre-Trip Inspection (DVIR) and Vehicle Care*
+The Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"; toolbox talks *Vehicle Breakdowns and Roadside Safety* and *The Daily Pre-Trip Inspection (DVIR) and Vehicle Care*

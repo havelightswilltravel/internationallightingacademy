@@ -60,4 +60,4 @@ happens to the ladder, and why do we inspect in pairs?
 
 - OSHA 29 CFR 1926.1053(b)(15)-(16) and 29 CFR 1910.23(b)(9)-(10) (inspection and tagging of defective ladders)
 - OSHA 29 CFR 1910.334(a) (inspecting cord-and-plug equipment and removing defective cords) and 29 CFR 1926.404(b)(1) (GFCI or assured equipment grounding conductor program)
-- Program courses: LT1-C04 Ladders & Fall Protection; LT1-C11 Tools & Basic Meter Use
+- Program courses: the Ladders & Fall Protection course; the Tools & Basic Meter Use course

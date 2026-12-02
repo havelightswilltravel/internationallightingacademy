@@ -2,9 +2,228 @@ code: LT3-C06
 title: 'Electrical Safety and Arc-Flash Protection, Part 1: Awareness'
 order: 6
 estimated_hours: 3
-status: to be written
 description: >-
-  Boundaries, arc-flash labels and PPE categories, when work must be de-energized, test before touch,
-  first response to a shock or arc flash. See the Electrical Safety Module tab.
-objectives: []
-lessons: []
+  Builds on the shock and arc-flash awareness from the first-year safety training and prepares technicians
+  for the closer work with panels, breakers and branch circuits that starts at this level. It covers
+  task-specific qualification, the arc-flash, limited and restricted approach boundaries, reading
+  arc-flash labels and PPE categories, when work must be de-energized, establishing an electrically safe
+  work condition and testing before touch, and first response to a shock or arc flash. It states our
+  company stance on energized lighting work in occupied buildings and our dead-front rule, and ends with
+  field scenarios. It cites OSHA and NFPA 70E but is awareness training only; qualified-worker practice is
+  taught in Part 2.
+objectives:
+- Explain that qualification is task-specific and decided by the supervisor, and what an unqualified person may and may not do
+- State the limited and restricted approach boundaries for 50 to 750 V and find the arc-flash boundary on a label
+- Read an arc-flash label, including incident energy or PPE category, and know what to do when a label is missing, outdated or above issued PPE
+- Explain when work must be de-energized and list the steps to an electrically safe work condition
+- Verify absence of voltage live-dead-live with a rated meter, and recognize control devices that are not disconnects
+- Apply our company stance on energized lighting work and our dead-front rule, and the qualified-persons rule for meter readings on energized circuits
+- Respond to a shock or arc-flash injury safely, and report injuries and near misses
+lessons:
+- 01-where-you-stand-awareness-at-this-level.md
+- 02-boundaries-labels-and-ppe-categories.md
+- 03-de-energize-first-and-test-before-touch.md
+- 04-first-response-to-a-shock-or-arc-flash.md
+- 05-putting-awareness-to-work-field-scenarios.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT3-C06-Q01
+    type: single
+    q: Which statement about being a qualified person is correct?
+    choices:
+    - Once you are qualified for one electrical task, you are qualified for all of them
+    - >-
+      Qualification is for specific tasks and equipment, and you are qualified only after training,
+      demonstrated skill and your supervisor deeming you qualified
+    - Anyone who has passed the first-year safety course is qualified
+    - Feeling confident about a task makes you qualified for it
+    answer: 1
+    explanation: >-
+      OSHA and NFPA 70E tie qualification to the task and equipment. Your supervisor decides.
+    ref: OSHA 29 CFR 1910.399; NFPA 70E Article 100
+  - id: LT3-C06-Q02
+    type: single
+    q: >-
+      An electrician has the dead front off a 277/480 V lighting panel. You are not qualified for energized
+      work. What is the closest you may come without an escort?
+    choices:
+    - 1 ft 0 in
+    - 3 ft 6 in (the limited approach boundary), or the arc-flash boundary if it is larger
+    - Any distance, as long as you do not touch anything
+    - 10 ft
+    answer: 1
+    explanation: >-
+      Unqualified persons stay outside the limited approach boundary (3 ft 6 in at 50 to 750 V) unless
+      escorted and advised by a qualified person, and anyone inside the arc-flash boundary needs arc-rated
+      PPE.
+    ref: NFPA 70E 130.4
+  - id: LT3-C06-Q03
+    type: single
+    q: Which items must an arc-flash label show? (Choose the most complete answer.)
+    choices:
+    - The electrician's name and phone number
+    - >-
+      Nominal voltage, the arc-flash boundary, and the incident energy with working distance or the PPE
+      category (or minimum arc rating or site-specific PPE)
+    - Only the breaker sizes
+    - The date the building was built
+    answer: 1
+    explanation: >-
+      NFPA 70E 130.5 lists voltage, arc-flash boundary and at least one of incident energy with working
+      distance, PPE category, minimum arc rating or site-specific PPE.
+    ref: NFPA 70E 130.5
+  - id: LT3-C06-Q04
+    type: single
+    q: A label shows PPE Category 2. What is the minimum arc rating of the clothing in that kit?
+    choices:
+    - 1.2 cal/cm²
+    - 4 cal/cm²
+    - 8 cal/cm²
+    - 40 cal/cm²
+    answer: 2
+    explanation: >-
+      Category 1 is 4 cal/cm², Category 2 is 8, Category 3 is 25 and Category 4 is 40. Each category is a
+      full kit including arc-rated face protection.
+    ref: NFPA 70E Table 130.7(C)(15)(c)
+  - id: LT3-C06-Q05
+    type: single
+    q: >-
+      The panel holding the lighting breaker you need has no arc-flash label. The door is closed and the
+      panel looks fine. What do you do?
+    choices:
+    - Operate it; it looks fine
+    - Open the dead front to check the bus
+    - Do not operate or open it; photograph it, report the missing label and call your supervisor
+    - Wear extra gloves and operate it
+    answer: 2
+    explanation: >-
+      A missing label on equipment that should have one means the hazard is unknown. It is on the
+      "may not operate" list.
+  - id: LT3-C06-Q06
+    type: single
+    q: >-
+      The fixtures you will work on are controlled by a time clock and a lighting contactor. The time clock
+      shows OFF and the lights are off. Is the circuit de-energized?
+    choices:
+    - Yes, because the lights are off
+    - Yes, because the time clock is off
+    - >-
+      No. Time clocks and contactors are control devices; lock out the breaker or disconnect and verify
+      absence of voltage
+    - Only during daylight hours
+    answer: 2
+    explanation: >-
+      A control device can close at any moment. Only an energy-isolating device, locked out and verified,
+      gives an electrically safe work condition.
+    ref: NFPA 70E Article 120; OSHA 29 CFR 1910.333(b)
+  - id: LT3-C06-Q07
+    type: single
+    q: What is the correct order for verifying absence of voltage?
+    choices:
+    - Test the circuit, then test the meter
+    - Test the meter on a known live source, test every conductor at the point of work, then test the meter on the known source again
+    - Use a non-contact tester; if it is quiet, the circuit is dead
+    - Check the panel directory and the breaker position
+    answer: 1
+    explanation: >-
+      Live-dead-live proves the meter worked before and after the test. Non-contact testers and labels are
+      never proof of dead.
+  - id: LT3-C06-Q08
+    type: single
+    q: >-
+      A store manager asks you to replace a driver in an aisle during business hours without shutting the
+      lights off. You have not been deemed qualified for energized work. What is correct?
+    choices:
+    - Our company allows it, so you may do it with gloves
+    - >-
+      Our company allows energized lighting work in occupied buildings only for qualified, authorized
+      technicians; you look for ways to de-energize or call your supervisor
+    - OSHA always forbids work on energized lighting
+    - You may do it if the manager signs the work order
+    answer: 1
+    explanation: >-
+      The company stance covers qualified, authorized technicians, following NFPA 70E (risk assessment,
+      PPE, permit unless exempt). If you cannot lock it out and are not qualified, you do not work on it.
+    ref: Our company policy; OSHA 29 CFR 1910.333(a)(1); NFPA 70E 130.2(A)(1)
+  - id: LT3-C06-Q09
+    type: single
+    q: Under our company's dead-front rule, when may a technician remove a lighting panel's dead front?
+    choices:
+    - Any time the panel is under 480 V
+    - Never, under any circumstances
+    - Only while working under the supervision of an electrician, with the qualified-person rule, PPE and boundaries still applying
+    - When the site manager gives permission
+    answer: 2
+    explanation: >-
+      Company stance: never on your own; only under an electrician's supervision. Other companies and local
+      licensing may be stricter.
+    ref: Our company policy
+  - id: LT3-C06-Q10
+    type: single
+    q: You find a coworker collapsed beside an open fixture with wires hanging near his hand. What is your first action?
+    choices:
+    - Grab his arm and pull him away
+    - Do not touch him; shut off the power if you can do it quickly and safely, and call 911
+    - Start CPR immediately
+    - Run to get a supervisor
+    answer: 1
+    explanation: >-
+      Protect yourself first so you do not become a second victim. Then call 911 and start CPR and use an
+      AED if trained and needed.
+  - id: LT3-C06-Q11
+    type: single
+    q: A coworker was shocked, feels fine and wants to keep working. What is correct?
+    choices:
+    - He can keep working if he feels fine
+    - He should rest for 15 minutes
+    - He must be evaluated by a medical professional, because heart effects and internal burns may appear later
+    - He should report it at the end of the week
+    answer: 2
+    explanation: >-
+      Electrical injuries can affect heart rhythm and deep tissue with little visible sign. Everyone who is
+      shocked gets medical evaluation, and it is reported right away.
+  - id: LT3-C06-Q12
+    type: single
+    q: What is the right first aid for an arc-flash burn on a forearm?
+    choices:
+    - Apply ice and butter
+    - Pull off any clothing stuck to the burn
+    - Cool it with cool running water for at least 10 minutes, remove jewelry, and cover loosely with a clean dressing
+    - Pop any blisters and apply ointment
+    answer: 2
+    explanation: >-
+      Cool the burn, remove jewelry before swelling, do not remove stuck clothing, cover loosely, call 911
+      for electrical burns, and watch for shock.
+  - id: LT3-C06-Q13
+    type: single
+    q: >-
+      You must replace a driver in a fixture fed by a lighting circuit that also has an emergency battery
+      pack. Which plan applies the hierarchy of controls correctly?
+    choices:
+    - Wear insulated gloves and work with the power on
+    - >-
+      Lock out the breaker, disconnect the battery pack per the instructions, verify absence of voltage on
+      every conductor, then use a platform ladder and barricade below, with gloves and glasses last
+    - Turn off the wall switch and start work
+    - Have a coworker watch the panel so no one turns the breaker on
+    answer: 1
+    explanation: >-
+      Elimination first (isolate every source and verify), then engineering and administrative controls,
+      PPE last.
+  - id: LT3-C06-Q14
+    type: single
+    q: >-
+      Your trainer asks you to measure line voltage at a pole hand hole. Your supervisor has not deemed you
+      qualified for energized readings. What do you do?
+    choices:
+    - Take the reading carefully with a CAT III meter
+    - Use a non-contact tester instead
+    - Tell your trainer you are not qualified for it; a qualified person takes the reading while you stay outside the boundary
+    - Take the reading with the breaker off
+    answer: 2
+    explanation: >-
+      Meter readings on energized circuits are for persons the supervisor has deemed qualified, in the
+      required PPE, with a CAT-rated meter verified live-dead-live.
+    ref: Our company policy

@@ -82,16 +82,16 @@ each, that's roughly $114,000 a year — often more than the cost of a full-time
 turnover to 15% saves more than half of it.
 
 > **Tip:** Track turnover two ways: **overall** and **first-year**. First-year turnover is the best
-> measure of how well you're hiring and onboarding. Track it by source (MGR-C02) too.
+> measure of how well you're hiring and onboarding. Track it by source (the Sourcing & Screening course) too.
 
 ## Closing the Loop
 
 Retention links back to everything in this certification:
-- **Define the role honestly** (MGR-C01) so people know what they're signing up for.
-- **Source and screen** for people who want a long-term trade career (MGR-C02).
-- **Interview for evidence**, not charm (MGR-C03), **legally and fairly** (MGR-C04).
-- **Select carefully and place correctly** (MGR-C05).
-- **Onboard, mentor, develop, recognize, and listen** (MGR-C06).
+- **Define the role honestly** (the Defining the Role & the Ideal Technician course) so people know what they're signing up for.
+- **Source and screen** for people who want a long-term trade career (the Sourcing & Screening course).
+- **Interview for evidence**, not charm (the Behavior-Based Interviewing course), **legally and fairly** (the Legal & Fair Hiring course).
+- **Select carefully and place correctly** (the Reference Checks, Selection & the Offer course).
+- **Onboard, mentor, develop, recognize, and listen** (the Onboarding & Retention course).
 
 ## Key Takeaways
 - Exit interviews are best conducted by someone other than the direct supervisor, with neutral, open questions.

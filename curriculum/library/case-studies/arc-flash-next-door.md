@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talks *Arc Flash and Staying Inside Your Qualified Scope* and *Electrical Shock - How It Hurts You and How to Help*; LT4-C13 Lesson 6.
+**Source:** toolbox talks *Arc Flash and Staying Inside Your Qualified Scope* and *Electrical Shock - How It Hurts You and How to Help*; the Electrical Safety and Arc-Flash Protection, Part 2 course, lesson "Our Company's Scope Limits & Arc-Flash Lessons Learned".
 
 ## What happened
 
@@ -36,4 +36,4 @@ Our materials do not describe the utility's root cause. The lesson our company d
 
 ## Related training
 
-LT4-C13 NFPA 70E & Qualified Worker Safety (Lesson 6); LT1-C02 Lesson 4; toolbox talk *Arc Flash and Staying Inside Your Qualified Scope*
+The Electrical Safety and Arc-Flash Protection, Part 2 course, lesson "Our Company's Scope Limits & Arc-Flash Lessons Learned"; the Orientation, Safety Culture & PPE course, lesson "Electrical Shock & Arc-Flash Awareness"; toolbox talk *Arc Flash and Staying Inside Your Qualified Scope*

@@ -32,14 +32,14 @@ skin lets far more of it through (Lessons 3 and 4).
 ## De-Energize First
 
 Company policy is to **de-energize every circuit before working on it** and follow the company
-lockout/tagout procedure (LT1-C09). Keep covers on all fixtures and wiring unless they are
+lockout/tagout procedure (the Lockout/Tagout & Safe Relamping course). Keep covers on all fixtures and wiring unless they are
 removed for service by an authorized person, and only after all energy sources are isolated.
 When the lights are off for your work, bring **portable work lights** so you are not working in
 the dark.
 
 Working live is the exception, and it is not LT1 work. Only trained, qualified and authorized
 technicians work on energized systems, and only with a written safety plan approved by a
-supervisor and the company's **Energized Electrical Work Permit** (LT4-C13). If a job cannot be
+supervisor and the company's **Energized Electrical Work Permit** (the Electrical Safety and Arc-Flash Protection, Part 2 course). If a job cannot be
 locked out, you stop and call your supervisor.
 
 ## Hot Gloves: Our Company's Rule

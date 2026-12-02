@@ -37,7 +37,8 @@ overheating.
 | Occupancy/vacancy sensor | Turns lights on/off automatically | Covered in later controls courses |
 
 3-way switching is introduced here only so you can recognize it. The company guide says to
-use a 3-way diagram to trace power, **or write it up for an electrician.** At LT1, write it up.
+use a 3-way diagram to trace power, **or write it up for an electrician.** Until you have completed the 3-Way &
+4-Way Switching course, write it up.
 
 ## Receptacles
 
@@ -60,7 +61,7 @@ counts as two). Never put a 20 A receptacle on a 15 A circuit; it invites overlo
 
 ### Where special receptacles are required
 
-You do not need to memorize code sections at LT1, but know that the NEC requires:
+You do not need to memorize code sections at this level, but know that the NEC requires:
 
 - **GFCI protection** in places such as bathrooms, kitchens, outdoors, garages, and near
   sinks (2023 NEC 210.8)

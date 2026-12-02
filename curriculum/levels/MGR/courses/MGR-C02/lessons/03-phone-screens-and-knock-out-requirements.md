@@ -35,7 +35,7 @@ everyone the same way**.
 > "Do you own a car?" If driving is not part of the job, a car is not a requirement, and some
 > jurisdictions treat car ownership requirements as potentially discriminatory. Driving record
 > checks are consumer reports under the FCRA and are run after proper disclosure and authorization,
-> normally after a conditional offer. See MGR-C04.
+> normally after a conditional offer. See the Legal & Fair Hiring course.
 
 ## A Phone Screen Script
 
@@ -49,7 +49,7 @@ everyone the same way**.
    "How did you get work assignments at your most recent employer?" and "Tell me about a time the
    rules or guidelines weren't clear. What did you do?"
 6. **Pay expectations (1 min).** "What pay range are you looking for?" Share the range for the role.
-   Do not ask what they currently make (see MGR-C04).
+   Do not ask what they currently make (see the Legal & Fair Hiring course).
 7. **Their questions and next steps (2 min).**
 
 Record answers right away on the screening form.

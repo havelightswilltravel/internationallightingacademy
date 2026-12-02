@@ -13,7 +13,7 @@ video_suggestion: >
 
 ## The Lead Owns the Waste Stream
 A large retrofit removes thousands of lamps, hundreds of ballasts and a stack of old exit signs
-and batteries. LT1-C09 lesson 05 taught how to pack lamps and clean up a broken one. At LT5, you
+and batteries. The Lamp Recycling, Universal Waste and PCB Ballasts course taught how to pack lamps and clean up a broken one. At LT5, you
 are responsible for the **whole waste stream**: staging it, shipping it, documenting it and
 handing the customer proof that it was handled correctly. You also need to recognize building
 hazards that are not yours to touch.

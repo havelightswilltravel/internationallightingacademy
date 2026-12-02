@@ -58,7 +58,7 @@ There are two kinds of returns:
 
 > **Safety:** Lock out and verify absence of voltage before removing any part for return.
 > Do not pack broken lamps with returns; mercury lamps are universal waste. Damaged ballasts
-> that are leaking or may contain PCBs are not returned; they are handled per LT1-C09.
+> that are leaking or may contain PCBs are not returned; they are handled per the Lamp Recycling, Universal Waste and PCB Ballasts course.
 
 ## Documenting Part Numbers on the Work Order
 

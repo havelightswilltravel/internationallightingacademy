@@ -66,7 +66,7 @@ Don't:
 
 > **Legal:** Gaps caused by disability, pregnancy, or military service touch protected categories,
 > and some jurisdictions restrict asking about criminal history until later in the process (see
-> MGR-C04). A neutral question lets the candidate share what they choose. This is general guidance,
+> The Legal & Fair Hiring course). A neutral question lets the candidate share what they choose. This is general guidance,
 > not legal advice.
 
 ## Other Fairness Traps
@@ -82,7 +82,7 @@ Don't:
 
 For each applicant, record the grid result and the reason for advancing or not. Keep records for
 the period our company's retention policy requires (federal rules generally require at least one
-year for applications and hiring records; some laws require longer). See MGR-C04.
+year for applications and hiring records; some laws require longer). See the Legal & Fair Hiring course.
 
 ## Key Takeaways
 - Screen every application against the same grid built from must-haves.

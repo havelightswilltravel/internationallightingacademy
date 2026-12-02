@@ -44,7 +44,7 @@ Take and record readings that prove the system is healthy:
 | Supply voltage (H–N, H–G, N–G) | Fixture input | Confirms correct, stable supply |
 | Load current | Circuit, with a clamp meter | Confirms expected load; baseline for future |
 | Breaker holds | Panel | Fault cleared |
-| Light output (visual or meter) | Space | Customer expectation met (LT5-C02 covers surveys) |
+| Light output (visual or meter) | Space | Customer expectation met (the Photometry & Lighting Quality course covers surveys) |
 
 ### 5. Check for root cause
 Ask: **Did I fix why it failed?** If a driver failed from heat, did you correct the heat
@@ -56,7 +56,7 @@ All covers, lenses and wireway covers installed. Labels applied (retrofits). No 
 the ceiling or on the floor. Ceiling tiles back in place and undamaged. Waste lamps and
 ballasts packed for proper disposal.
 
-> **Safety:** Before re-energizing, follow your company's LOTO release procedure (LT1-C09):
+> **Safety:** Before re-energizing, follow your company's LOTO release procedure (the Lockout/Tagout & Safe Relamping course):
 > tools and materials removed, all guards and covers replaced, all workers clear, everyone
 > who may be affected notified, then remove **your own** lock. Never remove someone else's
 > lock.

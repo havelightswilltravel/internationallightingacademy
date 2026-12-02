@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT2-C03 Lesson 5 (past company project files).
+**Source:** the Project Readiness course (past company project files).
 
 ## What happened
 
@@ -36,4 +36,4 @@ The emergency equipment was not included in the bid, so the crew had no plan for
 
 ## Related training
 
-LT2-C03 Lessons 2 and 5; LT3-C12 Emergency & Egress Lighting
+The Project Readiness course; the Emergency & Egress Lighting course

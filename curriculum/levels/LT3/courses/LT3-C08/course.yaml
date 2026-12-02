@@ -3,7 +3,7 @@ title: 3-Way & 4-Way Switching
 order: 8
 estimated_hours: 5
 description: |
-  Explains how 3-way and 4-way switches control lighting from multiple locations: common and traveler terminals, power-to-switch and power-to-fixture layouts, 4-way switches in the traveler path, and how to draw and read a switching diagram. Teaches the company procedure for 3-way complaints — wiggle the switch arm, check connection points, trace power flow with the diagram or write it up — expanded with lockout, live-dead-live verification and de-energized continuity tracing. Also covers 3-way dimmers, smart and occupancy controls, neutral-at-switch requirements, parts ordering and when to escalate to an electrician. Uses the company 3-way switching diagram to tell legal wiring from the illegal switched-neutral layout. Company practice: LT2 learns 3-way work and troubleshoots it with a lead; LT3 and above troubleshoot 3-way circuits unsupervised.
+  Explains how 3-way and 4-way switches control lighting from multiple locations: common and traveler terminals, power-to-switch and power-to-fixture layouts, 4-way switches in the traveler path, and how to draw and read a switching diagram. Teaches the company procedure for 3-way complaints — wiggle the switch arm, check connection points, trace power flow with the diagram or write it up — expanded with lockout, live-dead-live verification and de-energized continuity tracing. Also covers 3-way dimmers, smart and occupancy controls, neutral-at-switch requirements, parts ordering and when to escalate to an electrician. Uses the company 3-way switching diagram to tell legal wiring from the illegal switched-neutral layout. Company practice: techs learn 3-way work and troubleshoot it with a lead or supervisor until signed off; signed-off techs at LT3 and above troubleshoot 3-way circuits unsupervised.
 objectives:
 - >-
   Identify common, traveler and ground terminals on 3-way and 4-way switches and verify them by continuity
@@ -296,14 +296,14 @@ quiz:
     type: single
     q: Under company practice, who troubleshoots a 3-way circuit unsupervised?
     choices:
-    - Any LT1 or LT2 tech
-    - LT3 techs and above; LT2 techs learn and troubleshoot 3-way circuits with a lead or supervisor
+    - Any tech who has finished the first level
+    - Signed-off techs at LT3 and above; techs still learning troubleshoot 3-way circuits with a lead or supervisor
     - Only licensed electricians
     - Only the customer's maintenance staff
     answer: 1
     explanation: >-
-      The company treats 3-way switching as higher-end tech work. LT2 learns it; LT3 and above troubleshoot
-      it unsupervised. Code violations may still need an electrician.
+      The company treats 3-way switching as higher-end tech work. Techs learn it with a lead or supervisor;
+      signed-off techs at LT3 and above troubleshoot it unsupervised. Code violations may still need an electrician.
     ref: LT3-C08 Lesson 1 company note
   - id: LT3-C08-Q20
     type: single

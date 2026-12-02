@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Meter First - Every Time*; LT2-C11 Lesson 5; LT3-C13 Lesson 6; LT1-C11 Lesson 5.
+**Source:** toolbox talk *Meter First - Every Time*; the Test Instruments & Measurement course, lesson "Company Field Measurements: Lessons Learned"; the Exterior, Site & Pole Lighting course, lesson "Our Company's Exterior Upgrade & Replacement Rules"; the Tools & Basic Meter Use course.
 
 ## What happened
 
@@ -39,4 +39,4 @@ The installer assumed the supply voltage was compatible instead of measuring it.
 
 ## Related training
 
-LT2-C11 Lesson 5; LT3-C13 Lesson 6; toolbox talk *Meter First - Every Time*; playbook *Exterior Wall Pack, Area Light and Pole Head Replacement*
+The Test Instruments & Measurement course, lesson "Company Field Measurements: Lessons Learned"; the Exterior, Site & Pole Lighting course, lesson "Our Company's Exterior Upgrade & Replacement Rules"; toolbox talk *Meter First - Every Time*; playbook *Exterior Wall Pack, Area Light and Pole Head Replacement*

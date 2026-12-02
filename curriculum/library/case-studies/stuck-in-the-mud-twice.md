@@ -41,4 +41,4 @@ the wheels, or a strap tied to whatever is handy) can damage the vehicle or hurt
 
 ## Related training
 
-LT1-C02 Lesson 7; LT2-C02 Lesson 4 (ground conditions); toolbox talk *Vehicle Breakdowns and Roadside Safety*
+The Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"; the Aerial Work Platforms course, lesson "Power-Line Clearances, Ground Conditions & Rescue Planning" (ground conditions); toolbox talk *Vehicle Breakdowns and Roadside Safety*

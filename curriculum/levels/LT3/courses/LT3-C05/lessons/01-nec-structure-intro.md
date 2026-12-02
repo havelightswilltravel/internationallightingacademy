@@ -24,7 +24,7 @@ instruction book, and it does not become law until a state, county or city **ado
 
 Lighting technicians are not expected to design to the code. You are expected to recognize
 when work you are doing touches the code, to avoid creating violations, and to flag
-conditions that look wrong. LT5-C03 goes deeper into the NEC articles for lighting work;
+conditions that look wrong. The NEC for Lighting Work course goes deeper into the NEC articles for lighting work;
 this lesson gives you the map.
 
 ## Structure of the Code
@@ -41,9 +41,9 @@ Three kinds of text matter:
 - **Mandatory rules** use "shall" or "shall not."
 - **Exceptions** follow a rule and describe when it does not apply or applies differently.
 - **Informational notes** explain or recommend; they are **not enforceable** on their own.
-  The 3% voltage-drop recommendation you met in LT2-C10 is an informational note.
+  The 3% voltage-drop recommendation you met in the Electrical Fundamentals II course is an informational note.
 
-## The Articles You Will Touch Most at LT2
+## The Articles You Will Touch Most at This Level
 
 | Article | Title | Why it matters to lighting work |
 |---|---|---|
@@ -53,12 +53,12 @@ Three kinds of text matter:
 | 200 | Use and Identification of Grounded Conductors | White/gray neutral identification |
 | 210 | Branch Circuits | Circuit ratings, voltage limits for luminaires, conductor identification |
 | 240 | Overcurrent Protection | Breaker and fuse rules, small-conductor protection |
-| 250 | Grounding and Bonding | EGCs, bonding (LT5-C03 covers 250 for outdoor lighting) |
+| 250 | Grounding and Bonding | EGCs, bonding (the NEC for Lighting Work course covers 250 for outdoor lighting) |
 | 300 | General Requirements for Wiring Methods | Protection, securing, boxes at splices, free conductor length |
 | 310 | Conductors for General Wiring | Conductor types, insulation, ampacity tables |
 | 314 | Boxes | Box fill, support, covers |
 | 408 | Switchboards and Panelboards | Circuit directories, panelboard rules |
-| 410 | Luminaires, Lampholders, and Lamps | Fixture installation, listing of retrofit kits (LT5-C03 covers in depth) |
+| 410 | Luminaires, Lampholders, and Lamps | Fixture installation, listing of retrofit kits (the NEC for Lighting Work course covers in depth) |
 
 ## Article 110 Highlights for Technicians
 
@@ -97,6 +97,6 @@ Several Article 110 rules affect almost every service call:
 ## Key Takeaways
 - The NEC (NFPA 70) is a minimum safety standard; it becomes law only when adopted, and the AHJ's adopted edition governs.
 - Structure: chapter → article → part → section → subdivision. "Shall" is mandatory; informational notes are not.
-- Articles 110, 210, 240, 300 and 310 cover most of what an LT2 touches; 410 covers luminaires.
+- Articles 110, 210, 240, 300 and 310 cover most of what a technician at this level touches; 410 covers luminaires.
 - Install listed equipment per its instructions (110.3(B)) and keep work neat and workmanlike.
 - Keep panelboard working space clear — 3 ft minimum depth, 30 in wide, 6½ ft high in typical cases.

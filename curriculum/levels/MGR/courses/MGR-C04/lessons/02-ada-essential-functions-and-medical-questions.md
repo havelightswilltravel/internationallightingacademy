@@ -46,7 +46,7 @@ Our trade has real physical demands, and it's fair to discuss them. The key is t
 | "Do you have any issues with heights?" | "This job requires regular work from ladders, scissor lifts, and boom lifts, often 20+ feet up. Can you perform this function, with or without reasonable accommodation?" |
 | "Are you healthy?" / "Healthy" on the checklist | Remove. List the specific functions (lifting, climbing, outdoor work up to 8 hours) instead |
 | "Any back problems?" "Ever been hurt on the job?" | Don't ask pre-offer |
-| "How many sick days did you take last year?" | "Our attendance expectations are ___. Can you meet them?" (Ask former supervisors whether attendance met expectations, excluding protected leave — see MGR-C05) |
+| "How many sick days did you take last year?" | "Our attendance expectations are ___. Can you meet them?" (Ask former supervisors whether attendance met expectations, excluding protected leave — see the Reference Checks, Selection & the Offer course) |
 | "Can you work around live electricity?" | "This job involves working near electrical equipment. We train technicians to de-energize, lock out, and verify before work, and energized work is done only by qualified persons. Are you able and willing to follow those procedures and work in that environment, with or without reasonable accommodation?" |
 
 > **Tip:** Avoid asking only some candidates to demonstrate a physical task because of how they

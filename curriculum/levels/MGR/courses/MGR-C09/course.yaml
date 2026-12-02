@@ -1,0 +1,128 @@
+code: MGR-C09
+title: "The Project Hand-Off (PHO)"
+order: 9
+estimated_hours: 3
+description: >
+  How a sold project moves from sales to operations completely, and how the operations manager turns it into a
+  plan the crew can follow. Covers why details before kickoff decide how the first night goes, the PHO package and
+  meeting agenda, catching hazards and subcontracted work at the hand-off, filling in the project specifics sheet,
+  the kickoff meeting, reading daily recaps, handling scope changes, close-out, and the lessons-learned loop back to sales.
+objectives:
+  - Explain the purpose of the Project Hand-Off and what is lost when it is skipped or rushed.
+  - Require a complete PHO package and run the hand-off meeting with a consistent agenda that ends in owned open items.
+  - Apply the hierarchy of controls at the PHO, including silica JSAs, structural welding, crane and excavation needs.
+  - Turn a PHO into a project specifics sheet, schedule, orders, load and kickoff meeting.
+  - Read daily recaps and act on production, survey changes, shortages, damage and scope requests.
+  - Close a project completely and feed lessons learned back to sales for the next PHO.
+lessons:
+  - 01-what-a-project-hand-off-is.md
+  - 02-the-pho-package-and-meeting.md
+  - 03-from-pho-to-specifics-sheet-and-kickoff.md
+  - 04-running-and-closing-the-project.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 9
+  questions:
+    - id: MGR-C09-Q01
+      type: single
+      q: What is the main purpose of the Project Hand-Off (PHO)?
+      choices:
+        - To pay the sales commission
+        - To move a sold project from sales to operations completely, including promises and details not on paper
+        - To introduce the crew to the customer
+        - To order material
+      answer: 1
+      explanation: The PHO is where everything sales knows about the job reaches operations before the crew is sent.
+    - id: MGR-C09-Q02
+      type: single
+      q: When is the best time to hold the PHO?
+      choices:
+        - The night of kickoff
+        - After the project is finished
+        - As soon as the project is sold, before material is ordered and a start date is promised, with a short confirmation before kickoff
+        - Only if the sales rep asks
+      answer: 2
+      explanation: Early hand-off lets operations change what matters; a short follow-up confirms nothing changed.
+    - id: MGR-C09-Q03
+      type: single
+      q: How often does our company expect OMs to meet with sales reps about project hand-offs?
+      choices:
+        - Once a quarter
+        - As often as PHOs require
+        - Never; sales emails the paperwork
+        - Only for projects over a set size
+      answer: 1
+      explanation: OMs meet at least weekly with leadership, with sales reps as needed, and often as PHOs require.
+      ref: Our company policy
+    - id: MGR-C09-Q04
+      type: single
+      q: At the PHO, the sales rep mentions the crew will need to core-drill concrete for new pole bases. What must be planned?
+      choices:
+        - Nothing special
+        - A JSA completed and approved by the foreman or safety supervisor before the silica-dust work
+        - Dust masks only
+        - Have the customer do the drilling
+      answer: 1
+      explanation: Any job involving silica dust needs a JSA approved by the foreman or safety supervisor.
+      ref: Our company policy; OSHA 29 CFR 1926.1153
+    - id: MGR-C09-Q05
+      type: single
+      q: A project includes setting 35-foot poles that weigh about 450 lb. How is this normally handled?
+      choices:
+        - Our boom truck lifts them
+        - We sub a crane service for poles larger than a boom truck can lift (usually 300 lb and over or 30 ft and over)
+        - The crew hand-sets them
+        - The job is declined
+      answer: 1
+      explanation: Smaller poles a boom truck can lift are usually under 300 lb and under 30 ft; larger poles go to a crane service.
+      ref: Our company policy
+    - id: MGR-C09-Q06
+      type: single
+      q: At the PHO the OM sees the bid's production rate is not realistic for a site with one freight elevator. What should the OM do?
+      choices:
+        - Say nothing and hope the crew catches up
+        - Raise it now with the sales rep and leadership, with facts and options
+        - Change the price on their own
+        - Cut the crew's breaks
+      answer: 1
+      explanation: Raise problems at the PHO, not the first night. Scope and price belong to sales and leadership.
+    - id: MGR-C09-Q07
+      type: single
+      q: Which control is highest in the hierarchy for a retrofit over a busy retail sales floor?
+      choices:
+        - Hard hats for customers
+        - Barricades and signs
+        - Scheduling the work for hours when the area is closed, so no one is under the work
+        - Telling shoppers to be careful
+      answer: 2
+      explanation: Eliminating the exposure (no public under the work) beats engineering, administrative and PPE controls.
+    - id: MGR-C09-Q08
+      type: single
+      q: While filling in the project specifics sheet, the OM cannot complete the "Hours, access and security" section. What does that mean?
+      choices:
+        - The section is optional
+        - There is an open PHO item; get the answer before kickoff
+        - The crew can find out on site
+        - Leave it blank and add a note
+      answer: 1
+      explanation: Every section maps to a PHO item; a blank section is an unanswered question.
+    - id: MGR-C09-Q09
+      type: single
+      q: On day two, the site manager asks the crew to add two fixtures in a hallway not on the survey. What is the right path?
+      choices:
+        - The crew installs them as a favor
+        - The crew writes it down and tells the OM; the OM brings it to sales to price and document the change
+        - The crew refuses and says nothing
+        - The OM approves it and bills later
+      answer: 1
+      explanation: Out-of-scope requests are written down and passed on, not just done. Scope changes go through sales.
+    - id: MGR-C09-Q10
+      type: multi
+      q: Which belong in a lessons-learned review at project close-out? (Select all that apply.)
+      choices:
+        - Did actual production match the bid, and why?
+        - What did the survey miss?
+        - What should change in the PHO package or load list for this kind of job?
+        - Which crew member should be blamed?
+      answer: [0, 1, 2]
+      explanation: The review improves the next PHO; it is about the process, not blame.

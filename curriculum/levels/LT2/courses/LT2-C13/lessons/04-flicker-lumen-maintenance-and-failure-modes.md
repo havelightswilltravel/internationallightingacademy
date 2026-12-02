@@ -35,7 +35,7 @@ some product categories.
 **Field causes of flicker:**
 1. Low-quality or failing driver (dried-out output capacitors increase ripple).
 2. Dimmer incompatibility — phase dimmers with LED drivers not designed for them (covered in
-   LT4-C02).
+   the Dimming Systems course).
 3. Dimming near the bottom of the range ("low-end" flicker).
 4. Loose connections — intermittent contact causes random flashing, not steady flicker, and can
    overheat connectors.

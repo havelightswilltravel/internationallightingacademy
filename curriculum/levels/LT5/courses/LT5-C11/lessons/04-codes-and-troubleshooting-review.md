@@ -9,7 +9,7 @@ video_suggestion: >
   and documenting root cause on a work order.
 ---
 
-## Navigating the NEC for Lighting (LT2, LT4)
+## Navigating the NEC for Lighting (LT3, LT5)
 The **NEC (NFPA 70)** is a minimum installation standard adopted (sometimes with amendments) by
 states and localities. The **Authority Having Jurisdiction (AHJ)** enforces it and has final
 say. This program references the 2023 edition; always confirm the edition adopted locally.
@@ -65,7 +65,7 @@ say. This program references the 2023 edition; always confirm the edition adopte
 | DLC | Qualified LED products and networked controls for rebates |
 | ASHRAE 90.1 / IECC | Commercial energy codes (LPD, mandatory controls) |
 
-## Power Quality Review (LT4)
+## Power Quality Review (LT5)
 - **Inrush current:** LED drivers draw a short, very high current spike at turn-on (capacitor
   charging). Many drivers on one circuit or contactor can trip breakers or weld relay contacts.
   Solutions: check manufacturer inrush data and breaker trip curves, reduce fixtures per

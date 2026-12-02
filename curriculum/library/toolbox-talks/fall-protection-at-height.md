@@ -62,4 +62,4 @@ platform - and if the ladder cannot reach, write it up for the right size lift.
 
 - OSHA 29 CFR 1910.28 and 1910.140 (general industry), 29 CFR 1926.501-502 (construction)
 - ANSI/ASSP Z359 fall protection code; ANSI A92.22/A92.24 (MEWPs)
-- Program courses: LT1-C04 Ladders & Fall Protection; LT2-C02 Aerial Work Platforms
+- Program courses: the Ladders & Fall Protection course; the Aerial Work Platforms course

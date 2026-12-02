@@ -2,10 +2,183 @@ code: LT3-C02
 title: Installation Tools
 order: 2
 estimated_hours: 3
-status: to be written
 description: >-
-  Tools for installing fixtures: step bits, hole saws, knockout punches, fish tape and rods, anchors and
-  toggles, stud and joist finders, cutting ceiling tile and drywall cleanly. From here on, techs are expected
-  to invest in the tools their work needs; there is no required list.
-objectives: []
-lessons: []
+  Teaches the tools a technician uses to install new fixtures: step bits, hole saws and knockout punches
+  for clean, correctly sized holes; stud and joist finders and fish tape and rods for finding structure
+  and getting wire through closed walls and ceilings; and anchors, toggles and ceiling supports matched to
+  the material and the load. It covers cutting ceiling tile and drywall cleanly in occupied spaces, and
+  the hazards of each tool, including hidden wiring, silica dust and falling fixtures. From this level on
+  there is no required tool list: technicians are expected to invest in the tools their work needs.
+objectives:
+- Select and safely use a step bit, hole saw or knockout punch for a given hole size and material
+- Locate framing and hidden services before drilling or cutting, and keep bored holes within NEC edge distances
+- Fish cable through a wall or ceiling as a planned two-person task, choosing a nonconductive tool near energized parts
+- Choose and set an anchor that matches the material and the fixture's load, and support ceiling fixtures to code and specification
+- Cut ceiling tile and drywall openings cleanly, protecting the customer's space and stopping for suspect materials
+- Apply the silica JSA rule and the red-tag and cord rules to installation tools
+- Plan an installation's tools and worst-case needs before leaving the shop
+lessons:
+- 01-making-holes-step-bits-hole-saws-and-knockout-punches.md
+- 02-finding-structure-and-fishing-wire.md
+- 03-anchors-toggles-and-supporting-fixtures.md
+- 04-clean-cuts-in-ceilings-and-walls-and-building-your-kit.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT3-C02-Q01
+    type: single
+    q: You need a 7/8 in hole in a fixture housing for a 1/2 in whip connector. Which tool is the best choice?
+    choices:
+    - A 1/2 in twist drill bit
+    - A step bit or knockout punch, checked against the actual connector
+    - A 6 in hole saw
+    - A jab saw
+    answer: 1
+    explanation: >-
+      Trade size is not hole size: a 1/2 in connector needs about a 7/8 in hole. Step bits and knockout
+      punches cut clean holes in thin housings.
+  - id: LT3-C02-Q02
+    type: single
+    q: You are drilling a small fixture housing on the bench. What is the right way to hold it?
+    choices:
+    - Hold it firmly in your free hand
+    - Have your helper hold it
+    - Clamp it or hold it in a vise
+    - Brace it against your leg
+    answer: 2
+    explanation: >-
+      When a bit catches, the drill or the part spins. Clamping is an engineering control that keeps your
+      hands out of it.
+  - id: LT3-C02-Q03
+    type: single
+    q: >-
+      A deep-scan stud finder shows no "live AC" where you plan to cut a wall opening. What should you do
+      next?
+    choices:
+    - Cut the full opening; the scanner proved there is no wire
+    - Make a small inspection hole and look inside before cutting the full opening
+    - Use a steel fish tape to feel for wires
+    - Turn the scanner off and back on until it agrees
+    answer: 1
+    explanation: >-
+      AC detection is only a hint and misses many cables. Treat cavities as live until you have looked.
+  - id: LT3-C02-Q04
+    type: single
+    q: >-
+      You must bore a hole in a wood stud for a cable, but the hole will be only 3/4 in from the face of
+      the stud. What does the NEC require?
+    choices:
+    - Nothing; any hole is fine
+    - A steel plate at least 1/16 in thick to protect the cable from nails and screws
+    - Wrapping the cable in electrical tape
+    - Notching the stud deeper
+    answer: 1
+    explanation: >-
+      NEC 300.4(A) requires 1-1/4 in from the nearest edge, or a steel plate at least 1/16 in thick.
+  - id: LT3-C02-Q05
+    type: single
+    q: >-
+      You need to fish wire through a conduit that runs past an open box with circuits that may be
+      energized. Which tool is the better choice?
+    choices:
+    - Steel fish tape, because it pushes farther
+    - Nylon or fiberglass fish tape
+    - A coat hanger
+    - Any tool, as long as you wear leather gloves
+    answer: 1
+    explanation: >-
+      Steel fish tape is conductive. Near possibly energized parts use a nonconductive tape or rods, and
+      lock out what you can.
+  - id: LT3-C02-Q06
+    type: single
+    q: Which anchor belongs in solid concrete for a heavy bracket, but not in hollow block?
+    choices:
+    - Spring toggle
+    - Plastic expansion anchor
+    - Wedge anchor
+    - Self-drilling drywall anchor
+    answer: 2
+    explanation: >-
+      Wedge anchors expand against solid concrete. In hollow block they have nothing to grip.
+  - id: LT3-C02-Q07
+    type: single
+    q: When you size an anchor for a fixture, which load figure do you use?
+    choices:
+    - The ultimate (failure) load
+    - The allowable (working) load for the material you are in, compared with the fixture's weight and forces
+    - The heaviest load on the package, whatever the material
+    - Any figure, as long as you use two anchors
+    answer: 1
+    explanation: >-
+      The ultimate load is where the anchor fails. Use the allowable load for the actual material, and
+      account for the whip, wind and vibration.
+  - id: LT3-C02-Q08
+    type: single
+    q: >-
+      You will drill eight holes in a concrete block wall to mount wall packs. What does our company
+      require before the work starts?
+    choices:
+    - Nothing beyond safety glasses
+    - A dust mask for everyone, which replaces any other control
+    - A job safety analysis completed and approved by the foreman or safety supervisor, with dust controls such as extraction
+    - A permit from the city
+    answer: 2
+    explanation: >-
+      Drilling concrete and block creates silica dust. Any job involving silica dust needs a JSA approved
+      by the foreman or safety supervisor.
+  - id: LT3-C02-Q09
+    type: single
+    q: Where may you hang a new pendant fixture above a suspended ceiling?
+    choices:
+    - From the sprinkler pipe, which is strong
+    - From the HVAC duct
+    - From the building structure with hardware rated for the weight
+    - From the ceiling grid's hanger wires
+    answer: 2
+    explanation: >-
+      Never hang fixtures from pipes, ducts, conduit or the ceiling's own support wires. Support from
+      structure with rated hardware, per the instructions and specification.
+  - id: LT3-C02-Q10
+    type: single
+    q: >-
+      You are about to cut an opening in a textured ceiling in an older building. You do not know what the
+      texture is made of. What do you do?
+    choices:
+    - Cut it with a hole saw and vacuum the dust
+    - Wet it down and cut slowly
+    - Do not cut, sand or break it; stop and call your supervisor
+    - Wear a dust mask and cut
+    answer: 2
+    explanation: >-
+      Older ceiling textures, tiles and joint compound can contain asbestos. Leave suspect material
+      undisturbed and call.
+  - id: LT3-C02-Q11
+    type: multi
+    q: >-
+      You and a helper will cut in six downlights in an occupied office tonight. Which belong in your plan
+      before you leave the shop? (Select all that apply.)
+    choices:
+    - The hole saw size from the downlight's template, plus spare blades
+    - Plastic sheeting and a vacuum
+    - What your helper does while you cut each opening
+    - Deciding whether to look above the ceiling once you see it
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Tools, protection and the helper's tasks are planned before you leave. Looking above the ceiling
+      before cutting is not optional; it is part of every cut.
+  - id: LT3-C02-Q12
+    type: single
+    q: Your cordless drill's charger has a cracked case and gets hot. What do you do?
+    choices:
+    - Tape the crack and keep using it
+    - Red-tag it and remove it from service until it is repaired or replaced
+    - Cut off the cord and recycle the wire
+    - Use it only outdoors
+    answer: 1
+    explanation: >-
+      All failed equipment except extension cords is red-tagged and removed from service. Failed cords
+      have both ends cut off and the wire recycled.

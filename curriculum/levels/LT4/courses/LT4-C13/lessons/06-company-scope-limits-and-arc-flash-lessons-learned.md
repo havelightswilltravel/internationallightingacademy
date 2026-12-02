@@ -29,7 +29,7 @@ A safety meeting once showed a video of a worker at medium-voltage switchgear. T
 message was blunt: **we do not have the protection for this, so never put yourself in that
 position.** If lighting you need is fed from equipment outside your scope, stop, photograph the
 label and call your supervisor. Which breakers and disconnects lighting technicians may operate
-is listed in LT3-C04 Lesson 5 (company policy, pending confirmation); qualified technicians
+is listed in the Breakers & Overcurrent Protection for Technicians course, lesson "Which Breakers and Disconnects You May Operate" (company policy, pending confirmation); qualified technicians
 should know that list so they can back it up on site.
 
 > **Company stance; your company decides its own.** At our company, a technician working under the supervision of an electrician may remove a panel's dead front and replace a breaker. Other companies may set a stricter rule, and local licensing may require more; follow your company's written policy. Opening a panel is energized-work exposure: the qualified-person rule, PPE and approach boundaries still apply.

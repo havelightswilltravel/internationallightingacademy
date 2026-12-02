@@ -78,7 +78,7 @@ When ordering parts for an incandescent or halogen fixture, record:
 - **Fixture:** manufacturer, catalog number, IC or non-IC, can size (4 in, 5 in, 6 in)
 - **Dimmer:** wattage rating and lamp-type compatibility
 
-Parts sourcing in detail is taught in LT2-C12.
+Parts sourcing in detail is taught in the Parts Knowledge & Sourcing course.
 
 ## Disposal
 
@@ -88,7 +88,7 @@ Parts sourcing in detail is taught in LT2-C12.
   before putting them in the trash. Never leave broken quartz in a customer's wastebasket
   unwrapped.
 - **Do not mix lamp types.** Fluorescent, CFL and HID lamps contain mercury and go to
-  universal waste (LT1-C09). Keep incandescent and halogen lamps out of the universal waste
+  universal waste (the Lamp Recycling, Universal Waste and PCB Ballasts course). Keep incandescent and halogen lamps out of the universal waste
   boxes and keep mercury lamps out of the trash.
 - **LED lamps and electronic retrofit parts** may be recycled as electronics where programs
   exist; follow company policy.

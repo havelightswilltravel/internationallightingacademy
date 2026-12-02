@@ -45,7 +45,7 @@ for a while and then fail, overheat, or flicker.
 
 1. **Plan.** Confirm compatibility for every fixture type in the job. Fixtures that look
    the same may have different ballasts.
-2. **Lock out or follow the company relamping procedure** (LT1-C09). Many companies require
+2. **Lock out or follow the company relamping procedure** (the Lockout/Tagout & Safe Relamping course). Many companies require
    lockout for all relamping in 277 V fixtures.
 3. **Remove fluorescent lamps** and manage them as universal waste.
 4. **Inspect sockets.** Replace cracked, loose or heat-damaged sockets with the same type
@@ -99,7 +99,7 @@ Key points:
   listed together for dimming)
 - Very cold or very hot environments outside the tube's rating
 - Fixtures with fluorescent emergency ballasts — compatibility with TLEDs must be confirmed;
-  usually a different emergency solution is needed (LT3-C12)
+  usually a different emergency solution is needed (the Emergency & Egress Lighting course)
 
 ## Key Takeaways
 - Type A TLEDs run on the existing fluorescent ballast — no wiring, no fixture modification.

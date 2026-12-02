@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Distracted and Defensive Driving*; LT1-C02 Lesson 7; LT2-C02 Lesson 8.
+**Source:** toolbox talk *Distracted and Defensive Driving*; the Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety"; the Aerial Work Platforms course, lesson "Bucket Trucks, Scissor Floors & Lift Lessons Learned".
 
 ## What happened
 
@@ -37,4 +37,4 @@ Our lift trucks carry the bucket and a step platform hanging off the front. They
 
 ## Related training
 
-LT1-C02 Lesson 7 (company vehicles and driving safety); LT2-C02 Lesson 8; toolbox talk *Distracted and Defensive Driving*
+The Orientation, Safety Culture & PPE course, lesson "Company Vehicles & Driving Safety" (company vehicles and driving safety); the Aerial Work Platforms course, lesson "Bucket Trucks, Scissor Floors & Lift Lessons Learned"; toolbox talk *Distracted and Defensive Driving*

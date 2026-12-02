@@ -22,7 +22,7 @@ Luminaires, lampholders and **retrofit kits** must be **listed**. Combined with 
 listed equipment according to its instructions), this means:
 
 - A retrofit kit must be listed (UL 1598C for luminaire retrofit kits) and installed **exactly per its
-  instructions**, including applying the required retrofit labels (LT2-C09).
+  instructions**, including applying the required retrofit labels (the LED Retrofit Fundamentals course).
 - Field modifications not covered by a listed kit's instructions can void the listing.
 
 ## Locations (410.10)

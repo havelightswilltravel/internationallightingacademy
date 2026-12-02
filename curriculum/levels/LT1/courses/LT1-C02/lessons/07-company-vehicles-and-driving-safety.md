@@ -70,7 +70,7 @@ single trip can cross a state line. Ask your supervisor before towing anything u
 - **Bucket and lift trucks:** the bucket and step platform **hang off the front** and grab things
   when you turn the wheel and when you back up. One of our lift trucks was totaled this way.
   Watch your swing, and **use an observer to back whenever possible.** Stow the jib before you
-  drive (LT2-C02).
+  drive (the Aerial Work Platforms course).
 - **Parking:** set the parking brake every time; trucks over 15,000 lb GVW are also **chocked**.
   Cone off the area around bucket and lift trucks at the job. Equipment left near a road overnight
   needs lights or reflectors.
@@ -127,7 +127,7 @@ roll, or makes a roadside repair that should have waited.
    free it, call for a proper tow. Do not let a passer-by yank the truck out with a chain or strap
    tied to whatever is handy; a strap or hook that lets go can kill.
 7. **Lift truck with the boom stuck up:** stay in the basket and use the manufacturer's emergency
-   lowering, then call. Never climb out of an elevated basket (LT2-C02).
+   lowering, then call. Never climb out of an elevated basket (the Aerial Work Platforms course).
 8. **Document it:** location, what happened, photos, and the note on your pull sheet.
 
 The toolbox talk *Vehicle Breakdowns and Roadside Safety* and the case studies *Engine Died in
@@ -153,7 +153,7 @@ send help or make decisions quickly.
   engine about 10 minutes an hour for heat, **with the exhaust pipe clear of snow and a downwind
   window cracked** to prevent carbon monoxide poisoning. Keep moving your arms and legs.
 
-LT1-C05 Lesson 4 covers slips at the van door and other winter work hazards.
+The Working Safely in Heat, Cold & with Hazardous Materials course, lesson "Winter Work - Slips, Lifts, Ladders, Vehicles & Batteries" covers slips at the van door and other winter work hazards.
 
 > **Safety:** A vehicle is a tool like any other. If the DVIR finds a defect, if the brake
 > controller will not set, or if the road is beyond what the truck is equipped for, stop and

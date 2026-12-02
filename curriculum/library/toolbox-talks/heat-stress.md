@@ -7,7 +7,7 @@ last_reviewed: 2026-11-09
 review_interval_months: 12
 ---
 
-> **DRAFT - pending SME review.** See LT1-C05 for the full heat and cold course.
+> **DRAFT - pending SME review.** See the Working Safely in Heat, Cold & with Hazardous Materials course for the full heat and cold course.
 
 *Toolbox talk (about 10 minutes) - adapted from our company's May safety meetings.*
 
@@ -60,4 +60,4 @@ cold water and ice, and call the supervisor.)
 
 - OSHA Heat Illness Prevention resources (osha.gov/heat) and the OSHA-NIOSH Heat Safety Tool app
 - NIOSH Criteria for a Recommended Standard: Occupational Exposure to Heat and Hot Environments (2016)
-- Program courses: LT1-C05 (heat and cold stress)
+- Program courses: the Working Safely in Heat, Cold & with Hazardous Materials course (heat and cold stress)

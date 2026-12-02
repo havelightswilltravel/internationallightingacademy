@@ -62,7 +62,7 @@ blue light to other colors.
 - **Instant on**, with no warm-up or restrike delay.
 - Directional light, which means less is wasted inside the fixture.
 - No mercury; many LED products are easier to dispose of than lamps containing mercury.
-- Good dimming and control capability (LT3).
+- Good dimming and control capability (the Dimming Systems course).
 
 ### LED Components You Will Hear About
 
@@ -78,14 +78,14 @@ blue light to other colors.
 | Form | Description |
 |---|---|
 | Screw-in and pin-based LED lamps | Replace incandescent, halogen, and CFL lamps; driver built in |
-| **Tubular LED (TLED)** | Replace fluorescent tubes; several types with different wiring (LT2-C09) |
-| Retrofit kits | Replace the guts of an existing fixture (LT2-C09) |
+| **Tubular LED (TLED)** | Replace fluorescent tubes; several types with different wiring (the LED Retrofit Fundamentals course) |
+| Retrofit kits | Replace the guts of an existing fixture (the LED Retrofit Fundamentals course) |
 | Integrated LED fixtures | Entire new fixture with LEDs and driver built in |
 | Corn-cob / HID replacement lamps | Replace HID lamps in existing fixtures; usually require ballast bypass |
 
 > **Safety:** Some LED tubes and HID replacement lamps require **rewiring the fixture to bypass the
 > ballast**. This changes the fixture and must follow the product instructions and labeling
-> requirements. At LT1, **never install a TLED or LED retrofit lamp without your supervisor's
+> requirements. Until you have completed the LED Retrofit Fundamentals course, **never install a TLED or LED retrofit lamp without your supervisor's
 > direction**; installing the wrong type in a fixture can create shock and fire hazards.
 
 ## Quick Comparison

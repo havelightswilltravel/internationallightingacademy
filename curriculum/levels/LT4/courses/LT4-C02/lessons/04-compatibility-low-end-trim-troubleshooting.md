@@ -19,7 +19,7 @@ Before touching anything, figure out what kind of system you have:
 | Violet and gray wires at fixtures and control | 0–10V |
 | Two-wire bus labeled DA, a DALI power supply, addressed drivers | DALI |
 | XLR or RJ45 data cable, color-changing fixtures, start addresses | DMX |
-| Wireless/networked wall stations, gateways | Networked lighting controls (LT4) |
+| Wireless/networked wall stations, gateways | Networked lighting controls (the Networked Lighting Controls course) |
 
 Then read the **driver label** and the **control label** — they must speak the same language.
 A 0–10V driver on a phase dimmer will not dim (and the phase dimmer may damage it). A DALI
@@ -52,7 +52,7 @@ driver gets a signal below what it can handle, and you see:
 
 **Raising the low-end trim** until every fixture on the zone stays stable at the bottom
 setting usually fixes these. **High-end trim** limits maximum output — sometimes used to save
-energy or reduce glare (and in some energy-code "tuning" applications, covered in LT4).
+energy or reduce glare (and in some energy-code "tuning" applications, covered in the Energy Codes & Standards course).
 
 ### General low-end trim procedure (follow the dimmer manufacturer's steps)
 1. Confirm compatibility first — trim can't fix the wrong product.
@@ -65,7 +65,7 @@ energy or reduce glare (and in some energy-code "tuning" applications, covered i
 7. Exit adjustment mode and record the setting on the work order.
 
 ## Systematic Dimming Troubleshooting
-Use the LT2-C16 method: verify, gather information, isolate, fix, verify, document.
+Use the method from the Troubleshooting Methodology course: verify, gather information, isolate, fix, verify, document.
 
 | Complaint | First checks | Typical fixes |
 |---|---|---|

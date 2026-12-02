@@ -40,7 +40,7 @@ Sensor technology matters:
 2. **Is there useful daylight?** Windows, skylights, clerestories, and how deep it reaches.
 3. **What tasks happen here?** One task or many? Do people need to dim for screens or meetings?
 4. **What do safety and code require?** Egress paths, stairs, areas with machinery, and the
-   adopted energy code's mandatory controls (see LT4-C09 lesson 03).
+   adopted energy code's mandatory controls (see the Energy Codes & Standards course, lesson "Mandatory Lighting Controls").
 5. **What will annoy people?** Lights going off on someone sitting still, lights coming on for
    someone walking past the door, sudden jumps in level.
 

@@ -14,7 +14,7 @@ video_suggestion: >
 - Occupancy sensor cables to power packs (often 3-conductor, 22 AWG or similar).
 - 0–10V dimming pairs.
 - Low-voltage wall stations to relay panels.
-- DALI buses, DMX data, and networked control cables (LT4).
+- DALI buses, DMX data, and networked control cables (the Dimming Systems and Networked Lighting Controls courses).
 - Photocell and sensor inputs to lighting control panels.
 
 Most of these are **Class 2** circuits: the power source (power pack, controller, driver) is
@@ -92,7 +92,7 @@ Good documentation is what makes the next service call fast:
 > **Safety:** Low-voltage control work is almost always next to line-voltage circuits in the same
 > ceiling, fixture or panel. Apply LOTO to the line-voltage circuits in the work area and verify
 > absence of voltage before opening junction boxes, power packs, luminaires or panels. Use ladder
-> safety from LT1-C04 — most control wiring is done overhead.
+> safety from the Ladders & Fall Protection course — most control wiring is done overhead.
 
 ## Spot-the-Mistake Checklist (common field errors)
 - Sensor cable pulled into the same conduit as a 277V branch circuit.

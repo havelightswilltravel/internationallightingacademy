@@ -60,7 +60,7 @@ Most programs share rules that directly affect field work:
 - **Pre- and post-inspections** may be performed. Inspectors count fixtures and compare to the
   application.
 - **Old equipment must be removed** (and disposed of properly – universal waste and PCB ballast rules
-  from LT1-C09 still apply).
+  from the Lockout/Tagout & Safe Relamping course still apply).
 - **Quantities and models must match** the approved application exactly.
 
 ## What the Field Tech Contributes
@@ -89,7 +89,7 @@ Annual kWh saved = (existing W − new W) × quantity × annual hours ÷ 1,000
 
 Example: replace 100 fixtures at 112 W with 45 W LED troffers, operating 4,000 h/yr:
 (112 − 45) × 100 × 4,000 ÷ 1,000 = **26,800 kWh/yr**. At an example electricity rate of $0.14/kWh (made up for this example), that is about **$3,752 per year**
-before controls savings. Payback and ROI calculations are covered in LT5-C04.
+before controls savings. Payback and ROI calculations are covered in the Lighting Audits, Project Planning & Estimating course.
 
 ## Key Takeaways
 - DLC publishes the SSL and NLC Qualified Products Lists used by most utility incentive programs.

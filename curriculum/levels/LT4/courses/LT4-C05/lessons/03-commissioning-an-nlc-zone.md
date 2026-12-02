@@ -14,7 +14,7 @@ video_suggestion: >
 A zone is commissioned when it has been **programmed, calibrated, functionally tested and
 documented** so that it operates exactly as the sequence of operations (SOO) says. "The lights come
 on" is not commissioning. Formal building commissioning (the Cx process, owner training and the
-commissioning authority's role) is covered in LT5. This lesson is the technician's hands-on
+commissioning authority's role) is covered in the Commissioning & Functional Testing course. This lesson is the technician's hands-on
 procedure for a single zone – the core of skill LT4-S10.
 
 ## Before You Start
@@ -95,7 +95,7 @@ settings, test results, open issues, your name and date.
 
 - **Device will not join:** confirm power, reset per manufacturer, check for a previous network
   claim, check range/hops to the gateway.
-- **Lights flicker at low end:** raise low-end trim; confirm driver/controller compatibility (LT4-C02).
+- **Lights flicker at low end:** raise low-end trim; confirm driver/controller compatibility (the Dimming Systems course).
 - **Lights do not turn off:** check sensor sensitivity and HVAC airflow (ultrasonic/microphonic
   false triggers), schedule overrides, and whether another zone is holding them on.
 
