@@ -7,15 +7,31 @@ typical_duration_months: 5
 description: |
   A Lighting Technician II moves from helper to technician. The level opens with a Job Mindset refresher, then trains the technician on aerial work platforms (after the employer's authorized training and familiarization on each model) and on getting ready for project work. The technician learns the light sources and fixtures in service every day (incandescent and halogen, fluorescent, HID and LED), LED retrofits including Type B ballast-bypass conversions with proper labeling, LED technology and drivers, and our company's repair-or-replace decision guide. The technician also learns the AC power systems lighting runs on (120/208V and 277/480V wye), confident and safe use of a DMM and clamp meter, parts identification and sourcing, truck stock and defective-equipment handling, job-site photography, the professional associations of the lighting industry, and a systematic, documented troubleshooting method. An LT2 works on routine lighting service calls with decreasing supervision. Meter readings on energized circuits are taken only after the supervisor has deemed the technician qualified for the task, with the required PPE, and a dead front is removed only under an electrician's supervision (company stance).
 outcomes:
-- 'Perform MEWP pre-use and workplace inspections and operate a MEWP within manufacturer and ANSI A92 requirements after authorized training and familiarization'
-- 'Prepare for and work a retrofit or fixture-replacement project from a project specifics sheet'
-- 'Identify incandescent, halogen, fluorescent, HID and LED sources, fixtures, ballasts and drivers, and diagnose their common failures'
-- 'Perform UL Type A, B and C TLED and retrofit-kit installations per manufacturer instructions, including socket selection and required labeling'
-- 'Select and install a matching LED driver or replacement fixture, and apply our company''s repair-or-replace decision guide'
-- 'Explain single-phase and three-phase wye systems and predict the voltage between any two conductors on a 120/208V or 277/480V system'
-- 'Select an appropriately rated meter and safely measure voltage, current, resistance and continuity on lighting circuits, as a qualified person for energized readings'
-- 'Identify and source the correct replacement part, keep truck stock, red-tag defective equipment and take useful job-site photos'
-- 'Troubleshoot a non-working fixture or circuit using a systematic method (verify, isolate, half-split, repair, verify the fix, document)'
+- >-
+  Perform MEWP pre-use and workplace inspections and operate a MEWP within manufacturer and ANSI A92 requirements
+  after authorized training and familiarization
+- Prepare for and work a retrofit or fixture-replacement project from a project specifics sheet
+- >-
+  Identify incandescent, halogen, fluorescent, HID and LED sources, fixtures, ballasts and drivers, and
+  diagnose their common failures
+- >-
+  Perform UL Type A, B and C TLED and retrofit-kit installations per manufacturer instructions, including
+  socket selection and required labeling
+- >-
+  Select and install a matching LED driver or replacement fixture, and apply our company's repair-or-replace
+  decision guide
+- >-
+  Explain single-phase and three-phase wye systems and predict the voltage between any two conductors
+  on a 120/208V or 277/480V system
+- >-
+  Select an appropriately rated meter and safely measure voltage, current, resistance and continuity on
+  lighting circuits, as a qualified person for energized readings
+- >-
+  Identify and source the correct replacement part, keep truck stock, red-tag defective equipment and
+  take useful job-site photos
+- >-
+  Troubleshoot a non-working fixture or circuit using a systematic method (verify, isolate, half-split,
+  repair, verify the fix, document)
 requirements:
   course_pass_score: 80
   final_exam:
@@ -367,77 +383,6 @@ skills:
     Identifies the failed component, states that a fresh lamp is installed with any new ballast kit, and
     documents readings and escalates a repeat fuse failure
 - code: LT2-S11
-  title: Lead a pre-task safety and planning brief for an assigned task
-  category: Safety
-  critical: true
-  description: >-
-    Given an assigned lighting task (real or a realistic scenario such as a relamp in an occupied store,
-    a parking lot pole light at night, a high-bay retrofit from a scissor lift, an emergency ballast change
-    or attic work), the technician leads the crew's pre-task brief without prompting, covering hazards,
-    controls in hierarchy order, training and authorization, the whole sequence, next steps, material
-    and equipment, and stop points (LT1-C01).
-  equipment:
-  - work order or project specifics sheet for the task
-  - access to the work area or photos and a description of it
-  - the crew (or the evaluator acting as the crew)
-  criteria:
-  - States the task and what done looks like, and walks or describes the work area before the brief
-  - >-
-    Names the hazards for each step, including electrical, falls, falling objects, the public or traffic,
-    stored energy (emergency batteries, capacitors), environment (heat, cold, weather, attic) and materials
-    (lamps, PCB ballasts)
-  - >-
-    Chooses controls for each hazard in hierarchy order (elimination, substitution, engineering, administrative,
-    PPE) and explains why PPE is not the first choice; never offers "be careful" as a control
-  - >-
-    Confirms that each person is trained and authorized for their part (for example lift operation) and
-    states that the task stops and the supervisor is called if anyone is not
-  - >-
-    Sequences the whole task from arrival to closeout, including lockout and live-dead-live verification,
-    testing, cleanup, recycling and paperwork
-  - >-
-    States the next steps after the task and what material and equipment are needed and where they will
-    be staged
-  - >-
-    Identifies what is likely to change during the task (opening time, traffic, weather, darkness, other
-    trades) and how the crew will adjust
-  - States clearly when the crew would stop work and who would be called
-  - Asks the crew for questions and answers or escalates them before work starts
-- code: LT2-S12
-  title: Forecast and keep the crew productive on a live job
-  category: Work Practices
-  critical: false
-  description: >-
-    On a live job of at least half a shift with a trainer or crew, the evaluator observes the technician
-    thinking ahead, keeping people, equipment and material moving, asking questions, stepping back to
-    check course, keeping pace safely and reacting to a change in the surroundings (LT1-C01).
-  equipment:
-  - a live multi-fixture job (service or project) with at least one other crew member
-  - the work order or project specifics sheet
-  criteria:
-  - >-
-    When asked at any point, states the current step and the next several steps, and the material and
-    equipment each needs
-  - >-
-    Stages fixtures, kits, ladders and material ahead of need so no one waits, and preps the next area
-    while equipment is moving
-  - >-
-    Is never idle; when about to be idle, says so and takes a useful backlog task (recycle, kits, cleanup,
-    counts)
-  - >-
-    Identifies at least one labor, equipment or material bottleneck and removes it or reports it to the
-    lead
-  - Tracks material counts and calls for material before it runs out
-  - Asks specific, well-timed questions, including questions that verify what they think they know
-  - >-
-    Steps back at least twice during the task to check safety, quality, pace and flow, and corrects course
-  - >-
-    Keeps up with the crew's pace without shortening lockout, verification, ladder, lift or barricade
-    steps
-  - >-
-    Notices a change in the surroundings (people, vehicles, power, weather), calls it out to the crew,
-    adjusts work practices or speed, and re-checks the affected hazards and controls
-- code: LT2-S13
   title: Replace and match an LED driver
   category: LED Systems
   critical: true
@@ -475,3 +420,74 @@ skills:
     and no exposed copper
   - Restores power, verifies full output and full dimming range, and checks for flicker
   - Documents the replacement (old and new part numbers, settings) on the work order
+- code: LT2-S12
+  title: Make and explain the repair-or-replace call on field scenarios and gather the office information
+  category: Service
+  critical: false
+  description: |
+    On three field scenarios chosen by the evaluator (real fixtures on a job or at the shop, or photo scenarios), the technician diagnoses or accepts the stated failure, makes the repair-or-replace call using our company's decision guide (interior and exterior LED drivers, HID up to and over 400 W, aging fluorescent and notes, sign HO lamps, discontinued, costly, delicate and critical fixtures), explains the rule behind it, and gathers the information and photos the office needs. At least one scenario must be a "the office decides" case and one must involve a critical fixture or an all-old-technology site.
+  equipment:
+  - service vehicle with standard stock (or a list of it)
+  - phone or tablet with camera and the service-order software (or a practice work order)
+  - tape measure
+  - lockout kit
+  - CAT-rated meter (voltage reading taken by a qualified person)
+  - three evaluator-selected fixtures or photo scenarios
+  criteria:
+  - >-
+    Confirms what failed and how it was confirmed before choosing a fix, and reads the service-order notes
+    for the site
+  - >-
+    Names the hazards of the task and chooses controls in hierarchy order, starting with lockout and verification
+  - >-
+    States the correct call for each scenario (repair, replace from the vehicle, convert, or gather info
+    for the office) and explains the company rule that applies
+  - >-
+    Checks that a vehicle part or fixture really is a replacement (matching specs, wattage limit, mounting,
+    emergency rating, measured voltage) before choosing it
+  - >-
+    For office-decides cases, gathers information on both the failed part and the fixture - readable label
+    photos, complete model and part numbers, wattage, mounting, location, matching-fixture count and emergency
+    features
+  - >-
+    Obtains line voltage measured with a meter by a qualified person (or states who will take it) and
+    never copies it from a label or panel schedule
+  - Takes a full-elevation photo, a mounting photo and a wiring photo before disconnecting anything
+  - >-
+    On an all-old-technology site with no notes, asks (role-played) the site manager about an upgrade
+    quote and records a decline with the date, directions for future service and the manager's name, flagged
+    for sales follow-up in 3 to 6 months
+  - >-
+    For a critical fixture, offers the site manager parts or a fixture from a less critical location and
+    records an agreed plan before leaving
+  - Writes a clear, factual note in the service-order software that someone who was not there can act
+    on
+- code: LT2-S13
+  title: Complete the daily stock sheet, identify replacement parts and red-tag defective equipment
+  category: Service
+  critical: false
+  description: |
+    At the end of a service day (or a simulated day of three work orders), the technician completes the daily stock sheet by our company's current method, matches failed parts to replacements from vehicle stock by their label specs, and handles a piece of defective equipment and a failed extension cord the way our company requires.
+  equipment:
+  - daily stock sheet (paper or the current digital method)
+  - three work orders or practice service orders
+  - failed sample parts with labels (lamp, ballast or driver, socket, photocell)
+  - vehicle standard stock or a parts shelf
+  - red "DO NOT USE" tags
+  - a defective ladder or tool and a failed extension cord (training samples)
+  - cutters
+  criteria:
+  - Records job time and travel by service order and initials each non-job entry
+  - >-
+    Lists every part used by service order with exact descriptions and quantities that match the work
+    orders
+  - Records shortages and vehicle and equipment concerns, and turns the sheet in by the current method
+  - >-
+    Photographs and reads each failed part's label and selects the replacement that matches every spec
+    (including voltage, base or socket type, output current and lamp count)
+  - Tells shunted from non-shunted sockets, testing a loose socket for continuity when unsure
+  - >-
+    Fills in and attaches a red tag at the defect, removes the equipment from service and reports it to
+    the supervisor
+  - Cuts both ends off the failed extension cord and places the wire in copper recycling
+  - Names the hazards of handling and storing the parts and chooses controls in hierarchy order

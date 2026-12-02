@@ -77,7 +77,7 @@ guardrails. Always check the manufacturer's clearance chart for your exact equip
 
 ### Harness Basics
 
-- **Inspect before every use** (step-by-step in Lesson 5 and skill LT1-S07).
+- **Inspect before every use** (step-by-step in Lesson 5 and skill LT1-S09).
 - **Fit:** back D-ring centered between the shoulder blades, chest strap at mid-chest, leg
   straps **snug** (a flat hand, about three fingers, fits under them), no twisted webbing.
 - **Use the back (dorsal) D-ring** for fall arrest. Our company recommends it in almost all

@@ -7,15 +7,32 @@ typical_duration_months: 5
 description: |
   The LT4 Senior Lighting Technician works independently on complex commercial and industrial lighting systems and is the go-to technician when a problem crosses the line between the luminaire, the branch circuit and the controls. The level opens with a Job Mindset refresher, then covers dimming systems, lighting controls, contactors, relays and lighting control panels, networked lighting controls, refrigerated case lighting, neon and cold-cathode signage, LED signage and specialty LED systems, and energy codes and standards. It adds the technician's role in sales: basic utility incentive programs and spotting upgrade opportunities to hand to a sales rep. Senior technicians apply structured root-cause analysis to intermittent and system-level failures, use large tools such as the rotary hammer and wire tugger, and do only very minor welding when deemed qualified (nothing structural is welded in house). LT4 technicians are trained as NFPA 70E qualified persons for the specific lighting tasks they are authorized to perform and apply the company's energized work rules and Energized Electrical Work Permit. All work is performed under the company's electrical safety program (OSHA 29 CFR 1910 Subpart S / 1926 Subpart K, NFPA 70E) and within the scope permitted by state and local licensing rules.
 outcomes:
-- 'Identify the dimming method a system uses (forward phase, reverse phase, 0-10V, DALI, DMX) and troubleshoot compatibility, wiring and low-end problems'
-- 'Install, wire and troubleshoot occupancy sensors, photocells, time clocks, relays, contactors and lighting control panels, keeping Class 2 control wiring separated from power wiring'
-- 'Commission, program and verify a networked lighting control (NLC) zone, including sensor timeouts, trim, daylight calibration and BMS handoff documentation'
-- 'Service refrigerated case lighting, neon and cold-cathode signs and LED sign systems safely'
-- 'Explain the lighting requirements of ASHRAE 90.1, the IECC and California Title 24, and determine whether a retrofit triggers code compliance'
-- 'Recognize upgrade opportunities, gather the information sales and utility incentive programs need, and ask the site manager whether a sales rep may quote an upgrade'
-- 'Apply a structured root-cause analysis to intermittent and system-level lighting failures and document the findings and corrective action'
-- 'Perform shock and arc-flash risk assessments, establish an electrically safe work condition and complete the company Energized Electrical Work Permit as an NFPA 70E qualified person for authorized lighting tasks, escalating work reserved for licensed electricians'
-- 'Use large tools (rotary hammer, wire tugger) with silica-dust controls and a JSA, and weld only minor, non-structural items when deemed qualified'
+- >-
+  Identify the dimming method a system uses (forward phase, reverse phase, 0-10V, DALI, DMX) and troubleshoot
+  compatibility, wiring and low-end problems
+- >-
+  Install, wire and troubleshoot occupancy sensors, photocells, time clocks, relays, contactors and lighting
+  control panels, keeping Class 2 control wiring separated from power wiring
+- >-
+  Commission, program and verify a networked lighting control (NLC) zone, including sensor timeouts, trim,
+  daylight calibration and BMS handoff documentation
+- Service refrigerated case lighting, neon and cold-cathode signs and LED sign systems safely
+- >-
+  Explain the lighting requirements of ASHRAE 90.1, the IECC and California Title 24, and determine whether
+  a retrofit triggers code compliance
+- >-
+  Recognize upgrade opportunities, gather the information sales and utility incentive programs need, and
+  ask the site manager whether a sales rep may quote an upgrade
+- >-
+  Apply a structured root-cause analysis to intermittent and system-level lighting failures and document
+  the findings and corrective action
+- >-
+  Perform shock and arc-flash risk assessments, establish an electrically safe work condition and complete
+  the company Energized Electrical Work Permit as an NFPA 70E qualified person for authorized lighting
+  tasks, escalating work reserved for licensed electricians
+- >-
+  Use large tools (rotary hammer, wire tugger) with silica-dust controls and a JSA, and weld only minor,
+  non-structural items when deemed qualified
 requirements:
   course_pass_score: 80
   final_exam:
@@ -561,3 +578,106 @@ skills:
   - >-
     States company rules that hot panel work is never done alone and requires a supervisor-approved written
     plan before starting
+- code: LT4-S15
+  title: Drill concrete anchor holes with a rotary hammer and silica controls
+  category: Large Tools
+  critical: true
+  description: |
+    Plans and drills anchor holes in concrete or masonry with a rotary hammer under an approved JSA, controlling silica dust with a shroud and extractor, checking for embedded hazards, and cleaning holes and the area without dry sweeping or compressed air.
+  equipment:
+  - SDS-plus or SDS-max rotary hammer with side handle and depth rod
+  - dust shroud and dust extractor with high-efficiency filter
+  - HEPA vacuum and hole-cleaning brush
+  - carbide bits sized to the anchor maker's instructions
+  - approved JSA for the job
+  - anchors and their installation instructions
+  - safety glasses or goggles, face shield for overhead work, hearing protection, gloves, hard hat
+  - barricades and cones
+  criteria:
+  - >-
+    Shows the JSA completed and approved by the foreman or safety supervisor before drilling and explains
+    whether it requires a respirator
+  - >-
+    Checks drawings and the site for post-tensioned slab markings, embedded conduit and rebar, and states
+    when a scan or approval is required
+  - Inspects the tool, cord, shroud, extractor filter and hose, and red-tags any defect
+  - Selects the bit size and sets the depth rod from the anchor maker's instructions
+  - Barricades the area below and names the hazards and controls in hierarchy order
+  - >-
+    Drills with the extractor running, both hands on the tool and a braced stance, and releases the trigger
+    and stops when the bit binds or hits metal
+  - Cleans each hole with the extractor or HEPA vacuum as the anchor instructions direct
+  - Cleans up with the HEPA vacuum, with no dry sweeping or compressed air
+- code: LT4-S16
+  title: Set up a wire tugger and pull conductors
+  category: Large Tools
+  critical: true
+  description: |
+    With scope confirmed by the supervisor, locks out the raceway's circuits, sets up a capstan wire tugger with a rated rope, swivel, grip and mounting, and completes a pull with a feeder, radio communication and correct body position.
+  equipment:
+  - capstan wire tugger with foot switch and mounting kit
+  - rated pulling rope, sheaves, swivel and pulling grip
+  - pulling lubricant compatible with the insulation
+  - reel stands
+  - two radios
+  - LOTO kit and CAT III meter with proving unit
+  - cones, tape, labels and electrical tape
+  - work gloves, safety glasses, hard hat, high-visibility vest
+  criteria:
+  - >-
+    Confirms with the supervisor that pulling wire is within our scope at the location, and states the
+    run length, bends, conductor size and the maker's pulling limit
+  - Locks out and verifies every circuit in the raceway and boxes and barricades open hand holes
+  - Inspects the puller, rope, swivel, grip and mounting, and red-tags any defect
+  - Makes up a smooth, staggered, taped pulling head with the swivel installed and bushings in place
+  - Mounts the puller as the manual shows and wraps the capstan with the specified number of wraps
+  - Performs a radio check and agrees on go, slow and stop with the feeder
+  - >-
+    Tails the rope with steady tension while standing to the side of the rope's line, hands back from
+    the capstan, and never steps over the loaded rope
+  - Stops immediately for a rope overlap, a sudden increase in pull or a stop call, and finds the cause
+  - >-
+    Leaves the required conductor length, tapes and labels the ends, and inspects the conductors for damage
+- code: LT4-S17
+  title: Rig and stand a pole with a boom truck (two-person crew)
+  category: Rigging
+  critical: true
+  description: |
+    As the rigger and signal person on a two-person crew, checks the anchor base, secures and unloads the pole, rigs it with a rated sling and shackle, and stands, lands, plumbs and secures it before the load is released, keeping everyone out of the fall zone.
+  equipment:
+  - pole spec sheet and drawings
+  - tape measure and level
+  - rated web sling (6, 8 or 10 ft), rated screw-pin anchor shackle, edge protectors
+  - dry non-conductive tag line
+  - rated ratchet straps and overhang flag
+  - boom truck with a trained, qualified (and where required, certified) operator
+  - boom lift for sling removal, harness and lanyard
+  - cones and caution tape
+  - wrenches for anchor nuts
+  criteria:
+  - >-
+    Checks the anchor bolt pattern, projection and threads against the pole spec sheet, confirms concrete
+    cure, conduit, wire and grounding, and stops on any mismatch
+  - >-
+    Estimates the assembled pole weight and confirms it is within the sling, shackle and boom truck load
+    chart, or identifies the job as a crane-service pole
+  - >-
+    Leads a pre-lift talk covering weight, rigging, overhead lines (20 ft for the boom truck unless voltage
+    is confirmed), roles, signals, the fall zone and worst cases, naming controls in hierarchy order
+  - Barricades a fall zone larger than the pole is tall
+  - >-
+    Inspects and releases ratchet straps one at a time with the pole blocked, and never uses a strap to
+    lift
+  - >-
+    Chokes the sling above the center of gravity with edge protection, pin through the sling eye and bow
+    on the running part, and attaches the tag line to the butt
+  - >-
+    Gives standard signals, controls the butt with the tag line from outside the fall zone during tip-up,
+    and never stands or reaches under the load
+  - >-
+    Guides the base plate onto the bolts with the tag line or flat palms on the shaft, lands it on the
+    leveling nuts and installs washers and nuts while the boom holds the load
+  - >-
+    Plumbs the pole on two faces and tightens the nuts per the maker's instructions before the load is
+    released
+  - Removes the sling from a boom lift while tied off to the platform anchor, never by climbing the pole

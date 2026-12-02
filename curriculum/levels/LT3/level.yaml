@@ -7,15 +7,28 @@ typical_duration_months: 5
 description: |
   The Lighting Technician III works with limited supervision on the circuits and systems around the luminaire. The level opens with a Job Mindset refresher and installation tools, then covers outlets and switches, breakers and overcurrent protection, branch circuits, wiring methods and panelboards, electrical safety and arc-flash awareness, print reading, 3-way and 4-way switching, track and low-voltage lighting, data and communications cabling, emergency and egress lighting, and exterior, site and pole lighting. It also prepares the technician for traffic, public-area and night work, industrial and high-security customer sites, rigging and pole light removal, and explaining energy and maintenance savings to customers. An LT3 can install and test emergency lighting to NFPA 101 requirements, troubleshoot photocell- and contactor-controlled site lighting, inspect poles and bases, and assess a tripping breaker without entering the panel. A technician may remove a dead front or swap a branch breaker only under an electrician's supervision (company stance), never works on main breakers, switchgear or medium voltage, and escalates work local law reserves for licensed electricians. Once certified, an LT3 can be assigned most single-trade lighting service calls on their own and can guide an LT1 on routine tasks.
 outcomes:
-- 'Replace switches and receptacles de-energized, and wire and troubleshoot 3-way and 4-way switching'
-- 'Explain breaker and fuse ratings and types, and assess a tripping-breaker complaint without entering the panel'
-- 'Identify branch-circuit components, conductors and wiring methods, read panel schedules and lighting plans, and make code-conscious splices and fixture connections'
-- 'Recognize shock and arc-flash boundaries, labels and PPE categories, and know when work must be de-energized'
-- 'Service track, low-voltage and landscape lighting, and terminate and test data cabling used by lighting controls'
-- 'Install emergency drivers and battery units correctly, and perform and document NFPA 101 monthly 30-second and annual 90-minute emergency lighting tests'
-- 'Troubleshoot exterior, site and pole lighting, including photocontrols, pole and base condition, underground circuits and ground faults in wet locations'
-- 'Set up traffic control and work safely at night, on public sites and on industrial and high-security sites, and rig and remove a pole light by company procedure'
-- 'Explain energy and maintenance savings to a customer using example rates'
+- Replace switches and receptacles de-energized, and wire and troubleshoot 3-way and 4-way switching
+- >-
+  Explain breaker and fuse ratings and types, and assess a tripping-breaker complaint without entering
+  the panel
+- >-
+  Identify branch-circuit components, conductors and wiring methods, read panel schedules and lighting
+  plans, and make code-conscious splices and fixture connections
+- >-
+  Recognize shock and arc-flash boundaries, labels and PPE categories, and know when work must be de-energized
+- >-
+  Service track, low-voltage and landscape lighting, and terminate and test data cabling used by lighting
+  controls
+- >-
+  Install emergency drivers and battery units correctly, and perform and document NFPA 101 monthly 30-second
+  and annual 90-minute emergency lighting tests
+- >-
+  Troubleshoot exterior, site and pole lighting, including photocontrols, pole and base condition, underground
+  circuits and ground faults in wet locations
+- >-
+  Set up traffic control and work safely at night, on public sites and on industrial and high-security
+  sites, and rig and remove a pole light by company procedure
+- Explain energy and maintenance savings to a customer using example rates
 requirements:
   course_pass_score: 80
   final_exam:
@@ -729,3 +742,144 @@ skills:
   - >-
     Turns in a sheet complete enough for the office to quote without a return trip, with customer details
     kept on the work order only
+- code: LT3-S20
+  title: Cut in and support a new fixture using installation tools
+  category: Wiring
+  critical: true
+  description: |
+    In a training mock-up or on a supervised job, plans and performs a new fixture installation: locates structure and hidden services, makes clean, correctly sized openings and holes, sets anchors or supports matched to the material and load, and leaves the area clean. Wiring connections are evaluated separately; the circuit is locked out and verified dead whenever conductors are present.
+  equipment:
+  - stud and joist finder
+  - inspection mirror or camera and flashlight
+  - step bit, hole saw with arbor, or knockout punch set
+  - jab saw, oscillating tool or circle cutter
+  - anchors, toggles, clips and support hardware for the mock-up material
+  - cordless drill with side handle; hammer drill with dust extraction for masonry
+  - safety glasses, gloves
+  - LOTO kit and CAT III 600 V or higher meter
+  - plastic sheeting and vacuum
+  - fixture with installation instructions and template
+  criteria:
+  - >-
+    Before starting, names the hazards of the task (hidden wiring or pipes, energized conductors, falling
+    fixture, dust, overhead drilling) and states controls in hierarchy order, with PPE last
+  - Lists the tools, supports and worst-case parts needed for the job before starting work
+  - >-
+    Locates framing and checks the cavity through an inspection hole or from above before cutting or drilling,
+    and stops if older material may contain asbestos
+  - >-
+    Locks out and verifies absence of voltage live-dead-live before drilling or cutting into any box or
+    fixture that contains conductors
+  - >-
+    Selects the right tool and size (step bit, hole saw or knockout punch) from the fitting or template,
+    clamps or supports the work, and deburrs metal edges
+  - Cuts the ceiling or wall opening to the template, just big enough, with clean edges
+  - >-
+    Selects an anchor or support rated for the material and the fixture's weight, drills the correct hole
+    size, cleans it and sets it to the instructions; states the silica JSA rule if drilling masonry
+  - >-
+    Supports the fixture to the instructions (listed clips to grid, support to structure where required),
+    never from pipes, ducts or conduit, and confirms it is secure with a tug test
+  - >-
+    Protects the customer's space, cleans up as the work progresses and inspects the finished work from
+    the floor
+- code: LT3-S21
+  title: Fish cable through a closed wall or ceiling as a two-person team
+  category: Wiring
+  critical: false
+  description: |
+    With a partner, routes a cable from a drop ceiling to a new wall opening (or through a conduit run) without opening finishes, choosing the right fishing tool and keeping both people productive.
+  equipment:
+  - fiberglass fish rods and a nonconductive fish tape
+  - stud finder, flashlight and inspection mirror or camera
+  - drill with spade or auger bit or flex bit
+  - electrical tape and pulling lubricant
+  - old-work box and jab saw
+  - LOTO kit and meter
+  criteria:
+  - Plans the route, the roles (feed and pull) and how the team will communicate before starting
+  - Locks out and verifies absence of voltage in any box that will be opened
+  - Checks the cavity for blocking, insulation, other cables and pipes before drilling or pushing rods
+  - >-
+    Chooses a nonconductive tape or rods near possibly energized parts, and explains why steel tape is
+    kept away from them
+  - >-
+    Keeps any bored hole at least 1-1/4 in from the framing edge or states that a steel plate is required
+  - Attaches the cable to the rod or tape with a smooth, taped joint that will not snag
+  - Pulls on a count without kinking or damaging the cable, leaving enough length at each end
+  - States a plan B (alternate route or surface raceway) to agree with the lead if the route is blocked
+- code: LT3-S22
+  title: Prepare a lighting takeoff and question list from a tenant improvement drawing set
+  category: Print Reading
+  critical: false
+  description: |
+    Using a sanitized T.I. drawing set (cover sheet, electrical demolition plan, reflected ceiling plan, lighting plan, fixture schedule and panel schedule), prepares a field takeoff for one area and a written list of conflicts and questions for the lead, then confirms the circuit information in the field or mock-up.
+  equipment:
+  - sanitized T.I. drawing set (paper or PDF)
+  - specification sections for lighting, if provided
+  - architectural scale or scale app
+  - highlighters or PDF markup tool
+  - takeoff and question list form
+  - flashlight
+  criteria:
+  - Uses the sheet index to find every sheet needed and states the current revision of each
+  - >-
+    Lists the existing fixtures to be removed, to remain and to be relocated in the assigned area from
+    the electrical demolition plan and its notes
+  - >-
+    Identifies circuits that leave the work area or feed egress lighting and explains why they must be
+    confirmed before any shutdown or cut
+  - >-
+    Reads the reflected ceiling plan for ceiling type, height and grid, and states how the ceiling type
+    affects mounting and tools
+  - >-
+    Counts new fixtures by type from the lighting plan and matches each type to the fixture schedule (voltage,
+    mounting, controls)
+  - >-
+    Identifies the panel and circuit for each new fixture group, and whether each breaker is new, existing
+    or spare
+  - >-
+    States the field steps before tying in to an existing "spare" breaker: confirm it is truly spare,
+    lock out, verify absence of voltage live-dead-live, then update the directory and redlines
+  - >-
+    Writes at least one conflict or question in RFI-ready form (question, sheet and location, field condition,
+    suggested solution, impact)
+  - >-
+    Plans the worst case for the area (a breaker that is not spare, a fixture that does not fit the ceiling)
+    before work starts
+- code: LT3-S23
+  title: Plan and set up a parking-lot work zone for night work
+  category: Safety
+  critical: true
+  description: |
+    For an assigned exterior job in a parking lot or drive lane (pole light or wall pack), plans and sets up the work zone, lighting and crew roles, and explains when the job would require street traffic control or must stop.
+  equipment:
+  - service vehicle with beacons
+  - cones with retroreflective collars, caution tape or barricades, signs
+  - ANSI/ISEA 107 Class 2 or 3 high-visibility apparel
+  - work lights (area light and headlamps) with GFCI-protected power
+  - lift or ladder for the task
+  - LOTO kit and meter
+  criteria:
+  - >-
+    Names the hazards (traffic, public under the work, poor visibility, glare, energized photocontrol
+    circuits, weather, fatigue) and states controls in hierarchy order, starting with keeping the crew
+    out of traffic
+  - Lists the cones, signs, lights, hi-vis and crew roles the job needs before leaving the shop
+  - >-
+    States our traffic rule: follow the MUTCD; if the truck must park in the street, the required traffic
+    control must be in place, or the truck does not park there
+  - Parks the vehicle to shield the work with beacons on, out of fire lanes
+  - >-
+    Cones and barricades the truck, the lift or ladder and the full drop zone, leaving a clear path for
+    drivers and walkers
+  - >-
+    Aims work lights at the task and path, away from traffic, and checks the zone from a driver's approach
+  - >-
+    Wears clean, closed Class 2 or 3 hi-vis and assigns a spotter when the lift moves or traffic is close
+  - >-
+    States that the circuit is locked out at the breaker, not the photocontrol, and that meter readings
+    on energized circuits are for qualified persons only
+  - >-
+    Secures equipment and lowers the ladder whenever the zone is left, and states the critical-fixture
+    rule before leaving the site

@@ -41,7 +41,7 @@ requirements:
     time_limit_minutes: 90
   min_ojt_hours: 400          # verified on-the-job hours logged at this level (0 = none)
 skills:                       # hands-on skills; every one must be signed off by an evaluator
-  - code: LT1-S01             # <LEVEL>-S<NN>
+  - code: LT1-S03             # <LEVEL>-S<NN>
     title: Inspect, select and don PPE for a lighting service call
     category: Safety
     critical: true            # critical skills must be passed with zero safety deviations

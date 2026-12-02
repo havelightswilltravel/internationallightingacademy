@@ -11,11 +11,13 @@ tracks:
       skill demonstrations — not by tenure.
     levels: [LT1, LT2, LT3, LT4, LT5]
   - code: MANAGEMENT
-    title: Manager Module — Hiring & Retention
+    title: Manager Module — Hiring & Retention and Operations Leadership
     kind: standalone          # not part of the technician grade ladder
     audience: staff           # open to company admins and evaluators/supervisors
     description: >
       For managers and supervisors. How to define the role, find and screen candidates, run structured
       behavior-based interviews with the company interview kits, hire fairly and legally, and onboard and
-      retain great technicians. Complete it before interviewing candidates.
+      retain great technicians (Part A), and how to run operations: work order workflows, project hand-offs,
+      scheduling, purchasing, inventory, fleet and lifts, planning, quality and safety visits (Part B).
+      Complete Part A before interviewing candidates.
     levels: [MGR]

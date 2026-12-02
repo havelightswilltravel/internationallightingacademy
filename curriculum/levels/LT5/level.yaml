@@ -7,14 +7,30 @@ typical_duration_months: 4
 description: |
   The Master Lighting Technician is the highest grade in the program and the senior field leader on lighting work. The level opens with a Job Mindset refresher, then covers photometry and lighting quality, the NEC for lighting work, lighting audits, project planning and estimating, commissioning and functional testing, power quality and advanced electrical problems, leadership, mentoring and crew safety, emerging lighting technology, LED-era maintenance and retrofit or replacement planning, and sign installation. An LT5 technician can take a lighting project from walk-through to owner turnover with minimal supervision, troubleshoot complete systems (power, drivers, controls, emergency lighting) using a disciplined method, lead crews safely and mentor the next generation of technicians, while escalating work reserved for licensed electricians, structural welding and anything outside company policy. Completion requires a comprehensive certification exam covering LT1 through LT5 and an evaluator-reviewed capstone project.
 outcomes:
-- 'Perform an illuminance survey, compare results to IES recommendations, and explain glare, uniformity and BUG ratings'
-- 'Locate and apply NEC requirements for luminaires, switches, outdoor lighting, grounding, signs and emergency systems, recognizing that the AHJ-adopted edition governs'
-- 'Conduct a lighting audit and produce a retrofit scope, material takeoff, labor estimate and simple payback analysis'
-- 'Commission lighting controls using written functional performance tests, document results, resolve deficiencies and train the owner'
-- 'Diagnose harmonics, LED inrush, voltage drop and multiwire branch circuit problems using true-RMS instruments and calculations'
-- 'Plan and lead a lighting job end to end, deliver toolbox talks and mentor technicians to documented skill sign-off'
-- 'Explain the capabilities, limits and safety considerations of emerging lighting technologies to customers and crews'
-- 'Plan maintenance, retrofit and replacement for LED-era facilities, and install signs from permit drawings to final test'
+- >-
+  Perform an illuminance survey, compare results to IES recommendations, and explain glare, uniformity
+  and BUG ratings
+- >-
+  Locate and apply NEC requirements for luminaires, switches, outdoor lighting, grounding, signs and emergency
+  systems, recognizing that the AHJ-adopted edition governs
+- >-
+  Conduct a lighting audit and produce a retrofit scope, material takeoff, labor estimate and simple payback
+  analysis
+- >-
+  Commission lighting controls using written functional performance tests, document results, resolve deficiencies
+  and train the owner
+- >-
+  Diagnose harmonics, LED inrush, voltage drop and multiwire branch circuit problems using true-RMS instruments
+  and calculations
+- >-
+  Plan and lead a lighting job end to end, deliver toolbox talks and mentor technicians to documented
+  skill sign-off
+- >-
+  Explain the capabilities, limits and safety considerations of emerging lighting technologies to customers
+  and crews
+- >-
+  Plan maintenance, retrofit and replacement for LED-era facilities, and install signs from permit drawings
+  to final test
 requirements:
   course_pass_score: 80
   final_exam:
@@ -636,3 +652,73 @@ skills:
     Assembles a customer closeout folder with shipping papers, certificates of recycling or disposal and
     quantities
   - Zero safety deviations
+- code: LT5-S21
+  title: Survey a site and verify the documents for a sign install
+  category: Signage
+  critical: false
+  description: |
+    Before install day, checks the sign permit, approved drawing, structural details, landlord criteria and pattern against the sign and the site, surveys the wall, power, access, overhead lines and the public, and produces a plan with worst cases.
+  equipment:
+  - sign permit, approved drawing, structural details and installation pattern
+  - tape measure and level
+  - phone camera
+  - work order or survey form
+  criteria:
+  - >-
+    Confirms with the supervisor what our company may do at the location under local licensing, permit
+    and inspection rules
+  - >-
+    Checks the permit, drawing revision, structural details, landlord approval and listing against the
+    sign
+  - Measures the location and compares height, centerline and size with the drawing
+  - >-
+    Identifies the wall type and what is behind it, and flags any mismatch with the drawing to the office
+  - >-
+    Locates the power source and the planned sign disconnect and confirms the circuit status with the
+    electrician
+  - >-
+    Identifies access, overhead lines, pedestrian and vehicle traffic, and names hazards and controls
+    in hierarchy order
+  - >-
+    Lists the people, lifts, rigging, anchors, sealants and parts needed, plus at least three worst cases
+    and who to call for each
+  - Photographs the wall, power location, access and overhead lines and attaches them to the work order
+- code: LT5-S22
+  title: Install a wall sign or channel letters
+  category: Signage
+  critical: true
+  description: |
+    Installs a raceway or direct-mounted sign as the approved drawings specify, with an approved JSA for masonry drilling, rated lifting and rigging, sealed penetrations, a lockable sign disconnect, a full test and complete photo documentation.
+  equipment:
+  - approved drawing, pattern and anchor instructions
+  - rotary hammer with shroud, dust extractor and HEPA vacuum
+  - specified anchors, brackets and sealant
+  - boom lift, harness and lanyard
+  - rated slings, shackles, spreader bar and tag line, or other rated lifting equipment as planned
+  - LOTO kit
+  - barricades, cones and traffic control as required
+  - phone camera and work order
+  criteria:
+  - >-
+    Barricades the work area and load path, inspects the lift and rigging, and leads a pre-lift talk naming
+    hazards and controls in hierarchy order
+  - Shows the approved JSA before drilling masonry and drills with dust controls
+  - >-
+    Levels and centers the pattern, marks mounting and wire holes, and installs anchors to the maker's
+    hole size, depth, cleaning and torque
+  - >-
+    Lifts sections with equipment rated to lift loads (never a MEWP used as a crane), with a tag line,
+    one signal person and nobody under the load
+  - Secures all fasteners while the lifting equipment still holds the section, then releases it
+  - >-
+    Seals every penetration with the specified sealant, uses sleeved and sealed wire and conduit entries,
+    keeps drain holes at the bottom and open, and makes no roof penetration without approval
+  - >-
+    Confirms the sign disconnect opens all hot conductors and is within sight or lockable, and keeps power
+    supplies accessible
+  - >-
+    Powers up following lockout removal steps, tests every section, sets and records the timer or photocell,
+    and checks at night where possible
+  - >-
+    Takes before, anchor, sealed-penetration, disconnect and finished day and night photos, completes
+    the work order, cleans up and walks the customer through the disconnect and controls

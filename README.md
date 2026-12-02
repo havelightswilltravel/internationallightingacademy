@@ -46,10 +46,11 @@ interview kits. The archived electrical courses (24 courses, 95 lessons) are not
 |---|---|
 | **Launch tracker** (living checklist of every open item, including the publishing gate) | https://claude.ai/artifact/X7gXNQZDJYAivq8jQWX2PZ |
 | Publishing gate (record in the repo) | [`docs/LAUNCH_CHECKLIST.md`](docs/LAUNCH_CHECKLIST.md) |
-| Program Index tool (every course, lesson and skill; Get Help) | https://claude.ai/artifact/PZ2HcPm76rwMmi2X8BD3WS |
-| Curriculum review site | https://claude.ai/artifact/YJhfNMe3qtws53ZXBzp7Ss |
+| **Course Review** (current layout, every lesson and quiz in order, flags and reviewed marks; rebuild with `scripts/program-index/build_reader.py`) | https://claude.ai/artifact/2SQJBCek8BY4LDTP3kMnBD |
+| Program Index tool (every course, lesson and skill; Get Help; still shows the pre-December layout) | https://claude.ai/artifact/PZ2HcPm76rwMmi2X8BD3WS |
+| Curriculum review site (earlier version) | https://claude.ai/artifact/YJhfNMe3qtws53ZXBzp7Ss |
 | Program layout for team review | [`docs/Lighting Program Layout - Team Review.xlsx`](docs/) |
-| Training video list | [`docs/Training Video List.xlsx`](docs/) |
+| Training video list (November 24 layout; to be re-keyed to the new course codes) | [`docs/Training Video List.xlsx`](docs/) |
 | Show me module: flashing pole light (playable sample) | https://claude.ai/artifact/KeMrtGXT3uQGrb1eovMb7s |
 | Discussion items | [`docs/discussions/`](docs/discussions/README.md) |
 

@@ -3,7 +3,7 @@ title: Print Reading I
 order: 7
 estimated_hours: 8
 description: |
-  Introduces construction drawings for lighting work: how a drawing set is organized, title blocks, revisions, scales and notes; lighting plan symbols, switch subscripts, emergency fixture notation and homerun circuiting; fixture schedules, catalog numbers, submittals and Division 26 specifications; and panel schedules, load totals, redlines and as-builts — so a technician can locate fixtures, controls and circuits from the plans and confirm them safely in the field.
+  This course teaches you to read the construction drawings and specifications used on lighting jobs, from a single tenant suite to a new building. It covers how a drawing set is organized, title blocks, revisions, scales and notes; lighting plan symbols, switch subscripts, emergency fixture notation and homerun circuiting; fixture schedules, catalog numbers, submittals and Division 26 specifications; and panel schedules, load totals, redlines and as-builts. Two lessons apply these skills to tenant improvement (T.I.) and ground-up projects: demolition plans, reflected ceiling plans, circuiting to existing panels, site lighting, details, addenda, revisions and RFIs, and as-builts. The goal is a technician who can locate fixtures, controls and circuits from the plans, spot conflicts before the crew reaches them, and confirm every circuit safely in the field.
 objectives:
 - Navigate a drawing set using discipline letters, the sheet index, title blocks and revision markings
 - >-
@@ -14,11 +14,19 @@ objectives:
   installation
 - Locate a fixture's panel, circuit, breaker and phase from the plans and panel schedule
 - Record field changes as redlines and correct panel directories
+- >-
+  Read a tenant improvement set, including the electrical demolition plan, reflected ceiling plan, lighting
+  plan and existing panel schedule, and confirm existing circuits in the field before tying in
+- >-
+  Use a ground-up set's site lighting plans, details and specifications, work only from the current set,
+  give clear RFI facts, and record as-builts for hidden and underground work
 lessons:
 - 01-drawing-set-basics.md
 - 02-lighting-plan-symbols.md
 - 03-fixture-schedules-and-specifications.md
 - 04-panel-schedules-and-redlines.md
+- 05-tenant-improvement-drawing-sets.md
+- 06-ground-up-projects-addenda-rfis-and-as-builts.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
@@ -209,3 +217,88 @@ quiz:
     explanation: >-
       Fixture schedules describe type, product, source, voltage, watts, mounting, driver/dimming and notes.
       Interrupting ratings belong on panel schedules.
+  - id: LT3-C07-Q16
+    type: single
+    q: >-
+      On a tenant improvement job, which sheet tells you which existing fixtures are to be removed, which stay
+      and which are relocated?
+    choices:
+    - The fixture schedule
+    - The electrical demolition plan
+    - The structural plan
+    - The photometric plan
+    answer: 1
+    explanation: >-
+      The electrical demolition plan shows existing work and what happens to it: remain, remove or relocate.
+      Its legend and notes define the markings.
+  - id: LT3-C07-Q17
+    type: single
+    q: >-
+      The architect's reflected ceiling plan shows a fixture centered in a tile, but the electrical lighting
+      plan shows it 2 ft away, where a duct now sits. What do you do?
+    choices:
+    - Follow the electrical plan, because it is your discipline
+    - Follow the RCP and move the duct
+    - >-
+      Do not choose yourself; note the conflict with the location and a photo, and tell your lead, who may
+      send an RFI
+    - Install it halfway between the two
+    answer: 2
+    explanation: >-
+      The RCP sets location and the lighting plan sets circuiting; when they disagree, the design team
+      decides through your lead, often by RFI.
+  - id: LT3-C07-Q18
+    type: single
+    q: >-
+      A T.I. plan says to connect the new suite lighting to "LP-1, circuit 23 (existing spare)." What do you
+      do before connecting?
+    choices:
+    - Connect it; the drawing says it is spare
+    - Check the panel directory and connect if it also says spare
+    - >-
+      Confirm in the field that the breaker is truly spare and unloaded, lock out and verify absence of
+      voltage live-dead-live, then connect and update the directory and redlines
+    - Turn the breaker on to see what lights up
+    answer: 2
+    explanation: >-
+      T.I. drawings are often based on old records, and a "spare" may feed another tenant. Confirm in the
+      field, lock out and verify, then document.
+  - id: LT3-C07-Q19
+    type: single
+    q: What is an addendum?
+    choices:
+    - A change or clarification to the bid documents issued during bidding, before the contract is signed
+    - A contractor's written question to the engineer
+    - The final record drawings given to the owner
+    - A field note written on the lighting plan
+    answer: 0
+    explanation: >-
+      Addenda are issued during bidding. During construction, changes come by revisions, bulletins or ASIs,
+      RFI answers and change orders.
+  - id: LT3-C07-Q20
+    type: single
+    q: A pendant fixture on the lighting plan has a callout bubble reading "4/E5.02". What does it mean?
+    choices:
+    - Four fixtures on circuit E5-02
+    - Detail 4 on sheet E5.02
+    - Revision 4 issued on May 2
+    - Panel E5, circuit 4
+    answer: 1
+    explanation: Detail bubbles give the detail number over the sheet number where the detail is drawn.
+  - id: LT3-C07-Q21
+    type: multi
+    q: >-
+      On a ground-up project, which items should be recorded on the as-built drawings? (Select all that
+      apply.)
+    choices:
+    - Underground conduit routes and hand hole locations, dimensioned from fixed points such as a building corner
+    - Poles that were moved from their drawn locations
+    - Final circuit and panel numbers, including homerun changes
+    - The crew's hours for each area
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      As-builts record what was actually installed, especially hidden and underground work. Labor hours
+      belong on time records, not drawings.

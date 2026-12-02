@@ -7,15 +7,34 @@ typical_duration_months: 5
 description: |
   The Lighting Technician I is a new team member who works under the direct supervision of a trainer, qualified technician or electrician. The level opens with the Foundation course (safety first, ownership and work ethic, the hierarchy of controls and the Job Mindset), then builds the safety base every later level stands on: safety culture and PPE, first aid and emergency response, ladders and fall protection, heat, cold and hazardous materials, lamp recycling and PCB ballasts, public-site and biological hazards, attics and crawl spaces, and lockout/tagout. The technician also learns tools and basic meter use, company vehicles, trailers and load securement, professionalism, customer service and work orders, and electrical fundamentals. An LT1 performs de-energized relamping and supervised ballast replacement, works as the ground person and helper on a crew, and completes accurate work orders. An LT1 is not a qualified person for energized electrical work, does not operate aerial lifts, never performs energized repair work, and verifies absence of voltage only under the direct supervision of a qualified person until documented as qualified for that task. Once certified, the technician is ready to begin LT2 training on lifts, light sources, meters and troubleshooting.
 outcomes:
-- 'Explain how work ethic, personal study and demonstrated skill drive advancement, and apply the Job Mindset: name hazards and choose controls in hierarchy order, plan the whole job, think ahead and stop work when conditions are unsafe'
-- 'Select, inspect, wear and care for the PPE required for routine lighting service work, and give basic first aid and call for help in an emergency'
-- 'Inspect, set up and use stepladders and extension ladders, and use company fall protection, in compliance with OSHA rules and manufacturer instructions'
-- 'Recognize and control heat, cold, hazardous-material, public-site, biological, attic and crawl-space hazards'
-- 'Use basic hand and power tools, a non-contact voltage tester and a CAT-rated digital multimeter correctly, including live-dead-live verification of absence of voltage under supervision'
-- 'Apply personal lockout/tagout to lighting circuits following the company energy control procedure, and perform de-energized relamping and supervised ballast replacement'
-- 'Handle, store and document spent lamps, broken lamps, batteries and ballasts as universal or regulated waste, including PCB ballasts'
-- 'Inspect a company vehicle and trailer, secure a load, represent the company professionally and complete accurate work orders'
-- 'Explain basic electrical quantities (volts, amps, ohms, watts), apply Ohm''s and Watt''s laws, and identify common building voltages used for lighting'
+- >-
+  Explain how work ethic, personal study and demonstrated skill drive advancement, and apply the Job Mindset:
+  name hazards and choose controls in hierarchy order, plan the whole job, think ahead and stop work when
+  conditions are unsafe
+- >-
+  Select, inspect, wear and care for the PPE required for routine lighting service work, and give basic
+  first aid and call for help in an emergency
+- >-
+  Inspect, set up and use stepladders and extension ladders, and use company fall protection, in compliance
+  with OSHA rules and manufacturer instructions
+- >-
+  Recognize and control heat, cold, hazardous-material, public-site, biological, attic and crawl-space
+  hazards
+- >-
+  Use basic hand and power tools, a non-contact voltage tester and a CAT-rated digital multimeter correctly,
+  including live-dead-live verification of absence of voltage under supervision
+- >-
+  Apply personal lockout/tagout to lighting circuits following the company energy control procedure, and
+  perform de-energized relamping and supervised ballast replacement
+- >-
+  Handle, store and document spent lamps, broken lamps, batteries and ballasts as universal or regulated
+  waste, including PCB ballasts
+- >-
+  Inspect a company vehicle and trailer, secure a load, represent the company professionally and complete
+  accurate work orders
+- >-
+  Explain basic electrical quantities (volts, amps, ohms, watts), apply Ohm's and Watt's laws, and identify
+  common building voltages used for lighting
 requirements:
   course_pass_score: 80
   final_exam:
@@ -25,6 +44,77 @@ requirements:
   min_ojt_hours: 760
 skills:
 - code: LT1-S01
+  title: Lead a pre-task safety and planning brief for an assigned task
+  category: Safety
+  critical: true
+  description: >-
+    Given an assigned lighting task (real or a realistic scenario such as a relamp in an occupied store,
+    a parking lot pole light at night, a high-bay retrofit from a scissor lift, an emergency ballast change
+    or attic work), the technician leads the crew's pre-task brief without prompting, covering hazards,
+    controls in hierarchy order, training and authorization, the whole sequence, next steps, material
+    and equipment, and stop points (LT1-C01).
+  equipment:
+  - work order or project specifics sheet for the task
+  - access to the work area or photos and a description of it
+  - the crew (or the evaluator acting as the crew)
+  criteria:
+  - States the task and what done looks like, and walks or describes the work area before the brief
+  - >-
+    Names the hazards for each step, including electrical, falls, falling objects, the public or traffic,
+    stored energy (emergency batteries, capacitors), environment (heat, cold, weather, attic) and materials
+    (lamps, PCB ballasts)
+  - >-
+    Chooses controls for each hazard in hierarchy order (elimination, substitution, engineering, administrative,
+    PPE) and explains why PPE is not the first choice; never offers "be careful" as a control
+  - >-
+    Confirms that each person is trained and authorized for their part (for example lift operation) and
+    states that the task stops and the supervisor is called if anyone is not
+  - >-
+    Sequences the whole task from arrival to closeout, including lockout and live-dead-live verification,
+    testing, cleanup, recycling and paperwork
+  - >-
+    States the next steps after the task and what material and equipment are needed and where they will
+    be staged
+  - >-
+    Identifies what is likely to change during the task (opening time, traffic, weather, darkness, other
+    trades) and how the crew will adjust
+  - States clearly when the crew would stop work and who would be called
+  - Asks the crew for questions and answers or escalates them before work starts
+- code: LT1-S02
+  title: Forecast and keep the crew productive on a live job
+  category: Work Practices
+  critical: false
+  description: >-
+    On a live job of at least half a shift with a trainer or crew, the evaluator observes the technician
+    thinking ahead, keeping people, equipment and material moving, asking questions, stepping back to
+    check course, keeping pace safely and reacting to a change in the surroundings (LT1-C01).
+  equipment:
+  - a live multi-fixture job (service or project) with at least one other crew member
+  - the work order or project specifics sheet
+  criteria:
+  - >-
+    When asked at any point, states the current step and the next several steps, and the material and
+    equipment each needs
+  - >-
+    Stages fixtures, kits, ladders and material ahead of need so no one waits, and preps the next area
+    while equipment is moving
+  - >-
+    Is never idle; when about to be idle, says so and takes a useful backlog task (recycle, kits, cleanup,
+    counts)
+  - >-
+    Identifies at least one labor, equipment or material bottleneck and removes it or reports it to the
+    lead
+  - Tracks material counts and calls for material before it runs out
+  - Asks specific, well-timed questions, including questions that verify what they think they know
+  - >-
+    Steps back at least twice during the task to check safety, quality, pace and flow, and corrects course
+  - >-
+    Keeps up with the crew's pace without shortening lockout, verification, ladder, lift or barricade
+    steps
+  - >-
+    Notices a change in the surroundings (people, vehicles, power, weather), calls it out to the crew,
+    adjusts work practices or speed, and re-checks the affected hazards and controls
+- code: LT1-S03
   title: Inspect, select and don PPE for a lighting service call
   category: Safety
   critical: true
@@ -58,7 +148,7 @@ skills:
   - >-
     States that rubber insulating gloves and arc-rated PPE are used only by workers trained and authorized
     for the task, and that an LT1 never performs energized repair work
-- code: LT1-S02
+- code: LT1-S04
   title: Inspect and set up stepladders and extension ladders
   category: Safety
   critical: true
@@ -93,7 +183,7 @@ skills:
   - >-
     Identifies overhead hazards and keeps the ladder and body clear of exposed energized parts and overhead
     lines
-- code: LT1-S03
+- code: LT1-S05
   title: Verify absence of voltage with a DMM using live-dead-live
   category: Testing
   critical: true
@@ -124,7 +214,7 @@ skills:
   - States that a non-contact voltage tester alone is not acceptable for verifying absence of voltage
   - Keeps fingers behind probe guards and uses one-hand technique where practical
   - Reports any unexpected voltage reading immediately and stops work
-- code: LT1-S04
+- code: LT1-S06
   title: Apply personal lockout/tagout to a lighting circuit
   category: Safety
   critical: true
@@ -161,7 +251,7 @@ skills:
   - >-
     States that only the person who applied a lock may remove it, except under the company's supervised
     lock-removal procedure
-- code: LT1-S05
+- code: LT1-S07
   title: Handle spent and broken lamps as universal waste
   category: Environmental
   critical: false
@@ -190,29 +280,51 @@ skills:
     in a closed container
   - Labels and manages broken-lamp debris per company procedure and reports the breakage
   - Records lamp count and container information for the recycling manifest or bill of lading
-- code: LT1-S06
-  title: Complete a work order and closeout report
+- code: LT1-S08
+  title: Complete work orders correctly in our work order app
   category: Professional Practice
-  critical: false
+  critical: true
   description: |
-    Accurately completes a work order from arrival to closeout, including customer communication, findings, materials, photos, and follow-up recommendations.
+    Completes 7 practice work orders on their own in our work order app (BuildOps; a licensee using different software swaps in its own steps), each scored by a supervisor with the course scoring checklist. A work order passes when every Critical item is correct and there are no more than 2 Standard misses; sign-off requires 6 of 7 passing, with the parts section correct on every work order and zero critical errors on the passing work orders. Any Critical miss is retrained before the next work order. Real work orders completed on their own may be scored the same way.
   equipment:
-  - work order system (tablet/phone app or paper form)
-  - camera or phone
-  - flashlight
+  - phone with the work order app installed and logged in
+  - training customer, property, assets and 7 dispatched practice jobs set up by the office
+  - training fixtures, part labels and sample parts for photos
+  - scoring checklist from the course
   criteria:
-  - Checks in with the site contact on arrival and confirms the scope and location of work
-  - Records arrival and departure times accurately
-  - Documents the problem found using specific, factual language (location, fixture type, symptom)
-  - Records all materials used with correct quantities and part numbers
-  - Takes clear before and after photos showing the location and work performed
   - >-
-    Notes any unsafe conditions, code concerns, or additional work needed and reports them to the supervisor
+    Reads the whole visit before rolling (property instructions, past jobs, NTE, visit description, office
+    notes) and states the parts, tools, access and hazard controls planned, including the worst case
   - >-
-    Reviews the completed work with the customer and obtains a signature or acknowledgment per company
-    policy
-  - Submits the work order the same day with no missing required fields
-- code: LT1-S07
+    Taps Travel and Work at the right times so the timestamps make sense, and completes the timesheet
+    with the correct pay type, saved and submitted per our setting
+  - >-
+    Completes assigned tasks with a task note on each, completes or correctly declines forms, and selects
+    only the specific assets worked on
+  - >-
+    Takes before photos before touching anything and after photos showing the finished work and the new
+    part label, following site photo rules
+  - >-
+    Logs every part used as the correct item with matching specs and the correct quantity and unit of
+    measure, using the catch-all item only for parts not in the list and always with a full spec description
+    (Critical)
+  - >-
+    Logs truck parts in Inventory Items and purchased parts on a complete field order (vendor, Ship To,
+    PO type, full receipt photo, line items, Fulfilled), never both (Critical)
+  - >-
+    Writes a customer-facing visit summary covering found, did and result, keeps office-only information
+    in internal notes, and records recommendations, product, upgrade-declined and critical-fixture notes
+    where they apply
+  - >-
+    Collects the customer signature last with the printed name, or handles and explains a missing signature
+    per our policy (Critical)
+  - >-
+    Finishes with the correct Yes or No answer for the visit's assigned work, the right flag and a note
+    dispatch can act on (Critical)
+  - >-
+    Achieves 6 of 7 practice work orders passing (all Critical items correct, no more than 2 Standard
+    misses)
+- code: LT1-S09
   title: Inspect, fit and tie off a company fall-protection harness and lanyard
   category: Safety
   critical: true
@@ -260,7 +372,7 @@ skills:
     Demonstrates moving between two anchors with a double-leg lanyard so at least one leg is connected
     at all times
   - States the rescue plan for the task and confirms a whistle and phone are carried
-- code: LT1-S08
+- code: LT1-S10
   title: Perform the company ladder and extension cord pre-use inspection
   category: Safety
   critical: true
@@ -298,7 +410,7 @@ skills:
   - >-
     States that a ladder is re-inspected after it is dropped, falls or comes loose, and that any tech
     may retire an unsafe ladder at any time
-- code: LT1-S09
+- code: LT1-S11
   title: Plan fall protection for an elevated task and deploy harness relief steps
   category: Safety
   critical: true
@@ -337,7 +449,7 @@ skills:
   - >-
     States that untrained coworkers do not climb out to a victim, that rescue follows the plan, and that
     equipment that arrested a fall is removed from service
-- code: LT1-S10
+- code: LT1-S12
   title: Apply the company lockout/tagout procedure on a lighting circuit, including verification
   category: Safety
   critical: true
@@ -383,7 +495,7 @@ skills:
   - >-
     States the forgotten-lock rule and that unauthorized lock removal results in severe discipline and
     probable dismissal
-- code: LT1-S11
+- code: LT1-S13
   title: Assess overhead and underground power-line hazards before site lighting work
   category: Safety
   critical: true
@@ -423,7 +535,7 @@ skills:
   - >-
     States that private site lighting circuits are not marked by 811 and identifies the drawings or private
     locate needed
-- code: LT1-S12
+- code: LT1-S14
   title: Perform the company electrical pre-job check of tools, cords, ladders and hot gloves
   category: Safety
   critical: false
@@ -455,7 +567,7 @@ skills:
   - >-
     Locates the Class C extinguisher on the truck and confirms 3 feet of clear working space in front
     of the panel
-- code: LT1-S13
+- code: LT1-S15
   title: Perform a heat or cold job-start check
   category: Safety
   critical: true
@@ -504,7 +616,7 @@ skills:
   - >-
     States that any crew member can stop work for heat or cold, and records the conditions and controls
     on the pre-task plan
-- code: LT1-S14
+- code: LT1-S16
   title: Handle, label and load spent lamps, ballasts, batteries and chemicals for transport
   category: Safety
   critical: false
@@ -555,7 +667,7 @@ skills:
   - >-
     States that preparing or signing DOT hazmat shipping papers is done only by staff with DOT hazmat
     training
-- code: LT1-S15
+- code: LT1-S17
   title: Prepare for a project from a project specifics sheet
   category: Project Readiness
   critical: false
@@ -587,7 +699,7 @@ skills:
     lift inspection, hazard survey if ceilings are disturbed, work-hour and driving limits)
   - Inspects new material for shipping damage and reports damage with photos before leaving the shop
   - States how emergency fixtures will be handled and does not plan to alter them without direction
-- code: LT1-S16
+- code: LT1-S18
   title: Document a project day
   category: Project Readiness
   critical: false
@@ -615,7 +727,7 @@ skills:
     Records recycling (boxes or pallets, PCB ballast count kept separate, location) and photographs pallets
   - Talks with the site contact at the end of the shift about what was done and what is next
   - Submits a clear, legible recap (done, remaining, counts, problems, plan for next shift) on time
-- code: LT1-S17
+- code: LT1-S19
   title: Plan and load for a project from its size, job type and specifics
   category: Project Readiness
   critical: false
@@ -651,7 +763,7 @@ skills:
     height, lockout kit and meter for every person) and secures the load, ladders and any lift
   - Checks items off as they are loaded and counts expensive or customer-supplied material
   - Reports shortages or proposed substitutions to the supervisor before leaving the shop
-- code: LT1-S18
+- code: LT1-S20
   title: Perform MEWP pre-use and workplace inspections
   category: Aerial Work Platforms
   critical: true
@@ -678,7 +790,7 @@ skills:
     and pedestrian traffic
   - Removes a defective MEWP from service and tags/reports it rather than operating it
   - Completes the inspection record
-- code: LT1-S19
+- code: LT1-S21
   title: Operate a MEWP to service an overhead luminaire
   category: Aerial Work Platforms
   critical: true
@@ -707,7 +819,7 @@ skills:
   - Does not exceed the rated platform capacity, including tools and materials
   - Secures tools and parts against dropping and keeps people out of the area beneath the platform
   - Lowers, stows, and shuts down the machine correctly and secures keys at the end of the task
-- code: LT1-S20
+- code: LT1-S22
   title: Assemble, inspect and safely use a rolling scaffold
   category: Aerial Work Platforms
   critical: true
@@ -749,7 +861,7 @@ skills:
     Has everyone climb down and secures material before moving, pushes at the base, and relocks all casters
     and re-checks level before reuse
   - Applies LOTO and verifies absence of voltage at the fixture before working on it from the scaffold
-- code: LT1-S21
+- code: LT1-S23
   title: Perform the company minimum lift inspection and set up a boom or scissor lift
   category: Aerial Work Platforms
   critical: true
@@ -787,3 +899,270 @@ skills:
   - >-
     Lowers the platform before traveling, faces the direction of travel and never travels across the site
     elevated
+- code: LT1-S24
+  title: First-Aid Kit and Emergency Response Readiness
+  category: Safety
+  critical: true
+  description: |
+    Shows the evaluator that the assigned service vehicle and the technician are ready for an injury or fire on the job: locates and checks the first-aid kit and fire extinguisher, describes a 911 call for the day's job site, and walks through the first response to an electrical shock and our injury reporting procedure.
+  equipment:
+  - >-
+    assigned service vehicle with its mounted first-aid kit (standard size, metal box about 4 x 9 x 6
+    in)
+  - vehicle fire extinguisher
+  - paperwork tin with a blank company incident investigation form
+  - a current work order (for the job-site address)
+  - nitrile gloves
+  criteria:
+  - Locates the first-aid kit and fire extinguisher in the vehicle without searching
+  - >-
+    Opens the kit, names the main items and what each is used for, and identifies any missing, damaged
+    or expired items to report for restocking
+  - >-
+    Checks the extinguisher gauge is in the green, the pin and seal are intact and the inspection tag
+    is current, and explains P.A.S.S. and when not to fight a fire
+  - >-
+    States the 911 information for the work order's site (street address and city, exact location on site,
+    what happened, call-back number) and how help will be met and directed to the patient
+  - >-
+    Describes the response to a person who may still be in contact with an electrical source, without
+    touching them, including de-energizing or calling for the utility and calling 911
+  - Puts on nitrile gloves before simulated contact with blood and removes them inside out
+  - >-
+    Explains our reporting procedure (911 or supervisor first, designated clinic, same-day incident investigation
+    form) and shows the blank form in the paperwork tin
+  - >-
+    States that CPR and AED use belong to the separate certified course and when that course is scheduled
+    or completed
+- code: LT1-S25
+  title: Carry, set up and use a multi-position (articulating) ladder
+  category: Safety
+  critical: true
+  description: >-
+    With a second person, inspects, carries, sets up and climbs the company multi-position ladder in its
+    A-frame, extension and stairway positions, confirming every hinge and section is locked, then folds
+    and stows it.
+  equipment:
+  - company multi-position ladder (large model)
+  - company ladder inspection checklist
+  - a wall and a set of stairs (shop or training site)
+  - cones or barricade tape
+  - red tag
+  criteria:
+  - >-
+    Reads the side-rail labels and names the approved positions, the duty rating, the highest standing
+    level and that the ladder is not electrically rated
+  - >-
+    Inspects the ladder with the company checklist, paying close attention to hinges, lock pins and telescoping
+    rails, and red tags it if any hinge binds or will not lock
+  - >-
+    Carries the large model folded and locked as a two-person carry, front person calling stops and turns,
+    and sets it down on a clear, flat area before reconfiguring it
+  - >-
+    Sets up the A-frame position with both sides at matching heights, all feet flat and the area coned
+    off
+  - Sets up the extension position with hinges locked straight at a 4:1 angle and secured or held
+  - >-
+    Sets up the stairway position with the rungs level and the feet on solid treads, and controls foot
+    traffic at the top and bottom of the stairs
+  - >-
+    For every hinge and section, sets it, looks at the lock, tugs it and says it out loud, then does a
+    test step before climbing
+  - >-
+    Climbs facing the ladder with three points of contact, the work in front of the chest and belt buckle
+    between the rails; never adjusts the ladder with anyone on it
+  - >-
+    Folds, locks and stows the ladder on the rack with fingers clear of the hinges, and reports any lock
+    that did not work properly
+- code: LT1-S26
+  title: Tool Fundamentals test-out
+  category: Tools
+  critical: false
+  description: >-
+    Hands-on test-out for technicians who want to skip the Tool Fundamentals course. Scheduled through
+    the supervisor. The evaluator checks, with real tools and safety glasses on, that the technician can
+    name, choose, inspect and safely use the tools on the LT1 tool list. Passing marks the course complete;
+    if not yet, the evaluator names the lessons to take.
+  equipment:
+  - the LT1 tool list and a full LT1 tool kit
+  - cordless drill/driver and impact driver with batteries, charger and assorted bits
+  - scrap board and a clamped piece of sheet metal
+  - tape measure with imperial and metric scales and a board with marked lengths
+  - short pieces of 12, 14 and 18 AWG wire
+  - ratchet strap with WLL tag, a box or load to secure, and anchor points
+  - an extension cord with a hidden defect, and a damaged battery or strap (or photos of one)
+  - safety glasses and work gloves
+  criteria:
+  - >-
+    Names at least 12 tools from the LT1 tool list when shown them and states what each is used for on
+    a lighting job
+  - >-
+    Inspects hand tools, a battery and charger, and an extension cord, finds the planted defect, and states
+    the company action (failed cord: both ends cut off and wire recycled; other failed equipment red tagged)
+  - >-
+    Removes and drives screws with the correct screwdriver or nut-driver size, pushing while turning,
+    without stripping the head
+  - >-
+    Strips 12 and 18 AWG wire in the matching stripper notch to a set length with no nicked copper, and
+    cuts with dikes pointed away from the face
+  - >-
+    Reads three lengths on a tape measure to the nearest 1/16 in. and converts one metric length to inches
+    within 1/4 in.
+  - >-
+    Sets up a drill/driver (battery, direction, speed, clutch, bit), drives a screw with the clutch slipping
+    before it strips, and drills a clamped sheet-metal hole, easing off at breakthrough
+  - Removes the battery or sets the direction lock before changing bits and before setting the tool down
+  - >-
+    Reads a ratchet strap tag, secures a load to rated anchor points, locks the handle and tail, and releases
+    the strap with fingers clear of the gears
+  - >-
+    Names the hazards of the task and a control for each using the hierarchy of controls, and wears safety
+    glasses throughout
+- code: LT1-S27
+  title: Pre-trip inspection and trailer hookup
+  category: Vehicles
+  critical: true
+  description: >-
+    Performs and records the daily pre-trip inspection (DVIR) on a company vehicle, hitches a trailer,
+    and completes the trailer inspection and brake controller check before moving.
+  equipment:
+  - company service vehicle with hitch receiver and brake controller
+  - trailer (braked trailer preferred) with coupler, safety chains, breakaway switch and 7-way plug
+  - fleet app on a phone or tablet
+  - tire pressure gauge, wheel chocks
+  - a helper to act as spotter and check lights
+  criteria:
+  - >-
+    Confirms license, medical card if required, logs, registration, inspection paperwork and that the
+    registered weight exceeds the actual combined weight
+  - >-
+    Completes the cab checks (no dash warning lights, horn, brakes, steering, glass, wipers, mirrors,
+    seat belt, triangles, extinguisher, first-aid kit) and a walk-around in a consistent order, including
+    tires, lug nuts, lights, fluids and load
+  - >-
+    Confirms the ball size matches the coupler and the ratings of the ball, ball mount, receiver and chains
+    cover the loaded trailer weight
+  - >-
+    Backs to the coupler with a spotter, sets the parking brake before anyone steps between, lowers and
+    latches the coupler and inserts the pin
+  - Raises and stows the jack fully and confirms the receiver hitch pin and clip are in place
+  - >-
+    Crosses the safety chains under the tongue with latching hooks and attaches the breakaway cable to
+    the truck separately from the chains
+  - Plugs in the trailer lights and checks running, brake, turn, marker and hazard lights with a helper
+  - >-
+    Sets and tests the brake controller gain on a braked trailer at low speed so the trailer brakes are
+    firm but do not lock
+  - Records the vehicle and trailer in the DVIR and reports any defect to the supervisor before moving
+- code: LT1-S28
+  title: Towing and backing test
+  category: Vehicles
+  critical: true
+  description: >-
+    Drives a company vehicle towing a trailer through turns, a lane change and stops, and backs the trailer
+    straight, into a 90-degree space and with a spotter. The supervisor is present for the test and decides
+    pass or fail.
+  equipment:
+  - company vehicle and hitched trailer that passed the pre-trip inspection
+  - cones for a straight-back lane and a 90-degree space
+  - a trained spotter
+  - an approved route or closed lot
+  criteria:
+  - >-
+    Adjusts mirrors for the trailer, fastens the seat belt and sets the phone and navigation before moving
+  - >-
+    Makes right and left turns wide enough that the trailer wheels clear curbs and cones, without oversteering
+  - >-
+    Keeps a following distance suited to the rig length and speed, checks mirrors frequently, and signals
+    and head-checks before a lane change
+  - Brakes early and smoothly and stops within the marked area without trailer push or lockup
+  - >-
+    Agrees on hand signals with the spotter, keeps the spotter in view at the driver's-side rear corner,
+    and stops immediately whenever the spotter is out of sight
+  - >-
+    Backs the trailer straight along the cone lane and into the 90-degree space using small corrections
+    with a hand at the bottom of the wheel, pulling forward to straighten rather than jackknifing
+  - Gets out and looks when unsure of clearance, including overhead and at the front swing of the truck
+  - >-
+    Parks with the parking brake set and, where required, the wheels chocked; the supervisor records pass
+    or fail
+- code: LT1-S29
+  title: Load securement
+  category: Vehicles
+  critical: true
+  description: >-
+    Secures a mixed load and a lift or long material on a vehicle or trailer using inspected ratchet straps,
+    meeting the working load limit and minimum tiedown rules and the lift manufacturer's transport instructions.
+  equipment:
+  - flatbed or utility trailer, or service vehicle with anchor points
+  - ratchet straps with WLL tags (including one damaged strap planted for the test)
+  - edge protectors, dunnage, tarp or net, red flag
+  - >-
+    a load such as boxed fixtures on a pallet, a ladder and long material, or a scissor lift with its
+    manual
+  - red tag
+  criteria:
+  - Inspects each strap, finds and red tags the damaged one, and reads the WLL tag on each strap used
+  - >-
+    Places heavy items low and forward (over or slightly ahead of the trailer axles) and blocks the load
+    against the headboard or front wall where possible
+  - >-
+    States the load weight and shows that the total WLL of the tiedowns is at least half of it, counting
+    anchor-to-load tiedowns at half value
+  - >-
+    Uses at least the minimum number of tiedowns for the article's length and weight, including one per
+    additional 10 ft on long material, and flags any long overhang
+  - >-
+    Hooks only to rated anchor points, uses edge protectors on sharp corners, ratchets tight, locks the
+    handle and secures the loose tail
+  - >-
+    For a lift, lowers the platform and stows the boom, sets brakes and controls off, and secures it at
+    the manufacturer's tie-down points with at least four tiedowns
+  - Contains or covers loose material and recycling so nothing can blow out
+  - >-
+    States that straps are rechecked after the first few miles, at every stop and after part of the load
+    is removed
+- code: LT1-S30
+  title: Basic Electrical Calculations and Circuit Identification
+  category: Electrical
+  critical: false
+  description: >-
+    The technician works basic lighting calculations without help and identifies the parts and current
+    paths of a lighting circuit on a de-energized training board, explaining what each part does and how
+    series and parallel connections affect fixture behavior. Done with the board de-energized; no live
+    readings are part of this sign-off.
+  equipment:
+  - Calculator, paper and the course formula sheet
+  - >-
+    De-energized training board with a breaker, single-pole switch, junction box, at least three fixtures
+    in parallel, one fixture with an emergency driver, and two circuits sharing a neutral
+  - Sample ballast and LED driver labels (or the parts themselves)
+  - Evaluator's set of practice problems with an answer key
+  criteria:
+  - >-
+    Calculates current from watts and volts correctly for at least three loads, including 120 W at 120
+    V (1 A) and one 277 V load, and explains why the same driver-based fixture draws less current at 277
+    V
+  - Uses Ohm's law correctly to find voltage, current or resistance in at least two problems
+  - >-
+    Calculates the number of fixtures allowed on a 20 A circuit using the 80% continuous-load rule, rounding
+    down
+  - Calculates annual kWh for a group of fixtures (watts × hours ÷ 1,000)
+  - >-
+    Calculates voltage drop on a run using wire resistance and the round-trip length, and states whether
+    it exceeds about 3%
+  - >-
+    On the training board, identifies the source, breaker, hot, switch leg, neutral, equipment ground,
+    junction box and fixtures, and traces current from the breaker to the fixtures and back
+  - >-
+    Identifies which parts are in series with all fixtures and which are in parallel, and predicts what
+    goes dark when a given part opens
+  - >-
+    Identifies the shared neutral and the unswitched emergency feed, and states that every circuit and
+    source must be locked out and every conductor verified before work
+  - >-
+    Reads a ballast or driver label and states its input voltage range, output (or lamp) rating and the
+    job of each lead color, including the 0-10 V dimming leads
+  - >-
+    States that circuit voltage is always confirmed with a meter by a qualified person, never taken from
+    a panel schedule, label or wire color

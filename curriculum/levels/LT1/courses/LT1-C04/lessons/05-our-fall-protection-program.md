@@ -33,7 +33,7 @@ retrofits, and fixture replacements in occupied buildings, parking lots, and on 
   to your supervisor immediately. Defective equipment is tagged and removed from service.
 - A **competent person inspects harnesses periodically** to confirm they are in safe working
   condition (ANSI Z359 calls for this at least yearly; the manufacturer may require more).
-- What you look for, item by item, is in skill **LT1-S07**: webbing, stitching, hardware,
+- What you look for, item by item, is in skill **LT1-S09**: webbing, stitching, hardware,
   labels, impact indicators, relief steps, and the lanyard and its hooks.
 
 > **Safety:** Never modify a harness or lanyard to make it more comfortable or "fit the
