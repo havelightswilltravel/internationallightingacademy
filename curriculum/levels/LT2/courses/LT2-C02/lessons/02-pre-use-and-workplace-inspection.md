@@ -108,7 +108,7 @@ company policy. A completed checklist is evidence that the inspection actually h
 - Pre-use inspection every shift: documents/decals, chassis, structure, platform, then function
   tests (ground controls first).
 - Know how to operate the emergency lowering system before going up.
-- Any defect = remove from service, tag and report.
+- Any defect = red-tag, remove from service and report.
 - Workplace inspection: look down (surface, slope, floor load), around (traffic, weather, air) and
   up (power lines, obstructions).
 - Document every inspection.

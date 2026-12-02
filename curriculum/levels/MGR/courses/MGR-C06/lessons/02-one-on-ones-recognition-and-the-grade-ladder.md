@@ -45,7 +45,7 @@ Recognition is cheap and powerful when it is **specific, timely, and sincere**.
 
 | Generic | Specific |
 |---|---|
-| "Good job this week." | "You noticed the damaged cord on that lift and tagged it out before anyone used it. That's exactly the habit we want." |
+| "Good job this week." | "You noticed the damaged charger cord on that lift and red-tagged the lift before anyone used it. That's exactly the habit we want." |
 | "Thanks for helping out." | "You stayed to finish the parking lot retrofit so the store opened on time. The manager called to thank us." |
 
 Ways to recognize:

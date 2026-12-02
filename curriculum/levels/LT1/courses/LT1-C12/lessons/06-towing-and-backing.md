@@ -49,7 +49,7 @@ Backing a trailer is a skill that takes practice. The basics:
 
 ### Use a Spotter, or Get Out and Look
 
-Our rule from the Orientation course: **use an observer to back whenever possible.** When you cannot,
+Our rule from the Orientation, Safety Culture & PPE course: **use an observer to back whenever possible.** When you cannot,
 **get out and look (GOAL)**, as many times as it takes.
 
 Working with a spotter:

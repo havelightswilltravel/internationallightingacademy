@@ -27,7 +27,7 @@ our safety meetings every year, along with a hands-on PPE inspection.
   the manufacturer's anchor. Scissor lifts and personnel lifts: stay inside the guardrails,
   and follow the manufacturer's manual on harness use.
 - **Inspect before every use.** Harness webbing, stitching, D-ring, buckles, lanyard and
-  shock pack. Any fraying, cuts, burns or a deployed shock pack = out of service.
+  shock pack. Any fraying, cuts, burns or a deployed shock pack = red-tag it and remove it from service.
 - **Trauma (suspension relief) straps are installed on every harness.** A worker hanging in
   a harness can lose consciousness from blood pooling in the legs (orthostatic intolerance)
   in minutes. Know your rescue plan before you go up.

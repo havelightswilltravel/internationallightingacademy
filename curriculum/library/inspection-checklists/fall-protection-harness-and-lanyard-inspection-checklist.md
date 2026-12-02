@@ -79,7 +79,7 @@ Protection) and the company fall protection training.*
 
 1. **Do not use it.** Do not "make do" with a damaged leg or a borrowed harness that does
    not fit.
-2. **Tag it "DANGER - DO NOT USE"** and remove it from service.
+2. **Red-tag it ("DANGER - DO NOT USE")** and remove it from service.
 3. **Report it to your supervisor immediately** (company policy) and get a replacement
    before the work at height starts.
 4. Equipment that arrested a fall is turned in, not reused.

@@ -2,10 +2,152 @@ code: LT1-C08
 title: Attics, Crawl Spaces and Tight Spaces
 order: 8
 estimated_hours: 1
-status: to be written
 description: >-
-  Working safely in attics, crawl spaces and other tight spaces: heat, insulation and dust, footing on
-  joists, lighting and communication, getting out quickly, and recognizing a space that needs a permit
-  (stop and call). Moved to LT1: first-year techs regularly work in attics and crawl spaces.
-objectives: []
-lessons: []
+  Prepares first-year technicians for the attics and crawl spaces they will regularly be sent into. Technicians
+  learn the hazards (heat, falling through ceilings, nails, insulation and dust, pests and droppings, water near
+  wiring) and the controls: walk boards and stepping only on joists, cool-hour scheduling, lighting,
+  communication and a clear way out. They learn to stop, leave vermiculite undisturbed and call because it may
+  contain asbestos, and that dust masks are voluntary and encouraged. The course ends with confined-space
+  awareness: recognizing a permit-required confined space, never entering one at this level, and never going in
+  after a collapsed coworker.
+objectives:
+- Name the hazards of attics and crawl spaces and choose controls in hierarchy order before entering
+- Move safely in an attic using walk boards and stepping only on joists or trusses
+- Recognize vermiculite insulation and respond by stopping, not disturbing it and calling the supervisor
+- Plan an attic or crawl-space trip with lighting, communication, a check-in partner and a clear exit path
+- Recognize a confined space and a permit-required confined space, and stop and call instead of entering
+- Respond to a collapsed worker in a confined space by calling 911 and keeping others out
+lessons:
+- 01-attics-and-crawl-spaces.md
+- 02-tight-spaces-and-confined-space-awareness.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 8
+  questions:
+  - id: LT1-C08-Q01
+    type: single
+    q: You need to reach a can light junction box in an attic with drywall ceilings below. How do you move across the attic?
+    choices:
+    - Step wherever the insulation looks firm
+    - Walk on the ductwork, which is usually strong
+    - Lay walk boards across the joists and step only on joists or trusses, never the ceiling between them
+    - Crawl on the insulation to spread your weight
+    answer: 2
+    explanation: >-
+      Drywall, plaster and ceiling tile cannot hold your weight. Walk boards across the joists, and stepping only on
+      framing, prevent a fall through the ceiling.
+    ref: LT1-C08 Lesson 1
+  - id: LT1-C08-Q02
+    type: single
+    q: >-
+      In an older building's attic you find loose, pebbly, gray-brown insulation between the joists near the fixture.
+      What do you do?
+    choices:
+    - Push it aside carefully and finish the job
+    - Put on a dust mask and keep working
+    - Stop, do not disturb it, back out carefully and call your supervisor
+    - Bag some up and take it to the shop for testing
+    answer: 2
+    explanation: >-
+      This looks like vermiculite, which may contain asbestos. Do not disturb it; testing and removal are for trained,
+      licensed people.
+    ref: EPA vermiculite insulation guidance; LT1-C08 Lesson 1
+  - id: LT1-C08-Q03
+    type: single
+    q: What is our company's rule on dust masks in attics?
+    choices:
+    - They are required for every attic entry
+    - They are prohibited
+    - They are voluntary, available and encouraged, and anyone who wears one gets the OSHA Appendix D information
+    - Only supervisors may wear them
+    answer: 2
+    explanation: >-
+      Dust masks are voluntary at our company. If a job ever requires a respirator, a full respirator program is needed
+      first.
+    ref: Our company policy; OSHA 29 CFR 1910.134 Appendix D
+  - id: LT1-C08-Q04
+    type: single
+    q: >-
+      A summer work order includes three attic junction boxes. Which plan best controls the heat hazard?
+    choices:
+    - Do them at 3 p.m. so the morning is free for other work
+    - Schedule them early in the morning, make short trips with all tools in one go, drink water, and have a partner watch you
+    - Work through it quickly without breaks so you spend less time up there
+    - Wear extra layers to protect against insulation
+    answer: 1
+    explanation: >-
+      Attics can be far hotter than outdoors in the afternoon. Scheduling (administrative control), short single trips,
+      water and a partner who watches for heat illness reduce the risk.
+    ref: LT1-C08 Lesson 1
+  - id: LT1-C08-Q05
+    type: multi
+    q: Which of these should be part of your plan before entering a crawl space? (Select all that apply.)
+    choices:
+    - A headlamp and a spare light
+    - Telling someone you are going in, and when you will check in
+    - Checking with a flashlight for standing water near wiring, pests and odors before you enter
+    - Leaving your cords across the access door so you can find your way back
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Light, communication and a look before you enter are essential. Keep your exit path clear; never block it with
+      cords or tools.
+    ref: LT1-C08 Lessons 1 and 2
+  - id: LT1-C08-Q06
+    type: single
+    q: >-
+      A pole light circuit runs through a parking-lot utility vault posted "DANGER - PERMIT-REQUIRED CONFINED SPACE - DO
+      NOT ENTER." What do you do?
+    choices:
+    - Go in quickly; it will only take a few minutes
+    - Open the lid, let it air out for 10 minutes, then go in
+    - Do not enter; stop and call your supervisor
+    - Have your partner hold the ladder while you go in
+    answer: 2
+    explanation: >-
+      At this level you never enter a permit-required confined space. Entry requires a written program, atmospheric
+      testing, an attendant, a rescue plan and a permit.
+    ref: OSHA 29 CFR 1910.146; Our company policy
+  - id: LT1-C08-Q07
+    type: single
+    q: Which of these makes a confined space a permit-required confined space?
+    choices:
+    - It is dark inside
+    - It contains, or may contain, a hazardous atmosphere such as sewer gas or low oxygen
+    - It is smaller than a closet
+    - It has a door
+    answer: 1
+    explanation: >-
+      A permit space is a confined space with a serious hazard: a hazardous atmosphere, engulfment, an inward-sloping
+      shape that could trap someone, or another serious hazard such as live electrical parts.
+    ref: OSHA 29 CFR 1910.146
+  - id: LT1-C08-Q08
+    type: single
+    q: >-
+      Your partner climbs down into a pull box vault and collapses at the bottom. What do you do?
+    choices:
+    - Climb down right away to pull him out
+    - Call 911, say it is a confined space, keep everyone else out, and talk to him from outside
+    - Lower a fan into the vault and go in after it runs for a minute
+    - Drive to get help from the shop
+    answer: 1
+    explanation: >-
+      Many confined-space deaths are would-be rescuers overcome by the same atmosphere. Do not enter; call 911 and keep
+      others out.
+    ref: OSHA 29 CFR 1910.146; LT1-C08 Lesson 2
+  - id: LT1-C08-Q09
+    type: single
+    q: >-
+      Before an attic trip to replace a recessed can, which step comes first in the hierarchy of controls?
+    choices:
+    - Put on gloves and a bump cap
+    - Ask whether the work can be done from below through the fixture opening, so nobody has to enter the attic
+    - Bring extra water
+    - Set a check-in time with your partner
+    answer: 1
+    explanation: >-
+      Elimination comes first: if the work can be done from below, the attic hazards are removed entirely. Then
+      engineering controls, work practices and PPE.
+    ref: The Foundation course (hierarchy of controls)

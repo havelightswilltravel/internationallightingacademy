@@ -14,7 +14,7 @@ video_suggestion: >
 
 Weight decides how fast you can stop, how the truck steers, whether the hitch can hold the trailer
 and whether you are legal on the road. An overloaded truck or trailer can lose its brakes on a
-hill, blow a tire, or push the truck around in a turn. As the Orientation course noted, a heavy
+hill, blow a tire, or push the truck around in a turn. As the Orientation, Safety Culture & PPE course noted, a heavy
 trailer can also push your combination over a DOT weight threshold, and **our company follows the
 federal standards everywhere.**
 

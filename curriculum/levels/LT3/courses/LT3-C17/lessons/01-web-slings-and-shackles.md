@@ -89,9 +89,9 @@ bow or pin is bent, twisted, stretched or cracked; there is heat damage, deep ni
 corrosion; wear has reduced the original size by 10% or more; the pin won't seat fully; or the threads
 are damaged (ASME B30.26).
 
-> **Safety:** A damaged sling looks almost normal until it fails. Never "use it one more time." Cut a
-> rejected sling in half so nobody can use it again, or tag it "Do Not Use" and give it to your
-> supervisor. Rejected shackles go in the scrap bin, not back in the truck.
+> **Safety:** A damaged sling looks almost normal until it fails. Never "use it one more time." Red-tag a
+> rejected sling ("Do Not Use"), remove it from service and give it to your supervisor so nobody can
+> use it again. Rejected shackles are red-tagged and removed the same way, never put back in the truck.
 
 ## Care and Storage
 - **Protect slings from sharp edges.** The corners of a square pole and the edge of a base plate can

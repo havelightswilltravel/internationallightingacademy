@@ -49,7 +49,7 @@ A trailer with electric brakes needs a **brake controller** in the truck. It sen
 trailer brakes when you press the brake pedal, and lets you apply the trailer brakes alone with a
 **manual lever or button**.
 
-- **No brake controller, no braked trailer.** The Orientation course told the story of a new
+- **No brake controller, no braked trailer.** The Orientation, Safety Culture & PPE course told the story of a new
   vehicle that went out towing a lift trailer with no controller installed.
 - **Gain** sets how hard the trailer brakes apply. It must be set **every time you hook up**,
   because it depends on how heavy the trailer and load are. Our company has a setup guide for its

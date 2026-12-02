@@ -92,7 +92,7 @@ Write what happened, not opinions. Compare:
 - Weak: "Ladder was bad, almost fell."
 - Strong: "At 10:15 in Room 204, the right rear foot of the 6-ft fiberglass stepladder
   (asset #L-12) slipped on a wet tile floor while I was on the second step. I stepped down
-  without falling. No injury. Ladder tagged out; floor was wet from mopping with no sign posted."
+  without falling. No injury. Ladder red-tagged and removed from service; floor was wet from mopping with no sign posted."
 
 Include: date, time, exact location, people involved, equipment (with asset numbers), what
 you were doing, what happened, and what you did right afterward.

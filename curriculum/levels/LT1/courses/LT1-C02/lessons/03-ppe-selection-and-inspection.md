@@ -90,7 +90,7 @@ through your body. **Wet gloves are an accident waiting to happen.**
 Check for worn-through soles, punctures, separated soles, and exposed steel. An EH rating
 is reduced by wet conditions and worn soles.
 
-> **Safety:** Damaged PPE is removed from service immediately. Tag it, tell your supervisor,
+> **Safety:** Damaged PPE is red-tagged and removed from service immediately. Tell your supervisor,
 > and get a replacement. Do not "make do."
 
 ## Wearing PPE Correctly

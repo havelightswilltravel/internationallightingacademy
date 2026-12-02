@@ -66,7 +66,8 @@ Your basic PPE and when it applies:
 | Proper work boots | Every day |
 | Dust mask (voluntary) | Available above ceilings and in attics; if you wear one you get the OSHA Appendix D information |
 
-Inspect PPE every time. Damaged PPE is replaced, not "made to work."
+Inspect PPE every time. Damaged PPE is red-tagged, removed from service and replaced, not "made
+to work."
 
 ## Electrical: Shock and Arc Flash
 

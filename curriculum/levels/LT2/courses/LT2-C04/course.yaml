@@ -2,10 +2,126 @@ code: LT2-C04
 title: Basic Job-Site Photography
 order: 4
 estimated_hours: 1
-status: to be written
 description: >-
-  Photos that do their job: before and after shots, labels and nameplates readable, wide-context and close-up,
-  lighting and focus with a phone, what not to photograph on customer sites, naming and attaching photos
-  to the work order.
-objectives: []
-lessons: []
+  Teaches technicians to take photos that do their job: before and after shots for the work order,
+  readable labels and nameplates, wide-context and close-up views, wiring before disconnecting, and a
+  full-elevation photo when the office must decide repair or replace. Covers lighting and focus with a
+  phone, staying safe while photographing at height or near equipment, what not to photograph on
+  customer sites, and naming and attaching photos to the right section of the work order.
+objectives:
+- Take the standard photo set for a service call, with before photos taken before anything is touched
+- Take readable label and nameplate photos using side lighting, focus and a check before leaving
+- Photograph safely, never reaching toward energized parts or leaning out of a lift or ladder
+- Follow site photo rules and keep people, screens, documents and security equipment out of photos
+- Attach before and after photos to the correct work order sections with clear names or captions
+lessons:
+- 01-photos-that-do-their-job.md
+- 02-site-photo-rules-and-the-work-order.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 8
+  questions:
+  - id: LT2-C04-Q01
+    type: single
+    q: When should you take the before photos on a service call?
+    choices:
+    - After you open the fixture
+    - Before you touch anything
+    - At the end of the day
+    - Only if the customer asks
+    answer: 1
+    explanation: Once you open the fixture, the "before" is gone. Take wide and close before photos first.
+    ref: LT2-C04 Lesson 1
+  - id: LT2-C04-Q02
+    type: single
+    q: Your photo of a driver label has glare across the part number. What do you do?
+    choices:
+    - Attach it anyway; the office will figure it out
+    - Light the label from the side, refocus, check that every character is readable, and retake it
+    - Use the flash straight on
+    - Write "label unreadable" on the work order
+    answer: 1
+    explanation: >-
+      Light shiny labels from an angle, tap to focus, fill the frame and zoom in to check before you leave.
+      Take a second angle if glare hides part of it.
+    ref: LT2-C04 Lesson 1
+  - id: LT2-C04-Q03
+    type: multi
+    q: >-
+      The office must decide whether to repair or replace a decorative wall fixture. Which photos should you
+      send? (Select all that apply.)
+    choices:
+    - The fixture and driver labels, readable
+    - A full-elevation photo of the fixture and its mounting
+    - The wiring before you disconnect anything
+    - A selfie with the site manager
+    answer: [0, 1, 2]
+    explanation: >-
+      Labels, a full-elevation photo and the wiring let the office identify the fixture, see its size and
+      mounting, and price options.
+    ref: LT2-C04 Lesson 1; LT2-C14
+  - id: LT2-C04-Q04
+    type: single
+    q: You need a photo of wiring inside a fixture that is still energized. What is correct?
+    choices:
+    - Reach in carefully with the phone
+    - Lock out and verify absence of voltage before opening it, or describe it in writing
+    - Use the phone's zoom from inside the fixture
+    - Ask the customer to hold the light
+    answer: 1
+    explanation: >-
+      Eliminating the hazard (lockout and verification) comes first. Never reach toward energized parts for
+      a photo.
+    ref: OSHA 29 CFR 1910.333; NFPA 70E
+  - id: LT2-C04-Q05
+    type: single
+    q: You are replacing a downlight in a bank lobby. What should you do before taking photos?
+    choices:
+    - Nothing; photos are always allowed
+    - Ask if photos are allowed and keep customers, screens and security areas out of the frame
+    - Photograph the vault for the survey
+    - Post the before photo to show your work
+    answer: 1
+    explanation: >-
+      Sensitive sites may limit photos. Ask, follow the site's rules, and keep people, screens, documents
+      and security equipment out of photos.
+    ref: LT2-C04 Lesson 2
+  - id: LT2-C04-Q06
+    type: single
+    q: Where may job photos be shared?
+    choices:
+    - On your personal social media if the work looks good
+    - In a group text with friends
+    - Only in the company system, attached to the work order
+    - Anywhere, once the job is paid
+    answer: 2
+    explanation: Upload job photos only to the company system; never to personal social media or messaging apps.
+    ref: LT2-C04 Lesson 2
+  - id: LT2-C04-Q07
+    type: single
+    q: Which photo name is most useful to the office?
+    choices:
+    - IMG_4471
+    - photo 2
+    - North wall pack #3 - fixture label
+    - after
+    answer: 2
+    explanation: A clear name or caption tells someone who was not there what the photo shows and where.
+    ref: LT2-C04 Lesson 2
+  - id: LT2-C04-Q08
+    type: single
+    q: >-
+      You need a label photo from a 30 ft fixture over an aisle with forklift traffic. What is the best first
+      step in your plan?
+    choices:
+    - Go up quickly between forklifts
+    - >-
+      Name the hazards and controls, check whether the information is available another way, and if you must
+      go up, barricade the aisle and plan every photo so you go up once
+    - Lean out from the nearest ladder
+    - Take the photo from the floor with full zoom and accept a blur
+    answer: 1
+    explanation: >-
+      Apply the hierarchy of controls: eliminate the climb if you can, use barricades and a planned lift
+      setup if you cannot, and plan all photos for one trip.
+    ref: Our company policy

@@ -68,7 +68,7 @@ Uncoil the cord completely and run it hand over hand from plug to connector.
 
 1. **Stop using it.** Unplug it at the plug.
 2. **Cut off both ends** (plug and connector) so the cord cannot be used by mistake.
-3. **Put it in the garbage.** Failed cords are never repaired; field-taped or spliced cords
+3. **Recycle the wire** (scrap copper; it does not go in the garbage). Failed cords are never repaired; field-taped or spliced cords
    are not returned to service.
 4. **Report it to your supervisor** and **write the replacement on your pull sheet.**
 5. Record the cord number as failed on the inspection form.
@@ -86,5 +86,5 @@ Uncoil the cord completely and run it hand over hand from plug to connector.
 
 - Cord numbers on the van, initials for each cord inspected, date, and both technicians'
   signatures on the form.
-- Any cord cut and thrown away: number, defect, and who it was reported to.
+- Any cord cut and recycled: number, defect, and who it was reported to.
 - Replacement written on your pull sheet.

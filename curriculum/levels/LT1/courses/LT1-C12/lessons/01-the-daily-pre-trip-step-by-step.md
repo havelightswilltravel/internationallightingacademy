@@ -14,7 +14,7 @@ video_suggestion: >
 
 ## Why the Same Order Every Day
 
-The Orientation course introduced the daily driver vehicle inspection report (DVIR) and our
+The Orientation, Safety Culture & PPE course introduced the daily driver vehicle inspection report (DVIR) and our
 driving rules. This lesson goes deeper: how to do the inspection so you actually find problems.
 The secret is **the same order every day.** When you walk the vehicle the same way each morning,
 anything different jumps out at you, and you do not skip an item because you were talking or in
