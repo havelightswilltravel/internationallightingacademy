@@ -7,7 +7,7 @@ last_reviewed: 2026-11-05
 review_interval_months: 12
 ---
 
-> **DRAFT - pending SME review.** See the full procedure in LT1-C06 and the
+> **DRAFT - pending SME review.** See the full procedure in LT1-C09 and the
 > "Lockout/Tagout Quick Card" in the Safety section of the library.
 
 *Toolbox talk (about 10 minutes) - adapted from our company's monthly safety meetings and safety manual.*
@@ -71,4 +71,4 @@ requires - and the first choice is still to schedule the work so it can be done 
 
 - OSHA 29 CFR 1910.147 (control of hazardous energy) and 1910.333(b) (de-energized parts)
 - NFPA 70E (2024) Article 120 (establishing an electrically safe work condition)
-- Program courses: LT1-C06 Lockout/Tagout & Safe Relamping
+- Program courses: LT1-C09 Lockout/Tagout & Safe Relamping

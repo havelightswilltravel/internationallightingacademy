@@ -1,253 +1,223 @@
 code: LT2-C08
-title: 3-Way & 4-Way Switching
+title: HID Systems
 order: 8
-estimated_hours: 5
-description: >
-  Explains how 3-way and 4-way switches control lighting from multiple locations: common and
-  traveler terminals, power-to-switch and power-to-fixture layouts, 4-way switches in the
-  traveler path, and how to draw and read a switching diagram. Teaches the company procedure
-  for 3-way complaints — wiggle the switch arm, check connection points, trace power flow with
-  the diagram or write it up — expanded with lockout, live-dead-live verification and
-  de-energized continuity tracing. Also covers 3-way dimmers, smart and occupancy controls,
-  neutral-at-switch requirements, parts ordering and when to escalate to an electrician. Uses the
-  company 3-way switching diagram to tell legal wiring from the illegal switched-neutral layout.
-  Company practice: LT2 learns 3-way work and troubleshoots it with a lead; LT3 and above
-  troubleshoot 3-way circuits unsupervised.
+estimated_hours: 5.0
+description: |
+  Explains how fluorescent and HID lighting systems start and operate so technicians can select, troubleshoot and replace their components correctly: instant-, rapid- and programmed-start ballasts and socket requirements, ballast labels and ballast factor, HID lamp types, warm-up and restrike, ballast circuit types, multi-tap wiring, capacitors and ignitors, end-of-life symptoms including metal halide rupture risk, and a safe HID ballast kit replacement procedure.
 objectives:
-  - Identify common, traveler and ground terminals on 3-way and 4-way switches and verify them by continuity
-  - Draw the power-to-switch, power-to-fixture and 4-way switching diagrams and predict each switch combination
-  - Relate common symptoms (works only in certain positions, never turns off, intermittent) to their likely causes
-  - Troubleshoot a 3-way circuit using the company procedure with lockout and de-energized continuity methods first
-  - Select a compatible 3-way dimmer, smart control or occupancy sensor, including neutral and load requirements
-  - Decide when a switching problem must be written up for an electrician and document it properly
-  - Use the company 3-way diagram to tell legal 3-way wiring from the illegal switched-neutral layout and explain why the illegal layout is a shock hazard
+- >-
+  Compare instant-, rapid- and programmed-start ballasts and match each to the correct socket type and
+  application
+- Read a fluorescent ballast label and select a correct replacement
+- Troubleshoot fluorescent fixtures systematically and identify root causes of repeat failures
+- Identify HID lamp types and the function of the ballast, capacitor and ignitor
+- >-
+  Recognize HID end-of-life symptoms and safely replace an HID ballast kit using the correct voltage tap
+- >-
+  Follow the company fluorescent/CF and HID troubleshooting sequences, including T5 ballast power resets,
+  socket (open-circuit) voltage checks, capacitor testing and pole-base fuse checks
 lessons:
-  - 01-how-3-way-and-4-way-switches-work.md
-  - 02-wiring-configurations-and-diagrams.md
-  - 03-troubleshooting-3-way-circuits.md
-  - 04-dimmers-smart-and-occupancy-3-way.md
-  - 05-company-3-way-diagram-legal-vs-illegal.md
+- 03-hid-components-and-operation.md
+- 04-hid-troubleshooting-and-replacement.md
+- 05-hid-socket-voltage-and-ballast-kit-diagnosis.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT2-C08-Q01
-      type: single
-      q: On a standard 3-way switch, the darker (black or bronze) screw is usually which terminal?
-      choices:
-        - Common
-        - Traveler
-        - Equipment ground
-        - Neutral
-      answer: 0
-      explanation: The common is typically the dark screw. The two lighter brass screws are the travelers and the green screw is ground. Always confirm with markings and a continuity test.
-      ref: LT2-C08 Lesson 1
-    - id: LT2-C08-Q02
-      type: single
-      q: How many switches are needed to control one light from four locations?
-      choices:
-        - Four 3-way switches
-        - Two 3-way switches and two 4-way switches
-        - One 3-way switch and three 4-way switches
-        - Two single-pole switches and two 4-way switches
-      answer: 1
-      explanation: Two 3-ways are always at the ends; add one 4-way for each location beyond two (4 − 2 = 2 four-ways).
-      ref: LT2-C08 Lesson 1
-    - id: LT2-C08-Q03
-      type: single
-      q: What is the only job of a 4-way switch?
-      choices:
-        - To interrupt the neutral
-        - To switch the line hot on and off
-        - To pass the two travelers straight through or cross them over
-        - To connect the switch leg to ground
-      answer: 2
-      explanation: A 4-way sits only in the traveler path and either passes the travelers straight through or crosses them.
-      ref: LT2-C08 Lesson 1
-    - id: LT2-C08-Q04
-      type: single
-      q: In a power-to-switch 3-way layout, where does the line hot from the panel land?
-      choices:
-        - On a traveler terminal of the second switch
-        - On the light's neutral terminal
-        - On the 4-way input pair
-        - On the common terminal of the first switch
-      answer: 3
-      explanation: In power-to-switch, the incoming hot lands on the first switch's common; the second switch's common feeds the switch leg to the light.
-      ref: LT2-C08 Lesson 2
-    - id: LT2-C08-Q05
-      type: single
-      q: In a power-to-fixture (power-to-light) 3-way layout, what is often missing from the switch boxes?
-      choices:
-        - A neutral conductor
-        - Travelers
-        - An equipment grounding conductor
-        - A common terminal
-      answer: 0
-      explanation: In power-to-fixture work the line hot and neutral are at the light box; the switch boxes get switch loops and often have no neutral. White conductors there are commonly used as hots or travelers.
-      ref: LT2-C08 Lesson 2
-    - id: LT2-C08-Q06
-      type: single
-      q: A stairwell light works only when the bottom switch is in the down position. What is the most likely cause?
-      choices:
-        - A failed lamp
-        - One traveler is open (loose, broken or burned connection) or a common/traveler is swapped
-        - The breaker is too small
-        - The neutral is oversized
-      answer: 1
-      explanation: Position-dependent operation is the classic sign of an open traveler, a swapped common and traveler, or a misland on a 4-way.
-      ref: LT2-C08 Lesson 3
-    - id: LT2-C08-Q07
-      type: single
-      q: A 3-way controlled light never turns off from either switch. What miswire is most likely?
-      choices:
-        - The travelers are reversed at one switch
-        - The ground is open
-        - The line hot is connected directly to the switch leg, bypassing the switches
-        - A 4-way switch was installed upside down
-      answer: 2
-      explanation: If the hot is landed straight onto the switch leg (or a traveler is shorted to it), the switches cannot interrupt the light. Reversing travelers alone does not cause this.
-      ref: LT2-C08 Lesson 3
-    - id: LT2-C08-Q08
-      type: single
-      q: According to the company procedure, what is the first thing to do on a 3-way complaint?
-      choices:
-        - Replace both switches
-        - Open the panel and check the breaker
-        - Write it up for an electrician
-        - Wiggle the switch arm to check for a bad switch
-      answer: 3
-      explanation: The company procedure starts with wiggling the switch arm (after confirming the complaint), then checking connection points for intermittent power, then tracing with the diagram or writing it up.
-      ref: Company Master Troubleshooting Guide — 3-way switching
-    - id: LT2-C08-Q09
-      type: single
-      q: When ringing out travelers with a continuity test, what must be true first?
-      choices:
-        - The circuit is locked out, verified dead live-dead-live, and the travelers are disconnected from the switches
-        - The circuit is energized so the meter has a reference
-        - Only the light's breaker needs to be off; other circuits in the box do not matter
-        - The lamps must be removed but the circuit can stay on
-      answer: 0
-      explanation: Continuity testing is done de-energized. Lock out, verify absence of voltage on every conductor in the box (boxes may contain multiple circuits), and disconnect the travelers so switch contacts do not give false readings.
-      ref: LT2-C08 Lesson 3
-    - id: LT2-C08-Q10
-      type: single
-      q: While testing all switch combinations, two neighboring combinations (only one switch flipped) give the same result. What does this tell you?
-      choices:
-        - The circuit is working normally
-        - A traveler, common or 4-way pair is wrong or open
-        - The lamp is the wrong wattage
-        - The neutral is too long
-      answer: 1
-      explanation: In a correct 3-way or 4-way circuit, every single switch flip changes the light's state. Two neighbors with the same result locate a fault.
-      ref: LT2-C08 Lesson 2
-    - id: LT2-C08-Q11
-      type: single
-      q: How is a traditional (non-smart) 3-way dimmer installed on a two-location circuit?
-      choices:
-        - Both 3-way switches are replaced with 3-way dimmers
-        - The dimmer replaces the 4-way switch
-        - The dimmer replaces one 3-way switch; the other location stays a standard 3-way
-        - The dimmer is installed at the light fixture
-      answer: 2
-      explanation: Traditional setups allow only one dimmer; the other location remains a standard 3-way that just turns the light on and off.
-      ref: LT2-C08 Lesson 4
-    - id: LT2-C08-Q12
-      type: single
-      q: A smart switch requires a neutral, but the switch box has none. What should you do?
-      choices:
-        - Use the bare equipment grounding conductor as the neutral
-        - Borrow a neutral from a nearby box on another circuit
-        - Leave the neutral terminal unconnected
-        - Choose a no-neutral device listed for the application or write it up for an electrician to add a neutral
-      answer: 3
-      explanation: Never use the ground or a neutral from another circuit as a neutral. Use a listed no-neutral device or have an electrician install the proper neutral.
-      ref: LT2-C08 Lesson 4
-    - id: LT2-C08-Q13
-      type: multi
-      q: Which conditions should be written up for an electrician rather than repaired by a lighting technician? (Select all that apply.)
-      choices:
-        - The breaker trips whenever one of the 3-way switches is flipped
-        - A loose screw terminal on a switch you can re-tighten after lockout
-        - Cables cannot be traced and new conductors would have to be pulled
-        - A scorched box with damaged conductor insulation
-      answer: [0, 2, 3]
-      explanation: Trips on switch operation, untraceable wiring needing new conductors, and damaged boxes/conductors are electrician work. Re-terminating a loose screw under lockout is within a tech's scope.
-      ref: LT2-C08 Lesson 3
-    - id: LT2-C08-Q14
-      type: multi
-      q: Before ordering a replacement multi-location smart dimmer kit, which details must you record? (Select all that apply.)
-      choices:
-        - Whether a neutral is required and present
-        - The load type and minimum/maximum load
-        - The matching companion model for the main dimmer
-        - The color of the travelers in the wall
-      answer: [0, 1, 2]
-      explanation: Neutral requirement, load type and load limits, and the matched companion determine compatibility. Traveler color does not affect ordering.
-      ref: LT2-C08 Lesson 4
-    - id: LT2-C08-Q15
-      type: single
-      q: The fixture flickers when you gently rock a 3-way toggle without fully throwing it. What does this most likely indicate?
-      choices:
-        - A worn switch mechanism or a loose connection at that switch
-        - A failed neutral at the panel
-        - A correctly working switch
-        - An overloaded 4-way switch elsewhere on the circuit
-      answer: 0
-      explanation: The wiggle-the-arm test that produces flicker points to a bad switch or a loose terminal at that device. Lock out and inspect the connection points.
-      ref: Company Master Troubleshooting Guide — 3-way switching
-    - id: LT2-C08-Q16
-      type: single
-      q: On the company 3-way diagram, what makes the LEGAL version legal?
-      choices:
-        - The neutral runs through both switches' traveler terminals
-        - The line hot lands on one common, the travelers carry only the hot, the other common feeds the lamp and the neutral goes straight to the lamp
-        - Both commons connect to the line hot
-        - The lamp is connected between the two commons
-      answer: 1
-      explanation: In legal 3-way wiring all switching is in the hot conductor; the neutral never lands on a switch terminal.
-      ref: LT2-C08 Lesson 5; NEC 404.2(A)
-    - id: LT2-C08-Q17
-      type: single
-      q: In the ILLEGAL version on the company diagram, the hot and neutral are both brought to the traveler terminals and the lamp sits between the two commons. Why is this dangerous even though the light switches normally?
-      choices:
-        - It overloads the switches
-        - With the light off, both lamp terminals can be at line voltage, so the fixture is energized while it looks "off"
-        - It makes the lamp flicker
-        - It only works with incandescent lamps
-      answer: 1
-      explanation: When both switches select the hot traveler, the lamp is dark but the socket and fixture wiring are energized. A tech relying on the switch could be shocked.
-      ref: LT2-C08 Lesson 5
-    - id: LT2-C08-Q18
-      type: single
-      q: Which NEC rule does the switched-neutral 3-way layout violate?
-      choices:
-        - 3-way and 4-way switches must do all switching in the ungrounded (hot) conductor only
-        - Switches must be mounted no higher than 6 ft 7 in
-        - All switches must be dimmer-rated
-        - Travelers must be red
-      answer: 0
-      explanation: NEC 404.2(A) requires 3-way and 4-way switching to be done only in the ungrounded conductor, and 404.2(B) prohibits switches from disconnecting the grounded conductor.
-      ref: NEC 404.2
-    - id: LT2-C08-Q19
-      type: single
-      q: Under company practice, who troubleshoots a 3-way circuit unsupervised?
-      choices:
-        - Any LT1 or LT2 tech
-        - LT3 techs and above; LT2 techs learn and troubleshoot 3-way circuits with a lead or supervisor
-        - Only licensed electricians
-        - Only the customer's maintenance staff
-      answer: 1
-      explanation: The company treats 3-way switching as higher-end tech work. LT2 learns it; LT3 and above troubleshoot it unsupervised. Code violations may still need an electrician.
-      ref: LT2-C08 Lesson 1 company note
-    - id: LT2-C08-Q20
-      type: single
-      q: Your non-contact tester alerts at a fixture's socket with the 3-way switches off. What is the correct next step?
-      choices:
-        - Change the lamp quickly while the switch is off
-        - Flip the other switch and continue working
-        - Stop, lock out and tag out the breaker, verify absence of voltage with a meter, then report and write up the suspected miswiring
-        - Remove the neutral from the fixture
-      answer: 2
-      explanation: A wall switch is never your disconnect. An alert with the switch off suggests miswired switching; lock out, verify live-dead-live, photograph and write it up.
-      ref: LT2-C08 Lesson 5
+  - id: LT2-C08-Q01
+    type: single
+    q: >-
+      An HPS area light starts, runs for several minutes, goes out, and then restarts a minute or so later,
+      repeating all night. What is the most likely cause?
+    choices:
+    - Photocell failure
+    - End-of-life HPS lamp (cycling)
+    - Ignitor rated for too high a voltage
+    - The fixture is on a GFCI
+    answer: 1
+    explanation: >-
+      Aging HPS lamps' operating voltage rises until the ballast can no longer sustain the arc. The lamp
+      cools and restrikes — "cycling." Confirm with a known-good lamp.
+  - id: LT2-C08-Q02
+    type: single
+    q: Why can't a probe-start metal halide lamp be relit immediately after a brief power interruption?
+    choices:
+    - The ballast's thermal protector must reset
+    - The ignitor needs to recharge
+    - The capacitor must fully discharge first
+    - The hot arc tube's pressure must drop before the arc can restrike
+    answer: 3
+    explanation: >-
+      Hot HID lamps must cool so arc-tube pressure falls; probe-start MH restrike commonly takes 10–20
+      minutes.
+  - id: LT2-C08-Q03
+    type: single
+    q: What must match when selecting an HID replacement ballast for a lamp?
+    choices:
+    - Lamp wattage only
+    - The lamp's ANSI code (and wattage), plus the supply voltage
+    - Only the fixture manufacturer
+    - The lamp's color temperature
+    answer: 1
+    explanation: >-
+      HID ballasts are matched to the lamp's ANSI code; wattage alone is insufficient (e.g., probe vs
+      pulse start). The ballast must also accept the supply voltage.
+  - id: LT2-C08-Q04
+    type: single
+    q: How should the unused taps of a quad-tap HID ballast be handled?
+    choices:
+    - Twist all unused taps together under one connector
+    - Cut them off flush with the ballast
+    - Insulate each unused tap individually (or as the ballast instructions specify)
+    - Connect them to the equipment ground
+    answer: 2
+    explanation: >-
+      Each tap is at a different voltage relative to common. Twisting them together creates a short across
+      windings; grounding them is dangerous.
+  - id: LT2-C08-Q05
+    type: multi
+    q: Which steps are required before handling an HID capacitor? (Select all that apply.)
+    choices:
+    - Rely on the internal bleed resistor and skip discharge
+    - Lock out the circuit and verify absence of voltage
+    - Discharge the capacitor with an insulated tool or discharge resistor
+    - Verify 0 V across the capacitor terminals with a meter
+    answer:
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Capacitors store charge even after the circuit is off; bleed resistors can fail. Lock out, discharge,
+      and verify 0 V.
+  - id: LT2-C08-Q06
+    type: single
+    q: Why should you never measure voltage at an energized HID lamp socket with the ignitor connected?
+    choices:
+    - Ignitor pulses of several kilovolts can destroy the meter and injure you
+    - The meter will read zero and mislead you
+    - It will reset the ignitor timer
+    - It reduces lamp life
+    answer: 0
+    explanation: >-
+      Ignitors produce kilovolt-level starting pulses. Use the manufacturer's test procedure (typically
+      with the ignitor disconnected) or test by substitution.
+  - id: LT2-C08-Q07
+    type: multi
+    q: Which are recognized precautions for metal halide lamp rupture risk? (Select all that apply.)
+    choices:
+    - Use "E"-rated (enclosed) lamps only in fixtures with suitable containment
+    - Operate lamps well past rated life to save money
+    - Replace missing or damaged lenses on enclosed fixtures
+    - Turn probe-start MH lamps operating 24/7 off for a period weekly per manufacturer guidance
+    answer:
+    - 0
+    - 2
+    - 3
+    explanation: >-
+      Rupture risk rises near and past rated life. Containment, correct lamp designation, weekly shutdown
+      for continuous probe-start operation, and retrofitting or replacing aging MH fixtures reduce risk.
+    ref: NFPA 70 (2023) Article 410; lamp manufacturer guidance
+  - id: LT2-C08-Q08
+    type: single
+    q: Which HID lamp type uses a starting electrode (probe) instead of an ignitor?
+    choices:
+    - High-pressure sodium
+    - Pulse-start metal halide
+    - Ceramic metal halide on an electronic ballast
+    - Probe-start metal halide
+    answer: 3
+    explanation: >-
+      Probe-start MH lamps have a starting electrode near one main electrode. HPS and pulse-start MH rely
+      on an ignitor.
+  - id: LT2-C08-Q09
+    type: single
+    q: >-
+      Following the company HID procedure, a qualified tech reads open-circuit (socket) voltage close
+      to the value on the ballast label. What is the next step?
+    choices:
+    - Replace the lamp with a known-good lamp of the correct ANSI code
+    - Replace the ballast kit
+    - Replace the capacitor
+    - Check the pole-base fuses
+    answer: 0
+    explanation: >-
+      Correct OCV shows the ballast, capacitor and wiring are delivering voltage to the socket, so the
+      lamp is the suspect.
+  - id: LT2-C08-Q10
+    type: single
+    q: Before measuring socket voltage on a pulse-start metal halide or HPS fixture, what must be done?
+    choices:
+    - Nothing; the ignitor stops pulsing when no lamp is installed
+    - Install the lamp halfway so the ignitor sees a load
+    - >-
+      Lock out, verify absence of voltage, and disconnect the ignitor's pulse lead per the manufacturer
+      before re-energizing for the reading
+    - Set the meter to the 200 mV range
+    answer: 2
+    explanation: >-
+      With no lamp in the socket, the ignitor keeps firing kilovolt pulses that can damage a meter and
+      injure the tech. Disconnect it with the circuit locked out, and only a qualified person takes the
+      energized reading.
+  - id: LT2-C08-Q11
+    type: multi
+    q: >-
+      A parking-lot pole fixture has no line voltage at the ballast while other poles on the circuit work.
+      Which actions are correct? (Select all that apply.)
+    choices:
+    - Lock out the circuit and verify absence of voltage before opening the fuse holders in the hand hole
+    - Test each fuse out of its holder for continuity
+    - Replace a blown fuse with a higher ampere rating so it won't blow again
+    - Write it up if the replacement fuse blows again, because that indicates a fault
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Pole-base in-line fuses are checked de-energized and replaced with the same type and rating. A repeat
+      blow points to a shorted ballast or damaged wiring — never upsize the fuse.
+  - id: LT2-C08-Q12
+    type: single
+    q: >-
+      After replacing an HID ballast kit (core and coil, capacitor and ignitor), what does company practice
+      require for the lamp?
+    choices:
+    - Reuse the old lamp if it is less than a year old
+    - Install a fresh lamp of the correct ANSI code
+    - Install a lamp one wattage size larger to test the new kit
+    - Leave the lamp out for 24 hours so the capacitor can form
+    answer: 1
+    explanation: >-
+      The old lamp may have caused or been stressed by the failure. Always put a fresh, correctly matched
+      lamp in with a new ballast kit.
+  - id: LT2-C08-Q13
+    type: single
+    q: >-
+      In a school gym, a metal halide lamp in an open high-bay still lights, but its outer bulb is cracked.
+      What is the main hazard?
+    choices:
+    - The lamp will draw more current and trip the breaker
+    - The arc tube can emit harmful ultraviolet radiation that the intact outer bulb would normally block
+    - The lamp color will shift slightly toward green
+    - There is no hazard as long as the lamp still lights
+    answer: 1
+    explanation: >-
+      The outer bulb blocks most UV. A non-self-extinguishing lamp with a broken outer bulb can keep running
+      and cause eye and skin burns. Keep people out from under it, turn it off and replace it.
+    ref: LT2-C07 Lesson 3 — outer bulb breakage and UV
+  - id: LT2-C08-Q14
+    type: multi
+    q: >-
+      Which lamps are appropriate replacements in an open (unlensed) metal halide fixture where people
+      work below? (Select all that apply.)
+    choices:
+    - An open-rated ("O") lamp of the correct ANSI code
+    - An enclosed-only ("E") lamp of the same wattage
+    - A non-self-extinguishing ("R") lamp, since the fixture has no lens
+    - A self-extinguishing ("T") lamp of the correct ANSI code that the fixture label allows
+    answer:
+    - 0
+    - 3
+    explanation: >-
+      Open fixtures need lamps rated for open use. Self-extinguishing (T) lamps shut off if the outer
+      bulb breaks. 'E' and 'R' lamps require a lens or shielding.
+    ref: LT2-C07 Lessons 3–4; NFPA 70 (2023) Article 410

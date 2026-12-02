@@ -54,4 +54,4 @@ manager, use the other entrance, barricade the walkway, or come back after hours
 
 - OSHA 29 CFR 1926.502(g) (controlled access zones), 1910.28 and 1926.501(c) (protection from falling objects)
 - ANSI A92.24 (MEWP training - workplace inspection and protecting others)
-- Program courses: LT1-C01 Orientation & Safety Culture; LT3-C06 Aerial Work Platforms
+- Program courses: LT1-C02 Orientation & Safety Culture; LT2-C02 Aerial Work Platforms

@@ -1,250 +1,324 @@
 code: LT3-C08
-title: Refrigerated Case Lighting
+title: 3-Way & 4-Way Switching
 order: 8
-estimated_hours: 6
-description: >-
-  Lighting in grocery and convenience-store refrigerated display cases: reach-in door, open multideck,
-  island and deli/service cases; how defrost cycles affect the lights; the components of case lighting
-  including remote ballasts and drivers, harnesses, sockets, tube guards and distribution blocks;
-  cold-temperature ratings and LED door-mullion retrofits; and the company's step-by-step case lighting
-  troubleshooting procedure, including when to stop rather than break refrigeration seals. Also covers
-  food safety, customer etiquette and documentation in occupied stores.
+estimated_hours: 5
+description: |
+  Explains how 3-way and 4-way switches control lighting from multiple locations: common and traveler terminals, power-to-switch and power-to-fixture layouts, 4-way switches in the traveler path, and how to draw and read a switching diagram. Teaches the company procedure for 3-way complaints — wiggle the switch arm, check connection points, trace power flow with the diagram or write it up — expanded with lockout, live-dead-live verification and de-energized continuity tracing. Also covers 3-way dimmers, smart and occupancy controls, neutral-at-switch requirements, parts ordering and when to escalate to an electrician. Uses the company 3-way switching diagram to tell legal wiring from the illegal switched-neutral layout. Company practice: LT2 learns 3-way work and troubleshoots it with a lead; LT3 and above troubleshoot 3-way circuits unsupervised.
 objectives:
-- Identify reach-in, open multideck, island/coffin and deli/service cases and where each keeps its lighting
-- Recognize a defrost cycle and apply the company rule to mark the location and return in about 30 minutes
-- Name each case lighting component (case, lamps, sockets, ballasts, wire harness, reflectors, tube guards, lenses, distribution block) and describe how it fails
-- Select a correct remote-rated, cold-temperature ballast or driver and identify LED door-mullion retrofit parts
-- Troubleshoot a case lighting outage in the company's order under LOTO, repairing the harness only when no refrigeration seals must be broken
-- Work in an occupied store following food-safety, glass and customer etiquette practices
-- Escalate seal-breaking work to a case specialist and unexplained voltage problems to an electrician, and document the call
+- >-
+  Identify common, traveler and ground terminals on 3-way and 4-way switches and verify them by continuity
+- >-
+  Draw the power-to-switch, power-to-fixture and 4-way switching diagrams and predict each switch combination
+- >-
+  Relate common symptoms (works only in certain positions, never turns off, intermittent) to their likely
+  causes
+- >-
+  Troubleshoot a 3-way circuit using the company procedure with lockout and de-energized continuity methods
+  first
+- >-
+  Select a compatible 3-way dimmer, smart control or occupancy sensor, including neutral and load requirements
+- Decide when a switching problem must be written up for an electrician and document it properly
+- >-
+  Use the company 3-way diagram to tell legal 3-way wiring from the illegal switched-neutral layout and
+  explain why the illegal layout is a shock hazard
 lessons:
-- 01-refrigerated-cases-and-defrost.md
-- 02-case-lighting-components.md
-- 03-troubleshooting-case-lighting.md
-- 04-working-in-occupied-stores.md
+- 01-how-3-way-and-4-way-switches-work.md
+- 02-wiring-configurations-and-diagrams.md
+- 03-troubleshooting-3-way-circuits.md
+- 04-dimmers-smart-and-occupancy-3-way.md
+- 05-company-3-way-diagram-legal-vs-illegal.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
   - id: LT3-C08-Q01
     type: single
-    q: >-
-      A full lineup of frozen-food reach-in cases is dark, and the case controller shows "DEF." What does
-      the company procedure say to do?
+    q: On a standard 3-way switch, the darker (black or bronze) screw is usually which terminal?
     choices:
-    - Replace the ballasts in each case
-    - Mark the location and come back in about half an hour
-    - Reset the case breakers
-    - Turn the defrost off at the controller
-    answer: 1
-    explanation: >-
-      Defrost cycles can turn case lights off. Mark the location and return in about 30 minutes; never
-      change refrigeration settings.
-  - id: LT3-C08-Q02
-    type: single
-    q: Why is a case in defrost NOT a safe condition for working on lighting wiring?
-    choices:
-    - Defrost makes the case too cold to work in
-    - Defrost always turns the lighting circuit on
-    - The controller can restore power to lights, heaters and fans at any moment; only LOTO with verification makes it safe
-    - Defrost doubles the circuit voltage
-    answer: 2
-    explanation: >-
-      Controllers switch loads on schedule. Switches and defrost are not lockouts; lock out the breaker
-      and verify absence of voltage live-dead-live.
-    ref: OSHA 29 CFR 1910.147
-  - id: LT3-C08-Q03
-    type: single
-    q: On a glass-door reach-in freezer, where are the lights most commonly mounted?
-    choices:
-    - On the door mullions between doors
-    - Under the kick plate
-    - Behind the evaporator coil
-    - On the store ceiling only
+    - Common
+    - Traveler
+    - Equipment ground
+    - Neutral
     answer: 0
     explanation: >-
-      Reach-in cases light the shelves from vertical lamps or LED strips on the mullions, sometimes with a
-      top canopy light.
+      The common is typically the dark screw. The two lighter brass screws are the travelers and the green
+      screw is ground. Always confirm with markings and a continuity test.
+    ref: LT3-C08 Lesson 1
+  - id: LT3-C08-Q02
+    type: single
+    q: How many switches are needed to control one light from four locations?
+    choices:
+    - Four 3-way switches
+    - Two 3-way switches and two 4-way switches
+    - One 3-way switch and three 4-way switches
+    - Two single-pole switches and two 4-way switches
+    answer: 1
+    explanation: Two 3-ways are always at the ends; add one 4-way for each location beyond two (4 − 2
+      = 2 four-ways).
+    ref: LT3-C08 Lesson 1
+  - id: LT3-C08-Q03
+    type: single
+    q: What is the only job of a 4-way switch?
+    choices:
+    - To interrupt the neutral
+    - To switch the line hot on and off
+    - To pass the two travelers straight through or cross them over
+    - To connect the switch leg to ground
+    answer: 2
+    explanation: >-
+      A 4-way sits only in the traveler path and either passes the travelers straight through or crosses
+      them.
+    ref: LT3-C08 Lesson 1
   - id: LT3-C08-Q04
     type: single
-    q: What is the main purpose of a tube guard on a case lamp?
+    q: In a power-to-switch 3-way layout, where does the line hot from the panel land?
     choices:
-    - To increase light output
-    - To dim the lamp during defrost
-    - To act as the lamp holder
-    - To contain glass if the lamp breaks and help protect the lamp from cold
+    - On a traveler terminal of the second switch
+    - On the light's neutral terminal
+    - On the 4-way input pair
+    - On the common terminal of the first switch
     answer: 3
     explanation: >-
-      Tube guards are shatter-resistant sleeves; they protect food from glass and also help the lamp
-      operate in the cold.
+      In power-to-switch, the incoming hot lands on the first switch's common; the second switch's common
+      feeds the switch leg to the light.
+    ref: LT3-C08 Lesson 2
   - id: LT3-C08-Q05
     type: single
-    q: >-
-      You find a case ballast mounted in the canopy several feet from the lamps it powers. What must its
-      replacement be?
+    q: In a power-to-fixture (power-to-light) 3-way layout, what is often missing from the switch boxes?
     choices:
-    - Any ballast with the same input voltage
-    - The correct remote-rated ballast for the lamp application, with a suitable starting temperature
-    - An LED driver of any wattage
-    - A ballast with a higher wattage than the original
-    answer: 1
+    - A neutral conductor
+    - Travelers
+    - An equipment grounding conductor
+    - A common terminal
+    answer: 0
     explanation: >-
-      The company procedure says to replace with the correct remote ballast for the lamp application.
-      Remote rating, lamp type/count and cold-starting temperature all matter.
+      In power-to-fixture work the line hot and neutral are at the light box; the switch boxes get switch
+      loops and often have no neutral. White conductors there are commonly used as hots or travelers.
+    ref: LT3-C08 Lesson 2
   - id: LT3-C08-Q06
     type: single
     q: >-
-      Per the company procedure, after checking switches and ruling out defrost, what is the next check?
+      A stairwell light works only when the bottom switch is in the down position. What is the most likely
+      cause?
     choices:
-    - Wiring harness continuity
-    - Remote ballast replacement
-    - The lamps
-    - Line voltage at the breaker panel
-    answer: 2
-    explanation: >-
-      Order: switches, defrost, lamps, sockets, ballast, harness. Start with the easy, likely items.
-  - id: LT3-C08-Q07
-    type: single
-    q: >-
-      You have replaced the ballast but the case is still dark. Harness continuity testing shows an open
-      wire that runs inside a foam-insulated mullion. Replacing it would require breaking the case seals.
-      What do you do?
-    choices:
-    - Turn the service over to the manager to call a case specialist or refrigeration company
-    - Drill through the mullion and run a new wire
-    - Remove the seals and reseal with silicone afterward
-    - Install a second ballast to bypass the open wire
-    answer: 0
-    explanation: >-
-      Repair the harness only if it can be done without breaking seals. Otherwise the company procedure is
-      to turn it over to the manager for a case specialist or refrigeration company.
-  - id: LT3-C08-Q08
-    type: single
-    q: >-
-      There is no proper line voltage at the case ballast, and the case is not in defrost. What is the
-      next step in the company procedure?
-    choices:
-    - Replace the wiring harness
-    - Check for tripped breakers, then write it up for an electrician if not resolved
-    - Replace the lamps
-    - Change the case defrost schedule
+    - A failed lamp
+    - One traveler is open (loose, broken or burned connection) or a common/traveler is swapped
+    - The breaker is too small
+    - The neutral is oversized
     answer: 1
     explanation: >-
-      No line voltage: verify not in defrost, check breakers, write it up for an electrician.
-  - id: LT3-C08-Q09
+      Position-dependent operation is the classic sign of an open traveler, a swapped common and traveler,
+      or a misland on a 4-way.
+    ref: LT3-C08 Lesson 3
+  - id: LT3-C08-Q07
     type: single
-    q: Which item is a "distribution block" in case lighting?
+    q: A 3-way controlled light never turns off from either switch. What miswire is most likely?
     choices:
-    - A plastic stop that keeps doors from swinging too far
-    - The case controller display
-    - A spacer under the shelves
-    - A terminal block where the incoming circuit splits to the lights in each section
+    - The travelers are reversed at one switch
+    - The ground is open
+    - The line hot is connected directly to the switch leg, bypassing the switches
+    - A 4-way switch was installed upside down
+    answer: 2
+    explanation: >-
+      If the hot is landed straight onto the switch leg (or a traveler is shorted to it), the switches
+      cannot interrupt the light. Reversing travelers alone does not cause this.
+    ref: LT3-C08 Lesson 3
+  - id: LT3-C08-Q08
+    type: single
+    q: According to the company procedure, what is the first thing to do on a 3-way complaint?
+    choices:
+    - Replace both switches
+    - Open the panel and check the breaker
+    - Write it up for an electrician
+    - Wiggle the switch arm to check for a bad switch
     answer: 3
     explanation: >-
-      The distribution block divides the incoming circuit; loose or corroded terminals there can darken a
-      whole section.
+      The company procedure starts with wiggling the switch arm (after confirming the complaint), then
+      checking connection points for intermittent power, then tracing with the diagram or writing it up.
+    ref: Company Master Troubleshooting Guide — 3-way switching
+  - id: LT3-C08-Q09
+    type: single
+    q: When ringing out travelers with a continuity test, what must be true first?
+    choices:
+    - >-
+      The circuit is locked out, verified dead live-dead-live, and the travelers are disconnected from
+      the switches
+    - The circuit is energized so the meter has a reference
+    - Only the light's breaker needs to be off; other circuits in the box do not matter
+    - The lamps must be removed but the circuit can stay on
+    answer: 0
+    explanation: >-
+      Continuity testing is done de-energized. Lock out, verify absence of voltage on every conductor
+      in the box (boxes may contain multiple circuits), and disconnect the travelers so switch contacts
+      do not give false readings.
+    ref: LT3-C08 Lesson 3
   - id: LT3-C08-Q10
     type: single
     q: >-
-      Fluorescent lamps in a low-temperature freezer case are slow to start and flicker. What should you
-      check first on the ballast label?
+      While testing all switch combinations, two neighboring combinations (only one switch flipped) give
+      the same result. What does this tell you?
     choices:
-    - The manufacturer's address
-    - The minimum starting temperature rating
-    - The ballast's color
-    - The date code only
+    - The circuit is working normally
+    - A traveler, common or 4-way pair is wrong or open
+    - The lamp is the wrong wattage
+    - The neutral is too long
     answer: 1
     explanation: >-
-      Ballasts not rated to start lamps at freezer temperatures cause slow starts and flicker.
+      In a correct 3-way or 4-way circuit, every single switch flip changes the light's state. Two neighbors
+      with the same result locate a fault.
+    ref: LT3-C08 Lesson 2
   - id: LT3-C08-Q11
     type: single
-    q: >-
-      A lamp breaks over open product in a deli case while you are working. What should you do?
+    q: How is a traditional (non-smart) 3-way dimmer installed on a two-location circuit?
     choices:
-    - Pick out the glass and continue
-    - Stop, keep customers away, and tell the manager, who decides about the product under store policy
-    - Wipe the product off and leave it
-    - Finish the job, then mention it on the service order
-    answer: 1
+    - Both 3-way switches are replaced with 3-way dimmers
+    - The dimmer replaces the 4-way switch
+    - The dimmer replaces one 3-way switch; the other location stays a standard 3-way
+    - The dimmer is installed at the light fixture
+    answer: 2
     explanation: >-
-      Broken glass and lamp contents over food are a food-safety issue. Stop and notify the manager, and
-      follow the company's broken-lamp cleanup procedure.
+      Traditional setups allow only one dimmer; the other location remains a standard 3-way that just
+      turns the light on and off.
+    ref: LT3-C08 Lesson 4
   - id: LT3-C08-Q12
-    type: multi
-    q: >-
-      When ordering an LED door-mullion strip for a reach-in case, which details matter? (Select all that
-      apply.)
+    type: single
+    q: A smart switch requires a neutral, but the switch box has none. What should you do?
     choices:
-    - Strip length to match the door height
-    - Single-sided (end) or double-sided (center) mullion
-    - Temperature rating for the case (for example freezer)
-    - Connector type and driver compatibility
-    - The color of the shelf labels
-    answer: [0, 1, 2, 3]
+    - Use the bare equipment grounding conductor as the neutral
+    - Borrow a neutral from a nearby box on another circuit
+    - Leave the neutral terminal unconnected
+    - >-
+      Choose a no-neutral device listed for the application or write it up for an electrician to add a
+      neutral
+    answer: 3
     explanation: >-
-      Length, sides, temperature rating, connectors and driver all determine fit and function.
+      Never use the ground or a neutral from another circuit as a neutral. Use a listed no-neutral device
+      or have an electrician install the proper neutral.
+    ref: LT3-C08 Lesson 4
   - id: LT3-C08-Q13
     type: multi
     q: >-
-      Which practices are correct when working on case lighting in an open grocery store? (Select all
-      that apply.)
+      Which conditions should be written up for an electrician rather than repaired by a lighting technician?
+      (Select all that apply.)
     choices:
-    - Check in with the manager and let store staff move product
-    - Leave your ladder in the aisle while you go to the van
-    - Cover exposed food before opening a canopy
-    - Adjust the case thermostat to make the case easier to work in
-    - Block off the work area and keep the aisle passable
-    answer: [0, 2, 4]
+    - The breaker trips whenever one of the 3-way switches is flipped
+    - A loose screw terminal on a switch you can re-tighten after lockout
+    - Cables cannot be traced and new conductors would have to be pulled
+    - A scorched box with damaged conductor insulation
+    answer:
+    - 0
+    - 2
+    - 3
     explanation: >-
-      Ladders in stores must be attended, and refrigeration settings belong to the refrigeration contractor.
+      Trips on switch operation, untraceable wiring needing new conductors, and damaged boxes/conductors
+      are electrician work. Re-terminating a loose screw under lockout is within a tech's scope.
+    ref: LT3-C08 Lesson 3
   - id: LT3-C08-Q14
-    type: single
+    type: multi
     q: >-
-      Before inspecting socket contacts for burns in a case, what must you do?
+      Before ordering a replacement multi-location smart dimmer kit, which details must you record? (Select
+      all that apply.)
     choices:
-    - Turn off the case light switch only
-    - Wait for a defrost cycle
-    - Lock out the case lighting circuit and verify absence of voltage live-dead-live
-    - Ask the manager to unplug the case
-    answer: 2
+    - Whether a neutral is required and present
+    - The load type and minimum/maximum load
+    - The matching companion model for the main dimmer
+    - The color of the travelers in the wall
+    answer:
+    - 0
+    - 1
+    - 2
     explanation: >-
-      Socket contacts may be at 120 V or 277 V. Switches and defrost are not lockouts.
-    ref: OSHA 29 CFR 1910.147; 1910.333
+      Neutral requirement, load type and load limits, and the matched companion determine compatibility.
+      Traveler color does not affect ordering.
+    ref: LT3-C08 Lesson 4
   - id: LT3-C08-Q15
     type: single
-    q: Why do refrigerated case sockets and connectors often show corrosion and burned contacts?
+    q: >-
+      The fixture flickers when you gently rock a 3-way toggle without fully throwing it. What does this
+      most likely indicate?
     choices:
-    - Condensation from warm store air meeting cold surfaces gets into them
-    - Case lamps use higher voltage than ceiling lamps
-    - LED strips create too much heat
-    - Cases are always on 480 V circuits
+    - A worn switch mechanism or a loose connection at that switch
+    - A failed neutral at the panel
+    - A correctly working switch
+    - An overloaded 4-way switch elsewhere on the circuit
     answer: 0
     explanation: >-
-      Moisture and ice cause corrosion and arcing; that is why cases use sealed sockets, gaskets and moisture-rated
-      connectors.
+      The wiggle-the-arm test that produces flicker points to a bad switch or a loose terminal at that
+      device. Lock out and inspect the connection points.
+    ref: Company Master Troubleshooting Guide — 3-way switching
   - id: LT3-C08-Q16
-    type: multi
-    q: A case uses a discontinued ballast line you cannot source. What should you send the office so it can find an LED option or another ballast? (Select all that apply.)
-    choices:
-    - Photos of the case, including the plug and receptacle
-    - Measurements and the color temperature
-    - Lamp type and quantity per ballast
-    - Nothing; just leave the case dark
-    answer: [0, 1, 2]
-    explanation: >-
-      With photos of the plug and receptacle, measurements, CCT, and lamp type and quantity per ballast,
-      the office can choose an LED retrofit or an alternate ballast.
-    ref: Company parts procedure
-  - id: LT3-C08-Q17
     type: single
-    q: One LED stick in a cooler door is strobing and you cannot repair it on this trip. What do you do?
+    q: On the company 3-way diagram, what makes the LEGAL version legal?
     choices:
-    - Leave it strobing; the store can live with it
-    - Lock out, disconnect that stick or its driver safely, label it and write up the return
-    - Unplug the whole case lineup
-    - Cover it with tape
+    - The neutral runs through both switches' traveler terminals
+    - >-
+      The line hot lands on one common, the travelers carry only the hot, the other common feeds the lamp
+      and the neutral goes straight to the lamp
+    - Both commons connect to the line hot
+    - The lamp is connected between the two commons
     answer: 1
     explanation: >-
-      A door stick counts as a fixture under the flashing-fixture procedure, and a fixture is never left
-      strobing.
-    ref: Company flashing-fixture procedure; LT2-C06
+      In legal 3-way wiring all switching is in the hot conductor; the neutral never lands on a switch
+      terminal.
+    ref: LT3-C08 Lesson 5; NEC 404.2(A)
+  - id: LT3-C08-Q17
+    type: single
+    q: >-
+      In the ILLEGAL version on the company diagram, the hot and neutral are both brought to the traveler
+      terminals and the lamp sits between the two commons. Why is this dangerous even though the light
+      switches normally?
+    choices:
+    - It overloads the switches
+    - >-
+      With the light off, both lamp terminals can be at line voltage, so the fixture is energized while
+      it looks "off"
+    - It makes the lamp flicker
+    - It only works with incandescent lamps
+    answer: 1
+    explanation: >-
+      When both switches select the hot traveler, the lamp is dark but the socket and fixture wiring are
+      energized. A tech relying on the switch could be shocked.
+    ref: LT3-C08 Lesson 5
+  - id: LT3-C08-Q18
+    type: single
+    q: Which NEC rule does the switched-neutral 3-way layout violate?
+    choices:
+    - 3-way and 4-way switches must do all switching in the ungrounded (hot) conductor only
+    - Switches must be mounted no higher than 6 ft 7 in
+    - All switches must be dimmer-rated
+    - Travelers must be red
+    answer: 0
+    explanation: >-
+      NEC 404.2(A) requires 3-way and 4-way switching to be done only in the ungrounded conductor, and
+      404.2(B) prohibits switches from disconnecting the grounded conductor.
+    ref: NEC 404.2
+  - id: LT3-C08-Q19
+    type: single
+    q: Under company practice, who troubleshoots a 3-way circuit unsupervised?
+    choices:
+    - Any LT1 or LT2 tech
+    - LT3 techs and above; LT2 techs learn and troubleshoot 3-way circuits with a lead or supervisor
+    - Only licensed electricians
+    - Only the customer's maintenance staff
+    answer: 1
+    explanation: >-
+      The company treats 3-way switching as higher-end tech work. LT2 learns it; LT3 and above troubleshoot
+      it unsupervised. Code violations may still need an electrician.
+    ref: LT3-C08 Lesson 1 company note
+  - id: LT3-C08-Q20
+    type: single
+    q: >-
+      Your non-contact tester alerts at a fixture's socket with the 3-way switches off. What is the correct
+      next step?
+    choices:
+    - Change the lamp quickly while the switch is off
+    - Flip the other switch and continue working
+    - >-
+      Stop, lock out and tag out the breaker, verify absence of voltage with a meter, then report and
+      write up the suspected miswiring
+    - Remove the neutral from the fixture
+    answer: 2
+    explanation: >-
+      A wall switch is never your disconnect. An alert with the switch off suggests miswired switching;
+      lock out, verify live-dead-live, photograph and write it up.
+    ref: LT3-C08 Lesson 5

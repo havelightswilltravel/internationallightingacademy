@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT2-C12 Lesson 5 (past company project files).
+**Source:** LT2-C03 Lesson 5 (past company project files).
 
 ## What happened
 
@@ -36,4 +36,4 @@ Parts were not fully seated and secured, wiring was not trimmed and dressed, and
 
 ## Related training
 
-LT2-C12 Lesson 5; LT3-C08 Refrigerated Case Lighting; playbook *Cooler, Freezer and Refrigerated Case Lighting*
+LT2-C03 Lesson 5; LT4-C06 Refrigerated Case Lighting; playbook *Cooler, Freezer and Refrigerated Case Lighting*

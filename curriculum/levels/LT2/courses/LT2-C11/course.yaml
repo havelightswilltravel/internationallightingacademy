@@ -1,221 +1,290 @@
 code: LT2-C11
-title: Breakers & Overcurrent Protection for Technicians
+title: Test Instruments & Measurement
 order: 11
-estimated_hours: 5
-description: >
-  Explains what breakers and fuses do and how lighting technicians assess a tripping-breaker
-  complaint without entering the panel: ampere, voltage and interrupting (AIC) ratings;
-  standard thermal-magnetic, GFCI, AFCI, dual-function, HID-rated and SWD-marked breakers;
-  trip-curve basics; telling an overload from a short circuit, ground fault, nuisance trip or
-  weak breaker; reading and correcting panel directories; the 80% continuous-load concept; and
-  signs of overheating. Teaches the company procedure — check the load against the breaker's
-  tolerance, open the dead front only while working under an electrician's supervision (our
-  company's policy), check for loose connections and overheating, wiggle the breaker handle,
-  and replace a breaker that trips intermittently within tolerance under an electrician's
-  supervision or write it up for an electrician — and how to document a
-  complete electrician work-up.
+estimated_hours: 6.5
+description: |
+  Takes the technician from basic LT1 meter use to confident, safe diagnostic measurement: meter categories and selection, pre-use inspection, the DMM's voltage, resistance, continuity, capacitance and MIN/MAX functions, ghost voltage and LoZ mode, clamp meter load and inrush measurement, and circuit tracers and breaker finders — always paired with lockout and live-dead-live verification.
 objectives:
-  - Explain how thermal-magnetic breakers and fuses protect circuits and read breaker ratings including AIC and voltage
-  - Identify standard, GFCI, AFCI, dual-function, HID-rated and SWD-marked breakers and where each is used
-  - Distinguish overload, short circuit, ground fault, nuisance trip and weak breaker from field clues
-  - Use the panel directory and nameplate totals to compare circuit load with the breaker rating and the 80% continuous limit
-  - Recognize signs of overheating and know when to stop and escalate immediately
-  - Assess a tripping-breaker complaint per the company procedure with the dead front on, know when a breaker may be swapped under an electrician's supervision, and write a complete electrician work-up
-  - Identify which breakers and disconnects a technician may operate or reset under company policy, and which equipment to stay away from
+- Select a meter and leads with the correct CAT and voltage rating for the measurement location
+- Inspect and function-test a meter and apply live-dead-live verification
+- >-
+  Use DMM voltage, resistance, continuity and capacitance functions correctly and recognize ghost voltage
+- Measure load, neutral and inrush current with a true-RMS clamp meter and interpret the results
+- >-
+  Identify the breaker feeding a fixture with a circuit tracer and confirm it by lockout and verification
+- >-
+  Apply the company's required field measurements - supply voltage before installation, hot-to-neutral
+  as step 1 on dark fixtures, and DC checks of equipment battery banks
 lessons:
-  - 01-breakers-fuses-ratings-and-types.md
-  - 02-why-breakers-trip.md
-  - 03-panel-schedules-loading-and-overheating.md
-  - 04-tripping-breaker-procedure-and-write-ups.md
-  - 05-which-breakers-and-disconnects-you-may-operate.md
+- 01-meter-safety-and-selection.md
+- 02-dmm-in-depth.md
+- 03-clamp-meters.md
+- 04-circuit-tracers-and-breaker-finders.md
+- 05-company-field-measurements.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT2-C11-Q01
-      type: single
-      q: What is the primary purpose of a standard branch-circuit breaker?
-      choices:
-        - To protect people from electric shock
-        - To regulate voltage to the fixtures
-        - To protect conductors and equipment from overcurrent
-        - To dim lighting loads
-      answer: 2
-      explanation: Breakers protect conductors and equipment from overheating due to overcurrent. Shock protection for people is the job of GFCI protection.
-      ref: LT2-C11 Lesson 1
-    - id: LT2-C11-Q02
-      type: single
-      q: Which part of a thermal-magnetic breaker responds instantly to a short circuit?
-      choices:
-        - The magnetic element
-        - The bimetal thermal element
-        - The handle tie
-        - The panel directory
-      answer: 0
-      explanation: The magnetic element trips almost instantly on the very high current of a short or ground fault. The thermal element responds slowly to sustained overload.
-      ref: LT2-C11 Lesson 1
-    - id: LT2-C11-Q03
-      type: single
-      q: What does a breaker's interrupting rating (AIC) tell you?
-      choices:
-        - The current it carries continuously
-        - The maximum fault current it can safely interrupt
-        - The number of times it can be switched
-        - The voltage drop across the breaker
-      answer: 1
-      explanation: AIC (amperes interrupting capacity) is the maximum available fault current the breaker can safely clear. Too low an AIC can cause a violent failure.
-      ref: LT2-C11 Lesson 1
-    - id: LT2-C11-Q04
-      type: single
-      q: A warehouse turns its fluorescent lights on and off daily at the panel. What marking must those breakers carry?
-      choices:
-        - GFCI
-        - AFCI
-        - 100% rated
-        - SWD (or HID for HID lighting)
-      answer: 3
-      explanation: Breakers used as regular switches must be listed for switching duty — SWD for fluorescent lighting, HID for HID lighting. Ordinary breakers wear out and become weak.
-      ref: LT2-C11 Lesson 1
-    - id: LT2-C11-Q05
-      type: single
-      q: A breaker trips instantly every time it is reset. What is the most likely cause, and what should you do?
-      choices:
-        - Overload — reset it several more times
-        - Short circuit or solid ground fault — leave it off and tagged and investigate the load side de-energized or write it up
-        - Weak breaker — tape the handle on
-        - Nuisance trip — replace it with a larger breaker
-      answer: 1
-      explanation: An instant trip on reset indicates a short or solid ground fault. Do not keep resetting; lock out and investigate the load side de-energized, or write it up.
-      ref: LT2-C11 Lesson 2
-    - id: LT2-C11-Q06
-      type: single
-      q: A lighting circuit trips about two hours after the lights come on, mostly on hot afternoons. Which cause fits best?
-      choices:
-        - Overload (or a weak breaker if the load checks out)
-        - A dead short
-        - A missing dead end on a track
-        - Reversed polarity
-      answer: 0
-      explanation: Delayed trips point to the thermal element — overload, worsened by ambient heat. If the load is well within rating, suspect a weak breaker.
-      ref: LT2-C11 Lesson 2
-    - id: LT2-C11-Q07
-      type: single
-      q: What is the maximum continuous lighting load on a 20 A, 277 V branch circuit using the 80% concept (power factor near 1)?
-      choices:
-        - 5,540 W
-        - 1,920 W
-        - 4,432 W
-        - 3,324 W
-      answer: 2
-      explanation: 80% of 20 A = 16 A; 16 A × 277 V ≈ 4,432 W.
-      ref: LT2-C11 Lesson 3
-    - id: LT2-C11-Q08
-      type: single
-      q: How long must a load's maximum current be expected to continue for it to be considered a continuous load?
-      choices:
-        - 30 minutes
-        - 1 hour
-        - 8 hours
-        - 3 hours or more
-      answer: 3
-      explanation: A continuous load is one where the maximum current is expected to continue for three hours or more — typical of commercial lighting.
-      ref: NEC 2023 Article 100 (Continuous Load)
-    - id: LT2-C11-Q09
-      type: single
-      q: Under our company's policy, who may remove the dead front of a panel?
-      choices:
-        - Any technician who brings a flashlight
-        - An electrician, or a technician working under the supervision of an electrician, with the required PPE
-        - Anyone, as long as the customer gives permission
-        - Any technician wearing safety glasses
-      answer: 1
-      explanation: At our company, a technician working under an electrician's supervision may remove a dead front and replace a breaker; other companies may be stricter. Removing it exposes energized bus, so the qualified-person rule, PPE and approach boundaries still apply.
-      ref: Company Master Troubleshooting Guide — Breakers
-    - id: LT2-C11-Q10
-      type: single
-      q: A 20 A lighting breaker trips intermittently, but the nameplate total shows only 5 A of load. What does the company procedure call for?
-      choices:
-        - Replace the breaker under an electrician's supervision, or write it up for an electrician to replace it
-        - Install a 30 A breaker
-        - Remove the dead front on your own and tighten the terminal
-        - Close the call — the load is fine
-      answer: 0
-      explanation: A breaker that trips intermittently within its tolerance range is likely weak. At our company it is replaced by, or under the supervision of, an electrician; with no electrician supervising, write it up and note the terminations to check.
-      ref: Company Master Troubleshooting Guide — Breakers
-    - id: LT2-C11-Q11
-      type: single
-      q: How should the "wiggle the switch arm" check be performed on a breaker?
-      choices:
-        - Snap the breaker off and on repeatedly under load
-        - Remove the dead front and wiggle the breaker on the bus
-        - Gently move the handle a small amount within the ON position while watching the circuit's lights
-        - Push the handle firmly toward OFF and release it
-      answer: 2
-      explanation: A gentle wiggle in the ON position, dead front in place, while watching the lights, can reveal a weak breaker or loose connection (flicker, sloppy handle).
-      ref: LT2-C11 Lesson 4
-    - id: LT2-C11-Q12
-      type: single
-      q: You smell burning insulation at a panel and see soot around one breaker. What should you do?
-      choices:
-        - Operate the breaker to see if it still works
-        - Remove the dead front to look closer
-        - Note it for the next routine visit
-        - Do not touch the panel, keep people away and notify the customer and your supervisor immediately
-      answer: 3
-      explanation: Burning smell, soot, melting or arcing are immediate stop-and-escalate conditions, not routine write-ups.
-      ref: LT2-C11 Lesson 3
-    - id: LT2-C11-Q13
-      type: multi
-      q: Which are signs that a breaker or its connection may be overheating? (Select all that apply.)
-      choices:
-        - Discolored breaker handle or browned dead-front paint near it
-        - A hot-plastic smell at the panel
-        - Lights flicker when the handle is gently touched
-        - The directory card is typed rather than handwritten
-      answer: [0, 1, 2]
-      explanation: Discoloration, odor and flicker on a wiggle all point to heating or loose connections. Directory format is unrelated.
-      ref: LT2-C11 Lessons 3 and 4
-    - id: LT2-C11-Q14
-      type: multi
-      q: Which items belong in a proper electrician work-up for a tripping breaker? (Select all that apply.)
-      choices:
-        - Panel name, breaker number, rating and type
-        - Load total or measured current compared with the breaker rating
-        - Wiggle-test and overheating observations, with photos or thermal images
-        - A note that you replaced the breaker with a larger size
-      answer: [0, 1, 2]
-      explanation: A complete work-up identifies the circuit, documents the load and observations, and gives a specific recommendation. Upsizing a breaker is never acceptable.
-      ref: LT2-C11 Lesson 4
-    - id: LT2-C11-Q15
-      type: single
-      q: An LED lighting circuit trips only at the moment the lights are switched on and holds fine once running. What is a likely explanation?
-      choices:
-        - High inrush current from many LED drivers starting at once
-        - A sustained overload
-        - A dead short in the fixture
-        - Low line voltage
-      answer: 0
-      explanation: Large groups of LED drivers draw a brief, very high inrush current at switch-on. Document it and write it up; fixes are design changes.
-      ref: LT2-C11 Lesson 2
-    - id: LT2-C11-Q16
-      type: single
-      q: Under NFPA 70E, normal operation of a lighting branch breaker is considered unlikely to cause an arc flash only when which conditions are met?
-      choices:
-        - The breaker is rated 20 A or less
-        - The equipment is properly installed and maintained, doors closed and covers in place, and there is no evidence of impending failure
-        - You are wearing safety glasses
-        - The building is unoccupied
-      answer: 1
-      explanation: NFPA 70E Table 130.5(C) ties the low-likelihood rating to proper installation and maintenance, closed doors and secured covers, and no signs of impending failure. If any condition is missing, it is an arc-flash exposure for a qualified person.
-      ref: NFPA 70E Table 130.5(C)
-    - id: LT2-C11-Q17
-      type: single
-      q: The lighting circuit you need to lock out is fed from a large switchboard in the main electrical room. What do you do?
-      choices:
-        - Open the switchboard and find the right breaker
-        - Operate the main breaker instead
-        - Stop, photograph the equipment and label, and call your supervisor; switchgear and switchboards are not operated by lighting technicians
-        - Ask a store employee to flip it for you
-      answer: 2
-      explanation: Per company policy (to be confirmed), lighting technicians operate only lighting branch breakers and identified lighting disconnects in good condition. Switchgear, switchboards, MCCs, main breakers and medium-voltage equipment are off-limits.
-      ref: Company policy (pending confirmation); NFPA 70E 110.2
+  - id: LT2-C11-Q01
+    type: single
+    q: >-
+      What is the minimum measurement category a meter should carry for testing inside a 277/480V lighting
+      panelboard?
+    choices:
+    - CAT I
+    - CAT II
+    - CAT III (600 V or higher)
+    - No category is needed if the meter is rated 1000 V
+    answer: 2
+    explanation: >-
+      Panelboards, feeders and permanently installed lighting are CAT III locations. The meter and leads
+      must be rated CAT III at or above the system voltage.
+    ref: IEC/UL 61010
+  - id: LT2-C11-Q02
+    type: single
+    q: >-
+      Your meter is rated CAT III 1000 V, but your test leads are marked CAT II 600 V. What is the effective
+      rating of the setup?
+    choices:
+    - CAT III 1000 V
+    - CAT II 600 V
+    - CAT III 600 V
+    - CAT IV 600 V
+    answer: 1
+    explanation: >-
+      The system is only as safe as its lowest-rated component. The leads limit the setup to CAT II 600
+      V, which is not acceptable for panel work.
+    ref: IEC/UL 61010
+  - id: LT2-C11-Q03
+    type: single
+    q: Which location is an example of CAT IV?
+    choices:
+    - A cord-connected desk lamp
+    - A 277 V fixture junction box
+    - A lighting panelboard
+    - The service entrance and utility meter
+    answer: 3
+    explanation: >-
+      CAT IV is the origin of the installation — service entrance, utility meter and outdoor overhead
+      lines.
+    ref: IEC/UL 61010
+  - id: LT2-C11-Q04
+    type: single
+    q: Class 00 voltage-rated rubber gloves have a maximum use voltage of
+    choices:
+    - 500 V AC
+    - 1,000 V AC
+    - 7,500 V AC
+    - 250 V AC
+    answer: 0
+    explanation: >-
+      Class 00 gloves are rated for 500 V AC maximum use; Class 0 for 1,000 V AC. Air-test before each
+      use and wear leather protectors.
+    ref: OSHA 29 CFR 1910.137; ASTM D120
+  - id: LT2-C11-Q05
+    type: single
+    q: >-
+      You read 47 V AC on a disconnected switch leg with a high-impedance DMM. In LoZ mode the reading
+      drops to 0.3 V. What is the most likely explanation?
+    choices:
+    - The switch leg is energized from a second source
+    - The meter battery is low
+    - Ghost (capacitively coupled) voltage from nearby energized conductors
+    - The neutral is open
+    answer: 2
+    explanation: >-
+      Coupled voltage collapses under the low impedance of LoZ mode; a real source would hold up. Treat
+      unexpected voltage as real until proven otherwise.
+  - id: LT2-C11-Q06
+    type: single
+    q: When is it acceptable to measure resistance with a DMM?
+    choices:
+    - Any time, as long as the meter is CAT III rated
+    - Only on de-energized, locked-out and verified components, preferably isolated from parallel paths
+    - Only on energized circuits so the reading is accurate under load
+    - Only on circuits below 50 V
+    answer: 1
+    explanation: >-
+      The ohms function uses the meter's own small current. External voltage gives false readings and
+      can damage the meter; parallel paths skew readings.
+  - id: LT2-C11-Q07
+    type: single
+    q: >-
+      A fluorescent lamp end reads OL (over limit) between its two pins on the ohms function. What does
+      this indicate?
+    choices:
+    - The cathode is open (broken)
+    - The lamp is good
+    - The lamp is an instant-start type only
+    - The meter is in the wrong jack
+    answer: 0
+    explanation: A good cathode reads a few ohms pin to pin. OL means an open circuit — a broken cathode.
+  - id: LT2-C11-Q08
+    type: single
+    q: Why should the Hold function generally be avoided when verifying absence of voltage?
+    choices:
+    - It drains the battery quickly
+    - It reduces the meter's CAT rating
+    - It makes the meter read in amps
+    - A held reading from a previous measurement can make a live circuit look dead
+    answer: 3
+    explanation: >-
+      A frozen display may not reflect the conductor you are now touching. Many safety programs prohibit
+      Hold during absence-of-voltage verification.
+  - id: LT2-C11-Q09
+    type: single
+    q: >-
+      You clamp a clamp meter around both the hot and neutral of a single lighting circuit. What should
+      you normally read?
+    choices:
+    - Double the load current
+    - The load current
+    - Near zero
+    - The voltage of the circuit
+    answer: 2
+    explanation: >-
+      Equal and opposite currents cancel. A significant reading means current is returning by another
+      path (ground fault, shared neutral, or downstream neutral-ground bond).
+  - id: LT2-C11-Q10
+    type: single
+    q: >-
+      A 20 A lighting circuit on a standard breaker measures 18.5 A with all fixtures on during normal
+      operating hours. What should you do?
+    choices:
+    - Nothing, it is under 20 A
+    - Report it; it exceeds the 80% (16 A) continuous-load threshold
+    - Replace the breaker with a 25 A breaker
+    - Remove the neutral to reduce load
+    answer: 1
+    explanation: >-
+      Lighting is typically a continuous load; on a standard breaker it should not exceed 80% of the rating.
+      Never upsize a breaker beyond what the conductors permit.
+    ref: NFPA 70 (2023) Article 210; 240.4(D)
+  - id: LT2-C11-Q11
+    type: single
+    q: >-
+      Which clamp meter function helps investigate a breaker that trips only at the moment a bank of LED
+      fixtures is switched on?
+    choices:
+    - Inrush
+    - Continuity
+    - Diode test
+    - Frequency
+    answer: 0
+    explanation: >-
+      Inrush capture records the high current spike when LED drivers first energize, which can trip breakers
+      or weld contacts.
+  - id: LT2-C11-Q12
+    type: multi
+    q: Which are good practices when taking a clamp meter reading? (Select all that apply.)
+    choices:
+    - Center the conductor in the jaw and close the jaws completely
+    - Clamp around the entire MC cable to read the circuit's load
+    - Use a true-RMS clamp on LED and electronic ballast loads
+    - Zero a Hall-effect clamp before DC measurements
+    answer:
+    - 0
+    - 2
+    - 3
+    explanation: >-
+      Clamping an entire cable reads near zero because hot and neutral currents cancel. Centering, full
+      jaw closure, true-RMS and zeroing DC clamps improve accuracy.
+  - id: LT2-C11-Q13
+    type: single
+    q: >-
+      After using a circuit tracer, you lock out the breaker it identified. What must you do before touching
+      the fixture conductors?
+    choices:
+    - Nothing; the tracer has already confirmed the circuit
+    - Check with a non-contact voltage tester only
+    - Ask the customer if the lights went out
+    - Verify absence of voltage on all conductors with a tested meter (live-dead-live)
+    answer: 3
+    explanation: >-
+      A tracer identifies the probable breaker; only a tested meter after lockout verifies absence of
+      voltage. Fixtures may have second sources such as emergency feeds.
+    ref: OSHA 29 CFR 1910.333; NFPA 70E
+  - id: LT2-C11-Q14
+    type: multi
+    q: >-
+      Before connecting an energized circuit tracer transmitter to a 277 V fixture circuit, what should
+      you confirm? (Select all that apply.)
+    choices:
+    - The transmitter is rated for 277 V
+    - You have the PPE and supervision required for energized work
+    - The panel directory is accurate, so the tracer is only a formality
+    - The connection method follows the tracer manufacturer's instructions
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Many transmitters are rated 120 V only. Connecting to energized conductors is energized work. The
+      point of tracing is that directories cannot be trusted.
+  - id: LT2-C11-Q15
+    type: single
+    q: >-
+      When using the continuity method to identify a conductor on a de-energized circuit, what is the
+      critical last step before re-energizing?
+    choices:
+    - Set the meter back to V AC
+    - Remove the jumper installed at the far end
+    - Replace the meter fuse
+    - Tape all conductors white
+    answer: 1
+    explanation: >-
+      A forgotten jumper between a conductor and ground or another conductor becomes a dead short when
+      the circuit is energized.
+  - id: LT2-C11-Q16
+    type: single
+    q: >-
+      Before connecting a new 120-277 V LED fixture to an existing exterior circuit, what must you do
+      under company policy?
+    choices:
+    - Assume 277 V because it is a commercial building
+    - Measure the supply (L-N, L-L and L-G) and compare it with the fixture label
+    - Check it with a non-contact tester
+    - Energize it briefly to see if it lights
+    answer: 1
+    explanation: >-
+      The company has destroyed many new fixtures by assuming the voltage. A fixture fed 480 V line-to-line
+      is ruined instantly if its driver is rated 120-277 V.
+  - id: LT2-C11-Q17
+    type: single
+    q: >-
+      You measure 480 V line-to-line at the existing fixture, and the new fixture's driver is rated 120-277
+      V. What is the correct action?
+    choices:
+    - Connect it; LED drivers tolerate overvoltage
+    - Connect one hot and the ground instead of the neutral
+    - Stop and call your supervisor - a 480 V-rated driver or a transformer is needed
+    - Use a dimmer to drop the voltage
+    answer: 2
+    explanation: The fixture must be rated for the supply. Never improvise a connection; get the correct
+      product.
+  - id: LT2-C11-Q18
+    type: single
+    q: >-
+      A lift truck's boom will not raise or lower, but all other functions work. After checking fuses
+      and relays, what does the company procedure check next?
+    choices:
+    - The hydraulic fluid color
+    - The 24 V boom battery bank voltage on DC volts, then each battery individually
+    - AC voltage at the shop outlet
+    - The truck's alternator belt
+    answer: 1
+    explanation: >-
+      Low voltage in the 24 V boom battery bank is a likely cause. 24 V is the minimum; a single weak
+      battery can drag the bank down.
+  - id: LT2-C11-Q19
+    type: single
+    q: A lift's battery charger shows no charge light when plugged in. What should you check first?
+    choices:
+    - Replace the charger
+    - Check and reset the GFCI outlet it is plugged into
+    - Jump the batteries from the truck
+    - Pull the plug out by the cord and try again
+    answer: 1
+    explanation: >-
+      A tripped GFCI is the most common cause. Always unplug chargers by the plug - pulling the cord has
+      ruined chargers.

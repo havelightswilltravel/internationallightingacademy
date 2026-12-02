@@ -104,9 +104,9 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT1-C07 Professionalism, Customer Service & Work Orders; LT1-C06 Lockout/Tagout & Safe Relamping
-- LT2-C03 Lesson 5 (company field measurements); LT2-C06 Troubleshooting Methodology
-- LT3-C01 Lesson 5 (driver field notes and write-ups)
+- LT1-C13 Professionalism, Customer Service & Work Orders; LT1-C09 Lockout/Tagout & Safe Relamping
+- LT2-C11 Lesson 5 (company field measurements); LT2-C16 Troubleshooting Methodology
+- LT2-C13 Lesson 5 (driver field notes and write-ups)
 - Toolbox talks: *NTE Increases, Quotes and Finishing on the First Trip*,
   *Finish It On Site - Paperwork, Photos and Return Sheets*, *Truck Stock, Pull Sheets and Returning
   Parts*, *Meter First - Every Time*

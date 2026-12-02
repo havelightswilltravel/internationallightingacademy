@@ -31,7 +31,7 @@ Less power arrives at the device than leaves the switch because some is lost in 
   specified.
 - Plugs and jacks rated for PoE matter because contacts can arc slightly when unplugged under load.
 
-PoE lighting systems, power budgets and system design are covered in **LT5-C04 Emerging Lighting
+PoE lighting systems, power budgets and system design are covered in **LT5-C08 Emerging Lighting
 Technology**. At this level you need to terminate and test the cabling correctly and recognize that a
 PoE port may be supplying power.
 
@@ -56,7 +56,7 @@ diagram and installation guide.
 | **RJ45-based room/zone control networks** | Category cable with RJ45 plugs, daisy-chained or home-run between controllers, sensors and switches | Many systems are **not Ethernet** even though they use RJ45 — never plug them into a computer network switch; follow the maker's pinout (some use straight-through T568B, some require factory cables) |
 | **Networked lighting controls on Ethernet** | Category cable to a network switch, often PoE | IT department may own the network; label carefully |
 | **BACnet MS/TP** | Shielded twisted pair (usually 18–24 AWG, low-capacitance), daisy chain | Polarity (+/−) must be consistent, no star or "T" branches, end-of-line termination only at the two physical ends, shield grounded at one point per the design |
-| **0–10 V, DALI and other low-voltage controls** | Class 2 conductors per manufacturer | Covered in LT3-C02/C03 |
+| **0–10 V, DALI and other low-voltage controls** | Class 2 conductors per manufacturer | Covered in LT4-C02/C03 |
 
 ### BACnet MS/TP introduction
 **BACnet** is a common building-automation protocol. **MS/TP** (master-slave/token-passing) is its
@@ -95,7 +95,7 @@ cable turns a 5-minute fix into an afternoon of tracing.
 
 ## Key Takeaways
 - PoE carries power and data; for PoE luminaires a bad termination means no light.
-- PoE systems design is covered in LT5-C04; at LT3, terminate, test and respect active PoE ports.
+- PoE systems design is covered in LT5-C08; at LT3, terminate, test and respect active PoE ports.
 - Many lighting control systems use RJ45 but are not Ethernet — follow the maker's pinout and never mix
   them with the IT network.
 - BACnet MS/TP is a daisy-chained twisted pair with consistent polarity and termination only at the ends.

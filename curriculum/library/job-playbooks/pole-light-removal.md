@@ -10,7 +10,7 @@ review_interval_months: 12
 > **DRAFT - pending SME review.** This playbook does not qualify anyone to operate a crane or act as a
 > qualified rigger for crane work.
 
-*Company job-type playbook. The full procedure is in LT3-C12 Lesson 4; this page sets the expectations
+*Company job-type playbook. The full procedure is in LT3-C17 Lesson 4; this page sets the expectations
 around it.*
 
 ## What this job is
@@ -59,7 +59,7 @@ If the plan stops matching what you see, **stop, set the load down and call your
 
 ## Common problems we see and how we handle them
 
-- **Nuts and washers disappear.** They go missing if left on the pole; bag them (LT3-C12 Lesson 4).
+- **Nuts and washers disappear.** They go missing if left on the pole; bag them (LT3-C17 Lesson 4).
 - **Other poles go dark afterward.** The stress of the hit or the pull can break splices elsewhere;
   check every light before you leave.
 - **Damaged base found during a replacement.** One of our techs reported a damaged pole base before
@@ -73,14 +73,14 @@ If the plan stops matching what you see, **stop, set the load down and call your
 ## Paperwork and photos at close-out
 
 - Fixture make, model and manufacturer; one or both fixtures to replace.
-- Pole dimensions and shape, base and fixture-mount bolt patterns, leveling nuts (LT3-C12 Lesson 5).
+- Pole dimensions and shape, base and fixture-mount bolt patterns, leveling nuts (LT3-C17 Lesson 5).
 - Photos before, during and after; damage photos.
 - What is still energized at the base and what is on order, told to the customer.
 - Lot check results; equipment used (lift truck, jib) recorded.
 
 ## Load list
 
-Based on the core kit; no company list yet for this job type. The exterior add-ons (cones and caution tape, extension ladder, YWN wire nuts) apply. Typical items, based on the tools named in LT3-C12 Lesson 4:
+Based on the core kit; no company list yet for this job type. The exterior add-ons (cones and caution tape, extension ladder, YWN wire nuts) apply. Typical items, based on the tools named in LT3-C17 Lesson 4:
 
 - Very large adjustable wrench and a breaker bar (or conduit sleeve for leverage)
 - 6, 8 or 10 ft web sling and a rated 3/4 in screw-pin anchor shackle
@@ -96,7 +96,7 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT3-C12 Rigging & Pole Light Removal (all lessons)
-- LT3-C05 Lessons 3 and 5 (pole base inspection; power lines); LT3-C06 Lesson 8 (the jib)
+- LT3-C17 Rigging & Pole Light Removal (all lessons)
+- LT3-C13 Lessons 3 and 5 (pole base inspection; power lines); LT2-C02 Lesson 8 (the jib)
 - Library: *Pole Light Out - Whole Circuit vs. Single Pole*; toolbox talk *Bucket Trucks, Jibs and the
   No-Modification Rule*

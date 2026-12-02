@@ -32,7 +32,7 @@ standard turned out to be emergency units (case study *Emergency Wall Packs Quot
   fixtures in the area, and whether any are emergency units. For plug-in drivers, photograph the
   connector tip.
 - **Programmable driver from truck stock?** Set it to match the original before power-up and
-  record the setting (LT3-C01 covers how).
+  record the setting (LT2-C13 covers how).
 - **Discontinued part?** Write it up with photos and measurements and ask your supervisor about
   an LED option; don't hunt for obsolete parts on the clock.
 - **Don't** guess at a part code or leave the count off the write-up.
@@ -45,4 +45,4 @@ standard turned out to be emergency units (case study *Emergency Wall Packs Quot
 ## References
 
 - Manufacturer driver and fixture data sheets
-- Program courses: LT3-C01 LED Technology & Drivers; LT5-C06 LED-Era Maintenance & Retrofit/Replacement Planning
+- Program courses: LT2-C13 LED Technology & Drivers; LT5-C09 LED-Era Maintenance & Retrofit/Replacement Planning

@@ -1,223 +1,352 @@
 code: LT2-C03
-title: Test Instruments & Measurement
+title: Project Readiness
 order: 3
-estimated_hours: 6.5
-description: >
-  Takes the technician from basic LT1 meter use to confident, safe diagnostic measurement:
-  meter categories and selection, pre-use inspection, the DMM's voltage, resistance,
-  continuity, capacitance and MIN/MAX functions, ghost voltage and LoZ mode, clamp meter
-  load and inrush measurement, and circuit tracers and breaker finders — always paired with
-  lockout and live-dead-live verification.
+estimated_hours: 4.5
+description: |
+  Teaches technicians to shift gears from troubleshooting service calls to working retrofit and fixture-replacement projects. Built from the company's own project specifics sheets and project checklists, the course explains why projects are a different animal, walks through every section of a project specifics sheet and why it matters, lists the questions a tech should answer before kickoff without being reminded, sets out the kickoff-day and daily routine (game plan with the site contact, before photos, material counts, crew flow, production tracking, quality checks, documentation, customer communication, recycling and the daily recap), and covers closeout (final counts, leftover and recycle material, punch list, sign-off and feedback), and shows how to load the truck from the project specifics sheet and the company's load lists. Anonymized case studies from past company projects show what went wrong and how to prevent it. Group relamping is retired; lessons from older relamp jobs are applied to retrofits and fixture replacement. Crew leads continue in LT5-C07 Lesson 5 (Mobilizing a Large Job) and LT5-C04.
 objectives:
-  - Select a meter and leads with the correct CAT and voltage rating for the measurement location
-  - Inspect and function-test a meter and apply live-dead-live verification
-  - Use DMM voltage, resistance, continuity and capacitance functions correctly and recognize ghost voltage
-  - Measure load, neutral and inrush current with a true-RMS clamp meter and interpret the results
-  - Identify the breaker feeding a fixture with a circuit tracer and confirm it by lockout and verification
-  - "Apply the company's required field measurements - supply voltage before installation, hot-to-neutral as step 1 on dark fixtures, and DC checks of equipment battery banks"
+- Explain how a project differs from a service call and what the project mindset requires
+- Describe each section of a project specifics sheet and why it matters
+- >-
+  Prepare for a project by answering pre-kickoff questions on people, schedule, access, lifts, material,
+  tools, special instructions, shutdowns, recycling and reporting
+- >-
+  Run kickoff day and the daily routine, including before photos, material counts, crew flow, quality
+  checks and the daily recap
+- Track production against the bid expectation and report the reasons when behind
+- >-
+  Close out a project with correct counts, labeled material, a punch-list walk, signed paperwork and feedback
+- Apply lessons learned from past company projects to new retrofit and fixture-replacement jobs
+- >-
+  Load the vehicle for a project from the project specifics sheet and the company load list, scaling quantities
+  and following the recycling rules
 lessons:
-  - 01-meter-safety-and-selection.md
-  - 02-dmm-in-depth.md
-  - 03-clamp-meters.md
-  - 04-circuit-tracers-and-breaker-finders.md
-  - 05-company-field-measurements.md
+- 01-projects-are-a-different-animal.md
+- 02-the-project-specifics-sheet.md
+- 03-before-kickoff-questions-and-prep.md
+- 04-running-the-project-day.md
+- 05-closing-out-and-lessons-learned.md
+- 06-loading-for-the-job-company-load-lists.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT2-C03-Q01
-      type: single
-      q: What is the minimum measurement category a meter should carry for testing inside a 277/480V lighting panelboard?
-      choices:
-        - CAT I
-        - CAT II
-        - CAT III (600 V or higher)
-        - No category is needed if the meter is rated 1000 V
-      answer: 2
-      explanation: Panelboards, feeders and permanently installed lighting are CAT III locations. The meter and leads must be rated CAT III at or above the system voltage.
-      ref: IEC/UL 61010
-    - id: LT2-C03-Q02
-      type: single
-      q: Your meter is rated CAT III 1000 V, but your test leads are marked CAT II 600 V. What is the effective rating of the setup?
-      choices:
-        - CAT III 1000 V
-        - CAT II 600 V
-        - CAT III 600 V
-        - CAT IV 600 V
-      answer: 1
-      explanation: The system is only as safe as its lowest-rated component. The leads limit the setup to CAT II 600 V, which is not acceptable for panel work.
-      ref: IEC/UL 61010
-    - id: LT2-C03-Q03
-      type: single
-      q: Which location is an example of CAT IV?
-      choices:
-        - A cord-connected desk lamp
-        - A 277 V fixture junction box
-        - A lighting panelboard
-        - The service entrance and utility meter
-      answer: 3
-      explanation: CAT IV is the origin of the installation — service entrance, utility meter and outdoor overhead lines.
-      ref: IEC/UL 61010
-    - id: LT2-C03-Q04
-      type: single
-      q: Class 00 voltage-rated rubber gloves have a maximum use voltage of
-      choices:
-        - 500 V AC
-        - 1,000 V AC
-        - 7,500 V AC
-        - 250 V AC
-      answer: 0
-      explanation: Class 00 gloves are rated for 500 V AC maximum use; Class 0 for 1,000 V AC. Air-test before each use and wear leather protectors.
-      ref: OSHA 29 CFR 1910.137; ASTM D120
-    - id: LT2-C03-Q05
-      type: single
-      q: You read 47 V AC on a disconnected switch leg with a high-impedance DMM. In LoZ mode the reading drops to 0.3 V. What is the most likely explanation?
-      choices:
-        - The switch leg is energized from a second source
-        - The meter battery is low
-        - Ghost (capacitively coupled) voltage from nearby energized conductors
-        - The neutral is open
-      answer: 2
-      explanation: Coupled voltage collapses under the low impedance of LoZ mode; a real source would hold up. Treat unexpected voltage as real until proven otherwise.
-    - id: LT2-C03-Q06
-      type: single
-      q: When is it acceptable to measure resistance with a DMM?
-      choices:
-        - Any time, as long as the meter is CAT III rated
-        - Only on de-energized, locked-out and verified components, preferably isolated from parallel paths
-        - Only on energized circuits so the reading is accurate under load
-        - Only on circuits below 50 V
-      answer: 1
-      explanation: The ohms function uses the meter's own small current. External voltage gives false readings and can damage the meter; parallel paths skew readings.
-    - id: LT2-C03-Q07
-      type: single
-      q: A fluorescent lamp end reads OL (over limit) between its two pins on the ohms function. What does this indicate?
-      choices:
-        - The cathode is open (broken)
-        - The lamp is good
-        - The lamp is an instant-start type only
-        - The meter is in the wrong jack
-      answer: 0
-      explanation: A good cathode reads a few ohms pin to pin. OL means an open circuit — a broken cathode.
-    - id: LT2-C03-Q08
-      type: single
-      q: Why should the Hold function generally be avoided when verifying absence of voltage?
-      choices:
-        - It drains the battery quickly
-        - It reduces the meter's CAT rating
-        - It makes the meter read in amps
-        - A held reading from a previous measurement can make a live circuit look dead
-      answer: 3
-      explanation: A frozen display may not reflect the conductor you are now touching. Many safety programs prohibit Hold during absence-of-voltage verification.
-    - id: LT2-C03-Q09
-      type: single
-      q: You clamp a clamp meter around both the hot and neutral of a single lighting circuit. What should you normally read?
-      choices:
-        - Double the load current
-        - The load current
-        - Near zero
-        - The voltage of the circuit
-      answer: 2
-      explanation: Equal and opposite currents cancel. A significant reading means current is returning by another path (ground fault, shared neutral, or downstream neutral-ground bond).
-    - id: LT2-C03-Q10
-      type: single
-      q: A 20 A lighting circuit on a standard breaker measures 18.5 A with all fixtures on during normal operating hours. What should you do?
-      choices:
-        - Nothing, it is under 20 A
-        - Report it; it exceeds the 80% (16 A) continuous-load threshold
-        - Replace the breaker with a 25 A breaker
-        - Remove the neutral to reduce load
-      answer: 1
-      explanation: Lighting is typically a continuous load; on a standard breaker it should not exceed 80% of the rating. Never upsize a breaker beyond what the conductors permit.
-      ref: NFPA 70 (2023) Article 210; 240.4(D)
-    - id: LT2-C03-Q11
-      type: single
-      q: Which clamp meter function helps investigate a breaker that trips only at the moment a bank of LED fixtures is switched on?
-      choices:
-        - Inrush
-        - Continuity
-        - Diode test
-        - Frequency
-      answer: 0
-      explanation: Inrush capture records the high current spike when LED drivers first energize, which can trip breakers or weld contacts.
-    - id: LT2-C03-Q12
-      type: multi
-      q: Which are good practices when taking a clamp meter reading? (Select all that apply.)
-      choices:
-        - Center the conductor in the jaw and close the jaws completely
-        - Clamp around the entire MC cable to read the circuit's load
-        - Use a true-RMS clamp on LED and electronic ballast loads
-        - Zero a Hall-effect clamp before DC measurements
-      answer: [0, 2, 3]
-      explanation: Clamping an entire cable reads near zero because hot and neutral currents cancel. Centering, full jaw closure, true-RMS and zeroing DC clamps improve accuracy.
-    - id: LT2-C03-Q13
-      type: single
-      q: After using a circuit tracer, you lock out the breaker it identified. What must you do before touching the fixture conductors?
-      choices:
-        - Nothing; the tracer has already confirmed the circuit
-        - Check with a non-contact voltage tester only
-        - Ask the customer if the lights went out
-        - Verify absence of voltage on all conductors with a tested meter (live-dead-live)
-      answer: 3
-      explanation: A tracer identifies the probable breaker; only a tested meter after lockout verifies absence of voltage. Fixtures may have second sources such as emergency feeds.
-      ref: OSHA 29 CFR 1910.333; NFPA 70E
-    - id: LT2-C03-Q14
-      type: multi
-      q: Before connecting an energized circuit tracer transmitter to a 277 V fixture circuit, what should you confirm? (Select all that apply.)
-      choices:
-        - The transmitter is rated for 277 V
-        - You have the PPE and supervision required for energized work
-        - The panel directory is accurate, so the tracer is only a formality
-        - The connection method follows the tracer manufacturer's instructions
-      answer: [0, 1, 3]
-      explanation: Many transmitters are rated 120 V only. Connecting to energized conductors is energized work. The point of tracing is that directories cannot be trusted.
-    - id: LT2-C03-Q15
-      type: single
-      q: When using the continuity method to identify a conductor on a de-energized circuit, what is the critical last step before re-energizing?
-      choices:
-        - Set the meter back to V AC
-        - Remove the jumper installed at the far end
-        - Replace the meter fuse
-        - Tape all conductors white
-      answer: 1
-      explanation: A forgotten jumper between a conductor and ground or another conductor becomes a dead short when the circuit is energized.
-    - id: LT2-C03-Q16
-      type: single
-      q: "Before connecting a new 120-277 V LED fixture to an existing exterior circuit, what must you do under company policy?"
-      choices:
-        - "Assume 277 V because it is a commercial building"
-        - "Measure the supply (L-N, L-L and L-G) and compare it with the fixture label"
-        - "Check it with a non-contact tester"
-        - "Energize it briefly to see if it lights"
-      answer: 1
-      explanation: "The company has destroyed many new fixtures by assuming the voltage. A fixture fed 480 V line-to-line is ruined instantly if its driver is rated 120-277 V."
-    - id: LT2-C03-Q17
-      type: single
-      q: "You measure 480 V line-to-line at the existing fixture, and the new fixture's driver is rated 120-277 V. What is the correct action?"
-      choices:
-        - "Connect it; LED drivers tolerate overvoltage"
-        - "Connect one hot and the ground instead of the neutral"
-        - "Stop and call your supervisor - a 480 V-rated driver or a transformer is needed"
-        - "Use a dimmer to drop the voltage"
-      answer: 2
-      explanation: "The fixture must be rated for the supply. Never improvise a connection; get the correct product."
-    - id: LT2-C03-Q18
-      type: single
-      q: "A lift truck's boom will not raise or lower, but all other functions work. After checking fuses and relays, what does the company procedure check next?"
-      choices:
-        - "The hydraulic fluid color"
-        - "The 24 V boom battery bank voltage on DC volts, then each battery individually"
-        - "AC voltage at the shop outlet"
-        - "The truck's alternator belt"
-      answer: 1
-      explanation: "Low voltage in the 24 V boom battery bank is a likely cause. 24 V is the minimum; a single weak battery can drag the bank down."
-    - id: LT2-C03-Q19
-      type: single
-      q: "A lift's battery charger shows no charge light when plugged in. What should you check first?"
-      choices:
-        - "Replace the charger"
-        - "Check and reset the GFCI outlet it is plugged into"
-        - "Jump the batteries from the truck"
-        - "Pull the plug out by the cord and try again"
-      answer: 1
-      explanation: "A tripped GFCI is the most common cause. Always unplug chargers by the plug - pulling the cord has ruined chargers."
+  - id: LT2-C03-Q01
+    type: single
+    q: What is the main difference between a service call and a retrofit project?
+    choices:
+    - A service call needs no safety steps
+    - >-
+      On a service call you diagnose an unknown problem; on a project you deliver a scope that was already
+      surveyed, ordered and promised
+    - Projects never involve paperwork
+    - Service calls always involve more fixtures
+    answer: 1
+    explanation: >-
+      A service call is a diagnosis. A project is the delivery of a known scope, the same way many times,
+      on schedule and without surprises.
+    ref: LT2-C03 Lesson 1
+  - id: LT2-C03-Q02
+    type: single
+    q: >-
+      According to the company's project sheets, when should you read the project specifics sheet and
+      the survey?
+    choices:
+    - After the first shift
+    - Only if the customer asks a question
+    - Before you leave the shop
+    - At closeout
+    answer: 2
+    explanation: >-
+      The sheets say "Tech, read me before you leave the shop. Also make sure you understand the attached
+      survey before you go." Questions are easiest to answer at the shop.
+    ref: LT2-C03 Lesson 1
+  - id: LT2-C03-Q03
+    type: single
+    q: The survey lists 120 fixtures in an area, but you find 132. What should you do?
+    choices:
+    - Do only the first 120 and say nothing
+    - Do all 132 and leave the survey alone
+    - >-
+      Correct the survey and service order totals and tell your supervisor early so material and billing
+      can be adjusted
+    - Leave the area for another crew
+    answer: 2
+    explanation: >-
+      The company sheets require changes to the survey and the service order totals whenever quantities
+      or types differ. Reporting early prevents a shortage on the last night.
+    ref: LT2-C03 Lesson 2
+  - id: LT2-C03-Q04
+    type: single
+    q: How should parabolic louvers and downlight cans be cleaned on a project, per the company sheets?
+    choices:
+    - With glass cleaner, sprayed directly
+    - Dry wipe only, leaving no fingerprints
+    - With a degreaser
+    - They are never cleaned
+    answer: 1
+    explanation: >-
+      Reflective surfaces and prismatic lenses get cleaner; parabolic louvers and cans are dry wiped only,
+      without leaving fingerprints.
+    ref: LT2-C03 Lesson 2
+  - id: LT2-C03-Q05
+    type: single
+    q: >-
+      You find emergency fixtures on a retrofit and the sheet gives no instructions for them. What is
+      the correct action?
+    choices:
+    - Cut out the emergency ballasts to keep the job moving
+    - Install new emergency ballasts from truck stock
+    - >-
+      Get specific direction first; if none is available, label the fixtures, leave them alone and report
+      how many and what type
+    - Ignore them and do not report them
+    answer: 2
+    explanation: >-
+      Emergency equipment is often not in the bid and the right answer varies by customer. Never cut out
+      or add emergency equipment without specific direction.
+    ref: LT2-C03 Lesson 2
+  - id: LT2-C03-Q06
+    type: multi
+    q: >-
+      Which items does the company expect you to write up even when they are outside the project scope?
+      (Select all that apply.)
+    choices:
+    - Yellowed or broken lenses
+    - Missing or broken guards
+    - Objects blocking the light, such as decorations or plants
+    - The brand of the customer's floor wax
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Our company is the lighting professional on the job, so anything that would make the finished job
+      look unprofessional gets written up and explained to the site contact.
+    ref: LT2-C03 Lesson 2
+  - id: LT2-C03-Q07
+    type: single
+    q: When is the best time to compare the survey count with the material list?
+    choices:
+    - Before leaving the shop, and again when material is counted on site
+    - On the last night
+    - Only if you run out
+    - After the customer signs off
+    answer: 0
+    explanation: A mismatch found before kickoff is a phone call; one found on the last night is a return
+      trip.
+    ref: LT2-C03 Lesson 3
+  - id: LT2-C03-Q08
+    type: single
+    q: A fixture carton is crushed when you load the project vehicle at the shop. What should you do?
+    choices:
+    - Load it and check it at the top of the lift
+    - Open it at the shop, photograph any damage and report it to your supervisor right away
+    - Return it to the shelf without telling anyone
+    - Tape the box and continue
+    answer: 1
+    explanation: >-
+      The company sheets require opening damaged boxes before leaving the shop and reporting damage immediately,
+      before a lift trip is wasted.
+    ref: LT2-C03 Lesson 3
+  - id: LT2-C03-Q09
+    type: single
+    q: What is the main purpose of a sample install before kickoff?
+    choices:
+    - To use up extra material
+    - To set the standard every fixture must match, test timing and fit, and get the customer's approval
+    - To replace the survey
+    - To train the customer to install kits
+    answer: 1
+    explanation: >-
+      The crew leader's sample install becomes the standard for the job and answers real questions about
+      time, fit and wiring before the crew starts.
+    ref: LT2-C03 Lesson 3
+  - id: LT2-C03-Q10
+    type: single
+    q: Why take before photos while walking the job with the manager on kickoff day?
+    choices:
+    - They are only for marketing
+    - >-
+      They record existing conditions and damage, protecting the customer and our company if questions
+      come up later
+    - They replace the daily recap
+    - The recycler requires them
+    answer: 1
+    explanation: >-
+      Before photos document what was already broken or stained, so the crew is not blamed and the customer
+      has a clear record.
+    ref: LT2-C03 Lesson 4
+  - id: LT2-C03-Q11
+    type: single
+    q: >-
+      Example figures only (hypothetical): a job was bid at 4 kits per tech per hour. A crew of 3 works
+      an 8-hour shift and installs 70 kits. What does the company expect?
+    choices:
+    - Nothing; production numbers do not matter
+    - Skip quality checks tomorrow to catch up
+    - >-
+      Step back, ask why the crew is behind, change the strategy or write down the reasons, and give them
+      to the supervisor
+    - Work without lockout to save time
+    answer: 2
+    explanation: >-
+      The bid assumed about 96 kits. When behind, the company instruction is to take a step back and ask
+      why, then fix the strategy or report the reasons, never cutting safety or quality.
+    ref: LT2-C03 Lesson 4
+  - id: LT2-C03-Q12
+    type: single
+    q: >-
+      On a kit retrofit, why might the crew leader assign some techs to gut old fixtures and others to
+      install the new kits?
+    choices:
+    - >-
+      Gutting is dirty work, and separating it keeps dirty fingerprints off new kits and keeps work flowing
+    - It is required by OSHA
+    - It means fewer circuits need to be locked out
+    - It avoids the need for a daily recap
+    answer: 0
+    explanation: >-
+      Past company sheets suggested this split because gutting old fixtures is dirty and new reflectors
+      show fingerprints. Every circuit is still locked out and verified.
+    ref: LT2-C03 Lesson 4
+  - id: LT2-C03-Q13
+    type: single
+    q: A site manager asks your crew to use a spotter for lift work. What should you do?
+    choices:
+    - Argue that our company does not use spotters
+    - Ignore the request and keep working
+    - >-
+      Do not argue; do other work that does not need the lift, get the manager's name and request to your
+      supervisor, and use the lift only once it is settled
+    - Leave the site for the day
+    answer: 2
+    explanation: >-
+      When a site asks for a safety measure, follow it or stop and get your supervisor involved. Never
+      argue a safety requirement down.
+    ref: LT2-C03 Lesson 5
+  - id: LT2-C03-Q14
+    type: multi
+    q: Which steps belong in a project closeout? (Select all that apply.)
+    choices:
+    - Final counts on the service order and a corrected survey
+    - Leftover good material labeled and kept apart from recycle material
+    - Recycle pallets labeled and photographed, and pickups scheduled
+    - Throwing spent lamps in the site dumpster to save time
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Closeout includes counts, a corrected survey, separated and labeled material, photographed recycle
+      pallets and scheduled pickups. Lamps are never thrown in the trash; company policy is that all lamps
+      are recycled.
+    ref: LT2-C03 Lesson 5
+  - id: LT2-C03-Q15
+    type: single
+    q: >-
+      On an early LED cooler retrofit, light bars were not seated properly and later hung by their wires.
+      What is the main lesson?
+    choices:
+    - LED products are unreliable in coolers
+    - >-
+      Seat and secure every part, keep splices inside an enclosure with slack dressed, remove leftover
+      hardware, and step back to inspect before leaving
+    - Electrical tape over exposed wire nuts is a proper fix
+    - Callbacks are normal and need no prevention
+    answer: 1
+    explanation: >-
+      The callback cost more than doing it right. Secure every part per the instructions, dress the wiring
+      with splices enclosed (NEC 300.15), and inspect before you leave.
+    ref: LT2-C03 Lesson 5
+  - id: LT2-C03-Q16
+    type: multi
+    q: Which should you use to plan what to load for a project? (Select all that apply.)
+    choices:
+    - The project size (small, medium or large)
+    - The job type, such as a full fixture change-out, a kit retrofit or canopy work
+    - The project specifics sheet and survey, including whether any retrofit parts are needed
+    - Whatever was loaded for the last job
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Plan from the project size, the job type and the project specifics. Past load lists are examples
+      of general needs, not lists to copy, and retrofit parts come only when the specifics call for them.
+    ref: LT2-C03 Lesson 6
+  - id: LT2-C03-Q17
+    type: single
+    q: >-
+      A project will remove 430 four-foot lamps. The recycle boxes on the shelf are a smaller size that
+      hold about 30 four-foot lamps each. How many should you load?
+    choices:
+    - '9'
+    - '14'
+    - '15'
+    - '43'
+    answer: 2
+    explanation: >-
+      Recycle containers come in many sizes, so check what each one holds and calculate. 430 / 30 = 14.3,
+      rounded up to 15. Using a 50-lamp rule here would leave you short.
+    ref: LT2-C03 Lesson 6
+  - id: LT2-C03-Q18
+    type: single
+    q: >-
+      While loading at the shop you find only half the in-line disconnects the job needs. What should
+      you do?
+    choices:
+    - Load a different connector from the shelf without asking
+    - Leave and sort it out on the last night
+    - Call your supervisor before leaving the shop so more can be ordered or sent
+    - Skip disconnects on half the fixtures
+    answer: 2
+    explanation: >-
+      Report shortages before you leave the shop and ask before substituting. A shortage found at the
+      shop is a phone call; found on site, it is a return trip.
+    ref: LT2-C03 Lesson 6
+  - id: LT2-C03-Q19
+    type: multi
+    q: Which are company rules for old lamps going back for recycling? (Select all that apply.)
+    choices:
+    - Reuse new-lamp boxes with both ends taped closed and no lamps showing
+    - Label every box OLD/USED LAMPS FOR RECYCLE
+    - >-
+      Ask before starting a new pallet, and keep all recycle together in the warehouse area management
+      designates
+    - Shrink-wrap the pallet, note it on the ticket and always photograph the pallet
+    - Mix recycle lamps with leftover good material to save space
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      What matters is that recycle is boxed and labeled, kept together and apart from good material, and
+      documented. The photo matters because our company has been blamed for poor palletizing.
+    ref: LT2-C03 Lesson 6
+  - id: LT2-C03-Q20
+    type: single
+    q: >-
+      A medium project needs two 12 ft ladders and a scissor lift, and a large number of old fixtures
+      will come back for recycling. What should you do about the vehicle?
+    choices:
+    - Take the usual van and make extra trips if it fills up
+    - >-
+      Decide early whether the job needs a project-style vehicle or a trailer, and arrange it with your
+      supervisor before load day
+    - Leave the recycle at the site without asking
+    - Strap the lift on top of the ladders in the van
+    answer: 1
+    explanation: >-
+      Knowing when a job needs a project-style vehicle or a trailer, with room for ladders, lifts, material
+      and recycle, and arranging it in advance, is the critical point of planning the load.
+    ref: LT2-C03 Lesson 6
+lessons_to_add:
+- title: 'Calling a Job: Stop for Safety, Regroup, and When You Need Your Manager''s OK'
+  hours: 0.5
+  covers: >-
+    Full authority to stop a job for a safety concern, no permission needed; for problems with efficiency
+    or quality (wrong labor, materials or equipment), get your manager's buy-off before calling the job,
+    then regroup so the next trip is productive. Never leave a critical fixture out without a plan agreed
+    with the site manager. Real examples from our safety meetings.

@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT2-C12 Lesson 5 (past company project files).
+**Source:** LT2-C03 Lesson 5 (past company project files).
 
 ## What happened
 
@@ -35,4 +35,4 @@ Someone else controlled the crew's access, so any change in the crew's schedule 
 
 ## Related training
 
-LT2-C12 Lessons 2 and 5; Library: *Project Specifics Sheet Template* (section 4)
+LT2-C03 Lessons 2 and 5; Library: *Project Specifics Sheet Template* (section 4)

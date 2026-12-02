@@ -1,240 +1,452 @@
 code: LT2-C05
-title: LED Retrofit Fundamentals
+title: Light Sources & Fixture Basics
 order: 5
-estimated_hours: 7.5
-description: >
-  Prepares technicians to perform safe, code-conscious LED retrofits of fluorescent and HID
-  fixtures: UL Type A, B and C TLEDs and dual-mode tubes, retrofit kits evaluated under UL
-  1598C, required labeling, shunted vs non-shunted sockets, single- and double-ended
-  ballast-bypass wiring, LED replacements for HID lamps, and how to choose and verify a
-  retrofit.
+estimated_hours: 9
+description: |
+  Introduces the light sources and fixtures a lighting technician services every day: incandescent and halogen, linear and compact fluorescent, HID (mercury vapor, metal halide, high-pressure sodium), and LED. Covers the key lighting metrics (lumens, watts, efficacy, CCT, CRI), lamp bases, the role of ballasts and drivers, and common fixture types and ratings.
 objectives:
-  - Distinguish UL Type A, Type B, Type C and dual-mode TLEDs and identify which modify the fixture
-  - Explain the role of UL 1993, UL 1598C and NEC listing requirements in retrofit work
-  - Determine ballast compatibility for Type A tubes and recognize where Type A is a poor choice
-  - Test sockets for shunted vs non-shunted construction and perform a Type B conversion with correct labeling
-  - Install Type C systems, retrofit kits and LED HID replacement lamps per instructions and verify the installation
-  - "Install retrofits and replacement fixtures to the company's workmanship standards, including drywall mounting, concealed wiring, HID conversion choices and exterior control checks"
+- Define lumens, watts, efficacy, CCT, and CRI and use them to select matching replacements
+- Describe how incandescent, halogen, fluorescent, HID, and LED sources work and where each is used
+- Decode common fluorescent lamp designations and identify T12, T8, and T5 lamps
+- Explain HID warm-up, restrike, end-of-life symptoms, and metal halide rupture precautions
+- Identify common lamp bases and explain the role of ballasts, ignitors, transformers, and drivers
+- Identify common fixture types and read fixture and ballast labels and ratings
+- >-
+  Apply the first steps of the company fluorescent/CFL troubleshooting sequence and record parts information
+  for the work order
+- >-
+  Recognize discontinued and changing lamp, ballast, driver and lens parts and gather the photos, measurements
+  and counts the office needs to replace them
+- >-
+  Identify the 24 common indoor and exterior commercial fixture types by name and record the fixture type,
+  access needs and details on the work order
 lessons:
-  - 01-retrofit-options-and-listings.md
-  - 02-type-a-and-dual-mode-tleds.md
-  - 03-type-b-ballast-bypass.md
-  - 04-type-c-and-retrofit-kits.md
-  - 05-company-install-standards.md
+- 01-lighting-terms-and-metrics.md
+- 02-incandescent-halogen-and-fluorescent.md
+- 03-hid-and-led-sources.md
+- 04-bases-ballasts-drivers-and-fixtures.md
+- 05-first-response-fluorescent-and-cfl.md
+- 06-company-field-notes-changing-parts.md
+- 07-commercial-fixture-types-indoor-and-exterior.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT2-C05-Q01
-      type: single
-      q: Which TLED type operates on the existing fluorescent ballast with no rewiring?
-      choices:
-        - UL Type B
-        - UL Type C
-        - UL Type A
-        - Single-ended direct wire
-      answer: 2
-      explanation: Type A ("plug and play") TLEDs run on a compatible existing ballast. Type B bypasses the ballast; Type C uses a remote LED driver.
-    - id: LT2-C05-Q02
-      type: single
-      q: In a Type B (ballast-bypass) conversion, what voltage is present at the lampholders when the circuit is on?
-      choices:
-        - Line voltage (for example 120 V or 277 V)
-        - Low-voltage Class 2 DC
-        - No voltage until the tube is installed
-        - Ballast output voltage
-      answer: 0
-      explanation: Type B tubes have internal drivers; the sockets are wired directly to line voltage, which is why warning labels are required.
-    - id: LT2-C05-Q03
-      type: single
-      q: Which standard covers LED retrofit kits that modify an existing luminaire?
-      choices:
-        - UL 924
-        - UL 1598C
-        - UL 489
-        - UL 61010
-      answer: 1
-      explanation: UL 1598C covers LED retrofit kits for luminaires. UL 924 is emergency lighting equipment, UL 489 is molded-case breakers, and UL 61010 covers test instruments.
-    - id: LT2-C05-Q04
-      type: single
-      q: Why does the NEC effectively require you to follow a retrofit kit's installation instructions and apply its labels?
-      choices:
-        - Because retrofit kits are exempt from listing
-        - Because the AHJ always inspects retrofits
-        - Because labels are needed for the utility rebate only
-        - Because listed equipment must be installed per its listing and labeling instructions, and retrofit kits must be listed
-      answer: 3
-      explanation: NEC 110.3(B) requires installation per listing instructions, and Article 410 requires retrofit kits to be listed.
-      ref: NFPA 70 (2023) 110.3(B); Article 410
-    - id: LT2-C05-Q05
-      type: single
-      q: For a single-ended Type B TLED, what kind of socket must be used at the powered end?
-      choices:
-        - Shunted
-        - Non-shunted
-        - Either type
-        - A medium screw base
-      answer: 1
-      explanation: Line and neutral connect to the two contacts at one end; a shunted socket would short line to neutral.
-    - id: LT2-C05-Q06
-      type: single
-      q: How do you confirm whether an existing lampholder is shunted?
-      choices:
-        - Look at its color — white sockets are always shunted
-        - Measure voltage across the contacts with the circuit energized
-        - With power locked out and the socket disconnected, check for continuity between its two contacts
-        - Count the screws holding it in the fixture
-      answer: 2
-      explanation: Continuity between the contacts means shunted; OL means non-shunted. Appearance is not reliable.
-    - id: LT2-C05-Q07
-      type: single
-      q: A building has T12 lamps on magnetic ballasts. The customer asks for Type A TLEDs. What is the best response?
-      choices:
-        - Install them; all Type A tubes work on any ballast
-        - Install them and remove the ballast if they flicker
-        - Explain that most Type A tubes are not compatible with magnetic ballasts and discuss Type B, Type C or a kit
-        - Install T8 Type A tubes in the T12 sockets on the same ballast
-      answer: 2
-      explanation: Type A compatibility is ballast-specific and most products are not listed for magnetic ballasts. Old magnetic ballasts are poor candidates anyway.
-    - id: LT2-C05-Q08
-      type: single
-      q: A dual-mode TLED's ballast fails and you rewire the fixture so the tube runs directly on line voltage. What has this become?
-      choices:
-        - A Type B conversion that requires the bypass wiring diagram and labels
-        - Still a Type A installation, so no labels are needed
-        - A Type C installation
-        - A temporary repair that can be left unlabeled
-      answer: 0
-      explanation: Once bypassed, line voltage is on the sockets — it is a Type B conversion with all its socket and labeling requirements.
-    - id: LT2-C05-Q09
-      type: single
-      q: What distinguishes a Type C TLED system?
-      choices:
-        - It runs on any fluorescent ballast
-        - It has a driver inside each tube and line voltage at the sockets
-        - It uses screw-in mogul bases
-        - It uses a separate, matched external LED driver with low-voltage output to the sockets
-      answer: 3
-      explanation: Type C uses a remote driver that is part of a matched system; the sockets see low-voltage output, and dimming is often supported.
-    - id: LT2-C05-Q10
-      type: single
-      q: Which is the most likely reason for a burned socket and tripped breaker immediately after a single-ended Type B conversion?
-      choices:
-        - Tube installed with the non-powered end in the powered sockets
-        - Powered-end sockets were shunted, shorting line to neutral
-        - Labels were applied in the wrong place
-        - The fixture was not on a DLC list
-      answer: 1
-      explanation: A shunted socket at the powered end connects line and neutral together. Sockets must be tested and replaced with non-shunted where required.
-    - id: LT2-C05-Q11
-      type: multi
-      q: Which items are typically required content on the labels supplied with a Type B retrofit kit? (Select all that apply.)
-      choices:
-        - The luminaire has been modified and can no longer use fluorescent lamps
-        - Warning that line voltage is present at the lampholders (risk of shock)
-        - The customer's energy savings in dollars
-        - Identification of the retrofit kit
-      answer: [0, 1, 3]
-      explanation: Retrofit labels warn future workers about modification, line voltage at sockets, and identify the kit. Savings are not a labeling requirement.
-      ref: UL 1598C
-    - id: LT2-C05-Q12
-      type: multi
-      q: Which are valid concerns when installing a screw-in LED replacement for a mogul-base metal halide lamp? (Select all that apply.)
-      choices:
-        - Whether the lamp's color matches the old metal halide exactly; nothing else matters
-        - Weight and length of the LED lamp
-        - Whether the lamp is rated for enclosed fixtures and the mounting orientation
-        - Removing or bypassing the ignitor per instructions
-      answer: [1, 2, 3]
-      explanation: Weight, heat (enclosed rating), orientation, ignitor handling and voltage rating are key issues. Color is a consideration but not the only one.
-    - id: LT2-C05-Q13
-      type: single
-      q: A customer is using a utility rebate that requires DLC-qualified products. The specified TLED is backordered. What should you do?
-      choices:
-        - Substitute any similar-looking TLED
-        - Check with your lead or the customer before substituting, since a non-approved model can cost them the rebate
-        - Install fluorescent lamps instead without telling anyone
-        - Install the substitute and remove its labels
-      answer: 1
-      explanation: Rebate programs often require the exact approved, DLC-qualified model. Substitutions need approval.
-    - id: LT2-C05-Q14
-      type: single
-      q: What is the company procedure for relamping a fixture that has been converted to Type B?
-      choices:
-        - Relamp energized, since TLEDs are low voltage
-        - Relamp energized only if wearing safety glasses
-        - Lock out before relamping, because line voltage is present at the sockets
-        - Relamp only from a MEWP
-      answer: 2
-      explanation: With one end inserted, the other end's pins can be at line voltage. Lock out before relamping Type B fixtures.
-    - id: LT2-C05-Q15
-      type: multi
-      q: Which conditions suggest Type A TLEDs are a poor choice? (Select all that apply.)
-      choices:
-        - The ballast is not on the TLED manufacturer's compatibility list
-        - The ballasts are new instant-start models listed on the compatibility list
-        - The ballasts are old and near end of life
-        - The fixture has a fluorescent emergency battery ballast whose compatibility hasn't been confirmed
-      answer: [0, 2, 3]
-      explanation: Incompatible, aging, or emergency-ballast fixtures are poor Type A candidates. New, listed-compatible instant-start ballasts are good candidates.
-    - id: LT2-C05-Q16
-      type: single
-      q: "You are mounting a surface fixture to sound drywall with toggle bolts. What is the company procedure for tightening?"
-      choices:
-        - "Drive them fully tight with an impact driver"
-        - "Bring them close with the drill, then hand-tighten until the fixture is just flush and stop"
-        - "Use self-tapping screws instead; they are faster"
-        - "Leave them loose so the fixture can be adjusted later"
-      answer: 1
-      explanation: "Overtightening crushes the gypsum and the toggle loses its grip. Final tightening is always done by hand."
-    - id: LT2-C05-Q17
-      type: single
-      q: "The drywall around the old fixture is water-damaged and crumbles. How should the new fixture be fastened?"
-      choices:
-        - "Use longer toggle bolts"
-        - "Use wood screws into the drywall"
-        - "Fasten to the framing (joists or blocking), located with a stud finder, or support it from the structure"
-        - "Let the wire nuts help hold it up"
-      answer: 2
-      explanation: "Crumbling drywall will not hold even a toggle. Fasten to structure. Conductors and wire nuts are never supports."
-      ref: "NEC Article 410 (luminaire support)"
-    - id: LT2-C05-Q18
-      type: multi
-      q: "Which are company workmanship rules for fixture installation? (Select all that apply.)"
-      choices:
-        - "All splices and wiring concealed in the box, fixture or a raceway"
-        - "Fixtures centered, or approval obtained before installing off center"
-        - "Ask before installing \"one for one\" if a straight layout is easily possible"
-        - "Leave splices outside the box so the next tech can find them"
-      answer: [0, 1, 2]
-      explanation: "Exposed wiring is a safety issue, and crooked or off-center fixtures are what the customer sees. Question layouts before you install, not after."
-    - id: LT2-C05-Q19
-      type: single
-      q: "A new exterior LED wall pack comes with a factory photocell, and the building already controls its lights with a time clock and contactor. What is the company rule?"
-      choices:
-        - "Leave the photocell connected; more control is better"
-        - "Disconnect or remove the redundant photocell unless told to keep it, and note it on the work order"
-        - "Remove the time clock instead"
-        - "Tape over the photocell window"
-      answer: 1
-      explanation: "A redundant control makes later troubleshooting much harder. Disconnect it unless specifically told otherwise."
-    - id: LT2-C05-Q20
-      type: single
-      q: "You finish an exterior LED upgrade but cannot find the controls to test it before you leave. What should you do?"
-      choices:
-        - "Assume it works"
-        - "Note on the work order that function could not be tested"
-        - "Wire the fixtures on permanently"
-        - "Leave without notes"
-      answer: 1
-      explanation: "Every upgrade should be checked for function. If you truly cannot test it, the work order must say so."
-    - id: LT2-C05-Q21
-      type: single
-      q: "Before choosing an LED replacement lamp for a failed metal halide fixture, what must you confirm?"
-      choices:
-        - "Only the wattage"
-        - "That the lamp body fits the fixture without blocking the optic, the color temperature, and that the customer allows ballast-bypass lamps"
-        - "That the old ballast still works"
-        - "Nothing; all replacement lamps fit all fixtures"
-      answer: 1
-      explanation: "Replacement lamps come in different body sizes and colors, and some customers do not allow bypass lamps in exterior fixtures. Converted fixtures must also be labeled."
+  - id: LT2-C05-Q01
+    type: single
+    q: What does a lumen rating tell you about a lamp?
+    choices:
+    - How much power the lamp uses
+    - The total visible light the lamp produces
+    - The color appearance of the light
+    - How long the lamp will last
+    answer: 1
+    explanation: Lumens measure light output. Watts measure power consumed; CCT describes color appearance.
+  - id: LT2-C05-Q02
+    type: single
+    q: A fixture produces 5,000 lumens and uses 40 watts. What is its efficacy?
+    choices:
+    - 200 lm/W
+    - 8 lm/W
+    - 125 lm/W
+    - 5,040 lm/W
+    answer: 2
+    explanation: Efficacy = lumens ÷ watts = 5,000 ÷ 40 = 125 lm/W.
+  - id: LT2-C05-Q03
+    type: single
+    q: Which color temperature looks the warmest (most yellow)?
+    choices:
+    - 5000 K
+    - 4000 K
+    - 3500 K
+    - 2700 K
+    answer: 3
+    explanation: Lower kelvin values appear warmer. 2700 K is similar to incandescent light.
+  - id: LT2-C05-Q04
+    type: single
+    q: Which light source has the poorest color rendering of the choices listed?
+    choices:
+    - High-pressure sodium
+    - Incandescent
+    - 90 CRI LED
+    - Halogen
+    answer: 0
+    explanation: >-
+      HPS has a CRI of roughly 20-25, making colors hard to distinguish. Incandescent and halogen are
+      near 100.
+    ref: IES Lighting Handbook
+  - id: LT2-C05-Q05
+    type: single
+    q: In the lamp code F32T8/841, what does "41" indicate?
+    choices:
+    - 41 watts
+    - A 41-inch lamp
+    - 4100 K color temperature
+    - 41,000-hour rated life
+    answer: 2
+    explanation: >-
+      In this common format, the first digit after the slash indicates CRI in the 80s, and "41" indicates
+      4100 K.
+  - id: LT2-C05-Q06
+    type: single
+    q: What is the diameter of a T8 fluorescent lamp?
+    choices:
+    - 5/8 inch
+    - 1 inch
+    - 1.5 inches
+    - 8 inches
+    answer: 1
+    explanation: >-
+      The T number is the diameter in eighths of an inch; 8/8 = 1 inch. T12 is 1.5 inches and T5 is 5/8
+      inch.
+  - id: LT2-C05-Q07
+    type: single
+    q: Why should you avoid touching the quartz capsule of a halogen lamp with bare fingers?
+    choices:
+    - Skin oils can create hot spots that cause early failure or shattering
+    - The capsule carries line voltage on its surface at all times
+    - Fingerprints change the color temperature permanently
+    - It voids the UL listing of the fixture
+    answer: 0
+    explanation: >-
+      Oils from skin create hot spots on the quartz when the lamp heats up, which can cause early failure
+      or rupture. Handle with gloves or the sleeve.
+  - id: LT2-C05-Q08
+    type: single
+    q: >-
+      A customer reports that a metal halide high-bay did not come back on right after a brief power outage.
+      What is the most likely explanation?
+    choices:
+    - The ballast has failed and must be replaced immediately
+    - The lamp needs to cool before it can restrike, which can take 10-20 minutes
+    - The breaker has tripped from the outage
+    - The lamp is the wrong color temperature
+    answer: 1
+    explanation: >-
+      Hot metal halide lamps cannot restart until they cool, often 10-20 minutes. Wait before troubleshooting.
+  - id: LT2-C05-Q09
+    type: single
+    q: What is the classic end-of-life symptom of a high-pressure sodium lamp?
+    choices:
+    - It turns bright blue
+    - It hums but never strikes on the first day
+    - It flickers rapidly at 60 Hz
+    - It cycles on and off repeatedly
+    answer: 3
+    explanation: >-
+      Aging HPS lamps require more voltage to operate until the ballast cannot sustain the arc, so they
+      go out, cool, restrike, and repeat.
+  - id: LT2-C05-Q10
+    type: multi
+    q: >-
+      Which light sources contain mercury and must be handled and recycled accordingly? (Select all that
+      apply.)
+    choices:
+    - Linear fluorescent lamps
+    - Compact fluorescent lamps
+    - Metal halide lamps
+    - Integrated LED fixtures
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: Fluorescent, CFL, and HID lamps contain mercury. LEDs do not.
+    ref: EPA universal waste rule (40 CFR 273)
+  - id: LT2-C05-Q11
+    type: multi
+    q: Which are functions of a fluorescent or HID ballast? (Select all that apply.)
+    choices:
+    - Provide a high voltage to start the lamp
+    - Limit lamp current once the arc is established
+    - Convert AC to DC for LED chips
+    - Increase the color rendering of the lamp
+    answer:
+    - 0
+    - 1
+    explanation: >-
+      Ballasts start gas discharge lamps and limit their current. Converting AC to DC for LEDs is the
+      job of an LED driver.
+  - id: LT2-C05-Q12
+    type: single
+    q: Which lamp base is used on standard T8 and T12 linear fluorescent lamps?
+    choices:
+    - E26 medium screw
+    - G5 miniature bi-pin
+    - G13 medium bi-pin
+    - E39 mogul screw
+    answer: 2
+    explanation: T8 and T12 lamps use the G13 medium bi-pin base. T5 uses G5; E39 is common for HID.
+  - id: LT2-C05-Q13
+    type: single
+    q: Which base is commonly used on HID lamps such as 400 W metal halide?
+    choices:
+    - E39 mogul
+    - E12 candelabra
+    - GU24
+    - GU5.3
+    answer: 0
+    explanation: Most larger HID lamps use the E39 mogul screw base.
+  - id: LT2-C05-Q14
+    type: single
+    q: What does an IC rating on a recessed downlight mean?
+    choices:
+    - The fixture is rated for interior ceilings only
+    - The fixture includes an integrated controller
+    - The fixture is suitable for wet locations
+    - The fixture is rated for direct contact with thermal insulation
+    answer: 3
+    explanation: >-
+      IC (insulation contact) rated recessed luminaires may be in contact with insulation. Non-IC fixtures
+      require clearance to prevent overheating.
+    ref: NFPA 70 (NEC) Article 410
+  - id: LT2-C05-Q15
+    type: single
+    q: A metal halide lamp's outer glass bulb is broken but the lamp is still lit. What should you do?
+    choices:
+    - Leave it until the next scheduled relamp
+    - Turn it off and replace it immediately because it can emit harmful UV radiation
+    - Tape the broken glass and leave it on
+    - Lower the fixture so the light is less intense
+    answer: 1
+    explanation: >-
+      A lamp with a broken outer bulb can emit UV radiation that burns skin and eyes. De-energize and
+      replace immediately.
+  - id: LT2-C05-Q16
+    type: single
+    q: >-
+      You arrive at a dark fluorescent troffer and see that both lamps have heavily blackened ends. According
+      to the company procedure, what do you do first?
+    choices:
+    - Replace the ballast
+    - Change the lamps
+    - Trace the circuit to the first junction box
+    - Replace the sockets
+    answer: 1
+    explanation: >-
+      Blackened ends show worn-out cathodes. The company sequence says change blackened lamps before any
+      other testing.
+  - id: LT2-C05-Q17
+    type: single
+    q: >-
+      Power is confirmed at a two-lamp fluorescent fixture, and one lamp lights while the other does not
+      even with a new lamp. Where should the problem be looked for next?
+    choices:
+    - The breaker
+    - The wall switch
+    - The sockets and wiring for the dark lamp
+    - The building's main service
+    answer: 2
+    explanation: >-
+      If some lamps work, power and much of the ballast are working; the company procedure points to the
+      sockets and wiring of the dark lamp.
+  - id: LT2-C05-Q18
+    type: single
+    q: On a 2-pin compact fluorescent lamp (such as a G23 or G24d base), where is the starter (igniter)?
+    choices:
+    - Inside the lamp base, so a new lamp includes a new starter
+    - In a separate plug-in can on the fixture
+    - In the wall switch
+    - There is no starter on any CFL
+    answer: 0
+    explanation: >-
+      2-pin CFLs have the starter built into the base. 4-pin CFLs are started by an electronic ballast
+      in the fixture.
+  - id: LT2-C05-Q19
+    type: single
+    q: >-
+      You relamp a T5 fixture with correct new lamps but it stays dark. What simple step often brings
+      it back?
+    choices:
+    - Rotate the lamps a quarter turn more
+    - Swap to T8 lamps
+    - Remove the lens
+    - >-
+      Turn the fixture's power off, wait as the ballast label says, and turn it back on to reset the ballast
+    answer: 3
+    explanation: Many T5 ballasts shut down when a lamp fails or is removed and stay off until input power
+      is cycled.
+  - id: LT2-C05-Q20
+    type: single
+    q: >-
+      A metal halide ballast has failed and the company no longer stocks that ballast. What are the company's
+      two replacement paths?
+    choices:
+    - A new HID ballast or a new HID lamp
+    - An LED HID-replacement lamp (where the fixture and customer allow it) or a new LED fixture
+    - A higher-wattage HID ballast
+    - Leave the fixture off and close the ticket
+    answer: 1
+    explanation: >-
+      Metal halide is being phased out. The company is using up its HID ballast stock and moving to LED
+      replacement lamps or new LED fixtures.
+  - id: LT2-C05-Q21
+    type: single
+    q: >-
+      Why must you record the shape and size of the existing HID lamp and photograph the fixture before
+      an LED replacement lamp is ordered?
+    choices:
+    - >-
+      LED replacement lamps come in different body sizes, and the lamp chosen has to fit inside the fixture
+    - The customer bills by lamp size
+    - LED lamps only come in one size
+    - It is required for the recycling log
+    answer: 0
+    explanation: >-
+      HID lamps come in different envelopes (for example BT and ED shapes), and LED replacements have
+      different body sizes. A lamp that does not fit, or blocks the optic, is the wrong lamp.
+  - id: LT2-C05-Q22
+    type: multi
+    q: >-
+      A refrigerated case uses a ballast from a discontinued product line. What should you bring back
+      so the office can find an LED option or another ballast? (Select all that apply.)
+    choices:
+    - Photos of the case, plug and receptacle
+    - Measurements and color temperature
+    - Lamp type and quantity per ballast
+    - Only the customer's phone number
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Photos, measurements, color temperature and lamp type and quantity per ballast let the office pick
+      an LED retrofit or a substitute ballast without another visit.
+  - id: LT2-C05-Q23
+    type: single
+    q: A wrap lens is cracked. Besides tracing the lens and bringing a sample, what does the company want?
+    choices:
+    - Nothing else
+    - >-
+      A photo of the fixture and a count of the matching fixtures in the area, in case the lens is unavailable
+      and fixtures must be replaced
+    - A price quote from a hardware store
+    - Cut a flat lens to fit instead
+    answer: 1
+    explanation: >-
+      Wrap lenses are not guaranteed to be available. If the fix becomes new fixtures, the office needs
+      to know how many are in the area so one new fixture does not look out of place.
+  - id: LT2-C05-Q24
+    type: single
+    q: What does the company expect when you open a fixture and find bugs and dust inside?
+    choices:
+    - Close it; cleaning is not part of service
+    - Clean it while it is open (locked out) and note on the work order that you cleaned it
+    - Tell the customer to call a cleaning company
+    - Clean it only if the customer asks
+    answer: 1
+    explanation: >-
+      Fixture cleaning is still part of the service. Bugs and dust bunnies are the giveaway, and the notes
+      show the customer the work was done.
+  - id: LT2-C05-Q25
+    type: single
+    q: >-
+      A linear fixture in a stairwell has an acrylic lens that curves around the bottom and both sides.
+      What is it called?
+    choices:
+    - Strip light
+    - Wraparound
+    - Linear slot
+    - Troffer
+    answer: 1
+    explanation: >-
+      A wraparound's lens wraps around the bottom and sides. A strip light is narrow with bare lamps or
+      a small lens; a troffer is recessed or set in a grid.
+  - id: LT2-C05-Q26
+    type: single
+    q: Which fixture is a box fixed flat to a building wall, aimed down and out, and cannot be tilted?
+    choices:
+    - Flood light
+    - Area light
+    - Wallpack
+    - Sign light
+    answer: 2
+    explanation: >-
+      A wallpack mounts flat to the wall and is not aimable. A flood sits on a knuckle or yoke and can
+      be aimed; an area light sits on a pole arm.
+  - id: LT2-C05-Q27
+    type: single
+    q: >-
+      Dispatch says "six fixtures out at the canopy" at a gas station. What should you plan for before
+      you arrive?
+    choices:
+    - A stepladder only; canopy lights are mounted at about 8 ft
+    - >-
+      A lift or tall ladder, traffic control around the pumps, and noting the canopy cutout size for any
+      replacement kit
+    - A bucket truck to reach the pole tops
+    - Nothing special; canopy lights are serviced from the ground
+    answer: 1
+    explanation: >-
+      Canopy lights are mounted in the canopy deck over traffic. You need access equipment and traffic
+      control, and replacement kits must match the cutout size and shape.
+  - id: LT2-C05-Q28
+    type: single
+    q: >-
+      A round, flat LED fixture with cooling fins on top hangs from a hook in a warehouse. What is it
+      most likely called?
+    choices:
+    - LED high bay ("UFO" style)
+    - Pendant
+    - Recessed can
+    - HID high bay
+    answer: 0
+    explanation: >-
+      The round, finned "UFO" shape is a typical LED high bay. An HID high bay has a dome reflector under
+      a ballast housing.
+  - id: LT2-C05-Q29
+    type: multi
+    q: >-
+      Which of these are written the way the company wants a fixture recorded on a work order? (Select
+      all that apply.)
+    choices:
+    - Troffer, 2x4, 3-lamp T8, lens door, office 214
+    - Light out by the door
+    - Area light, pole P7, 2 heads, about 25 ft, both out
+    - Some kind of outside light
+    answer:
+    - 0
+    - 2
+    explanation: >-
+      Start with the common fixture name, then size, count, height and location. Vague descriptions do
+      not tell the office what access or parts are needed.
+  - id: LT2-C05-Q30
+    type: single
+    q: You find a fluorescent lamp marked F96T12. What does the 96 mean?
+    choices:
+    - 96 watts
+    - 96 inches long (an 8-ft lamp)
+    - 9600 K color temperature
+    - A CRI of 96
+    answer: 1
+    explanation: >-
+      For tubes longer than 4 ft, the number after the F is usually the length in inches. For tubes 4
+      ft and shorter it is usually the wattage (F32T8 = 32 W).
+  - id: LT2-C05-Q31
+    type: single
+    q: >-
+      Two lamps make 5,000 lumens inside a fixture that is 80% efficient. About how much light leaves
+      the fixture?
+    choices:
+    - 5,000 lumens; fixtures do not lose light
+    - 6,250 lumens
+    - 4,000 lumens
+    - 1,000 lumens
+    answer: 2
+    explanation: >-
+      5,000 x 0.80 = 4,000 lumens. Reflectors, lenses and dirt absorb some light; no fixture is 100% efficient.
+  - id: LT2-C05-Q32
+    type: single
+    q: >-
+      On a service call you notice the LED troffers in an office, installed years ago, look dim next to
+      two new ones. What should you do?
+    choices:
+    - Nothing; LEDs never lose output
+    - Swap the new fixtures for old ones so they match
+    - >-
+      Note the fixture type, location and count on the work order and tell the customer our company can
+      look at it, without promising a price
+    - Turn the old fixtures off
+    answer: 2
+    explanation: >-
+      LEDs slowly lose output (L70 is the point where they reach 70% of initial lumens). Customers forget
+      how bright the space was, so noting it is a service opportunity.

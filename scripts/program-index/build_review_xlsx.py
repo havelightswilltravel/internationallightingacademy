@@ -55,6 +55,8 @@ for code, spec in (placement.get('remove_lessons') or {}).items():
     c = pool[code]
     c['lessons'] = [l for i, l in enumerate(c['lessons'], start=1) if i not in spec['lessons']]
     c['hours'] = c['hours'] - spec.get('hours', 0)
+for code, h in (placement.get('course_hours') or {}).items():
+    pool[code]['hours'] = h
 ADDS = placement.get('additions')
 if isinstance(ADDS, dict):
     for aid, a in ADDS.items():

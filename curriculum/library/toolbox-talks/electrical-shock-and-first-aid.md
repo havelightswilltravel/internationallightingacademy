@@ -65,4 +65,4 @@ it happened. Electrical energy does not give second chances.
 
 - OSHA 29 CFR 1910.333 (selection and use of work practices), 1910.137 (electrical protective equipment)
 - NFPA 70E (2024), Standard for Electrical Safety in the Workplace
-- Program courses: LT1-C01 Orientation, Safety Culture & PPE (shock and arc-flash awareness)
+- Program courses: LT1-C02 Orientation, Safety Culture & PPE (shock and arc-flash awareness)

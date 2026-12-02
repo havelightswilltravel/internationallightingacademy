@@ -56,4 +56,4 @@ differently? (Right height ladder, or an extension ladder set at 4:1, or a lift.
 
 - OSHA 29 CFR 1926.1053 (ladders, construction) and 29 CFR 1910.23 (ladders, general industry)
 - ANSI A14.2 / A14.5 (portable metal and reinforced-plastic ladders) - duty ratings and length limits
-- Program courses: LT1-C02 Ladders & Fall Protection
+- Program courses: LT1-C04 Ladders & Fall Protection

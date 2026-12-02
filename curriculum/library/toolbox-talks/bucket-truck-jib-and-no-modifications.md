@@ -8,7 +8,7 @@ review_interval_months: 12
 ---
 
 > **DRAFT - pending SME review.** Operate only equipment you have been trained and authorized
-> on, per the manufacturer's manual and LT3-C06.
+> on, per the manufacturer's manual and LT2-C02.
 
 *Toolbox talk (about 10 minutes) - adapted from our company's monthly safety meetings.*
 
@@ -63,4 +63,4 @@ it is repaired the manufacturer's way.
 
 - ANSI A92.2 (vehicle-mounted elevating and rotating aerial devices) and A92.22/A92.24 (MEWPs)
 - OSHA 29 CFR 1910.67 and 1926.453 (vehicle-mounted elevating work platforms / aerial lifts)
-- Program courses: LT3-C06 Aerial Work Platforms
+- Program courses: LT2-C02 Aerial Work Platforms

@@ -3,20 +3,26 @@ title: Data & Low-Voltage Communications Cabling
 order: 11
 estimated_hours: 6
 description: >-
-  The communications cabling that modern lighting controls depend on: Cat5e, Cat6 and Cat6A cable,
-  T568A and T568B pin charts, straight-through and crossover cables, crimping RJ45 plugs, punching down
-  keystone jacks and patch panels, and testing with wiremap, continuity and length testers. Introduces
-  PoE and why it matters for lighting, RJ45-based lighting control networks and BACnet MS/TP twisted
-  pair, separation from power conductors and labeling, and follows the company's data-cable
-  troubleshooting procedure. PoE lighting system design continues in LT5-C04.
+  The communications cabling that modern lighting controls depend on: Cat5e, Cat6 and Cat6A cable, T568A
+  and T568B pin charts, straight-through and crossover cables, crimping RJ45 plugs, punching down keystone
+  jacks and patch panels, and testing with wiremap, continuity and length testers. Introduces PoE and
+  why it matters for lighting, RJ45-based lighting control networks and BACnet MS/TP twisted pair, separation
+  from power conductors and labeling, and follows the company's data-cable troubleshooting procedure.
+  PoE lighting system design continues in LT5-C08.
 objectives:
 - Identify Cat5e, Cat6 and Cat6A cable, jacket ratings and the 100 m channel limit
 - Terminate cable to T568A or T568B from memory and explain straight-through versus crossover cables
 - Crimp RJ45 plugs and punch down keystone jacks and patch panels to category practice
-- Test terminations for wiremap, continuity and length and interpret open, short, reversed, crossed and split-pair faults
+- >-
+  Test terminations for wiremap, continuity and length and interpret open, short, reversed, crossed and
+  split-pair faults
 - Explain PoE basics and recognize RJ45-based lighting control networks and BACnet MS/TP cabling
-- Install communications cable separated from power conductors, supported from structure and labeled at both ends
-- Troubleshoot data cable per company procedure using pin checks, crimp inspection, a known-good patch cable and jack seating checks
+- >-
+  Install communications cable separated from power conductors, supported from structure and labeled at
+  both ends
+- >-
+  Troubleshoot data cable per company procedure using pin checks, crimp inspection, a known-good patch
+  cable and jack seating checks
 lessons:
 - 01-category-cable-and-pinouts.md
 - 02-terminating-and-testing.md
@@ -48,8 +54,7 @@ quiz:
     - T568A uses only four conductors
     - T568A reverses every pair
     answer: 0
-    explanation: >-
-      Only the orange and green pairs swap. Blue (4–5) and brown (7–8) are the same in both.
+    explanation: Only the orange and green pairs swap. Blue (4–5) and brown (7–8) are the same in both.
   - id: LT3-C11-Q03
     type: single
     q: A standard straight-through patch cable is terminated how?
@@ -60,8 +65,8 @@ quiz:
     - Only the orange and green pairs connected
     answer: 1
     explanation: >-
-      Straight-through uses the same standard on both ends. Matching arbitrary colors on both ends can create
-      split pairs.
+      Straight-through uses the same standard on both ends. Matching arbitrary colors on both ends can
+      create split pairs.
   - id: LT3-C11-Q04
     type: single
     q: What is the maximum total length of a standard twisted-pair Ethernet channel?
@@ -71,8 +76,8 @@ quiz:
     - 1,000 ft
     - 100 m (328 ft), including patch cords
     answer: 3
-    explanation: >-
-      The channel limit is 100 m — typically up to 90 m permanent link plus up to 10 m of patch cords.
+    explanation: The channel limit is 100 m — typically up to 90 m permanent link plus up to 10 m of patch
+      cords.
   - id: LT3-C11-Q05
     type: single
     q: >-
@@ -96,8 +101,7 @@ quiz:
     - The jacket stops short of the plug so the conductors can flex
     - Only the pins you need are pressed down
     answer: 1
-    explanation: >-
-      Conductors must reach the end wall and the jacket must be inside the plug under the strain-relief.
+    explanation: Conductors must reach the end wall and the jacket must be inside the plug under the strain-relief.
   - id: LT3-C11-Q07
     type: single
     q: When punching down a jack with a 110 tool, which way should the cutting edge face?
@@ -107,8 +111,8 @@ quiz:
     - Upward, away from the jack
     - Toward the outside, so the excess conductor is trimmed off
     answer: 3
-    explanation: >-
-      The cutting side faces out so the tool trims the waste end, not the conductor going into the jack.
+    explanation: The cutting side faces out so the tool trims the waste end, not the conductor going into
+      the jack.
   - id: LT3-C11-Q08
     type: single
     q: >-
@@ -125,22 +129,23 @@ quiz:
       works with it, replace with a new permanent cable.
   - id: LT3-C11-Q09
     type: single
-    q: >-
-      Why must a PoE luminaire's cable termination be done correctly, beyond just data performance?
+    q: Why must a PoE luminaire's cable termination be done correctly, beyond just data performance?
     choices:
     - PoE cable carries 277 V AC
     - PoE luminaires use fiber optic cable
-    - The cable delivers the luminaire's power, so a bad termination means no light and can overheat contacts
+    - >-
+      The cable delivers the luminaire's power, so a bad termination means no light and can overheat contacts
     - PoE only works with crossover cables
     answer: 2
     explanation: >-
-      In PoE lighting the category cable is the luminaire's power source. PoE design details are in LT5-C04.
+      In PoE lighting the category cable is the luminaire's power source. PoE design details are in LT5-C08.
   - id: LT3-C11-Q10
     type: single
-    q: >-
-      A lighting control system uses RJ45 connectors between room controllers. What is an important rule?
+    q: A lighting control system uses RJ45 connectors between room controllers. What is an important rule?
     choices:
-    - Many such systems are not Ethernet; follow the maker's pinout and never plug them into the IT network switch
+    - >-
+      Many such systems are not Ethernet; follow the maker's pinout and never plug them into the IT network
+      switch
     - Any RJ45 device can be plugged into any network switch
     - Always use crossover cables
     - Use the cheapest patch cords available
@@ -182,9 +187,12 @@ quiz:
     - Reversed pairs
     - Crossed pairs (for example A on one end, B on the other)
     - The network switch's IP configuration
-    answer: [0, 1, 2, 3]
-    explanation: >-
-      Wiremap checks the physical pin-to-pin connections. It does not test network configuration.
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: Wiremap checks the physical pin-to-pin connections. It does not test network configuration.
   - id: LT3-C11-Q14
     type: multi
     q: >-
@@ -196,13 +204,16 @@ quiz:
     - Label both ends with the site's identifier
     - Leave the temporary patch cable in place without telling anyone
     - Record the work on the service order
-    answer: [0, 1, 2, 4]
-    explanation: >-
-      Test, confirm operation, label and document. A temporary cable left in place must be recorded.
+    answer:
+    - 0
+    - 1
+    - 2
+    - 4
+    explanation: Test, confirm operation, label and document. A temporary cable left in place must be
+      recorded.
   - id: LT3-C11-Q15
     type: single
-    q: >-
-      According to the company guide's experience, what causes most data-cable problems?
+    q: According to the company guide's experience, what causes most data-cable problems?
     choices:
     - Failed network switches
     - The crimp or the pin configuration

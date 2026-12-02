@@ -1,244 +1,355 @@
 code: LT4-C03
-title: Photometry & Lighting Quality
+title: Lighting Controls I
 order: 3
-estimated_hours: 9
-description: >
-  Teaches the photometric quantities and laws senior technicians use to measure and explain
-  lighting performance: lumens, candela, footcandles/lux and luminance, the inverse square and
-  cosine laws, IES recommended illuminance, conducting and reporting a light-meter survey,
-  uniformity ratios, glare (including UGR and BUG ratings), and color quality metrics including
-  CCT, CRI, R9 and IES TM-30.
+estimated_hours: 7
+description: >-
+  Stand-alone lighting control devices and the wiring that connects them: occupancy and vacancy sensors
+  (PIR, ultrasonic, dual-technology), photocells, time clocks, relays and lighting contactors, and low-voltage
+  (Class 2) control wiring practices. Networked lighting controls and energy-code requirements build on
+  this course in LT4.
 objectives:
-  - Define luminous flux, intensity, illuminance and luminance and convert between footcandles and lux.
-  - Apply the inverse square and cosine laws to field situations.
-  - Locate appropriate illuminance targets from the project specification or IES Recommended Practices.
-  - Perform a repeatable light-level survey and calculate average and uniformity ratios.
-  - Identify causes of poor uniformity and glare and recommend corrective actions.
-  - Interpret CCT, color consistency, CRI (Ra and R9) and TM-30 (Rf and Rg) on a spec sheet.
-  - Predict average maintained illuminance with the lumen method, check a retrofit proposal against a target, and verify with a meter survey.
-  - Explain how reflectors, lenses, diffusers and louvers shape light, classify luminaire distribution, and compare products by luminaire efficacy and location/IP/IK ratings.
+- >-
+  Distinguish occupancy, vacancy and partial-on modes and select PIR, ultrasonic or dual-technology sensors
+  for a space
+- Install, place, walk-test and adjust occupancy sensors and power packs
+- Wire, mount and test photocells, and program digital and astronomical time clocks
+- Explain electrically held and mechanically held contactors and select correct replacements
+- Troubleshoot contactor circuits using HAND/OFF/AUTO, coil voltage and pole voltage checks
+- Install Class 2 control wiring with correct separation, support, plenum ratings and labeling
+- >-
+  Troubleshoot wall-switch and ceiling occupancy sensors, isolating the power pack from the sensor, using
+  the company procedure
+- >-
+  Troubleshoot mechanical, digital and astronomical time clocks and photocells, including line/load identification,
+  bypass and cover tests, and photocell sleeve and orientation
 lessons:
-  - 01-photometric-units-and-laws.md
-  - 02-ies-recommendations-and-light-surveys.md
-  - 03-uniformity-and-glare.md
-  - 04-color-quality-cct-cri-tm30.md
-  - 05-lumen-method-in-the-field.md
-  - 06-luminaire-optics-classification-and-efficiency.md
+- 01-occupancy-and-vacancy-sensors.md
+- 02-photocells-and-time-clocks.md
+- 03-relays-and-contactors.md
+- 04-low-voltage-control-wiring.md
+- 05-troubleshooting-motion-sensors.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT4-C03-Q01
-      type: single
-      q: What does a handheld illuminance (light) meter measure?
-      choices:
-        - Luminous flux in lumens
-        - Light arriving on a surface, in footcandles or lux
-        - Luminance of a surface in cd/m²
-        - Color rendering index
-      answer: 1
-      explanation: An illuminance meter measures light falling on the sensor's surface (fc or lux). It does not measure how bright a surface appears (luminance).
-    - id: LT4-C03-Q02
-      type: single
-      q: A reading of 30 fc is approximately how many lux?
-      choices:
-        - 3 lux
-        - 30 lux
-        - 323 lux
-        - 1,000 lux
-      answer: 2
-      explanation: 1 fc = 10.764 lux, so 30 × 10.764 ≈ 323 lux.
-    - id: LT4-C03-Q03
-      type: single
-      q: A downlight delivers 2,000 cd straight down. Approximately what illuminance does it produce on the floor 8 ft below?
-      choices:
-        - 31 fc
-        - 250 fc
-        - 16 fc
-        - 125 fc
-      answer: 0
-      explanation: Inverse square law E = I ÷ d² = 2,000 ÷ 64 ≈ 31 fc.
-    - id: LT4-C03-Q04
-      type: single
-      q: If the distance from a point source to the surface is doubled, the illuminance becomes?
-      choices:
-        - One half
-        - The same
-        - Double
-        - One quarter
-      answer: 3
-      explanation: Illuminance varies with 1/d². Doubling distance gives 1/4 the illuminance.
-    - id: LT4-C03-Q05
-      type: single
-      q: Why must a light meter be cosine-corrected and held level on the work plane?
-      choices:
-        - Illuminance depends on the angle of incidence, and an uncorrected or tilted sensor misreads light arriving at angles
-        - To protect the meter from glare damage
-        - Because the meter measures luminance
-        - So the meter reads CCT correctly
-      answer: 0
-      explanation: Per the cosine law, light arriving at an angle produces less illuminance. A cosine-corrected sensor responds correctly to angled light; tilting it changes the reading.
-    - id: LT4-C03-Q06
-      type: single
-      q: You must survey an office during the day and cannot close the blinds. What is an acceptable method to determine the electric-lighting contribution?
-      choices:
-        - Take readings only near the windows
-        - Take readings with lights on, then lights off at the same points, and subtract
-        - Multiply daytime readings by 0.5
-        - Use a phone app instead
-      answer: 1
-      explanation: Subtracting lights-off readings from lights-on readings at the same points isolates the electric-light contribution when daylight cannot be excluded.
-    - id: LT4-C03-Q07
-      type: multi
-      q: Which practices improve the accuracy of a light-level survey? (Select all that apply.)
-      choices:
-        - Use a meter within its calibration interval
-        - Let the lighting stabilize and record the control state
-        - Stand so your body and shadow stay out of the light path
-        - Wear bright white clothing to reflect more light onto the sensor
-      answer: [0, 1, 2]
-      explanation: Calibration, stabilization, documented control state and avoiding shadows/reflections all improve accuracy. Light clothing can reflect light onto the sensor and bias readings.
-    - id: LT4-C03-Q08
-      type: single
-      q: What measurement plane is typically used for illuminance on desks and tables?
-      choices:
-        - Floor level
-        - 7 ft above floor
-        - About 30 in (2.5 ft) above the floor
-        - At the ceiling
-      answer: 2
-      explanation: The horizontal work plane for desk tasks is commonly taken at about 30 in above floor unless the specification states otherwise.
-    - id: LT4-C03-Q09
-      type: single
-      q: A survey gives average 37.3 fc, maximum 47 fc and minimum 29 fc. What is the average-to-minimum ratio?
-      choices:
-        - 1.62:1
-        - 0.78:1
-        - 1.26:1
-        - 1.29:1
-      answer: 3
-      explanation: avg:min = 37.3 ÷ 29 ≈ 1.29:1. (1.62:1 is the max:min ratio.)
-    - id: LT4-C03-Q10
-      type: single
-      q: After a one-for-one parking lot retrofit, the average meets the target but there are dark areas between poles. The most likely cause is?
-      choices:
-        - The CRI is too low
-        - The new luminaires' distribution (optic type) or spacing does not suit the pole layout, or there are outages
-        - The CCT is too warm
-        - The breaker is undersized
-      answer: 1
-      explanation: Poor uniformity typically comes from wrong optics for the spacing, exceeding spacing criteria or outages. Color metrics do not affect uniformity.
-    - id: LT4-C03-Q11
-      type: single
-      q: What do BUG ratings on an outdoor luminaire spec sheet describe?
-      choices:
-        - Backlight, Uplight and Glare
-        - Ballast, Uniformity and Gain
-        - Brightness, Usage and Grade
-        - Beam, Utilization and Ground
-      answer: 0
-      explanation: IES TM-15 BUG ratings classify backlight, uplight and glare for outdoor luminaires.
-      ref: IES TM-15
-    - id: LT4-C03-Q12
-      type: single
-      q: Which type of glare actually reduces a person's ability to see, such as oncoming headlights?
-      choices:
-        - Discomfort glare
-        - Reflected glare
-        - Disability glare
-        - Spill light
-      answer: 2
-      explanation: Disability glare scatters light in the eye and reduces visibility; discomfort glare causes annoyance without necessarily reducing visibility.
-    - id: LT4-C03-Q13
-      type: single
-      q: A customer says new 4000K fixtures look different from the remaining 4000K fixtures in the same ceiling. What is the most likely explanation?
-      choices:
-        - The new fixtures are on a different circuit
-        - Differences in color consistency (MacAdam/SDCM), Duv, or manufacturer bin even at the same nominal CCT
-        - The footcandle level is too high
-        - The fixtures have different BUG ratings
-      answer: 1
-      explanation: Nominal CCT bins have tolerances; differences in Duv and consistency can make "4000K" products look different side by side.
-    - id: LT4-C03-Q14
-      type: multi
-      q: Which statements about color rendering metrics are correct? (Select all that apply.)
-      choices:
-        - CRI Ra is based on eight pastel color samples and does not include R9
-        - R9 indicates rendering of saturated red
-        - TM-30 Rf is a fidelity index and Rg indicates average saturation shift
-        - A higher CCT always means a higher CRI
-      answer: [0, 1, 2]
-      explanation: Ra averages R1–R8; R9 is saturated red. TM-30 provides Rf (fidelity) and Rg (gamut). CCT and CRI are independent.
-      ref: ANSI/IES TM-30
-    - id: LT4-C03-Q15
-      type: single
-      q: A brand-new LED installation measures 25% above the maintained design target. What is the most reasonable interpretation?
-      choices:
-        - The installation is defective and must be removed
-        - The meter is broken
-        - This is often expected because designs target maintained illuminance after light losses; high-end trim may be used if specified
-        - The CCT is wrong
-      answer: 2
-      explanation: Designs include light loss factors, so initial levels typically exceed maintained targets. High-end trim can tune initial output where the design calls for it.
-    - id: LT4-C03-Q16
-      type: single
-      q: A 50 ft × 40 ft room has 24 LED troffers of 4,500 delivered lumens each, a CU of 0.70 and a total LLF of 0.85. What is the predicted average maintained illuminance?
-      choices:
-        - About 23 fc
-        - About 32 fc
-        - About 38 fc
-        - About 54 fc
-      answer: 1
-      explanation: (24 × 4,500 × 0.70 × 0.85) ÷ 2,000 ft² = 64,260 ÷ 2,000 ≈ 32 fc. The lumen method multiplies count, lumens, CU and LLF and divides by floor area.
-      ref: LT4-C03 lesson 05
-    - id: LT4-C03-Q17
-      type: single
-      q: Where should you get the coefficient of utilization (CU) when checking an LED retrofit kit proposal?
-      choices:
-        - From the kit manufacturer's photometric data for the kit installed in that housing, at the room's RCR and reflectances
-        - From the original fluorescent fixture's spec sheet
-        - From the IES Recommended Practice for the space type
-        - It is always 1.0 for LED products
-      answer: 0
-      explanation: The CU depends on the optic and the room. A kit changes the optic, so use the kit's own photometric data for the kit-in-housing combination.
-    - id: LT4-C03-Q18
-      type: multi
-      q: Which are light loss factors you would include in a maintained-illuminance calculation for an LED system? (Select all that apply.)
-      choices:
-        - LED lumen depreciation at the design life
-        - Luminaire dirt depreciation
-        - Room cavity ratio
-        - Room surface dirt depreciation
-      answer: [0, 1, 3]
-      explanation: LLF combines losses such as LED lumen depreciation, luminaire dirt and room surface dirt. RCR describes room shape and is used to look up the CU; it is not a loss factor.
-    - id: LT4-C03-Q19
-      type: single
-      q: A new, clean installation was predicted at 40 fc initial and measures 37 fc on a careful night survey. What is the best conclusion?
-      choices:
-        - The installation has failed and must be redone
-        - The meter must be broken
-        - The result is within about 10% and reasonably agrees; note likely causes such as actual reflectances, furniture and grid points near walls
-        - The CU table should be ignored in future
-      answer: 2
-      explanation: A difference under about 10% is normal given reflectances, obstructions, wall-adjacent grid points and meter tolerance. Larger gaps call for investigation.
-    - id: LT4-C03-Q20
-      type: single
-      q: Which metric is the fairest way to compare the energy performance of two integrated LED luminaires?
-      choices:
-        - LED package (source) efficacy
-        - Luminaire efficiency in percent
-        - Luminaire efficacy – delivered lumens divided by total input watts
-        - Rated wattage alone
-      answer: 2
-      explanation: Integrated LED luminaires are tested as complete units (absolute photometry), so luminaire efficacy in lm/W includes driver, thermal and optical losses.
-      ref: IES LM-79
-    - id: LT4-C03-Q21
-      type: multi
-      q: Which statements about optics and ratings are correct? (Select all that apply.)
-      choices:
-        - A prismatic lens controls light mainly by refraction
-        - An opal diffuser hides the source but loses some light to transmission and scattering
-        - An IP66 rating means the luminaire is automatically UL-listed for wet locations
-        - An IES Type V outdoor distribution produces a round or square pattern around the pole
-      answer: [0, 1, 3]
-      explanation: Prisms refract; diffusers trade efficiency for low brightness; Type V is symmetric around the pole. An IP rating does not replace the UL wet-location listing the inspector checks.
+  - id: LT4-C03-Q01
+    type: single
+    q: What is the difference between a vacancy sensor and an occupancy sensor?
+    choices:
+    - A vacancy sensor requires the occupant to turn lights on manually, then turns them off automatically
+    - A vacancy sensor turns lights on automatically and off manually
+    - A vacancy sensor uses ultrasonic technology; an occupancy sensor uses PIR
+    - There is no difference; the names are interchangeable
+    answer: 0
+    explanation: Vacancy = manual-on, auto-off. Occupancy = auto-on, auto-off. Both can use any sensing
+      technology.
+  - id: LT4-C03-Q02
+    type: single
+    q: >-
+      Restroom lights controlled by a wall-box PIR sensor turn off while people are in the stalls. Which
+      change is most likely to fix it?
+    choices:
+    - Replace with a ceiling-mounted ultrasonic or dual-technology sensor positioned to cover the stalls
+    - Switch the sensor to vacancy mode
+    - Lower the PIR sensitivity
+    - Shorten the time delay to 1 minute
+    answer: 0
+    explanation: >-
+      PIR needs line of sight; stall partitions block it. Ultrasonic or dual-tech sensors detect motion
+      around obstructions. Lowering sensitivity or shortening the delay would make it worse.
+  - id: LT4-C03-Q03
+    type: single
+    q: >-
+      A ceiling ultrasonic sensor keeps turning the lights on in an empty conference room at night. It
+      is mounted 2 ft from an HVAC supply diffuser. What is the most likely cause?
+    choices:
+    - The power pack is wired to the wrong circuit
+    - The time delay is too long
+    - The photocell is facing south
+    - Air movement from the diffuser is being detected as motion
+    answer: 3
+    explanation: >-
+      Ultrasonic sensors detect Doppler shifts and can be triggered by moving air. Relocate the sensor
+      away from diffusers per the manufacturer's guidance or reduce sensitivity.
+  - id: LT4-C03-Q04
+    type: single
+    q: Which direction should a stem-mounted photocell window face in the northern hemisphere?
+    choices:
+    - East, to switch at sunrise
+    - Toward the lights it controls
+    - South, to get the most light
+    - North, to avoid direct sunlight
+    answer: 3
+    explanation: >-
+      Facing north avoids direct sun, which can cause erratic switching. It must never face the lights
+      it controls, which would cause self-cycling.
+  - id: LT4-C03-Q05
+    type: single
+    q: >-
+      You cover a photocell with opaque tape and the lights do not come on immediately. What should you
+      do next?
+    choices:
+    - Wait for the photocell's built-in time delay before deciding it has failed
+    - Put the HOA switch in HAND permanently
+    - Uncover and recover it rapidly several times
+    - Replace the photocell immediately
+    answer: 0
+    explanation: >-
+      Photocells include a delay (seconds to a couple of minutes) to ignore lightning and headlights.
+      Wait through the delay before concluding anything.
+  - id: LT4-C03-Q06
+    type: single
+    q: >-
+      A photocell and a time clock contact are wired in series in a contactor coil circuit. When will
+      the lights be on?
+    choices:
+    - Only during daylight
+    - Only when the photocell sees darkness and the clock is in an ON period
+    - When either the photocell sees darkness or the clock is in an ON period
+    - Always, because series contacts bypass each other
+    answer: 1
+    explanation: >-
+      Series contacts act as AND logic — both must be closed to energize the coil. This is the common
+      "dusk to a set time" scheme.
+  - id: LT4-C03-Q07
+    type: single
+    q: >-
+      What is an advantage of an astronomical time clock over a standard 7-day time clock for exterior
+      lighting?
+    choices:
+    - It requires no programming
+    - >-
+      It automatically adjusts on/off times to sunset and sunrise through the year based on location and
+      date
+    - It does not need a backup battery
+    - It can switch any size load directly without a contactor
+    answer: 1
+    explanation: >-
+      Astronomical clocks calculate sunrise/sunset from location and date. They still need setup (location,
+      time zone, DST), backup power, and correctly rated contacts.
+  - id: LT4-C03-Q08
+    type: single
+    q: What happens to an electrically held lighting contactor when its control (coil) power is lost?
+    choices:
+    - The contacts close and the lights turn on
+    - The contacts open and the lights turn off
+    - The contacts stay in their last position
+    - The contactor switches to HAND mode
+    answer: 1
+    explanation: >-
+      An electrically held contactor needs continuous coil power to hold its contacts closed. A mechanically
+      held contactor stays in its last position.
+  - id: LT4-C03-Q09
+    type: single
+    q: >-
+      Parking lot lights stay on all day. When you switch the HOA to OFF they go out, and in AUTO they
+      come back on in full daylight. Where is the problem?
+    choices:
+    - The AUTO control path — such as a failed-on photocell or a time clock override
+    - Welded contactor contacts
+    - A ground fault on the branch circuit
+    - An open contactor coil
+    answer: 0
+    explanation: >-
+      Since OFF de-energizes the coil and the lights go out, the contactor and circuits work. Something
+      in the AUTO path is holding the coil on.
+  - id: LT4-C03-Q10
+    type: single
+    q: >-
+      With the HOA in HAND, a contactor pulls in (you hear it close), line voltage is present on all poles,
+      but one pole has no voltage on its load side. What is the likely fault?
+    choices:
+    - Open coil
+    - Failed photocell
+    - Burned or pitted contact on that pole
+    - HOA switch failure
+    answer: 2
+    explanation: >-
+      The coil works (contactor closes) and line voltage is present, so a missing load-side voltage on
+      a closed pole indicates a failed contact.
+  - id: LT4-C03-Q11
+    type: multi
+    q: >-
+      When replacing a lighting contactor, which ratings must match or be suitable? (Select all that apply.)
+    choices:
+    - Number of poles and contact current rating
+    - Coil voltage
+    - Electrically held vs mechanically held type
+    - Contact rating for lighting/electronic (LED) loads
+    - The color of the enclosure
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Coil voltage, poles, current rating, load-type rating and holding type all affect correct operation.
+      Enclosure color does not (enclosure type/NEMA rating does).
+  - id: LT4-C03-Q12
+    type: multi
+    q: >-
+      Before replacing a contactor coil, which sources must you lock out and verify de-energized? (Select
+      all that apply.)
+    choices:
+    - Only the main breaker for the building
+    - The control circuit power feeding the coil, which may come from a separate breaker
+    - Any other circuit present in the contactor enclosure
+    - The lighting branch circuits switched by the contactor
+    answer:
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Every source in the enclosure — load circuits, control power and anything else present — must be
+      locked out and verified. Relying on a single assumed source is a common cause of shock injuries;
+      shutting the main is not required and may not isolate separately derived sources.
+    ref: OSHA 29 CFR 1910.147; 1910.333
+  - id: LT4-C03-Q13
+    type: single
+    q: Which installation of Class 2 occupancy sensor cable is correct?
+    choices:
+    - Pulled into the same EMT as the 277 V lighting branch circuit
+    - >-
+      Supported from the building structure with listed supports and kept separate from line-voltage wiring
+    - Laid loose on top of the ceiling tiles
+    - Zip-tied to a sprinkler pipe
+    answer: 1
+    explanation: >-
+      Class 2 cable must be supported by the structure (not ceiling tiles, grid wires or other systems'
+      piping) and kept separate from power conductors unless properly reclassified or separated.
+    ref: NFPA 70 (2023) Articles 300 and 725
+  - id: LT4-C03-Q14
+    type: single
+    q: >-
+      Why should a power pack for an occupancy sensor be checked for an LED or electronic ballast load
+      rating?
+    choices:
+    - LED loads reverse the polarity of the relay
+    - Power packs cannot be used with LED loads at all
+    - LED drivers draw high inrush current that can weld relay contacts not rated for it
+    - LED loads require a higher coil voltage
+    answer: 2
+    explanation: >-
+      Many LED drivers switching on together create high inrush current. Relays must be rated for electronic/LED
+      loads to avoid welded contacts.
+  - id: LT4-C03-Q15
+    type: single
+    q: >-
+      What is the correct cable type for Class 2 control wiring run exposed in a return-air plenum above
+      a ceiling?
+    choices:
+    - Outdoor-rated direct burial cable
+    - Any CL2 cable
+    - Standard thermostat wire
+    - Plenum-rated cable such as CL2P, or another permitted wiring method
+    answer: 3
+    explanation: >-
+      Air-handling spaces require plenum-rated cable (e.g., CL2P) or a wiring method permitted for plenums,
+      because of smoke and flame spread.
+    ref: NFPA 70 (2023) Article 725 and related power-limited circuit articles
+  - id: LT4-C03-Q16
+    type: single
+    q: >-
+      A wall-switch motion sensor does nothing at all. Following the company procedure, what is checked
+      first?
+    choices:
+    - The time delay setting
+    - Whether the fixtures' lamps are the right color
+    - >-
+      A good ground (and neutral, where the device requires it), because many sensing switches need it
+      to power their electronics
+    - The breaker panel schedule
+    answer: 2
+    explanation: >-
+      Many motion-sensing switches require a ground or neutral connection to operate. Current listed devices
+      generally require a neutral and must not use the ground as a return path.
+  - id: LT4-C03-Q17
+    type: single
+    q: >-
+      In a ceiling sensor system, the power pack has correct line voltage on its input but no 24 VDC on
+      its output to the sensor. What should be replaced?
+    choices:
+    - The power pack
+    - The sensor
+    - The low-voltage cable
+    - The fixtures
+    answer: 0
+    explanation: >-
+      A pack that receives line power but sends no low-voltage power has failed. If low voltage reached
+      the sensor and it still didn't switch, the sensor would be replaced instead.
+  - id: LT4-C03-Q18
+    type: single
+    q: >-
+      When checking a mechanical time clock, why should you spin the dial through the trippers without
+      using the bypass lever?
+    choices:
+    - The bypass lever resets the clock's time
+    - To confirm the trippers actually turn the switch on and off; the bypass would hide a bad tripper
+    - Spinning with the bypass on damages the motor
+    - The bypass lever is only used for photocells
+    answer: 1
+    explanation: >-
+      The test proves the trippers operate the switch mechanism. Using bypass forces the contacts on regardless
+      of the trippers.
+  - id: LT4-C03-Q19
+    type: single
+    q: >-
+      A photocell has good line voltage across hot and neutral, but with its window completely covered
+      (and its delay allowed) there is no voltage on the load lead. What is the conclusion?
+    choices:
+    - The contactor coil has failed
+    - The lights need new lamps
+    - Line and load are correct, so nothing is wrong
+    - The photocell has failed and should be replaced
+    answer: 3
+    explanation: >-
+      Covering the photocell forces it on. Line in with no load out means the photocell is not switching
+      — replace it.
+  - id: LT4-C03-Q20
+    type: multi
+    q: >-
+      Site lights controlled by a photocell cycle on and off at dusk. Which corrective actions are appropriate?
+      (Select all that apply.)
+    choices:
+    - Look for nearby light sources shining on the photocell
+    - Adjust or add the photocell sleeve (shield) to block the light source
+    - Re-orient the photocell window away from the lights it controls, typically facing north
+    - Wire the lights to bypass the photocell permanently
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Self-cycling is caused by light reaching the photocell. Shield it, re-orient it or relocate it;
+      bypassing the control wastes energy and defeats the design.
+  - id: LT4-C03-Q21
+    type: single
+    q: >-
+      A new exterior LED fixture with a factory photocell is installed on a circuit already switched by
+      a time clock and contactor. What happens, and what is the company rule?
+    choices:
+    - Nothing changes; the photocell is ignored. Leave it.
+    - >-
+      The two controls act in series, so the light only runs when both allow it, creating apparent random
+      faults - disconnect the redundant photocell unless told to keep it
+    - The photocell overrides the time clock completely; remove the time clock
+    - The fixture will strobe; replace the driver
+    answer: 1
+    explanation: >-
+      A second control wired in series makes behavior hard to diagnose. Company policy is to disconnect
+      the factory photocell unless specifically told otherwise, and note it.
+  - id: LT4-C03-Q22
+    type: single
+    q: >-
+      You finish an exterior LED upgrade during the day. How do you meet the company rule to check function?
+    choices:
+    - Skip it; exterior lights are only checked at night
+    - >-
+      Operate the lights through their control (photocell cover test, time-clock override or HOA by a
+      qualified person); if impossible, note that function was not tested
+    - Wire the fixtures to bypass all controls
+    - Ask the customer to call if they do not work
+    answer: 1
+    explanation: >-
+      Exterior upgrades must be tested like interior ones. If the controls cannot be found or operated,
+      the work order must say function was not tested.

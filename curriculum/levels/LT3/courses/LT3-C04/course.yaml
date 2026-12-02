@@ -1,429 +1,289 @@
 code: LT3-C04
-title: Emergency & Egress Lighting
+title: Breakers & Overcurrent Protection for Technicians
 order: 4
-estimated_hours: 7
-description: >-
-  The life-safety purpose of emergency and egress lighting and how NFPA 101, NEC Article 700, UL 924
-  and the AHJ fit together; battery units, emergency LED drivers and central inverters; UL 924 control
-  and transfer devices such as ALCRs and BCELTS; exit sign types including tritium; and how to perform
-  and document the NFPA 101 monthly 30-second and annual 90-minute tests.
+estimated_hours: 5
+description: |
+  Explains what breakers and fuses do and how lighting technicians assess a tripping-breaker complaint without entering the panel: ampere, voltage and interrupting (AIC) ratings; standard thermal-magnetic, GFCI, AFCI, dual-function, HID-rated and SWD-marked breakers; trip-curve basics; telling an overload from a short circuit, ground fault, nuisance trip or weak breaker; reading and correcting panel directories; the 80% continuous-load concept; and signs of overheating. Teaches the company procedure — check the load against the breaker's tolerance, open the dead front only while working under an electrician's supervision (our company's policy), check for loose connections and overheating, wiggle the breaker handle, and replace a breaker that trips intermittently within tolerance under an electrician's supervision or write it up for an electrician — and how to document a complete electrician work-up.
 objectives:
 - >-
-  Explain the purpose of emergency lighting and the roles of NFPA 101, NEC Article 700, UL 924 and
-  the AHJ
+  Explain how thermal-magnetic breakers and fuses protect circuits and read breaker ratings including
+  AIC and voltage
 - >-
-  State NFPA 101 baseline performance requirements (duration, illumination, uniformity, transfer time)
+  Identify standard, GFCI, AFCI, dual-function, HID-rated and SWD-marked breakers and where each is used
+- Distinguish overload, short circuit, ground fault, nuisance trip and weak breaker from field clues
 - >-
-  Install unit equipment and emergency LED drivers with a correct unswitched supply from the normal
-  lighting branch circuit
-- Identify and test UL 924 emergency lighting control devices and never bypass them
-- Inspect and replace exit signs, including proper handling of tritium signs
-- Perform and record monthly 30-second and annual 90-minute emergency lighting tests
-- "Troubleshoot battery-backup ballasts and drivers, bug-eye units and exit signs using the company test-button procedure, and decide between battery and unit replacement"
-- "Perform the company 90-minute emergency lighting inspection and complete the company inspection spreadsheet, including photos and replacement information for every failed unit"
+  Use the panel directory and nameplate totals to compare circuit load with the breaker rating and the
+  80% continuous limit
+- Recognize signs of overheating and know when to stop and escalate immediately
+- >-
+  Assess a tripping-breaker complaint per the company procedure with the dead front on, know when a breaker
+  may be swapped under an electrician's supervision, and write a complete electrician work-up
+- >-
+  Identify which breakers and disconnects a technician may operate or reset under company policy, and
+  which equipment to stay away from
 lessons:
-- 01-life-safety-purpose-and-code-framework.md
-- 02-battery-packs-emergency-drivers-and-inverters.md
-- 03-ul924-transfer-devices-and-exit-signs.md
-- 04-nfpa-101-testing-and-records.md
-- 05-troubleshooting-emergency-units.md
-- 06-our-emergency-lighting-inspection-procedure.md
+- 01-breakers-fuses-ratings-and-types.md
+- 02-why-breakers-trip.md
+- 03-panel-schedules-loading-and-overheating.md
+- 04-tripping-breaker-procedure-and-write-ups.md
+- 05-which-breakers-and-disconnects-you-may-operate.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
   - id: LT3-C04-Q01
     type: single
-    q: >-
-      Under NFPA 101, for how long must battery-powered emergency lighting operate during the annual
-      test?
+    q: What is the primary purpose of a standard branch-circuit breaker?
     choices:
-    - 30 seconds
-    - 30 minutes
-    - 60 minutes
-    - 90 minutes (1.5 hours)
-    answer: 3
+    - To protect people from electric shock
+    - To regulate voltage to the fixtures
+    - To protect conductors and equipment from overcurrent
+    - To dim lighting loads
+    answer: 2
     explanation: >-
-      NFPA 101 requires emergency illumination for at least 1.5 hours, and the annual test for battery-powered
-      equipment runs the full 1.5 hours.
-    ref: NFPA 101, Life Safety Code — emergency lighting (Section 7.9)
+      Breakers protect conductors and equipment from overheating due to overcurrent. Shock protection
+      for people is the job of GFCI protection.
+    ref: LT3-C04 Lesson 1
   - id: LT3-C04-Q02
     type: single
-    q: >-
-      How often, and for how long, must NFPA 101 functional tests of emergency lighting be performed?
+    q: Which part of a thermal-magnetic breaker responds instantly to a short circuit?
     choices:
-    - Every 7 days, for at least 5 minutes
-    - Every 90 days, for at least 90 seconds
-    - Every 6 months, for at least 30 minutes
-    - Every 30 days, for at least 30 seconds
-    answer: 3
+    - The magnetic element
+    - The bimetal thermal element
+    - The handle tie
+    - The panel directory
+    answer: 0
     explanation: >-
-      NFPA 101 requires a functional test at 30-day intervals for not less than 30 seconds, plus an
-      annual 1.5-hour test for battery-powered systems, with written records.
-    ref: NFPA 101 — periodic testing of emergency lighting (7.9.3)
+      The magnetic element trips almost instantly on the very high current of a short or ground fault.
+      The thermal element responds slowly to sustained overload.
+    ref: LT3-C04 Lesson 1
   - id: LT3-C04-Q03
     type: single
-    q: >-
-      Which NFPA 101 values describe initial emergency illumination along the path of egress at floor
-      level?
+    q: What does a breaker's interrupting rating (AIC) tell you?
     choices:
-    - Minimum 0.01 fc anywhere
-    - Average 10 fc, minimum 1 fc
-    - Average 5 fc, minimum 0.5 fc
-    - Average 1 fc, minimum 0.1 fc at any point
-    answer: 3
+    - The current it carries continuously
+    - The maximum fault current it can safely interrupt
+    - The number of times it can be switched
+    - The voltage drop across the breaker
+    answer: 1
     explanation: >-
-      NFPA 101 requires an initial average of at least 1 footcandle and at least 0.1 footcandle at
-      any point, with a maximum-to-minimum ratio not exceeding 40:1.
-    ref: NFPA 101 (Section 7.9.2)
+      AIC (amperes interrupting capacity) is the maximum available fault current the breaker can safely
+      clear. Too low an AIC can cause a violent failure.
+    ref: LT3-C04 Lesson 1
   - id: LT3-C04-Q04
     type: single
     q: >-
-      Which document primarily governs how emergency systems are wired and powered in a building?
+      A warehouse turns its fluorescent lights on and off daily at the panel. What marking must those
+      breakers carry?
     choices:
-    - OSHA 29 CFR 1910.37
-    - UL 924
-    - NFPA 101
-    - NEC (NFPA 70) Article 700
+    - GFCI
+    - AFCI
+    - 100% rated
+    - SWD (or HID for HID lighting)
     answer: 3
     explanation: >-
-      NEC Article 700 covers emergency system sources, wiring, transfer equipment and unit equipment
-      installation. NFPA 101 sets where and how much; UL 924 is a product standard; OSHA 1910.37 addresses
-      exit routes.
-    ref: NFPA 70 (2023) Article 700
+      Breakers used as regular switches must be listed for switching duty — SWD for fluorescent lighting,
+      HID for HID lighting. Ordinary breakers wear out and become weak.
+    ref: LT3-C04 Lesson 1
   - id: LT3-C04-Q05
     type: single
     q: >-
-      When installing an emergency LED driver in a switched fixture, where must the unswitched hot
-      come from?
+      A breaker trips instantly every time it is reset. What is the most likely cause, and what should
+      you do?
     choices:
-    - A dedicated circuit from a different panel
+    - Overload — reset it several more times
     - >-
-      The same branch circuit as the normal lighting in the area, ahead of any local switch, dimmer
-      or sensor
-    - Any 120 V receptacle circuit nearby
-    - The switched leg after the wall switch
+      Short circuit or solid ground fault — leave it off and tagged and investigate the load side de-energized
+      or write it up
+    - Weak breaker — tape the handle on
+    - Nuisance trip — replace it with a larger breaker
     answer: 1
     explanation: >-
-      The unit must monitor the normal lighting branch circuit so it responds when that circuit fails,
-      and its charger must stay powered when the lights are switched off.
-    ref: NFPA 70 (2023) Article 700 — unit equipment
+      An instant trip on reset indicates a short or solid ground fault. Do not keep resetting; lock out
+      and investigate the load side de-energized, or write it up.
+    ref: LT3-C04 Lesson 2
   - id: LT3-C04-Q06
     type: single
     q: >-
-      After an install, an emergency unit goes to battery every time the room lights are switched
-      off. What is wrong?
+      A lighting circuit trips about two hours after the lights come on, mostly on hot afternoons. Which
+      cause fits best?
     choices:
-    - The test switch is stuck
-    - The unit's supply is connected to the switched leg instead of an unswitched hot
-    - The unit is on the correct circuit; this is normal operation
-    - The battery is defective
-    answer: 1
+    - Overload (or a weak breaker if the load checks out)
+    - A dead short
+    - A missing dead end on a track
+    - Reversed polarity
+    answer: 0
     explanation: >-
-      If the unit sees loss of power whenever the switch is off, it is fed from the switched leg.
-      Its battery will be drained and may fail when needed.
+      Delayed trips point to the thermal element — overload, worsened by ambient heat. If the load is
+      well within rating, suspect a weak breaker.
+    ref: LT3-C04 Lesson 2
   - id: LT3-C04-Q07
     type: single
-    q: What does an Automatic Load Control Relay (ALCR) do?
+    q: >-
+      What is the maximum continuous lighting load on a 20 A, 277 V branch circuit using the 80% concept
+      (power factor near 1)?
     choices:
-    - Turns emergency lights off during the day to save energy
-    - Charges emergency batteries faster
-    - >-
-      Forces an emergency-fed fixture on during loss of normal power, overriding the local switch,
-      sensor or dimmer
-    - Converts a fluorescent fixture to LED
+    - 5,540 W
+    - 1,920 W
+    - 4,432 W
+    - 3,324 W
     answer: 2
-    explanation: >-
-      An ALCR (UL 924 listed) lets normal controls operate an emergency-fed fixture but forces it
-      on when it senses loss of normal power.
-    ref: UL 924
+    explanation: 80% of 20 A = 16 A; 16 A × 277 V ≈ 4,432 W.
+    ref: LT3-C04 Lesson 3
   - id: LT3-C04-Q08
     type: single
     q: >-
-      A customer complains that emergency-fed corridor lights won't turn off with the wall control.
-      You find an ALCR whose normal-sense input is fed from a breaker that was left off. What should
-      you do?
+      How long must a load's maximum current be expected to continue for it to be considered a continuous
+      load?
     choices:
-    - Replace the fixtures with non-emergency fixtures
-    - >-
-      Restore and verify the normal-sense circuit, then test that the switch works and that the ALCR
-      still forces the lights on when normal power is lost
-    - Jumper the ALCR's emergency input to its output
-    - Remove the ALCR so the switch controls the lights directly
-    answer: 1
+    - 30 minutes
+    - 1 hour
+    - 8 hours
+    - 3 hours or more
+    answer: 3
     explanation: >-
-      The ALCR is correctly holding the lights on because it senses loss of normal power. Never bypass
-      life-safety control devices — correct the cause and test.
+      A continuous load is one where the maximum current is expected to continue for three hours or more
+      — typical of commercial lighting.
+    ref: NEC 2023 Article 100 (Continuous Load)
   - id: LT3-C04-Q09
     type: single
-    q: How must an old tritium (self-luminous) exit sign be disposed of?
+    q: Under our company's policy, who may remove the dead front of a panel?
     choices:
-    - In regular trash, because it uses no electricity
-    - Broken open and the tubes recycled as glass
+    - Any technician who brings a flashlight
     - >-
-      Returned to the manufacturer or a licensed recipient under NRC/Agreement State rules, following
-      company procedure
-    - In a universal waste lamp box
-    answer: 2
+      An electrician, or a technician working under the supervision of an electrician, with the required
+      PPE
+    - Anyone, as long as the customer gives permission
+    - Any technician wearing safety glasses
+    answer: 1
     explanation: >-
-      Tritium signs contain regulated radioactive material. They must never go in the trash or be
-      broken; transfer to a licensed recipient must be documented.
-    ref: U.S. NRC requirements for tritium exit signs
+      At our company, a technician working under an electrician's supervision may remove a dead front
+      and replace a breaker; other companies may be stricter. Removing it exposes energized bus, so the
+      qualified-person rule, PPE and approach boundaries still apply.
+    ref: Company Master Troubleshooting Guide — Breakers
   - id: LT3-C04-Q10
     type: single
     q: >-
-      During an annual test, one unit is lit at the start but is dark when you check it at the 60-minute
-      mark. What is the result?
-    choices:
-    - No result; annual tests only check the charge light
-    - Pass, because it lit for over half the required time
-    - Fail; it must stay lit for the full 90 minutes — repair or replace and retest
-    - Pass, because it lit for over 30 seconds
-    answer: 2
-    explanation: >-
-      The annual test requires operation for the full 1.5 hours. Any unit that goes dark or fails
-      early fails the test and must be corrected and documented.
-  - id: LT3-C04-Q11
-    type: multi
-    q: Which items belong in an emergency lighting test record? (Select all that apply.)
-    choices:
-    - Date of the test
-    - Pass/fail result and any corrective action
-    - Name or initials of the person testing
-    - Unit ID/location and test type
-    - The brand of ladder used
-    answer: [0, 1, 2, 3]
-    explanation: >-
-      Records must show when, what, the result, corrective action and who tested, so the AHJ can verify
-      compliance.
-  - id: LT3-C04-Q12
-    type: multi
-    q: >-
-      Which energy sources may keep emergency lighting equipment energized after you turn off the
-      normal lighting breaker? (Select all that apply.)
-    choices:
-    - The light from a nearby window
-    - The internal battery of a unit or emergency driver
-    - A generator-fed emergency circuit through a transfer switch
-    - A central lighting inverter output circuit
-    answer: [1, 2, 3]
-    explanation: >-
-      Emergency equipment is designed to stay energized without normal power. Identify and isolate
-      every source, disconnect batteries, and verify absence of voltage.
-    ref: OSHA 29 CFR 1910.147; NFPA 70E
-  - id: LT3-C04-Q13
-    type: single
-    q: >-
-      You are installing a new emergency LED driver. Why should you wait before performing a 90-minute
-      test on it?
+      A 20 A lighting breaker trips intermittently, but the nameplate total shows only 5 A of load. What
+      does the company procedure call for?
     choices:
     - >-
-      The battery needs its initial charge period (often about 24 hours, per the manufacturer) to
-      reach full capacity
-    - The LED module must burn in for one week
-    - The AHJ must be present for every 90-minute test
-    - New units cannot be tested for one year
+      Replace the breaker under an electrician's supervision, or write it up for an electrician to replace
+      it
+    - Install a 30 A breaker
+    - Remove the dead front on your own and tighten the terminal
+    - Close the call — the load is fine
     answer: 0
     explanation: >-
-      A new battery must be fully charged before a full-duration test, or it will fail falsely. Check
-      the manufacturer's required initial charge time.
-  - id: LT3-C04-Q14
+      A breaker that trips intermittently within its tolerance range is likely weak. At our company it
+      is replaced by, or under the supervision of, an electrician; with no electrician supervising, write
+      it up and note the terminations to check.
+    ref: Company Master Troubleshooting Guide — Breakers
+  - id: LT3-C04-Q11
     type: single
-    q: What is a key installation requirement for an exit sign's power supply?
+    q: How should the "wiggle the switch arm" check be performed on a breaker?
     choices:
-    - It must be on an unswitched supply so it stays continuously illuminated
-    - It must be controlled by the room's light switch
-    - It may be fed from a dimmer set to 50%
-    - It must be on an occupancy sensor to save energy
-    answer: 0
+    - Snap the breaker off and on repeatedly under load
+    - Remove the dead front and wiggle the breaker on the bus
+    - Gently move the handle a small amount within the ON position while watching the circuit's lights
+    - Push the handle firmly toward OFF and release it
+    answer: 2
     explanation: >-
-      Exit signs must be continuously illuminated when the building is occupied; they are not to be
-      switched off by local controls.
-    ref: NFPA 101 (Section 7.10)
+      A gentle wiggle in the ON position, dead front in place, while watching the lights, can reveal a
+      weak breaker or loose connection (flicker, sloppy handle).
+    ref: LT3-C04 Lesson 4
+  - id: LT3-C04-Q12
+    type: single
+    q: You smell burning insulation at a panel and see soot around one breaker. What should you do?
+    choices:
+    - Operate the breaker to see if it still works
+    - Remove the dead front to look closer
+    - Note it for the next routine visit
+    - Do not touch the panel, keep people away and notify the customer and your supervisor immediately
+    answer: 3
+    explanation: >-
+      Burning smell, soot, melting or arcing are immediate stop-and-escalate conditions, not routine write-ups.
+    ref: LT3-C04 Lesson 3
+  - id: LT3-C04-Q13
+    type: multi
+    q: Which are signs that a breaker or its connection may be overheating? (Select all that apply.)
+    choices:
+    - Discolored breaker handle or browned dead-front paint near it
+    - A hot-plastic smell at the panel
+    - Lights flicker when the handle is gently touched
+    - The directory card is typed rather than handwritten
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Discoloration, odor and flicker on a wiggle all point to heating or loose connections. Directory
+      format is unrelated.
+    ref: LT3-C04 Lessons 3 and 4
+  - id: LT3-C04-Q14
+    type: multi
+    q: Which items belong in a proper electrician work-up for a tripping breaker? (Select all that apply.)
+    choices:
+    - Panel name, breaker number, rating and type
+    - Load total or measured current compared with the breaker rating
+    - Wiggle-test and overheating observations, with photos or thermal images
+    - A note that you replaced the breaker with a larger size
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      A complete work-up identifies the circuit, documents the load and observations, and gives a specific
+      recommendation. Upsizing a breaker is never acceptable.
+    ref: LT3-C04 Lesson 4
   - id: LT3-C04-Q15
     type: single
-    q: Which statement about self-testing/self-diagnostic emergency units is correct?
+    q: >-
+      An LED lighting circuit trips only at the moment the lights are switched on and holds fine once
+      running. What is a likely explanation?
     choices:
-    - They never need any human inspection or records
-    - >-
-      They perform automatic periodic tests and show faults on status indicators, but indicators still
-      must be checked and records kept
-    - They extend the required duration to 3 hours
-    - They can only be used in residential buildings
-    answer: 1
+    - High inrush current from many LED drivers starting at once
+    - A sustained overload
+    - A dead short in the fixture
+    - Low line voltage
+    answer: 0
     explanation: >-
-      NFPA 101 permits self-testing units in place of manual monthly tests, but status indicators
-      still need periodic visual checks and results must be documented.
-    ref: NFPA 101 (7.9.3)
+      Large groups of LED drivers draw a brief, very high inrush current at switch-on. Document it and
+      write it up; fixes are design changes.
+    ref: LT3-C04 Lesson 2
   - id: LT3-C04-Q16
     type: single
-    q: "A troffer with a battery-backup ballast stays dark on the wall switch, but its lamps light when the test button is pressed. Supply voltage is present on the switched feed. What should be replaced?"
+    q: >-
+      Under NFPA 70E, normal operation of a lighting branch breaker is considered unlikely to cause an
+      arc flash only when which conditions are met?
     choices:
-      - "The battery-backup ballast"
-      - "The lamps"
-      - "The standard (normal) ballast or driver"
-      - "The test switch"
-    answer: 2
-    explanation: "Lamps lighting on test prove the battery backup, lamps and sockets work, so the fault is on the normal side — the standard ballast or driver."
+    - The breaker is rated 20 A or less
+    - >-
+      The equipment is properly installed and maintained, doors closed and covers in place, and there
+      is no evidence of impending failure
+    - You are wearing safety glasses
+    - The building is unoccupied
+    answer: 1
+    explanation: >-
+      NFPA 70E Table 130.5(C) ties the low-likelihood rating to proper installation and maintenance, closed
+      doors and secured covers, and no signs of impending failure. If any condition is missing, it is
+      an arc-flash exposure for a qualified person.
+    ref: NFPA 70E Table 130.5(C)
   - id: LT3-C04-Q17
     type: single
-    q: "A battery-backup fixture's lamps do not light when the test button is pressed. The lamps are known good. Following the company procedure, what is checked before replacing the battery backup?"
+    q: >-
+      The lighting circuit you need to lock out is fed from a large switchboard in the main electrical
+      room. What do you do?
     choices:
-      - "The wiring and sockets (and battery connector)"
-      - "The building's generator"
-      - "The lamp color temperature"
-      - "Nothing; replace the battery backup immediately"
-    answer: 0
-    explanation: "Check wiring and sockets between the emergency unit and lamps, plus the battery plug and charge indicator. If wiring is good, replace the battery backup."
-  - id: LT3-C04-Q18
-    type: single
-    q: "A bug-eye unit does not light when its test button is pressed. What is the next step in the company procedure?"
-    choices:
-      - "Replace the unit"
-      - "Test for power with a meter at the unit"
-      - "Replace the lamp heads with brighter ones"
-      - "Hold the test button for 90 minutes"
-    answer: 1
-    explanation: "Test for power with a meter next. If voltage is good, replace the unit (or listed battery); if not, the emergency lighting circuit is the problem. Qualified persons only: check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live."
-  - id: LT3-C04-Q19
-    type: multi
-    q: "Before working on the sockets of a fixture with a battery-backup ballast, which steps are required? (Select all that apply.)"
-    choices:
-      - "Lock out the normal lighting circuit"
-      - "Verify absence of voltage live-dead-live"
-      - "Unplug the battery connector"
-      - "Press the test button to drain the battery first, then work live"
-    answer: [0, 1, 2]
-    explanation: "The battery can energize lamp leads with the breaker off. Lock out, verify, and disconnect the battery before servicing."
-  - id: LT3-C04-Q20
-    type: single
-    q: "You are replacing a failed exterior wall pack directly outside an exit door. The old fixture had a battery pack. What is correct?"
-    choices:
-      - "Install a standard wall pack; exterior lighting is never part of the egress system"
-      - "Install a replacement with emergency capability that is listed for wet locations and rated for the site's low temperatures"
-      - "Put the new fixture on a photocell only, so it never runs during the day"
-      - "Remove the fixture, since the interior exit sign marks the door"
-    answer: 1
-    explanation: "The exit discharge can be part of the required egress lighting. Replace it like for like with a unit rated for the outdoor location and cold, and ask the supervisor or AHJ if unsure. Never reduce it on your own."
-    ref: LT3-C04 Lesson 1 — exterior egress lighting
-  - id: LT3-C04-Q21
-    type: single
-    q: "Who decides how far exterior emergency lighting must extend along the exit discharge toward the public way?"
-    choices:
-      - "The lighting technician on site"
-      - "The fixture manufacturer"
-      - "The authority having jurisdiction (AHJ)"
-      - "The utility company"
+    - Open the switchboard and find the right breaker
+    - Operate the main breaker instead
+    - >-
+      Stop, photograph the equipment and label, and call your supervisor; switchgear and switchboards
+      are not operated by lighting technicians
+    - Ask a store employee to flip it for you
     answer: 2
-    explanation: "Requirements for exterior egress lighting and how 'public way' is interpreted depend on the adopted code and the AHJ's interpretation."
-    ref: LT3-C04 Lesson 1 — exterior egress lighting
-  - id: LT3-C04-Q22
-    type: single
-    q: "During the company 90-minute inspection, the emergency breakers are off but several charge indicators are still lit. What does that tell you?"
-    choices:
-      - "Those units have failed batteries"
-      - "You have not located all of the emergency lighting breakers"
-      - "Those units are self-diagnosing and can be skipped"
-      - "The units are on a generator and pass automatically"
-    answer: 1
-    explanation: "Company procedure: if all the LED indicators do not go out, you have not found all the breakers feeding the emergency units."
-    ref: LT3-C04 Lesson 6 — Step 4
-  - id: LT3-C04-Q23
-    type: single
-    q: "The panel directory does not identify which breakers feed the emergency lighting. What is the company rule?"
-    choices:
-      - "Turn breakers off one at a time until the indicators go out"
-      - "Turn off the main breaker to be sure"
-      - "Do not continue the inspection; write it up for an electrician to identify and label the breakers"
-      - "Test each unit with its test button instead and mark the 90-minute column Pass"
-    answer: 2
-    explanation: "If breakers are not labeled for emergency lighting, the company procedure says stop and write it up for an electrician to identify and label them. Guessing can shut off critical loads, and NEC 408.4 requires circuit identification."
-    ref: LT3-C04 Lesson 6 — Step 4; NEC 408.4
-  - id: LT3-C04-Q24
-    type: single
-    q: "Before the test, a bug eye's charge indicator is dark. A tech deemed qualified tests with a meter and confirms the unit is receiving normal power. What is the conclusion?"
-    choices:
-      - "The unit is bad"
-      - "The breaker is off"
-      - "The battery just needs 90 minutes to charge"
-      - "The unit is on a switched leg and is fine"
-    answer: 0
-    explanation: "Company procedure Step 2: if the indicator is not lit, test for power with a meter; if power is good, the unit is bad. Qualified persons only: check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live."
-    ref: LT3-C04 Lesson 6 — Step 2
-  - id: LT3-C04-Q25
-    type: single
-    q: "A unit lit when the breakers were turned off but went dark at the 60-minute mark. Its indicator was lit before the test. What is the most likely failed component to record?"
-    choices:
-      - "Charging board"
-      - "Lamp head"
-      - "Battery"
-      - "Panel breaker"
-    answer: 2
-    explanation: "At the end of 90 minutes, units that did not last are recorded as battery failures. A lit indicator before the test shows the charger was working, which supports the battery diagnosis."
-    ref: LT3-C04 Lesson 6 — Step 6
-  - id: LT3-C04-Q26
-    type: multi
-    q: "Which photos does the company procedure require for a failed emergency unit? (Select all that apply.)"
-    choices:
-      - "A full elevation picture of the fixture in its location"
-      - "A close-up of the model and date code label"
-      - "A picture of the failed component"
-      - "A picture of the site manager signing the form"
-    answer: [0, 1, 2]
-    explanation: "Take pictures of all failed components as well as the fixture: a full elevation picture and a close-up of the model and date code tag. Record the picture number on the spreadsheet."
-    ref: LT3-C04 Lesson 6 — Step 8
-  - id: LT3-C04-Q27
-    type: single
-    q: "On the company inspection spreadsheet, what goes in the 'Battery or ballast code' column?"
-    choices:
-      - "The panel and breaker number"
-      - "The battery part number/voltage, or the emergency ballast or LED emergency driver model, needed to quote the replacement part"
-      - "The date the battery was installed"
-      - "The tech's employee number"
-    answer: 1
-    explanation: "Starred columns are needed to order parts for failed units. The battery or emergency ballast/driver code lets the office quote the exact part."
-    ref: LT3-C04 Lesson 6 — spreadsheet columns
-  - id: LT3-C04-Q28
-    type: single
-    q: "Why does the company spreadsheet ask for fixture height, housing color and exit letter color?"
-    choices:
-      - "They are required by OSHA"
-      - "So the replacement matches and the office can plan the ladder or lift the repair needs"
-      - "So the AHJ can calculate illumination"
-      - "They are only used for billing"
-    answer: 1
-    explanation: "Height tells the office what access equipment is needed; housing and letter color make sure the replacement matches the existing units and local requirements."
-    ref: LT3-C04 Lesson 6 — spreadsheet columns
-  - id: LT3-C04-Q29
-    type: single
-    q: "A site has self-diagnosing emergency units. Which statement is correct?"
-    choices:
-      - "They never need inspection or records"
-      - "They may replace our manual timed tests only if they automatically run the monthly and annual-duration tests; indicators still get checked every 30 days and records kept, subject to the AHJ"
-      - "They must still be tested by turning off the breakers every month"
-      - "They only need checking every five years"
-    answer: 1
-    explanation: "NFPA 101 permits self-testing/self-diagnostic units that perform the tests automatically, but status indicators must still be visually checked and written records kept. The AHJ has the final say."
-    ref: NFPA 101, 7.9.3; LT3-C04 Lesson 6
-  - id: LT3-C04-Q30
-    type: single
-    q: You remove a failed lithium-ion emergency battery. What does company policy require?
-    choices:
-      - Put it in the customer's trash
-      - Recycle it and record its chemistry and weight on the work order
-      - Leave it in the ceiling space
-      - Return it to the supply house as a warranty claim without recording it
-    answer: 1
-    explanation: Emergency batteries and EM ballasts or drivers are always recycled, and the chemistry and weight go on the work order because recycling is billed by type and weight.
-    ref: EPA Universal Waste Rule, 40 CFR Part 273; company recycling procedure
-  - id: LT3-C04-Q31
-    type: single
-    q: Why must exterior emergency wall packs be counted individually before a replacement quote?
-    choices:
-      - They are always the same price as standard wall packs
-      - EM wall packs look like standard units from the ground but cost more to replace; on one job 13 of 20 quoted as standard were emergency units
-      - Emergency wall packs never need replacing
-      - The AHJ requires a separate count for every quote
-    answer: 1
-    explanation: Check each label or test button and list EM units separately so the quote and the order are right the first time.
-    ref: Company quoting practice; NFPA 101, 7.9
+    explanation: >-
+      Per company policy (to be confirmed), lighting technicians operate only lighting branch breakers
+      and identified lighting disconnects in good condition. Switchgear, switchboards, MCCs, main breakers
+      and medium-voltage equipment are off-limits.
+    ref: Company policy (pending confirmation); NFPA 70E 110.2

@@ -31,8 +31,8 @@ Never swap a fixture without knowing why it failed. If the supply, a photocell, 
 
 ## Step 3: Set and record the replacement
 - **Field-selectable fixtures:** set wattage or lumens and color temperature (CCT) to match the neighboring fixtures as closely as possible. Note the settings.
-- **Mounting:** confirm the arm, slip-fitter or bolt pattern matches. Measure first (see the bolt-pattern lesson in LT3-C12).
-- **Record it:** fixture type, old model, new model, settings, location and photo, in the work order and the site's asset inventory (LT5-C06).
+- **Mounting:** confirm the arm, slip-fitter or bolt pattern matches. Measure first (see the bolt-pattern lesson in LT3-C17).
+- **Record it:** fixture type, old model, new model, settings, location and photo, in the work order and the site's asset inventory (LT5-C09).
 
 ## Talking to the customer
 - Lead with **total cost and time**: "I can fix it today with a new fixture, or order the driver and come back."

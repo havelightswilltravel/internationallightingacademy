@@ -1,179 +1,325 @@
 code: LT5-C02
-title: Commissioning & Functional Testing
+title: Photometry & Lighting Quality
 order: 2
-estimated_hours: 8
-description: >
-  Teaches the lighting commissioning process from owner requirements through turnover.
-  Technicians learn to complete pre-functional checklists, write and execute functional
-  performance tests for occupancy, daylight, scheduling, manual and emergency lighting control
-  sequences, manage an issues log to closure, assemble closeout documentation and deliver
-  effective owner training.
+estimated_hours: 9
+description: |
+  Teaches the photometric quantities and laws senior technicians use to measure and explain lighting performance: lumens, candela, footcandles/lux and luminance, the inverse square and cosine laws, IES recommended illuminance, conducting and reporting a light-meter survey, uniformity ratios, glare (including UGR and BUG ratings), and color quality metrics including CCT, CRI, R9 and IES TM-30.
 objectives:
-  - Explain the purpose, phases, documents and roles of the commissioning process
-  - Complete pre-functional checklists and correct installation issues safely under LOTO
-  - Write functional performance tests with defined actions, expected results and tolerances from a sequence of operations
-  - Execute functional tests for occupancy, daylight, scheduling, manual and emergency lighting controls
-  - Track deficiencies to verified closure and assemble a complete closeout package
-  - Plan and deliver hands-on owner training
+- Define luminous flux, intensity, illuminance and luminance and convert between footcandles and lux.
+- Apply the inverse square and cosine laws to field situations.
+- Locate appropriate illuminance targets from the project specification or IES Recommended Practices.
+- Perform a repeatable light-level survey and calculate average and uniformity ratios.
+- Identify causes of poor uniformity and glare and recommend corrective actions.
+- Interpret CCT, color consistency, CRI (Ra and R9) and TM-30 (Rf and Rg) on a spec sheet.
+- >-
+  Predict average maintained illuminance with the lumen method, check a retrofit proposal against a target,
+  and verify with a meter survey.
+- >-
+  Explain how reflectors, lenses, diffusers and louvers shape light, classify luminaire distribution,
+  and compare products by luminaire efficacy and location/IP/IK ratings.
 lessons:
-  - 01-the-commissioning-process.md
-  - 02-prefunctional-checks-and-fpt-design.md
-  - 03-testing-control-sequences.md
-  - 04-deficiencies-documentation-and-owner-training.md
+- 01-photometric-units-and-laws.md
+- 02-ies-recommendations-and-light-surveys.md
+- 03-uniformity-and-glare.md
+- 04-color-quality-cct-cri-tm30.md
+- 05-lumen-method-in-the-field.md
+- 06-luminaire-optics-classification-and-efficiency.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT5-C02-Q01
-      type: single
-      q: What is the primary goal of lighting commissioning?
-      choices:
-        - To confirm every fixture lights up when switched on
-        - To verify and document that the system meets the owner's requirements and code under real operating conditions
-        - To program the networked controls for the first time
-        - To obtain the electrical permit
-      answer: 1
-      explanation: Commissioning verifies and documents that systems are installed, tested and operate to meet the owner's project requirements and applicable code, not just that lights turn on.
-      ref: ASHRAE Standard 202
-    - id: LT5-C02-Q02
-      type: single
-      q: Which document defines exactly how lighting controls should behave in each space type and is used to set expected results for functional tests?
-      choices:
-        - Fixture schedule
-        - Panel schedule
-        - Sequence of operations
-        - Warranty certificate
-      answer: 2
-      explanation: The sequence of operations is the controls "script." Functional test expected results come from it.
-    - id: LT5-C02-Q03
-      type: single
-      q: Why are pre-functional checklists completed before functional performance testing?
-      choices:
-        - To confirm devices are installed, wired, addressed and online so testing is not wasted on incomplete work
-        - Because codes prohibit functional testing on weekdays
-        - They replace functional testing on small projects
-        - To calculate energy savings
-      answer: 0
-      explanation: Pre-functional verification confirms installation completeness. Testing an incomplete system wastes time and produces meaningless failures.
-    - id: LT5-C02-Q04
-      type: single
-      q: A pre-functional check finds a miswired 0-10V lead inside a power pack enclosure that also contains line-voltage connections. What is the correct way to fix it?
-      choices:
-        - Fix it live since 0-10V is Class 2 and low voltage
-        - Use a non-contact tester on the purple wire and proceed if it does not beep
-        - Apply LOTO to the power circuit, verify absence of voltage live-dead-live, then correct the wiring
-        - Ask the owner to switch the lights off at the wall station, then fix it
-      answer: 2
-      explanation: The enclosure contains line-voltage conductors. Treat it as energized until LOTO is applied and absence of voltage is verified with a tested meter. A wall switch is not an isolating device for LOTO.
-      ref: NFPA 70E; OSHA 29 CFR 1910.147 / 1910.333
-    - id: LT5-C02-Q05
-      type: single
-      q: Which is the best-written functional test step?
-      choices:
-        - Check that the sensor works.
-        - Exit the office and start timer. Expected - lights turn off at 15 minutes, +/- 1 minute.
-        - Test lights and sensors and daylight.
-        - Verify everything per specs.
-      answer: 1
-      explanation: A good step has a clear action, one expected result and a defined tolerance, so pass/fail is objective.
-    - id: LT5-C02-Q06
-      type: single
-      q: Occupants in a private office report lights turning off while they are seated and typing. Which is the most likely cause?
-      choices:
-        - The daylight sensor is uncalibrated
-        - The schedule is in the wrong time zone
-        - The emergency transfer device failed
-        - A PIR sensor cannot detect small motions at the desk, or sensitivity/time delay is set too low
-      answer: 3
-      explanation: PIR sensors need line-of-sight and detect small motion poorly at range. Relocating, using dual-technology, or adjusting sensitivity and delay are typical fixes.
-    - id: LT5-C02-Q07
-      type: single
-      q: Lights in an open office cycle on and off randomly near an HVAC supply diffuser. Which sensor type is most often responsible?
-      choices:
-        - Ultrasonic
-        - Photocell
-        - Astronomical time clock
-        - Passive infrared with masked lens
-      answer: 0
-      explanation: Ultrasonic sensors detect motion through Doppler shift and can be triggered by moving air from diffusers. Relocate or reduce sensitivity.
-    - id: LT5-C02-Q08
-      type: multi
-      q: Which steps are part of a proper daylight-zone functional test? (Select all that apply.)
-      choices:
-        - Measure illuminance at the task surface with and without daylight
-        - Cover the photosensor (or simulate) and verify fixtures ramp up
-        - Verify interior (non-daylight) fixtures also dim with daylight
-        - Watch for hunting/cycling and adjust deadband or fade rate if needed
-      answer: [0, 1, 3]
-      explanation: Daylight tests verify measured response, correct direction and stability. Interior fixtures outside the daylight zone should not dim with daylight.
-    - id: LT5-C02-Q09
-      type: single
-      q: Controlled emergency fixtures are dimmed to 20% by the normal control system. What must happen when normal power to that area is lost?
-      choices:
-        - They stay at 20% to save battery life
-        - They turn off until normal power returns
-        - They go to their required emergency output regardless of the control state, typically via a UL 924 listed control device
-        - They flash to signal the outage
-      answer: 2
-      explanation: Emergency lighting must provide required egress illumination on loss of normal power regardless of the normal control state. UL 924 listed devices such as emergency lighting transfer devices or shunt relays accomplish this.
-      ref: UL 924; NFPA 101; NEC Article 700
-    - id: LT5-C02-Q10
-      type: single
-      q: What is the correct way to start an emergency lighting control test on a dimmed zone?
-      choices:
-        - Open the emergency system transfer switch without notifying anyone
-        - Cut the 0-10V control wires
-        - Shut off the main building service
-        - Coordinate with the owner, then open the normal power branch circuit breaker monitored by the transfer device, with someone posted and backup lighting ready
-      answer: 3
-      explanation: The test simulates loss of normal power to the area as the device manufacturer specifies, with owner coordination and measures to protect occupied egress paths.
-    - id: LT5-C02-Q11
-      type: single
-      q: When can a commissioning deficiency be marked closed?
-      choices:
-        - After a retest passes, preferably witnessed
-        - When the vendor emails that it is fixed
-        - At the end of the project regardless of status
-        - When the owner moves in
-      answer: 0
-      explanation: Closure requires verified performance. "Vendor says fixed" is not closure.
-    - id: LT5-C02-Q12
-      type: single
-      q: Which deficiency description is most useful?
-      choices:
-        - Sensor broken in 312.
-        - Lights bad.
-        - Room 312 vacancy sensor - lights turned off 4 minutes after vacating; expected 15 minutes per SOO.
-        - Controls vendor messed up programming again.
-      answer: 2
-      explanation: State location, what was expected and what actually happened, without guessing at cause or assigning blame.
-    - id: LT5-C02-Q13
-      type: multi
-      q: Which items belong in a lighting commissioning closeout package? (Select all that apply.)
-      choices:
-        - Completed and signed functional test forms
-        - Final control settings such as sensor delays, daylight setpoints and schedules
-        - The crew's personal timesheets
-        - Training records and emergency lighting test records
-      answer: [0, 1, 3]
-      explanation: Closeout documents help the owner operate and maintain the system and prove testing was performed. Internal timesheets are not part of it.
-    - id: LT5-C02-Q14
-      type: single
-      q: During a functional test you used the sensor's test mode to shorten time-outs. What must you do afterward?
-      choices:
-        - Nothing; test mode exits automatically on all products
-        - Verify the sensor is out of test mode and the final time delay matches the sequence, and record it
-        - Leave it in test mode so the owner can see it working
-        - Replace the sensor
-      answer: 1
-      explanation: Sensors left in test mode or at the wrong delay are a common deficiency. Always confirm and record final settings.
-    - id: LT5-C02-Q15
-      type: single
-      q: Which owner training approach is most effective?
-      choices:
-        - Email the manufacturer's manual and skip the session
-        - A long generic slide presentation about lighting technology
-        - Training only the building owner, not the operators
-        - Hands-on training on the owner's actual system, with each operator performing tasks, plus a quick reference sheet and documented attendance
-      answer: 3
-      explanation: Operators retain what they practice on their own system. Documenting attendance and leaving a quick reference supports long-term operation.
+  - id: LT5-C02-Q01
+    type: single
+    q: What does a handheld illuminance (light) meter measure?
+    choices:
+    - Luminous flux in lumens
+    - Light arriving on a surface, in footcandles or lux
+    - Luminance of a surface in cd/m²
+    - Color rendering index
+    answer: 1
+    explanation: >-
+      An illuminance meter measures light falling on the sensor's surface (fc or lux). It does not measure
+      how bright a surface appears (luminance).
+  - id: LT5-C02-Q02
+    type: single
+    q: A reading of 30 fc is approximately how many lux?
+    choices:
+    - 3 lux
+    - 30 lux
+    - 323 lux
+    - 1,000 lux
+    answer: 2
+    explanation: 1 fc = 10.764 lux, so 30 × 10.764 ≈ 323 lux.
+  - id: LT5-C02-Q03
+    type: single
+    q: >-
+      A downlight delivers 2,000 cd straight down. Approximately what illuminance does it produce on the
+      floor 8 ft below?
+    choices:
+    - 31 fc
+    - 250 fc
+    - 16 fc
+    - 125 fc
+    answer: 0
+    explanation: Inverse square law E = I ÷ d² = 2,000 ÷ 64 ≈ 31 fc.
+  - id: LT5-C02-Q04
+    type: single
+    q: If the distance from a point source to the surface is doubled, the illuminance becomes?
+    choices:
+    - One half
+    - The same
+    - Double
+    - One quarter
+    answer: 3
+    explanation: Illuminance varies with 1/d². Doubling distance gives 1/4 the illuminance.
+  - id: LT5-C02-Q05
+    type: single
+    q: Why must a light meter be cosine-corrected and held level on the work plane?
+    choices:
+    - >-
+      Illuminance depends on the angle of incidence, and an uncorrected or tilted sensor misreads light
+      arriving at angles
+    - To protect the meter from glare damage
+    - Because the meter measures luminance
+    - So the meter reads CCT correctly
+    answer: 0
+    explanation: >-
+      Per the cosine law, light arriving at an angle produces less illuminance. A cosine-corrected sensor
+      responds correctly to angled light; tilting it changes the reading.
+  - id: LT5-C02-Q06
+    type: single
+    q: >-
+      You must survey an office during the day and cannot close the blinds. What is an acceptable method
+      to determine the electric-lighting contribution?
+    choices:
+    - Take readings only near the windows
+    - Take readings with lights on, then lights off at the same points, and subtract
+    - Multiply daytime readings by 0.5
+    - Use a phone app instead
+    answer: 1
+    explanation: >-
+      Subtracting lights-off readings from lights-on readings at the same points isolates the electric-light
+      contribution when daylight cannot be excluded.
+  - id: LT5-C02-Q07
+    type: multi
+    q: Which practices improve the accuracy of a light-level survey? (Select all that apply.)
+    choices:
+    - Use a meter within its calibration interval
+    - Let the lighting stabilize and record the control state
+    - Stand so your body and shadow stay out of the light path
+    - Wear bright white clothing to reflect more light onto the sensor
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Calibration, stabilization, documented control state and avoiding shadows/reflections all improve
+      accuracy. Light clothing can reflect light onto the sensor and bias readings.
+  - id: LT5-C02-Q08
+    type: single
+    q: What measurement plane is typically used for illuminance on desks and tables?
+    choices:
+    - Floor level
+    - 7 ft above floor
+    - About 30 in (2.5 ft) above the floor
+    - At the ceiling
+    answer: 2
+    explanation: >-
+      The horizontal work plane for desk tasks is commonly taken at about 30 in above floor unless the
+      specification states otherwise.
+  - id: LT5-C02-Q09
+    type: single
+    q: >-
+      A survey gives average 37.3 fc, maximum 47 fc and minimum 29 fc. What is the average-to-minimum
+      ratio?
+    choices:
+    - 1.62:1
+    - 0.78:1
+    - 1.26:1
+    - 1.29:1
+    answer: 3
+    explanation: avg:min = 37.3 ÷ 29 ≈ 1.29:1. (1.62:1 is the max:min ratio.)
+  - id: LT5-C02-Q10
+    type: single
+    q: >-
+      After a one-for-one parking lot retrofit, the average meets the target but there are dark areas
+      between poles. The most likely cause is?
+    choices:
+    - The CRI is too low
+    - >-
+      The new luminaires' distribution (optic type) or spacing does not suit the pole layout, or there
+      are outages
+    - The CCT is too warm
+    - The breaker is undersized
+    answer: 1
+    explanation: >-
+      Poor uniformity typically comes from wrong optics for the spacing, exceeding spacing criteria or
+      outages. Color metrics do not affect uniformity.
+  - id: LT5-C02-Q11
+    type: single
+    q: What do BUG ratings on an outdoor luminaire spec sheet describe?
+    choices:
+    - Backlight, Uplight and Glare
+    - Ballast, Uniformity and Gain
+    - Brightness, Usage and Grade
+    - Beam, Utilization and Ground
+    answer: 0
+    explanation: IES TM-15 BUG ratings classify backlight, uplight and glare for outdoor luminaires.
+    ref: IES TM-15
+  - id: LT5-C02-Q12
+    type: single
+    q: Which type of glare actually reduces a person's ability to see, such as oncoming headlights?
+    choices:
+    - Discomfort glare
+    - Reflected glare
+    - Disability glare
+    - Spill light
+    answer: 2
+    explanation: >-
+      Disability glare scatters light in the eye and reduces visibility; discomfort glare causes annoyance
+      without necessarily reducing visibility.
+  - id: LT5-C02-Q13
+    type: single
+    q: >-
+      A customer says new 4000K fixtures look different from the remaining 4000K fixtures in the same
+      ceiling. What is the most likely explanation?
+    choices:
+    - The new fixtures are on a different circuit
+    - >-
+      Differences in color consistency (MacAdam/SDCM), Duv, or manufacturer bin even at the same nominal
+      CCT
+    - The footcandle level is too high
+    - The fixtures have different BUG ratings
+    answer: 1
+    explanation: >-
+      Nominal CCT bins have tolerances; differences in Duv and consistency can make "4000K" products look
+      different side by side.
+  - id: LT5-C02-Q14
+    type: multi
+    q: Which statements about color rendering metrics are correct? (Select all that apply.)
+    choices:
+    - CRI Ra is based on eight pastel color samples and does not include R9
+    - R9 indicates rendering of saturated red
+    - TM-30 Rf is a fidelity index and Rg indicates average saturation shift
+    - A higher CCT always means a higher CRI
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Ra averages R1–R8; R9 is saturated red. TM-30 provides Rf (fidelity) and Rg (gamut). CCT and CRI
+      are independent.
+    ref: ANSI/IES TM-30
+  - id: LT5-C02-Q15
+    type: single
+    q: >-
+      A brand-new LED installation measures 25% above the maintained design target. What is the most reasonable
+      interpretation?
+    choices:
+    - The installation is defective and must be removed
+    - The meter is broken
+    - >-
+      This is often expected because designs target maintained illuminance after light losses; high-end
+      trim may be used if specified
+    - The CCT is wrong
+    answer: 2
+    explanation: >-
+      Designs include light loss factors, so initial levels typically exceed maintained targets. High-end
+      trim can tune initial output where the design calls for it.
+  - id: LT5-C02-Q16
+    type: single
+    q: >-
+      A 50 ft × 40 ft room has 24 LED troffers of 4,500 delivered lumens each, a CU of 0.70 and a total
+      LLF of 0.85. What is the predicted average maintained illuminance?
+    choices:
+    - About 23 fc
+    - About 32 fc
+    - About 38 fc
+    - About 54 fc
+    answer: 1
+    explanation: >-
+      (24 × 4,500 × 0.70 × 0.85) ÷ 2,000 ft² = 64,260 ÷ 2,000 ≈ 32 fc. The lumen method multiplies count,
+      lumens, CU and LLF and divides by floor area.
+    ref: LT5-C02 lesson 05
+  - id: LT5-C02-Q17
+    type: single
+    q: Where should you get the coefficient of utilization (CU) when checking an LED retrofit kit proposal?
+    choices:
+    - >-
+      From the kit manufacturer's photometric data for the kit installed in that housing, at the room's
+      RCR and reflectances
+    - From the original fluorescent fixture's spec sheet
+    - From the IES Recommended Practice for the space type
+    - It is always 1.0 for LED products
+    answer: 0
+    explanation: >-
+      The CU depends on the optic and the room. A kit changes the optic, so use the kit's own photometric
+      data for the kit-in-housing combination.
+  - id: LT5-C02-Q18
+    type: multi
+    q: >-
+      Which are light loss factors you would include in a maintained-illuminance calculation for an LED
+      system? (Select all that apply.)
+    choices:
+    - LED lumen depreciation at the design life
+    - Luminaire dirt depreciation
+    - Room cavity ratio
+    - Room surface dirt depreciation
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      LLF combines losses such as LED lumen depreciation, luminaire dirt and room surface dirt. RCR describes
+      room shape and is used to look up the CU; it is not a loss factor.
+  - id: LT5-C02-Q19
+    type: single
+    q: >-
+      A new, clean installation was predicted at 40 fc initial and measures 37 fc on a careful night survey.
+      What is the best conclusion?
+    choices:
+    - The installation has failed and must be redone
+    - The meter must be broken
+    - >-
+      The result is within about 10% and reasonably agrees; note likely causes such as actual reflectances,
+      furniture and grid points near walls
+    - The CU table should be ignored in future
+    answer: 2
+    explanation: >-
+      A difference under about 10% is normal given reflectances, obstructions, wall-adjacent grid points
+      and meter tolerance. Larger gaps call for investigation.
+  - id: LT5-C02-Q20
+    type: single
+    q: Which metric is the fairest way to compare the energy performance of two integrated LED luminaires?
+    choices:
+    - LED package (source) efficacy
+    - Luminaire efficiency in percent
+    - Luminaire efficacy – delivered lumens divided by total input watts
+    - Rated wattage alone
+    answer: 2
+    explanation: >-
+      Integrated LED luminaires are tested as complete units (absolute photometry), so luminaire efficacy
+      in lm/W includes driver, thermal and optical losses.
+    ref: IES LM-79
+  - id: LT5-C02-Q21
+    type: multi
+    q: Which statements about optics and ratings are correct? (Select all that apply.)
+    choices:
+    - A prismatic lens controls light mainly by refraction
+    - An opal diffuser hides the source but loses some light to transmission and scattering
+    - An IP66 rating means the luminaire is automatically UL-listed for wet locations
+    - An IES Type V outdoor distribution produces a round or square pattern around the pole
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Prisms refract; diffusers trade efficiency for low brightness; Type V is symmetric around the pole.
+      An IP rating does not replace the UL wet-location listing the inspector checks.
+lessons_to_add:
+- title: Distribution Types and BUG Ratings
+  hours: 0.5
+  covers: >-
+    IES distribution types (Type I to V, forward throw), reading a BUG (backlight, uplight, glare) rating
+    on a cut sheet, why it matters for light trespass, neighbors and dark-sky rules, and choosing the
+    right optic for a replacement.

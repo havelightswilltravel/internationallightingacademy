@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT1-C01 Lesson 7.
+**Source:** LT1-C02 Lesson 7.
 
 ## What happened
 
@@ -36,4 +36,4 @@ The new vehicle had no brake controller installed, and it went out towing a brak
 
 ## Related training
 
-LT1-C01 Lesson 7; toolbox talk *Towing Trailers Safely*
+LT1-C02 Lesson 7; toolbox talk *Towing Trailers Safely*

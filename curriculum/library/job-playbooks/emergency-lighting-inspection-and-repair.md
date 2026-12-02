@@ -9,7 +9,7 @@ review_interval_months: 12
 
 > **DRAFT - pending SME review.**
 
-*Company job-type playbook. The step-by-step procedure is in LT3-C04 Lesson 6 and the library's
+*Company job-type playbook. The step-by-step procedure is in LT3-C12 Lesson 6 and the library's
 Emergency Lighting Inspection Checklist; this page sets the expectations around it.*
 
 ## What this job is
@@ -63,7 +63,7 @@ marshal or insurance inspector, so the paperwork is the product.
 ## Common problems we see and how we handle them
 
 - **Unlabeled emergency breakers.** Company rule: do not continue the inspection. Restore what you
-  turned off and write it up for an electrician; guessing can drop a cooler or register lane (LT3-C04
+  turned off and write it up for an electrician; guessing can drop a cooler or register lane (LT3-C12
   Lesson 6).
 - **Emergency wall packs counted as standard.** On one of our jobs, 13 of 20 wall packs sold as standard
   were emergency units. Count EM units separately (case study *Emergency Wall Packs Quoted as
@@ -102,8 +102,8 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT3-C04 Emergency & Egress Lighting (Lessons 4, 5 and 6)
-- LT1-C06 Lesson 6 (company LOTO policy and field rules); LT4-C07 NFPA 70E & Qualified Worker Safety
+- LT3-C12 Emergency & Egress Lighting (Lessons 4, 5 and 6)
+- LT1-C09 Lesson 6 (company LOTO policy and field rules); LT4-C13 NFPA 70E & Qualified Worker Safety
 - Library: *Emergency Lighting Inspection Checklist (90-Minute)*, *Field Procedure: Emergency
   Lighting*, *Emergency Lighting Fails the Monthly 30-Second Test*, *Exit Sign Dim, Dark or Battery
   Failure*

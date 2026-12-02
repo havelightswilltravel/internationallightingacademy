@@ -1,194 +1,325 @@
 code: LT2-C09
-title: Track Lighting
+title: LED Retrofit Fundamentals
 order: 9
-estimated_hours: 5
-description: >
-  Covers track lighting systems from feed to head: H, J and L track compatibility, single- and
-  multi-circuit track, line-voltage and low-voltage track, monorail and cable systems,
-  live-end feeds, floating canopies, connectors and dead ends; track heads with incandescent,
-  halogen, ceramic metal halide, LED and low-voltage sources; load limits and aiming. Teaches
-  the company troubleshooting procedure for track — good lamp, power at sockets, head switch
-  and track connection, continuity on incandescent/halogen heads, ballast replacement on
-  ballasted heads, and the entrance fitting when the whole track is out — with lockout and
-  verification steps, plus parts identification, ordering and when to write it up.
+estimated_hours: 7.5
+description: |
+  Prepares technicians to perform safe, code-conscious LED retrofits of fluorescent and HID fixtures: UL Type A, B and C TLEDs and dual-mode tubes, retrofit kits evaluated under UL 1598C, required labeling, shunted vs non-shunted sockets, single- and double-ended ballast-bypass wiring, LED replacements for HID lamps, and how to choose and verify a retrofit.
 objectives:
-  - Identify track system type (H, J, L), number of circuits and voltage, and explain why parts are not interchangeable
-  - Name each track component and head component and describe how each one fails
-  - Calculate track load against the track, branch-circuit (80% continuous) and dimmer limits
-  - Troubleshoot a track run using the company procedure in order, with lockout and de-energized checks first
-  - Aim track heads correctly and record the information needed to order compatible parts
-  - Recognize track conditions that must be written up for an electrician
+- Distinguish UL Type A, Type B, Type C and dual-mode TLEDs and identify which modify the fixture
+- Explain the role of UL 1993, UL 1598C and NEC listing requirements in retrofit work
+- Determine ballast compatibility for Type A tubes and recognize where Type A is a poor choice
+- >-
+  Test sockets for shunted vs non-shunted construction and perform a Type B conversion with correct labeling
+- >-
+  Install Type C systems, retrofit kits and LED HID replacement lamps per instructions and verify the
+  installation
+- >-
+  Install retrofits and replacement fixtures to the company's workmanship standards, including drywall
+  mounting, concealed wiring, HID conversion choices and exterior control checks
 lessons:
-  - 01-track-systems-and-components.md
-  - 02-track-heads-and-light-sources.md
-  - 03-installation-load-limits-and-feeds.md
-  - 04-troubleshooting-and-ordering-track-parts.md
+- 01-retrofit-options-and-listings.md
+- 02-type-a-and-dual-mode-tleds.md
+- 03-type-b-ballast-bypass.md
+- 04-type-c-and-retrofit-kits.md
+- 05-company-install-standards.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT2-C09-Q01
-      type: single
-      q: A customer wants to add heads to an existing track. What must you confirm before ordering?
-      choices:
-        - Only the color of the existing heads
-        - The track system type (H, J or L) and number of circuits, ideally from catalog numbers
-        - That the new heads are the same wattage as the old ones
-        - Nothing — all track heads fit all track
-      answer: 1
-      explanation: H, J and L systems are not interchangeable, and multi-circuit track needs compatible heads. Order by system type and catalog number, not appearance.
-      ref: LT2-C09 Lessons 1 and 4
-    - id: LT2-C09-Q02
-      type: single
-      q: On a 2-circuit track, one head is dark but identical heads beside it work. What should you check early?
-      choices:
-        - The track's dead end
-        - The panel's main breaker
-        - The head's circuit selector setting
-        - The entrance fitting
-      answer: 2
-      explanation: Multi-circuit heads select which circuit they draw from; a head set to an off or unpowered circuit looks dead.
-      ref: LT2-C09 Lesson 1
-    - id: LT2-C09-Q03
-      type: single
-      q: What is the purpose of a floating canopy?
-      choices:
-        - To feed power into the track at a point along its length, covering the junction box
-        - To close off the unpowered end of the track
-        - To hold a low-voltage transformer
-        - To join two track sections at 90 degrees
-      answer: 0
-      explanation: A floating canopy covers the junction box and connects power to the track at any point along it, not only at the end.
-      ref: LT2-C09 Lesson 1
-    - id: LT2-C09-Q04
-      type: single
-      q: According to the company procedure, what is the first step on a track lighting call?
-      choices:
-        - Replace all the ballasts
-        - Check the entrance fitting
-        - Test continuity on every head
-        - Verify there is at least one good lamp in the track
-      answer: 3
-      explanation: Step one is to verify at least one good lamp in the track; that proves power at that point and gives you a known good lamp for comparison.
-      ref: Company Master Troubleshooting Guide — Track lighting
-    - id: LT2-C09-Q05
-      type: single
-      q: On which type of track head is a continuity test from the adapter contacts to the socket a valid check?
-      choices:
-        - Ceramic metal halide (ballasted)
-        - Incandescent or halogen line-voltage heads
-        - Integrated LED heads
-        - Any head with a driver
-      answer: 1
-      explanation: Only incandescent/halogen heads have a plain wire path from adapter to socket. Ballasts, drivers and transformers in the path make the test meaningless.
-      ref: Company Master Troubleshooting Guide — Track lighting
-    - id: LT2-C09-Q06
-      type: single
-      q: A ballasted CMH track head is dark with a known good lamp, and other heads on the track work. What does the company procedure call for?
-      choices:
-        - Replace the ballast (or the head if the ballast is not available)
-        - Replace the live-end feed
-        - Move the breaker to a larger size
-        - Replace every lamp on the track
-      answer: 0
-      explanation: If the fixture is ballasted and other fixtures on the track work, replace the ballast. Confirm the lamp is the correct type and wattage first.
-      ref: Company Master Troubleshooting Guide — Track lighting
-    - id: LT2-C09-Q07
-      type: single
-      q: The entire track is out. Where does the company procedure direct you to look?
-      choices:
-        - The dead end cap
-        - The farthest head from the feed
-        - The power and connections at the entrance fitting (live-end feed or canopy)
-        - The lamp in the first head
-      answer: 2
-      explanation: When the whole track is out, check power and connections at the entrance fitting — after confirming the breaker and control, and with the circuit locked out before opening the feed.
-      ref: Company Master Troubleshooting Guide — Track lighting
-    - id: LT2-C09-Q08
-      type: single
-      q: Heads 1–4 work but heads 5–8, beyond an L connector, are all dark. What is the most likely cause?
-      choices:
-        - Four failed lamps at once
-        - An overloaded breaker
-        - A failed live-end feed
-        - A faulty or poorly seated L connector
-      answer: 3
-      explanation: When all heads past one joint are dead and heads before it work, the connector is the prime suspect.
-      ref: LT2-C09 Lesson 4
-    - id: LT2-C09-Q09
-      type: single
-      q: A 120 V, 20 A circuit feeds a single-circuit track of continuously operated lighting. Using the 80% rule, what is the maximum load?
-      choices:
-        - 2,400 W
-        - 1,920 W
-        - 1,440 W
-        - 1,600 W
-      answer: 1
-      explanation: 80% of 20 A is 16 A; 16 A × 120 V = 1,920 W.
-      ref: LT2-C09 Lesson 3
-    - id: LT2-C09-Q10
-      type: single
-      q: When totaling the load of heads that have transformers, ballasts or drivers, which value should you use?
-      choices:
-        - The input watts or VA from the head label
-        - The lamp wattage only
-        - The lumen output
-        - The track's 20 A rating
-      answer: 0
-      explanation: Input watts/VA include the losses of the power component and reflect what the circuit actually carries.
-      ref: LT2-C09 Lesson 3
-    - id: LT2-C09-Q11
-      type: single
-      q: Why must every unfed end of a track have a dead end cap?
-      choices:
-        - It improves light output
-        - It is needed for dimming
-        - The track conductors are live along the whole slot, including the end
-        - It sets the circuit selector
-      answer: 2
-      explanation: Track conductors run the full length of the slot. An open end exposes energized conductors.
-      ref: LT2-C09 Lesson 3
-    - id: LT2-C09-Q12
-      type: single
-      q: Outages on a track are sporadic. Before replacing lamps or ballasts, what does the company procedure say to check?
-      choices:
-        - The dead end cap
-        - The track color
-        - The aiming angle
-        - Power at the sockets
-      answer: 3
-      explanation: For sporadic outages, check for power at the sockets first. Techs use de-energized continuity methods; energized socket testing is for qualified persons under the NFPA 70E program.
-      ref: Company Master Troubleshooting Guide — Track lighting
-    - id: LT2-C09-Q13
-      type: multi
-      q: A single head on an otherwise working track is dark. Which checks come next in the company procedure? (Select all that apply.)
-      choices:
-        - Check for a switch on the track head
-        - Check the head's connection to the track
-        - Move the head to a slightly different spot on the track
-        - Replace the live-end feed
-      answer: [0, 1, 2]
-      explanation: With no power at one socket while other heads work, check the head switch, the track connection, and move the head. The feed is only suspect when the whole track is out.
-      ref: Company Master Troubleshooting Guide — Track lighting
-    - id: LT2-C09-Q14
-      type: multi
-      q: Which conditions should be written up for an electrician? (Select all that apply.)
-      choices:
-        - The breaker trips each time power is restored to the track
-        - A head has a burned-out halogen lamp
-        - The junction box behind the live-end feed is heat-damaged
-        - The customer's load requires a new circuit
-      answer: [0, 2, 3]
-      explanation: Repeated trips, damaged branch-circuit wiring or boxes, and new circuits are electrician work. Relamping is routine tech work.
-      ref: LT2-C09 Lesson 4
-    - id: LT2-C09-Q15
-      type: single
-      q: What is a common rule-of-thumb aiming angle for accent lighting with track heads?
-      choices:
-        - About 30 degrees from vertical
-        - Straight down (0 degrees)
-        - Horizontal (90 degrees)
-        - About 60 degrees from vertical
-      answer: 0
-      explanation: Roughly 30 degrees from vertical reduces glare in viewers' eyes and avoids deep shadows and reflections.
-      ref: LT2-C09 Lesson 2
+  - id: LT2-C09-Q01
+    type: single
+    q: Which TLED type operates on the existing fluorescent ballast with no rewiring?
+    choices:
+    - UL Type B
+    - UL Type C
+    - UL Type A
+    - Single-ended direct wire
+    answer: 2
+    explanation: >-
+      Type A ("plug and play") TLEDs run on a compatible existing ballast. Type B bypasses the ballast;
+      Type C uses a remote LED driver.
+  - id: LT2-C09-Q02
+    type: single
+    q: >-
+      In a Type B (ballast-bypass) conversion, what voltage is present at the lampholders when the circuit
+      is on?
+    choices:
+    - Line voltage (for example 120 V or 277 V)
+    - Low-voltage Class 2 DC
+    - No voltage until the tube is installed
+    - Ballast output voltage
+    answer: 0
+    explanation: >-
+      Type B tubes have internal drivers; the sockets are wired directly to line voltage, which is why
+      warning labels are required.
+  - id: LT2-C09-Q03
+    type: single
+    q: Which standard covers LED retrofit kits that modify an existing luminaire?
+    choices:
+    - UL 924
+    - UL 1598C
+    - UL 489
+    - UL 61010
+    answer: 1
+    explanation: >-
+      UL 1598C covers LED retrofit kits for luminaires. UL 924 is emergency lighting equipment, UL 489
+      is molded-case breakers, and UL 61010 covers test instruments.
+  - id: LT2-C09-Q04
+    type: single
+    q: >-
+      Why does the NEC effectively require you to follow a retrofit kit's installation instructions and
+      apply its labels?
+    choices:
+    - Because retrofit kits are exempt from listing
+    - Because the AHJ always inspects retrofits
+    - Because labels are needed for the utility rebate only
+    - >-
+      Because listed equipment must be installed per its listing and labeling instructions, and retrofit
+      kits must be listed
+    answer: 3
+    explanation: >-
+      NEC 110.3(B) requires installation per listing instructions, and Article 410 requires retrofit kits
+      to be listed.
+    ref: NFPA 70 (2023) 110.3(B); Article 410
+  - id: LT2-C09-Q05
+    type: single
+    q: For a single-ended Type B TLED, what kind of socket must be used at the powered end?
+    choices:
+    - Shunted
+    - Non-shunted
+    - Either type
+    - A medium screw base
+    answer: 1
+    explanation: >-
+      Line and neutral connect to the two contacts at one end; a shunted socket would short line to neutral.
+  - id: LT2-C09-Q06
+    type: single
+    q: How do you confirm whether an existing lampholder is shunted?
+    choices:
+    - Look at its color — white sockets are always shunted
+    - Measure voltage across the contacts with the circuit energized
+    - With power locked out and the socket disconnected, check for continuity between its two contacts
+    - Count the screws holding it in the fixture
+    answer: 2
+    explanation: Continuity between the contacts means shunted; OL means non-shunted. Appearance is not
+      reliable.
+  - id: LT2-C09-Q07
+    type: single
+    q: >-
+      A building has T12 lamps on magnetic ballasts. The customer asks for Type A TLEDs. What is the best
+      response?
+    choices:
+    - Install them; all Type A tubes work on any ballast
+    - Install them and remove the ballast if they flicker
+    - >-
+      Explain that most Type A tubes are not compatible with magnetic ballasts and discuss Type B, Type
+      C or a kit
+    - Install T8 Type A tubes in the T12 sockets on the same ballast
+    answer: 2
+    explanation: >-
+      Type A compatibility is ballast-specific and most products are not listed for magnetic ballasts.
+      Old magnetic ballasts are poor candidates anyway.
+  - id: LT2-C09-Q08
+    type: single
+    q: >-
+      A dual-mode TLED's ballast fails and you rewire the fixture so the tube runs directly on line voltage.
+      What has this become?
+    choices:
+    - A Type B conversion that requires the bypass wiring diagram and labels
+    - Still a Type A installation, so no labels are needed
+    - A Type C installation
+    - A temporary repair that can be left unlabeled
+    answer: 0
+    explanation: >-
+      Once bypassed, line voltage is on the sockets — it is a Type B conversion with all its socket and
+      labeling requirements.
+  - id: LT2-C09-Q09
+    type: single
+    q: What distinguishes a Type C TLED system?
+    choices:
+    - It runs on any fluorescent ballast
+    - It has a driver inside each tube and line voltage at the sockets
+    - It uses screw-in mogul bases
+    - It uses a separate, matched external LED driver with low-voltage output to the sockets
+    answer: 3
+    explanation: >-
+      Type C uses a remote driver that is part of a matched system; the sockets see low-voltage output,
+      and dimming is often supported.
+  - id: LT2-C09-Q10
+    type: single
+    q: >-
+      Which is the most likely reason for a burned socket and tripped breaker immediately after a single-ended
+      Type B conversion?
+    choices:
+    - Tube installed with the non-powered end in the powered sockets
+    - Powered-end sockets were shunted, shorting line to neutral
+    - Labels were applied in the wrong place
+    - The fixture was not on a DLC list
+    answer: 1
+    explanation: >-
+      A shunted socket at the powered end connects line and neutral together. Sockets must be tested and
+      replaced with non-shunted where required.
+  - id: LT2-C09-Q11
+    type: multi
+    q: >-
+      Which items are typically required content on the labels supplied with a Type B retrofit kit? (Select
+      all that apply.)
+    choices:
+    - The luminaire has been modified and can no longer use fluorescent lamps
+    - Warning that line voltage is present at the lampholders (risk of shock)
+    - The customer's energy savings in dollars
+    - Identification of the retrofit kit
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Retrofit labels warn future workers about modification, line voltage at sockets, and identify the
+      kit. Savings are not a labeling requirement.
+    ref: UL 1598C
+  - id: LT2-C09-Q12
+    type: multi
+    q: >-
+      Which are valid concerns when installing a screw-in LED replacement for a mogul-base metal halide
+      lamp? (Select all that apply.)
+    choices:
+    - Whether the lamp's color matches the old metal halide exactly; nothing else matters
+    - Weight and length of the LED lamp
+    - Whether the lamp is rated for enclosed fixtures and the mounting orientation
+    - Removing or bypassing the ignitor per instructions
+    answer:
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Weight, heat (enclosed rating), orientation, ignitor handling and voltage rating are key issues.
+      Color is a consideration but not the only one.
+  - id: LT2-C09-Q13
+    type: single
+    q: >-
+      A customer is using a utility rebate that requires DLC-qualified products. The specified TLED is
+      backordered. What should you do?
+    choices:
+    - Substitute any similar-looking TLED
+    - >-
+      Check with your lead or the customer before substituting, since a non-approved model can cost them
+      the rebate
+    - Install fluorescent lamps instead without telling anyone
+    - Install the substitute and remove its labels
+    answer: 1
+    explanation: Rebate programs often require the exact approved, DLC-qualified model. Substitutions
+      need approval.
+  - id: LT2-C09-Q14
+    type: single
+    q: What is the company procedure for relamping a fixture that has been converted to Type B?
+    choices:
+    - Relamp energized, since TLEDs are low voltage
+    - Relamp energized only if wearing safety glasses
+    - Lock out before relamping, because line voltage is present at the sockets
+    - Relamp only from a MEWP
+    answer: 2
+    explanation: >-
+      With one end inserted, the other end's pins can be at line voltage. Lock out before relamping Type
+      B fixtures.
+  - id: LT2-C09-Q15
+    type: multi
+    q: Which conditions suggest Type A TLEDs are a poor choice? (Select all that apply.)
+    choices:
+    - The ballast is not on the TLED manufacturer's compatibility list
+    - The ballasts are new instant-start models listed on the compatibility list
+    - The ballasts are old and near end of life
+    - The fixture has a fluorescent emergency battery ballast whose compatibility hasn't been confirmed
+    answer:
+    - 0
+    - 2
+    - 3
+    explanation: >-
+      Incompatible, aging, or emergency-ballast fixtures are poor Type A candidates. New, listed-compatible
+      instant-start ballasts are good candidates.
+  - id: LT2-C09-Q16
+    type: single
+    q: >-
+      You are mounting a surface fixture to sound drywall with toggle bolts. What is the company procedure
+      for tightening?
+    choices:
+    - Drive them fully tight with an impact driver
+    - Bring them close with the drill, then hand-tighten until the fixture is just flush and stop
+    - Use self-tapping screws instead; they are faster
+    - Leave them loose so the fixture can be adjusted later
+    answer: 1
+    explanation: >-
+      Overtightening crushes the gypsum and the toggle loses its grip. Final tightening is always done
+      by hand.
+  - id: LT2-C09-Q17
+    type: single
+    q: >-
+      The drywall around the old fixture is water-damaged and crumbles. How should the new fixture be
+      fastened?
+    choices:
+    - Use longer toggle bolts
+    - Use wood screws into the drywall
+    - >-
+      Fasten to the framing (joists or blocking), located with a stud finder, or support it from the structure
+    - Let the wire nuts help hold it up
+    answer: 2
+    explanation: >-
+      Crumbling drywall will not hold even a toggle. Fasten to structure. Conductors and wire nuts are
+      never supports.
+    ref: NEC Article 410 (luminaire support)
+  - id: LT2-C09-Q18
+    type: multi
+    q: Which are company workmanship rules for fixture installation? (Select all that apply.)
+    choices:
+    - All splices and wiring concealed in the box, fixture or a raceway
+    - Fixtures centered, or approval obtained before installing off center
+    - Ask before installing "one for one" if a straight layout is easily possible
+    - Leave splices outside the box so the next tech can find them
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Exposed wiring is a safety issue, and crooked or off-center fixtures are what the customer sees.
+      Question layouts before you install, not after.
+  - id: LT2-C09-Q19
+    type: single
+    q: >-
+      A new exterior LED wall pack comes with a factory photocell, and the building already controls its
+      lights with a time clock and contactor. What is the company rule?
+    choices:
+    - Leave the photocell connected; more control is better
+    - Disconnect or remove the redundant photocell unless told to keep it, and note it on the work order
+    - Remove the time clock instead
+    - Tape over the photocell window
+    answer: 1
+    explanation: >-
+      A redundant control makes later troubleshooting much harder. Disconnect it unless specifically told
+      otherwise.
+  - id: LT2-C09-Q20
+    type: single
+    q: >-
+      You finish an exterior LED upgrade but cannot find the controls to test it before you leave. What
+      should you do?
+    choices:
+    - Assume it works
+    - Note on the work order that function could not be tested
+    - Wire the fixtures on permanently
+    - Leave without notes
+    answer: 1
+    explanation: >-
+      Every upgrade should be checked for function. If you truly cannot test it, the work order must say
+      so.
+  - id: LT2-C09-Q21
+    type: single
+    q: Before choosing an LED replacement lamp for a failed metal halide fixture, what must you confirm?
+    choices:
+    - Only the wattage
+    - >-
+      That the lamp body fits the fixture without blocking the optic, the color temperature, and that
+      the customer allows ballast-bypass lamps
+    - That the old ballast still works
+    - Nothing; all replacement lamps fit all fixtures
+    answer: 1
+    explanation: >-
+      Replacement lamps come in different body sizes and colors, and some customers do not allow bypass
+      lamps in exterior fixtures. Converted fixtures must also be labeled.

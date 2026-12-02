@@ -10,7 +10,7 @@ review_interval_months: 12
 > **DRAFT - pending SME review.** Neon secondaries operate at thousands of volts. Never touch
 > energized glass, electrodes, GTO or transformer outputs.
 
-*Company job-type playbook. The troubleshooting steps are in LT3-C09 (neon), LT3-C10 (LED) and the
+*Company job-type playbook. The troubleshooting steps are in LT4-C07 (neon), LT4-C08 (LED) and the
 library field procedures; this page sets the expectations around them.*
 
 ## What this job is
@@ -58,7 +58,7 @@ controlled by time clocks and photocells that make a sign look "out" when it is 
 ## Common problems we see and how we handle them
 
 - **Connections, not parts.** The company guide says secondary connections are "more often than not the
-  issue." Check and recheck before replacing a supply (LT3-C10 Lesson 4).
+  issue." Check and recheck before replacing a supply (LT4-C08 Lesson 4).
 - **Some supplies read nothing with no load.** Test with modules connected.
 - **Small LED signs under warranty.** Treat even one LED out as a failure, photograph the face and label
   so the office can claim the warranty.
@@ -94,7 +94,7 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT3-C09 Neon & Cold-Cathode Signage; LT3-C10 LED Signage & Specialty LED Systems
-- LT3-C06 Aerial Work Platforms; LT1-C02 Ladders & Fall Protection
+- LT4-C07 Neon & Cold-Cathode Signage; LT4-C08 LED Signage & Specialty LED Systems
+- LT2-C02 Aerial Work Platforms; LT1-C04 Ladders & Fall Protection
 - Library: *Field Procedure: Neon*, *Field Procedure: LED Signage*; toolbox talks *Fall Protection Rules
   We Live By*, *Control the Area Below You*

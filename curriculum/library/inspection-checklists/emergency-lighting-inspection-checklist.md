@@ -10,7 +10,7 @@ review_interval_months: 12
 > **DRAFT - pending SME review.**
 
 *Company checklist — mirrors the company 90-minute emergency lighting inspection spreadsheet and
-the company Emergency Lighting 90-Minute Inspection Procedure. Full lesson: LT3-C04, "Our
+the company Emergency Lighting 90-Minute Inspection Procedure. Full lesson: LT3-C12, "Our
 Emergency Lighting Inspection Procedure."*
 
 ## When to use it

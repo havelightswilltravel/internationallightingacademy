@@ -1,229 +1,250 @@
 code: LT3-C10
-title: LED Signage & Specialty LED Systems
+title: Low-Voltage Lighting Systems
 order: 10
-estimated_hours: 6
-description: >-
-  LED systems in channel letters, sign cabinets and specialty applications: LED modules, Class 2
-  constant-voltage (12/24 V) power supplies, input vs secondary testing, supplies that will not read
-  output without a load, IDC, gel-filled and soldered connections, module mounting, tape/strip, cove
-  and linear lighting, RGB/RGBW controllers, outdoor enclosures and wet ratings, water intrusion and
-  voltage drop. Follows the company LED sign troubleshooting procedure in step order with lockout
-  added, and covers matching modules and sizing power supplies for parts orders.
+estimated_hours: 5
+description: |
+  Covers 12 V and 24 V lighting systems: MR16, MR11, PAR36, G4 and GY6.35 lamps and bases; magnetic and electronic transformers, VA ratings, minimum and maximum loading; MLV and ELV dimming; why voltage drop matters far more at low voltage; cable, rail and monorail systems; landscape lighting; remote versus integral transformers; LED MR16 replacements and transformer compatibility; and Class 2 basics. Teaches the company troubleshooting procedure for low-voltage fixtures — lamp continuity, socket condition, line voltage, continuity from socket to transformer, transformer or fixture replacement, and intermittent connections — with lockout, live-dead-live verification and the energized-testing scope rule, plus parts ordering and when to write it up.
 objectives:
 - >-
-  Identify LED sign components (modules, power supplies, connectors, wire, straps/tape, flex,
-  enclosures) and describe how each fails
+  Identify common low-voltage lamps and bases and select the correct replacement by base, voltage, wattage
+  and beam
 - >-
-  Explain Class 2 constant-voltage power supplies and test input and secondary voltage correctly,
-  including supplies that will not read output without a load
-- Select and make IDC, gel-filled and soldered connections suited to the location
+  Compare magnetic and electronic transformers and read a transformer label (VA, min/max load, dimming,
+  Class 2)
+- Load a transformer correctly and explain and reduce voltage drop on 12 V systems
+- Match dimmers to transformer type (MLV vs ELV) and resolve LED MR16 compatibility problems
 - >-
-  Describe tape, cove and linear LED, RGB/RGBW controllers, wet ratings, water intrusion and
-  voltage-drop remedies
+  Troubleshoot a low-voltage fixture using the company procedure with lockout and de-energized checks
+  first
 - >-
-  Troubleshoot whole-sign and sporadic LED sign outages following the company procedure with LOTO
-- >-
-  Order matching modules (voltage, color temperature, brightness, series) and size power supplies
-  to about 80 % load
+  Record the details needed to order lamps, transformers and fixtures and recognize write-up conditions
 lessons:
-- 01-led-sign-systems-and-components.md
-- 02-power-supplies-testing-and-connections.md
-- 03-tape-light-rgb-controllers-and-voltage-drop.md
-- 04-led-sign-troubleshooting-and-parts-ordering.md
+- 01-low-voltage-systems-lamps-and-transformers.md
+- 02-loading-voltage-drop-and-dimming.md
+- 03-led-replacements-and-class-2-basics.md
+- 04-troubleshooting-low-voltage-fixtures.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
   - id: LT3-C10-Q01
     type: single
-    q: An entire LED channel-letter sign is dark at night. Per the company procedure, what is checked first after controls (clock, photocell, switch)?
+    q: Which base does a standard MR16 lamp use?
     choices:
-    - Swap every module with known-good modules
-    - Replace the power supply
-    - Line voltage at the power supply input
-    - Voltage at the farthest module
+    - GY6.35
+    - G4
+    - GU5.3 (or GX5.3)
+    - E26
     answer: 2
     explanation: >-
-      Whole sign out: check line voltage, then secondary voltage off the supply, then low-voltage
-      connections. Line-voltage testing is done by a qualified person.
+      MR16 lamps use a 5.3 mm bi-pin base (GU5.3 or GX5.3). G4 and GY6.35 are capsule bases; E26 is a
+      medium screw base.
+    ref: LT3-C10 Lesson 1
   - id: LT3-C10-Q02
     type: single
-    q: You measure 0 V on the bare output leads of an LED power supply with nothing connected. Line voltage is good. What should you conclude?
+    q: A 300 W load runs at 12 V. Approximately how much current flows on the secondary?
     choices:
-    - Nothing yet; many supplies shut down with no load, so test with the modules or a known-good test load connected
-    - The supply is definitely bad
-    - The modules are all bad
-    - The sign disconnect is open
-    answer: 0
-    explanation: >-
-      The company guide notes some supplies have a cut-out and will not read secondary voltage
-      without modules connected. Test under load before condemning the supply.
+    - 2.5 A
+    - 25 A
+    - 12 A
+    - 250 A
+    answer: 1
+    explanation: I = P ÷ V = 300 ÷ 12 = 25 A — about ten times the current of the same load at 120 V.
+    ref: LT3-C10 Lesson 1
   - id: LT3-C10-Q03
     type: single
-    q: According to the company guide, what is "more often than not" the cause of LED sign outages?
+    q: Why does voltage drop matter more in a 12 V system than a 120 V system?
     choices:
-    - Failed power supplies
-    - Connections
-    - Failed LED modules
-    - Bad time clocks
-    answer: 1
+    - Low-voltage cable has no resistance
+    - Low-voltage systems use DC only
+    - Transformers add voltage drop
+    - >-
+      The current is about ten times higher for the same load, and each volt lost is a larger percentage
+      of the supply
+    answer: 3
     explanation: >-
-      The company procedure says to always test and retest connections because they are most often
-      the issue. Recheck secondary connections before condemning a power supply.
+      Higher current means more drop in the same cable, and a 1 V loss is about 8% of 12 V but under 1%
+      of 120 V.
+    ref: LT3-C10 Lesson 2
   - id: LT3-C10-Q04
     type: single
-    q: Several modules in the middle of a letter are dark, along with every module after them on the string. What is the most likely cause?
+    q: What type of dimmer is normally used with a magnetic low-voltage transformer?
     choices:
-    - The power supply is overloaded
-    - Every one of those modules failed at the same time
-    - The time clock is set wrong
-    - A broken wire or failed connection at the first dark module
-    answer: 3
+    - MLV (magnetic low-voltage) dimmer
+    - ELV (electronic low-voltage) dimmer only
+    - 0–10 V dimmer
+    - No dimmer can be used
+    answer: 0
     explanation: >-
-      Modules are in parallel along the string. A break or bad connection darkens everything beyond
-      that point, so start at the first dark module and the connection before it.
+      Magnetic transformers are inductive loads and need an MLV-rated dimmer. Electronic transformers
+      usually need ELV (reverse-phase) dimmers.
+    ref: LT3-C10 Lesson 2
   - id: LT3-C10-Q05
     type: single
-    q: A few random single modules are dark in otherwise working letters. What is the best way to confirm which modules are bad?
+    q: >-
+      Six 50 W halogen MR16 lamps were replaced with six 6 W LED MR16s on a 60–150 W electronic transformer.
+      The lamps now flicker. What is the most likely cause?
     choices:
-    - Replace the power supply first
-    - Measure line voltage at the disconnect
-    - Lock out, then swap the dark modules with known-good modules and re-test
-    - Increase the power supply output voltage
-    answer: 2
+    - The LED lamps are too bright
+    - The total load (36 W) is below the transformer's minimum load
+    - The transformer is overloaded
+    - The lamps are the wrong beam angle
+    answer: 1
     explanation: >-
-      Swapping with known-good modules identifies bad ones, per the company procedure. Lock out
-      before opening letters.
+      Electronic transformers often have a minimum load. 6 × 6 W = 36 W is below 60 W, causing flicker
+      or failure to start.
+    ref: LT3-C10 Lesson 3
   - id: LT3-C10-Q06
     type: single
-    q: A sign's modules draw a total of 64 W. Which power supply best follows the ~80 % loading guideline?
+    q: >-
+      What is the maximum total lamp wattage on a 150 VA transformer, and what is a practical loading
+      target?
     choices:
-    - 60 W
-    - 100 W
-    - 64 W
-    - 70 W
-    answer: 1
-    explanation: >-
-      64 W ÷ 0.8 = 80 W minimum. A 100 W supply (64 % load) meets the guideline; 60–70 W supplies
-      would be overloaded or run too close to their limit.
+    - 300 W maximum; 150 W target
+    - 100 W maximum; 75 W target
+    - 150 W maximum; about 120 W target
+    - Unlimited if the cable is large
+    answer: 2
+    explanation: Lamp watts must not exceed VA; a practical target is about 75–80% of rating for life
+      and headroom.
+    ref: LT3-C10 Lesson 2
   - id: LT3-C10-Q07
     type: single
-    q: What happens if 12 V LED modules are connected to a 24 V power supply?
+    q: >-
+      According to the company procedure, what is the first check on a low-voltage fixture that will not
+      light?
     choices:
-    - They will be overdriven and likely burn out
-    - They will be dimmer but last longer
-    - Nothing; LED modules accept any voltage
-    - The supply will automatically reduce to 12 V
-    answer: 0
+    - Replace the transformer
+    - Replace the fixture
+    - Test continuity between the socket and the transformer
+    - Check lamp continuity
+    answer: 3
     explanation: >-
-      Constant-voltage modules must match the supply voltage exactly. Double the voltage overdrives
-      the LEDs and destroys them.
+      The company procedure starts with lamp continuity, then socket condition, then line voltage, then
+      continuity from socket to transformer. Qualified persons only: check for live voltage only after
+      your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated
+      meter verified live-dead-live.
+    ref: Company Master Troubleshooting Guide — Low voltage lighting systems
   - id: LT3-C10-Q08
     type: single
-    q: The far end of a long run of 12 V tape light looks dim and slightly pink compared with the start. Which fix addresses the cause?
+    q: >-
+      The company procedure calls for testing line voltage across hot and neutral. How should a non-qualified
+      lighting technician handle this step?
     choices:
-    - Replace the tape at the far end only
-    - Add a second controller
-    - Turn the brightness down
-    - Feed the run from the center or both ends, or use larger feed wire or a 24 V product
-    answer: 3
-    explanation: >-
-      This is voltage drop. Shorter runs per feed, larger wire or higher system voltage (24 V)
-      reduce it.
-  - id: LT3-C10-Q09
-    type: multi
-    q: Which practices reduce water-related failures in outdoor LED channel letters? (Select all that apply.)
-    choices:
-    - Keep drain (weep) holes open
-    - Use gel-filled or wet-rated connectors
-    - Seal drain holes with silicone so water cannot get in
-    - Mount modules and wiring up off the bottom of the can
-    - Use a power supply rated and enclosed for the location
-    answer: [0, 1, 3, 4]
-    explanation: >-
-      Drain holes let water out and must stay open; sealing them traps water. Wet-rated connectors,
-      elevated mounting and properly rated supplies all reduce water damage.
-  - id: LT3-C10-Q10
-    type: single
-    q: On an IDC (insulation displacement) snap connector, what is a common installation mistake that causes later failures?
-    choices:
-    - Using it on stranded wire
-    - Not fully seating the wire before snapping the cap, so the blade misses or barely pierces the conductor
-    - Snapping the cap closed with pliers
-    - Using it on low-voltage wiring
-    answer: 1
-    explanation: >-
-      A wire that is not fully seated may work at first and fail later. Use the correct size, seat
-      the wire fully, and do not reuse IDC connectors.
-  - id: LT3-C10-Q11
-    type: single
-    q: The secondary output of an LED supply reads 0 V with modules connected. Line voltage is good. What is the next step per the company procedure?
-    choices:
-    - Replace the supply immediately
-    - Replace all the modules
-    - Lock out, verify and remake the secondary connections, then re-test before replacing the supply
-    - Bypass the supply's protection circuit
-    answer: 2
-    explanation: >-
-      The company guide stresses checking and rechecking secondary connections before replacing the
-      transformer (power supply).
-  - id: LT3-C10-Q12
-    type: multi
-    q: Which details must be matched when ordering replacement LED modules for a channel letter? (Select all that apply.)
-    choices:
-    - Module voltage (12 V or 24 V)
-    - Color temperature for white modules
-    - Brightness (lumens per module) and beam angle
-    - The color of the module's wire jacket
-    answer: [0, 1, 2]
-    explanation: >-
-      Voltage, color temperature, brightness and series must match so the letter looks even. Wire
-      jacket color does not matter.
-  - id: LT3-C10-Q13
-    type: single
-    q: On an RGB tape run, the red channel is missing along the entire length while green and blue work. Where should you look first?
-    choices:
-    - The controller's red channel output and the connection at the start of the run
-    - The far end of the tape
-    - The sign disconnect
-    - Each individual LED along the run
+    - >-
+      Use indirect evidence (other loads on the circuit work, breaker and switch on), then lock out and
+      continue de-energized, or have a qualified person take the reading
+    - Open the panel and measure at the breaker
+    - >-
+      Touch the conductors with a non-contact tester and treat a silent tester as proof the circuit is
+      dead
+    - Skip it and replace the transformer
     answer: 0
     explanation: >-
-      A color missing along the whole run points to the controller channel or the first connection.
-      A color missing only after a point points to a break at that point.
-  - id: LT3-C10-Q14
+      Measuring line voltage is energized diagnostic work for qualified persons under NFPA 70E. Others
+      use indirect evidence and de-energized tests. A non-contact tester never proves absence of voltage.
+    ref: LT3-C10 Lesson 4
+  - id: LT3-C10-Q09
     type: single
-    q: Why must two Class 2 power supply outputs never be tied together in parallel to power a larger load?
+    q: >-
+      You have a good lamp, a good socket, continuity from socket to transformer, and line voltage at
+      the primary. What does the company procedure say to do?
     choices:
-    - It makes the LEDs flicker
-    - It reverses polarity
-    - It reduces voltage drop too much
-    - It defeats the Class 2 power limit and the reduced fire and shock protection it provides
-    answer: 3
-    explanation: >-
-      Class 2 circuits are power-limited. Paralleling outputs exceeds that limit; split large loads
-      across separate supplies or outputs instead.
-  - id: LT3-C10-Q15
-    type: multi
-    q: Before opening an LED sign's power supply compartment to remake connections, what must you do? (Select all that apply.)
-    choices:
-    - Lock out the sign disconnect, not just the time clock
-    - Verify absence of voltage with a tested meter (live-dead-live)
-    - Rely on the fact that the output is Class 2 and skip lockout
-    - Barricade the area below if working at height
-    answer: [0, 1, 3]
-    explanation: >-
-      The supply's input and the flex carry line voltage. Lock out the disconnect and verify absence
-      of voltage; a time clock is not a disconnect. Protect people below when working overhead.
-  - id: LT3-C10-Q16
-    type: single
-    q: During an exterior inspection, one LED in a drive-up OPEN/CLOSED sign is dark. What is company practice?
-    choices:
-    - Pass it; one LED does not matter
-    - Treat it as a failure, photograph the sign face and the label, and write it up because it may be under warranty
-    - Replace the whole sign on the spot
-    - Unplug the sign
+    - Replace the socket
+    - Replace the transformer or the fixture
+    - Replace the lamp again
+    - Add a second transformer
     answer: 1
     explanation: >-
-      Even one LED out is a failure. Photos of the face and label let the office pursue a warranty claim.
-    ref: Company inspection practice
+      With lamp, socket, wiring and supply proven good, the transformer is the failed part — replace it,
+      or the fixture if the transformer is integral and not available.
+    ref: Company Master Troubleshooting Guide — Low voltage lighting systems
+  - id: LT3-C10-Q10
+    type: single
+    q: >-
+      A low-voltage fixture works intermittently. You find no connection issues, and no parts were replaced
+      to get it working. What does the company procedure call for?
+    choices:
+    - Leave it and close the call
+    - Replace the lamp with a higher wattage
+    - Replace the fixture
+    - Reset the breaker
+    answer: 2
+    explanation: >-
+      Intermittent problems are usually internal connections. If none can be found and no part fixed it,
+      replace the fixture.
+    ref: Company Master Troubleshooting Guide — Low voltage lighting systems
+  - id: LT3-C10-Q11
+    type: single
+    q: >-
+      A remote transformer's lights go off, stay off for several minutes, then come back on. What should
+      you check before replacing the transformer?
+    choices:
+    - The lamp beam angle
+    - The lamp color temperature
+    - Whether the dimmer is a 3-way
+    - Total load vs VA rating and heat around the transformer (thermal protector tripping)
+    answer: 3
+    explanation: >-
+      Cycling is the classic sign of a thermal protector responding to overload or poor ventilation. The
+      transformer may be protecting itself correctly.
+    ref: LT3-C10 Lesson 4
+  - id: LT3-C10-Q12
+    type: single
+    q: Which statement about Class 2 low-voltage lighting is correct?
+    choices:
+    - The primary side of a Class 2 transformer is still a line-voltage circuit
+    - Any 12 V transformer is Class 2
+    - Class 2 conductors may share a box with line-voltage conductors without separation
+    - A 600 VA single-output 12 V transformer is Class 2
+    answer: 0
+    explanation: >-
+      Class 2 describes a limited-energy output from a listed Class 2 source. The primary is line voltage,
+      and large single-output transformers are not Class 2.
+    ref: LT3-C10 Lesson 3
+  - id: LT3-C10-Q13
+    type: multi
+    q: Which actions reduce excessive voltage drop on a 12 V cable system? (Select all that apply.)
+    choices:
+    - Use heavier (lower AWG number) cable
+    - Split the load into multiple shorter home runs
+    - Add more lamps to the end of the run
+    - Tighten and seal corroded connections
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Heavier cable, shorter split runs and good connections reduce drop. Adding more lamps increases
+      current and drop.
+    ref: LT3-C10 Lesson 2
+  - id: LT3-C10-Q14
+    type: multi
+    q: >-
+      When ordering a replacement low-voltage transformer, which details must match? (Select all that
+      apply.)
+    choices:
+    - Magnetic or electronic type and dimming method
+    - VA rating and minimum/maximum load
+    - Output voltage (12 V or 24 V) and Class 2 rating if required
+    - The color of the lamp's reflector
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Type, dimming, VA and load range, output voltage and Class 2 status determine compatibility. Reflector
+      color does not.
+    ref: LT3-C10 Lesson 3
+  - id: LT3-C10-Q15
+    type: single
+    q: Why should halogen G4 and GY6.35 capsules not be handled with bare fingers?
+    choices:
+    - They carry line voltage
+    - Skin oils on the quartz create hot spots that shorten lamp life
+    - They are magnetic
+    - It changes the beam angle
+    answer: 1
+    explanation: Oils on the quartz envelope cause hot spots and early failure. Handle with a clean cloth
+      or gloves.
+    ref: LT3-C10 Lesson 1

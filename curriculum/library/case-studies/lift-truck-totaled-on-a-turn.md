@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Distracted and Defensive Driving*; LT1-C01 Lesson 7; LT3-C06 Lesson 8.
+**Source:** toolbox talk *Distracted and Defensive Driving*; LT1-C02 Lesson 7; LT2-C02 Lesson 8.
 
 ## What happened
 
@@ -37,4 +37,4 @@ Our lift trucks carry the bucket and a step platform hanging off the front. They
 
 ## Related training
 
-LT1-C01 Lesson 7 (company vehicles and driving safety); LT3-C06 Lesson 8; toolbox talk *Distracted and Defensive Driving*
+LT1-C02 Lesson 7 (company vehicles and driving safety); LT2-C02 Lesson 8; toolbox talk *Distracted and Defensive Driving*

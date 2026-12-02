@@ -3,618 +3,798 @@ track: LIGHTING
 order: 1
 title: Lighting Technician I (Entry Level)
 grade: Grade 1
-typical_duration_months: 3
-description: >
-  The Lighting Technician I is an entry-level team member who works under the direct
-  supervision of a qualified technician or electrician. At this level the technician learns
-  to work safely around electrical lighting systems: recognizing hazards, wearing and
-  inspecting PPE, setting up ladders correctly, using a meter to verify absence of voltage,
-  and applying personal lockout/tagout. The LT1 performs de-energized relamping, supervised
-  ballast replacement, lamp recycling and universal-waste handling, and completes accurate
-  work orders while representing the company professionally on customer sites. An LT1 is
-  not a qualified person for energized electrical work, never performs energized repair
-  work, and verifies absence of voltage only under the direct supervision of a qualified
-  person until documented as qualified for that task. Once certified, the technician can
-  independently perform routine de-energized relamping and work-order tasks and is ready to
-  begin LT2 training in circuits, measurement, and troubleshooting.
+typical_duration_months: 5
+description: |
+  The Lighting Technician I is an entry-level team member who works under the direct supervision of a qualified technician or electrician. At this level the technician learns to work safely around electrical lighting systems: recognizing hazards, wearing and inspecting PPE, setting up ladders correctly, using a meter to verify absence of voltage, and applying personal lockout/tagout. The LT1 performs de-energized relamping, supervised ballast replacement, lamp recycling and universal-waste handling, and completes accurate work orders while representing the company professionally on customer sites. An LT1 is not a qualified person for energized electrical work, never performs energized repair work, and verifies absence of voltage only under the direct supervision of a qualified person until documented as qualified for that task. Once certified, the technician can independently perform routine de-energized relamping and work-order tasks and is ready to begin LT2 training in circuits, measurement, and troubleshooting.
 outcomes:
-  - Recognize common job-site and electrical hazards (shock, arc flash, falls, cuts, mercury) and stop work when conditions are unsafe
-  - Select, inspect, wear, and care for the PPE required for routine lighting service work
-  - Inspect, set up, and use stepladders and extension ladders in compliance with OSHA rules and manufacturer instructions
-  - Use a non-contact voltage tester and a CAT-rated digital multimeter correctly, including live-dead-live verification of absence of voltage
-  - Apply personal lockout/tagout to lighting circuits following the company energy control procedure
-  - Explain basic electrical quantities (volts, amps, ohms, watts) and identify common building voltages used for lighting
-  - Identify common lamp types, bases, ballasts and drivers, and perform de-energized relamping and supervised ballast replacement
-  - Handle, store, and document spent lamps, broken lamps, and ballasts as universal or regulated waste, and complete accurate work orders
+- >-
+  Recognize common job-site and electrical hazards (shock, arc flash, falls, cuts, mercury) and stop work
+  when conditions are unsafe
+- Select, inspect, wear, and care for the PPE required for routine lighting service work
+- >-
+  Inspect, set up, and use stepladders and extension ladders in compliance with OSHA rules and manufacturer
+  instructions
+- >-
+  Use a non-contact voltage tester and a CAT-rated digital multimeter correctly, including live-dead-live
+  verification of absence of voltage
+- Apply personal lockout/tagout to lighting circuits following the company energy control procedure
+- >-
+  Explain basic electrical quantities (volts, amps, ohms, watts) and identify common building voltages
+  used for lighting
+- >-
+  Identify common lamp types, bases, ballasts and drivers, and perform de-energized relamping and supervised
+  ballast replacement
+- >-
+  Handle, store, and document spent lamps, broken lamps, and ballasts as universal or regulated waste,
+  and complete accurate work orders
 requirements:
   course_pass_score: 80
   final_exam:
     pass_score: 80
     questions: 50
     time_limit_minutes: 90
-  min_ojt_hours: 400
+  min_ojt_hours: 760
 skills:
-  - code: LT1-S01
-    title: Inspect, select and don PPE for a lighting service call
-    category: Safety
-    critical: true
-    description: >
-      Selects the PPE required for a routine de-energized lighting service call, inspects
-      each item for damage, and wears it correctly for the task.
-    equipment: [hard hat (ANSI Z89.1 Class E), safety glasses (ANSI Z87.1), cut-resistant work gloves, EH-rated safety footwear, high-visibility vest, hearing protection, job hazard analysis or pre-task plan form]
-    criteria:
-      - Reviews the job hazard analysis / pre-task plan and states the PPE required for the task
-      - Inspects the hard hat shell and suspension for cracks, dents, UV chalking, and checks the date stamp
-      - Confirms the hard hat is Class E (or company-required class) and wears it correctly oriented with suspension adjusted
-      - Inspects safety glasses for cracks, deep scratches, and missing side protection; confirms Z87 marking
-      - Selects gloves appropriate to the task (cut-resistant for handling lamps and sheet metal) and inspects them for holes and wear
-      - Shows that their gloves are dry, carries a spare dry pair, and states that wet gloves or wet hands stop electrical work
-      - Confirms footwear is in good condition and appropriate for the site
-      - Removes or does not wear conductive jewelry (rings, watches, metal bracelets, necklaces)
-      - Removes damaged PPE from service and reports it to the supervisor
-      - States that rubber insulating gloves and arc-rated PPE are used only by workers trained and authorized for the task, and that an LT1 never performs energized repair work
-  - code: LT1-S02
-    title: Inspect and set up stepladders and extension ladders
-    category: Safety
-    critical: true
-    description: >
-      Inspects a stepladder and an extension ladder before use, selects the correct ladder
-      for the task, and sets it up and climbs it safely.
-    equipment: [fiberglass stepladder, fiberglass extension ladder, ladder inspection tag or checklist, cones or barricade tape]
-    criteria:
-      - Reads the ladder labels and confirms the duty rating covers the worker's weight plus tools and materials
-      - Confirms the ladder has nonconductive (fiberglass) side rails for electrical work
-      - Inspects rails, rungs/steps, feet, spreaders, locks, and rope/pulley for damage, missing parts, or contamination and tags out a defective ladder
-      - Sets the stepladder fully open with spreaders locked on firm, level ground; does not use a closed stepladder leaning against a wall
-      - Sets the extension ladder at a 4:1 angle (base 1 ft out for every 4 ft of working height) with locks engaged
-      - Extends an extension ladder used for access at least 3 ft above the landing or secures it to a grab point
-      - Barricades or controls the area around the ladder base in traffic areas and doorways
-      - Maintains three points of contact, faces the ladder, and carries tools in a pouch or hoists them
-      - Does not stand on the top cap or the step below it on a stepladder (or as marked by the manufacturer) and keeps belt buckle between the rails
-      - Identifies overhead hazards and keeps the ladder and body clear of exposed energized parts and overhead lines
-  - code: LT1-S03
-    title: Verify absence of voltage with a DMM using live-dead-live
-    category: Testing
-    critical: true
-    description: >
-      Uses a CAT-rated digital multimeter to verify absence of voltage on a de-energized
-      lighting circuit, proving the meter on a known live source before and after the test.
-    equipment: [CAT III 600 V or higher digital multimeter, test leads with probe guards and shrouded connectors, proving unit or known live source, non-contact voltage tester, PPE per S01, voltage-rated gloves and other PPE required by the company electrical safety program for voltage testing]
-    criteria:
-      - Performs the test under the direct supervision of a qualified person (until documented as qualified for this task) and wears the PPE required by the company electrical safety program
-      - Inspects meter case, test leads, and probes for cracks, exposed metal, and damaged insulation
-      - Confirms the meter and leads have a CAT rating and voltage rating suitable for the circuit (CAT III 600 V minimum for building lighting circuits)
-      - Plugs leads into the correct jacks (COM and V) and selects AC voltage
-      - Tests the meter on a known live source or proving unit and gets a correct reading (first "live")
-      - Tests the de-energized circuit phase-to-neutral, phase-to-ground, and neutral-to-ground (and phase-to-phase where applicable) and reads zero / no significant voltage ("dead")
-      - Re-tests the meter on the known live source immediately after testing (second "live")
-      - States that a non-contact voltage tester alone is not acceptable for verifying absence of voltage
-      - Keeps fingers behind probe guards and uses one-hand technique where practical
-      - Reports any unexpected voltage reading immediately and stops work
-  - code: LT1-S04
-    title: Apply personal lockout/tagout to a lighting circuit
-    category: Safety
-    critical: true
-    description: >
-      Follows the company energy control procedure to isolate, lock, tag, and verify a
-      lighting branch circuit before work, then removes LOTO and restores power correctly.
-    equipment: [personal lock with single key, danger tag, breaker lockout devices (assorted), multi-lock hasp, DMM and proving unit, panel schedule, flashlight]
-    criteria:
-      - Identifies the circuit(s) feeding the work using the panel schedule and field verification, and notifies affected persons
-      - Turns fixtures off at the switch, then opens the correct breaker or disconnect (personally under direct supervision, or has a qualified person operate it) while standing to the side
-      - Applies the correct breaker lockout device so the breaker cannot be switched on
-      - Applies a personal lock and a completed danger tag (name, date, reason, contact) to the lockout device
-      - Attempts to operate the switch to confirm the fixtures do not energize (try step), then returns switch to off
-      - Verifies absence of voltage at the work location using live-dead-live
-      - Checks for additional sources (multiple circuits, emergency battery packs, generator-fed circuits) before declaring the fixture safe
-      - At job completion, removes tools, reinstalls covers, confirms all workers are clear, notifies affected persons, then removes only own lock and tag
-      - States that only the person who applied a lock may remove it, except under the company's supervised lock-removal procedure
-  - code: LT1-S05
-    title: Relamp a fluorescent fixture safely
-    category: Lighting Service
-    critical: true
-    description: >
-      Relamps a linear fluorescent troffer or strip fixture with the correct lamps after
-      de-energizing and verifying, without breaking lamps or damaging sockets.
-    equipment: [replacement lamps matching label, stepladder, DMM, cut-resistant gloves, safety glasses, lamp storage box, drop cloth]
-    criteria:
-      - Identifies the lamp type, length, wattage, base, and CCT required from the existing lamp, fixture, or ballast label
-      - De-energizes the fixture and verifies absence of voltage before opening the fixture
-      - Opens the door/lens safely, controlling it so it does not fall
-      - Removes lamps by rotating a quarter turn (bi-pin) or compressing the spring socket without forcing or striking them
-      - Inspects sockets (tombstones) for cracks, burn marks, and loose fit and reports damage
-      - Installs new lamps fully seated with pins aligned and locked in the sockets
-      - Places spent lamps intact in a labeled container for recycling
-      - Closes the fixture, restores power, and confirms all lamps light properly
-      - Cleans the work area and records lamps used on the work order
-  - code: LT1-S06
-    title: Replace a fluorescent ballast (supervised)
-    category: Lighting Service
-    critical: true
-    description: >
-      Under direct supervision, replaces a failed fluorescent ballast with a compatible
-      ballast, wiring it according to the ballast label diagram.
-    equipment: [replacement ballast, wire strippers, lineman's pliers, screwdrivers/nut driver, wire connectors (listed), DMM, LOTO kit, stepladder, PPE]
-    criteria:
-      - Applies LOTO and verifies absence of voltage before touching any conductor
-      - Checks the existing ballast label for PCB information and stops for supervisor review if the ballast is unlabeled or leaking
-      - Selects a replacement ballast that matches lamp type, number of lamps, input voltage, and start type
-      - Photographs or sketches the existing wiring before disconnecting
-      - Secures the new ballast to the fixture housing with all mounting hardware for proper grounding and heat transfer
-      - Wires the ballast exactly per its label diagram, with correct strip length and no exposed copper outside connectors
-      - Keeps conductors away from sharp edges and does not pinch wires when closing the channel cover
-      - Has the supervisor inspect the wiring before power is restored, then removes LOTO correctly and tests the fixture
-      - Handles and documents the removed ballast according to company waste procedure
-  - code: LT1-S07
-    title: Handle spent and broken lamps as universal waste
-    category: Environmental
-    critical: false
-    description: >
-      Packages, labels, stores, and documents spent mercury-containing lamps, and cleans up
-      a broken lamp using the company's broken-lamp procedure.
-    equipment: [original lamp boxes or approved recycling containers, universal waste labels, broken-lamp cleanup kit (stiff cardboard, tape, sealable bag or jar, damp wipes), marker, work order]
-    criteria:
-      - Places intact spent lamps in a closed, structurally sound container that prevents breakage
-      - Labels containers with "Universal Waste - Lamps" (or approved wording) and the accumulation start date
-      - Keeps containers closed except when adding lamps and does not tape lamps together or crush them
-      - For a broken lamp, clears people from the area, ventilates, and shuts off forced-air HVAC if possible before cleanup
-      - Picks up debris with stiff paper and tape (no vacuum or broom for the initial cleanup) and seals it in a closed container
-      - Labels and manages broken-lamp debris per company procedure and reports the breakage
-      - Records lamp count and container information for the recycling manifest or bill of lading
-  - code: LT1-S08
-    title: Complete a work order and closeout report
-    category: Professional Practice
-    critical: false
-    description: >
-      Accurately completes a work order from arrival to closeout, including customer
-      communication, findings, materials, photos, and follow-up recommendations.
-    equipment: [work order system (tablet/phone app or paper form), camera or phone, flashlight]
-    criteria:
-      - Checks in with the site contact on arrival and confirms the scope and location of work
-      - Records arrival and departure times accurately
-      - Documents the problem found using specific, factual language (location, fixture type, symptom)
-      - Records all materials used with correct quantities and part numbers
-      - Takes clear before and after photos showing the location and work performed
-      - Notes any unsafe conditions, code concerns, or additional work needed and reports them to the supervisor
-      - Reviews the completed work with the customer and obtains a signature or acknowledgment per company policy
-      - Submits the work order the same day with no missing required fields
-  - code: LT1-S09
-    title: Troubleshoot a dark or cycling incandescent recessed fixture
-    category: Lighting Service
-    critical: false
-    description: 'Troubleshoots an incandescent or halogen recessed fixture that is dark or cycling, following the
-      company procedure (lamp, power, switch, socket/socket eye, thermal protector) with all possible checks done
-      de-energized, and corrects or writes up the problem.
-
-      '
-    equipment:
-    - CAT III 600 V or higher DMM
-    - known-good lamp of the correct type
-    - insulated screwdrivers
-    - LOTO kit
-    - stepladder
-    - heat-resistant gloves
-    - PPE per S01
-    - work order
-    criteria:
-    - Asks the customer about the symptom (always off vs. cycling), how many fixtures are affected, and recent changes,
-      and reads the fixture label (maximum wattage, lamp type, IC/non-IC)
-    - Identifies when several fixtures are dark and treats it as a possible upstream problem to write up
-    - Applies LOTO and verifies absence of voltage (live-dead-live) before reaching into the fixture, and lets hot
-      lamps and housings cool
-    - Tests the removed lamp with the DMM on ohms and correctly interprets a low reading vs. OL, or substitutes a
-      known-good lamp
-    - Inspects the socket and center contact (socket eye) for flattening, pitting and scorching and lifts a lightly
-      flattened tab only while locked out, or recommends socket replacement
-    - Checks the thermal protector for continuity when cool, or explains why cycling indicates overheating, and confirms
-      lamp wattage and type match the label
-    - States that a thermal protector is never bypassed or removed
-    - States that voltage checks at the socket or switch are performed only by a qualified person, and escalates when
-      no power is present at the switch
-    - Restores power correctly after removing LOTO and confirms the fixture operates
-    - Documents the symptom, readings, parts replaced (with part numbers) and any write-up on the work order
-  - code: LT1-S10
-    title: Replace and test a receptacle, switch or GFCI (supervised)
-    category: Lighting Service
-    critical: true
-    description: 'Under direct supervision and only where the company has authorized the task, inspects a damaged
-      device, confirms line voltage has been verified by a qualified person, and replaces the device like-for-like
-      with the circuit locked out, then tests it.
-
-      '
-    equipment:
-    - replacement device of matching type and rating
-    - torque screwdriver
-    - wire strippers
-    - long-nose pliers
-    - insulated screwdrivers
-    - CAT III 600 V or higher DMM
-    - plug-in receptacle tester
-    - LOTO kit
-    - PPE per S01
-    - work order and phone camera
-    criteria:
-    - Inspects the device from the outside for burned, melted, loose or damaged parts and checks plug grip or switch
-      operation without inserting fingers or tools into slots
-    - Confirms that line voltage at the device was checked by a qualified person and states that no voltage means
-      an upstream problem to write up, not a device replacement
-    - Identifies the correct breaker without opening the panel dead front, then applies LOTO
-    - Verifies absence of voltage at the device with a tested meter, live-dead-live, on every conductor in the box,
-      and stops if any voltage is found
-    - Photographs the wiring before disconnecting
-    - Selects a like-for-like replacement matching type, amp and voltage rating (including 277 V for commercial switches)
-      and TR/WR/GFCI requirements as directed by the supervisor
-    - Recognizes write-up conditions (charred or brittle insulation, aluminum wire, no ground or bootleg ground, multiple
-      circuits or shared neutral, damaged box, insufficient conductor length) and stops
-    - Terminates conductors on screw terminals (clockwise hook) or back-wire clamps, not backstabs, strips to the
-      strip gauge, and torques to the manufacturer's value
-    - Connects hot to brass, neutral to silver and ground to green; wires GFCI LINE/LOAD to match the original protection;
-      preserves any removed break-off tab configuration
-    - Has the supervisor inspect the work before power is restored, then removes LOTO correctly
-    - Tests the device (switch operation, plug-in tester, GFCI TEST and RESET) and states that a plug-in tester cannot
-      confirm a true ground path or verify absence of voltage
-    - Documents the device removed, device installed with part number, line-voltage reading and who took it, test
-      results and any write-up
-  - code: LT1-S11
-    title: Identify and source replacement parts from a fixture
-    category: Professional Practice
-    critical: false
-    description: 'Reads the labels on a fixture''s lamps, ballast or driver and the fixture itself, measures where
-      needed, cross-references the parts, and produces a complete and correct parts order on the work order.
-
-      '
-    equipment:
-    - sample fixture with lamps and ballast or LED driver
-    - phone camera
-    - tape measure
-    - base gauge
-    - manufacturer spec sheets or cross-reference tool access
-    - LOTO kit
-    - PPE per S01
-    - work order or parts order form
-    criteria:
-    - Locks out and verifies absence of voltage before opening the fixture to read internal labels
-    - Takes a wide location photo and clear, in-focus, glare-free photos of each label, wiring diagram and the fixture
-      interior
-    - Correctly decodes the lamp ordering code (for example wattage, shape/diameter, color temperature, CRI, base,
-      burn position or ANSI code)
-    - Records all required ballast fields (lamp type and quantity, start method, input voltage, ballast factor, case
-      size) or LED driver fields (input voltage, CC/CV, output current, voltage window, power, dimming type, case
-      size)
-    - Identifies the fixture type by its common name (e.g. troffer, wraparound, wallpack, area light, canopy) and records
-      it on the work order
-    - Copies the complete fixture manufacturer and catalog number from the fixture label
-    - Measures lamp length, base, lens or case dimensions when a label is missing or unclear
-    - Uses a cross-reference tool or spec sheet to find an equivalent part and verifies every critical field matches,
-      rejecting crosses based on wattage alone
-    - Obtains the spec sheet and installation instructions for the selected part
-    - Produces a parts order with correct part numbers, quantities, fixture locations and photos attached, and identifies
-      when a sample or supervisor review is needed
-    - States how to handle an unused return and a defective part needing an RMA
-  - code: LT1-S20
-    title: Perform first-response diagnosis on a dark fluorescent or CFL fixture
-    category: Lighting Systems
-    critical: false
-    description: 'Apply the first steps of the company fluorescent/CF procedure — check what else is out, inspect
-      lamp ends, relamp, perform a T5 ballast power reset — and record the findings and parts information for follow-up.
-
-      '
-    equipment:
-    - replacement lamps matched to the ballast label
-    - ladder
-    - safety glasses
-    - gloves
-    - lockout devices
-    - DMM
-    - work order
-    - camera or phone for label photos
-    criteria:
-    - Checks neighboring fixtures and controls to determine whether one fixture or a whole circuit/control is affected
-    - Locks out the fixture per company relamping procedure before handling lamps
-    - Identifies blackened lamp ends and replaces lamps with the exact type on the ballast label
-    - Identifies the CFL base type and explains whether the starter is in the lamp (2-pin) or the ballast is in the
-      fixture (4-pin)
-    - Performs a T5 ballast power reset (power fully off for the specified time, then on) before reporting a ballast
-      failure
-    - States that power present with all lamps out points to the ballast/igniter and some lamps out points to sockets/wiring
-    - Records lamp code, ballast label data, socket type and fixture location on the work order and reports anything
-      beyond LT1 scope
-  - code: LT1-S21
-    title: Inspect, fit and tie off a company fall-protection harness and lanyard
-    category: Safety
-    critical: true
-    description: 'Inspect a company full-body harness, shock-absorbing lanyard and double-leg lanyard before use,
-      put the harness on and adjust it for a correct fit, and tie off to a rated anchor following the company fall
-      protection policy (5,000-lb or engineered anchor, high and tight, 100% tie-off, 18½-ft clearance rule), per
-      OSHA 29 CFR 1910.140 / 1926.502 and the manufacturer''s instructions.
-
-      '
-    equipment:
-    - full-body harness with relief steps installed
-    - 6-ft shock-absorbing lanyard
-    - double-leg (100% tie-off) lanyard
-    - self-retracting lifeline if issued
-    - tagged engineered anchor or training anchor
-    - manufacturer's instructions
-    - DANGER - DO NOT USE tags
-    - whistle
-    - phone
-    - company harness and lanyard checklist
-    criteria:
-    - Reads the harness and lanyard labels and confirms they are legible and the equipment is company-issued
-    - Inspects all webbing by bending it, and all stitching, D-rings, buckles, grommets and impact indicators, identifying
-      any defect that fails the equipment
-    - Confirms relief steps (trauma straps) are installed on the harness and the lanyard has an intact deceleration
-      device
-    - Checks snap hooks and carabiners self-close and self-lock and that an SRL retracts smoothly and locks on a sharp
-      pull
-    - Tags out and removes from service any failed item, or any item that has arrested a fall, and states that it
-      is reported to the supervisor immediately
-    - Dons the harness without twists, with the back D-ring between the shoulder blades, chest strap at mid-chest,
-      leg straps snug (flat hand fits under) and loose ends in keepers
-    - Connects the lanyard to the back (dorsal) D-ring and states why the company recommends it for fall arrest
-    - Selects an anchor rated 5,000 lb or engineered and tagged, at shoulder height or above where possible, and rejects
-      conduit, pipe, fixtures, ductwork and unrated rails
-    - Calculates required clearance for a 6-ft lanyard (18½ ft) and states an alternative method when clearance is
-      less
-    - Demonstrates moving between two anchors with a double-leg lanyard so at least one leg is connected at all times
-    - States the rescue plan for the task and confirms a whistle and phone are carried
-  - code: LT1-S22
-    title: Perform the company ladder and extension cord pre-use inspection
-    category: Safety
-    critical: true
-    description: 'Inspect the ladders, ladder rack and extension cords on a service vehicle using the company Ladder
-      and Extension Cord Inspection checklists, complete the inspection form, and remove any failed ladder or cord
-      from service per OSHA 29 CFR 1910.23(b)(9)-(10) and 1910.334(a)(2).
-
-      '
-    equipment:
-    - service vehicle with stepladders
-    - extension ladder and ladder rack
-    - numbered extension cords
-    - company Ladder and Extension Cord Inspection Form or app checklist
-    - DANGER - DO NOT USE tags
-    - rags and cleaner
-    - flashlight
-    - GFCI or receptacle tester
-    - pull sheet
-    criteria:
-    - Records date, vehicle or location and each ladder size on the form and has both technicians sign
-    - Checks every ladder against every company checklist line (non-slip feet, clean surfaces, tight joints, secure
-      hardware, moving parts, spreaders, cracks or crushing, insulator pads, sharp edges, legible stickers, non-skid
-      steps) and marks each pass or fail
-    - Checks extension-ladder rung locks, rope, pulley, guide brackets and spur spikes
-    - Identifies painted ladders and metal ladders as not permitted for use around exposed electrical equipment under
-      company policy
-    - Inspects the ladder rack mounts, welds, rollers, locks and straps and records any damage
-    - Uncoils and inspects each extension cord for breaks, burns, cuts, cracks, tape or splices, and checks the plug,
-      ground pin, connector, strain relief and rating label
-    - Lists each cord number on the form and initials each cord inspected
-    - Red tags "DO NOT USE" and removes from service any failed ladder, cuts both ends off any failed cord and puts it
-      in the garbage, and cleans and re-inspects a ladder that only failed for contamination
-    - Reports failed equipment or rack damage to the supervisor and writes replacements on the pull sheet
-    - States that a ladder is re-inspected after it is dropped, falls or comes loose, and that any tech may retire
-      an unsafe ladder at any time
-  - code: LT1-S23
-    title: Plan fall protection for an elevated task and deploy harness relief steps
-    category: Safety
-    critical: true
-    description: 'Before an elevated task, walk through the four phases of a fall (before the fall, arrest, suspension,
-      rescue), set up protection for people below, and, at ground level under trainer supervision, demonstrate deploying
-      harness relief steps and the actions to take while suspended, per company fall protection training and OSHA
-      prompt-rescue requirements (29 CFR 1910.140(c)(21); 1926.502(d)(20)).
-
-      '
-    equipment:
-    - inspected harness with relief steps installed
-    - lanyard
-    - training anchor allowing suspension only inches off the floor
-    - trainer spotter
-    - cones
-    - caution tape or barricade
-    - signs
-    - hard hat
-    - whistle
-    - phone
-    - written rescue plan or job safety sheet
-    criteria:
-    - Identifies the fall hazard and applies the order eliminate, guard, restrain, then arrest, including the 4-ft
-      general-industry trigger
-    - States the four phases of a fall and one planning question for each
-    - Confirms anchorage rating and the 18½-ft clearance for a 6-ft lanyard, or selects a different method
-    - Describes how the site manager is involved in the work and safety plan for an occupied space
-    - Sets up a controlled zone below the work with cones, tape, barricades or signs, keeps loose items off the platform,
-      and states that work stops if anyone enters the zone
-    - States that a spotter is required for interior lift work, especially during business hours
-    - Explains suspension trauma (blood pooling in the legs) and why minutes matter
-    - While suspended at ground level under supervision, deploys both relief steps, stands in them and keeps the legs
-      moving before calling for help
-    - Signals for help with a whistle or phone and states what to tell 911 (fall and suspension in a harness, and
-      for how long)
-    - States that untrained coworkers do not climb out to a victim, that rescue follows the plan, and that equipment
-      that arrested a fall is removed from service
-  - code: LT1-S24
-    title: Apply the company lockout/tagout procedure on a lighting circuit, including verification
-    category: Safety
-    critical: true
-    description: 'Following the company LOTO policy, identifies the equipment and every source, de-energizes, locks
-      and tags the breaker with a company personal lock and tag, performs the safety review, and verifies absence
-      of voltage at the fixture wearing the required gloves, then removes LOTO using the company removal sequence.
-
-      '
-    equipment:
-    - company personal lock and danger tags
-    - breaker lockout devices (assorted)
-    - wall-switch lock (optional)
-    - multi-lock hasp or group lockbox
-    - CAT III or higher DMM and proving unit
-    - rubber insulating gloves with leather protectors
-    - safety glasses
-    - Class E hard hat
-    - panel schedule
-    - portable work light
-    criteria:
-    - States the company rule to treat all wiring as live and names at least three causes of live wiring in a "dead"
-      fixture (other circuits, miswiring, battery backup, 24-hour circuits, back-fed neutral)
-    - Identifies the fixtures, every feeding circuit and any controls (time clock, contactor, automation) that could
-      re-energize them, and notifies the site contact
-    - Turns fixtures off at the normal control, then opens the breaker (or has a qualified person do it) while standing
-      to the side
-    - Locks out at the breaker, not the switch; uses a wall-switch lock only as an additional warning
-    - Completes the tag with name, date, time, company and description of work, and places a lock and tag on every
-      point the circuit can be energized
-    - Performs the safety review (breaker physically inoperative, battery packs and capacitors isolated or discharged)
-    - Tries the switch, returns it to off, then verifies absence of voltage on every conductor using live-dead-live
-      while wearing rubber gloves with protectors and eye protection, under direct supervision
-    - Stops and calls the supervisor if the breaker cannot be locked, voltage is found or the circuit behaves unexpectedly
-    - At completion, clears personnel and tools, checks for hazards, notifies affected persons, removes only own lock
-      and tag, and (if last off a group lock) notifies the supervisor
-    - States the forgotten-lock rule and that unauthorized lock removal results in severe discipline and probable
-      dismissal
-  - code: LT1-S25
-    title: Assess overhead and underground power-line hazards before site lighting work
-    category: Safety
-    critical: true
-    description: 'Before pole, sign or other exterior work, walks the site to identify overhead and underground lines,
-      applies the company clearance rules, plans equipment placement, barriers and a spotter, and confirms locate
-      requirements before any digging.
-
-      '
-    equipment:
-    - site drawings
-    - work order
-    - cones or portable barriers
-    - measuring wheel or rangefinder
-    - white marking paint or flags
-    - 811 ticket (or a mock ticket)
-    - PPE
-    criteria:
-    - Looks up and around every pole and sign in the work area, including into trees, and identifies all overhead
-      lines, service drops and communication lines
-    - Treats every line as energized and uncovered, and states the company 10-foot minimum for lines 50 kV and under
-    - States that lines above 50 kV must be shielded by the utility before work under them and that unknown voltages
-      are confirmed with the utility, not guessed
-    - Plans truck position, boom swing and long-object handling to keep the required clearance for the whole job,
-      or stops and calls the supervisor
-    - Sets a clearance boundary with cones or barriers and assigns a spotter whose only job is watching clearance
-      (spot, not guide)
-    - Briefs the crew on line locations and the contact response (stay on equipment, warn others, jump clear and shuffle
-      only if necessary, call 911 and the utility)
-    - Identifies pad-mount transformers and keeps work and digging clear of them
-    - For any digging (trench, base, anchor, ground rod), states that an 811 locate is required before work, white-lines
-      the area, reads the color code, and plans hand-digging inside the tolerance zone
-    - States that private site lighting circuits are not marked by 811 and identifies the drawings or private locate
-      needed
-  - code: LT1-S26
-    title: Perform the company electrical pre-job check of tools, cords, ladders and hot gloves
-    category: Safety
-    critical: false
-    description: 'Inspects the electrical tools, extension cords, ladder and hot gloves for a lighting service call
-      against company rules and removes defective items from service.
-
-      '
-    equipment:
-    - extension cords
-    - power tools
-    - fiberglass ladder
-    - rubber insulating gloves with liners and leather protectors
-    - red tags
-    - Class C fire extinguisher
-    criteria:
-    - Inspects each extension cord for breaks, burns, cuts, cracks and plug condition, and cuts both ends off any
-      cord that fails and puts it in the garbage
-    - Confirms tools are grounded (intact ground pin) or double insulated and that cord ratings match the tool
-    - Selects a non-conductive ladder for electrical work and explains why rubber feet on a metal-rail articulating
-      ladder are not shock protection
-    - Inspects and air-tests rubber insulating gloves, checks the test date, and assembles liner, rubber glove and
-      leather protector correctly
-    - States the company hot glove rule (wear them on any circuit you have not personally locked and tagged) and that
-      damaged gloves are reported to the office immediately
-    - Locates the Class C extinguisher on the truck and confirms 3 feet of clear working space in front of the panel
-  - code: LT1-S27
-    title: Perform a heat or cold job-start check
-    category: Safety
-    critical: true
-    description: 'At the start of an outdoor or unconditioned-space job in hot or cold weather, checks the conditions,
-      the crew''s water, clothing and PPE, sets the break and buddy-check plan, and states the warning signs and first
-      aid for heat or cold illness, following the company heat and cold practices taught in LT1-C11.
-
-      '
-    equipment:
-    - weather or OSHA-NIOSH Heat Safety Tool app
-    - heat index and wind chill charts
-    - water cooler and cups
-    - sunscreen
-    - full-brim hard hat or sunshade
-    - UV-rated safety glasses
-    - insect repellent
-    - winter layers
-    - hard-hat liner
-    - liner and insulated gloves
-    - spare dry gloves and socks
-    - ice cleats
-    - pre-task plan form
-    criteria:
-    - Looks up the current and forecast heat index (adding for direct sun) or temperature and wind chill, and states
-      the risk level out loud
-    - States the work that will be in full sun, aloft, in a hot attic, or exposed to wind, and schedules the hardest
-      exposed work for the cooler part of the day where possible
-    - Confirms enough cool water is on the van for the whole crew for the whole day (heat) or warm, non-alcoholic
-      drinks and a heated warm-up space (cold)
-    - 'Heat: states the drinking plan (about a cup every 15–20 minutes), the shade or AC rest location and break schedule,
-      and identifies any new or returning worker who needs a gradual acclimatization schedule'
-    - 'Heat: checks sun protection (full-brim hard hat or sunshade, sleeves, SPF 30+ sunscreen, UV-blocking glasses)
-      and insect repellent for dusk work'
-    - 'Cold: checks C-O-L-D layering with a non-cotton base layer, hard-hat liner that does not affect hard-hat fit,
-      liner and insulated gloves, waterproof boots, and spare dry gloves and socks'
-    - 'Cold: checks the walking surfaces, vehicle steps, lift platform and ladder for ice and snow, confirms wind
-      is within the lift''s rating, and confirms the harness is refit over winter layers'
-    - Sets a buddy-check plan (who checks whom, and how often) for signs of heat illness or frostbite
-    - Correctly states the signs that separate heat exhaustion from heat stroke (or frostbite and hypothermia) and
-      the first aid for each, including when to call 911 and when not to give drinks
-    - States that any crew member can stop work for heat or cold, and records the conditions and controls on the pre-task
-      plan
-  - code: LT1-S28
-    title: Handle, label and load spent lamps, ballasts, batteries and chemicals for transport
-    category: Safety
-    critical: false
-    description: 'At the end of a service call (real or staged), uses the company HazCom practices to read an SDS
-      and label a secondary container, then packs, separates, counts and secures spent lamps, removed ballasts, exit
-      and emergency batteries and materials of trade in the company vehicle, and walks through the company leaking-ballast
-      procedure.
-
-      '
-    equipment:
-    - SDS binder or SDS app
-    - a chemical product with GHS label
-    - small secondary container and blank label
-    - lamp recycling boxes
-    - sealed broken-lamp container
-    - closed ballast container
-    - battery bags or electrical tape
-    - nitrile or rubber chemical-resistant gloves
-    - safety glasses
-    - heavy plastic bags for double-bagging
-    - cargo straps
-    - service order
-    criteria:
-    - Locates the SDS for an assigned product in the shop binder or app and finds the hazard, first-aid, spill and
-      PPE sections
-    - Reads the product label and states the signal word, pictograms and required PPE
-    - Transfers or simulates transferring the product into a smaller container and labels it with the product name
-      and hazards (no drink bottles)
-    - Wears gloves and safety glasses to handle lamps and ballasts
-    - Packs spent lamps intact in closed, sturdy boxes without taping, breaking or crushing them, and places any broken
-      lamp debris in the designated sealed container
-    - Keeps "No PCBs" ballasts separate from ballasts without a "No PCBs" label and records the count of each on the
-      service order
-    - Tapes the terminals of or individually bags each battery, keeps batteries away from metal tools, and sets aside
-      any damaged or swollen lithium battery and reports it
-    - Secures all containers, the gas can and aerosol cans upright and closed in the vehicle so they cannot tip, slide
-      or be crushed
-    - States that lamps, ballasts and batteries never go in the company's or the customer's dumpster and come straight
-      back to the shop
-    - 'Walks through the leaking-ballast procedure: stop, keep people away, notify the office and site contact, get
-      instructions, LOTO and verify dead, chemical-resistant gloves and eye protection, double-bag with the gloves
-      in the outer bag, have the site contact inspect the fixture, and report to the supervisor who handles PCB waste'
-    - States that preparing or signing DOT hazmat shipping papers is done only by staff with DOT hazmat training
+- code: LT1-S01
+  title: Inspect, select and don PPE for a lighting service call
+  category: Safety
+  critical: true
+  description: |
+    Selects the PPE required for a routine de-energized lighting service call, inspects each item for damage, and wears it correctly for the task.
+  equipment:
+  - hard hat (ANSI Z89.1 Class E)
+  - safety glasses (ANSI Z87.1)
+  - cut-resistant work gloves
+  - EH-rated safety footwear
+  - high-visibility vest
+  - hearing protection
+  - job hazard analysis or pre-task plan form
+  criteria:
+  - Reviews the job hazard analysis / pre-task plan and states the PPE required for the task
+  - Inspects the hard hat shell and suspension for cracks, dents, UV chalking, and checks the date stamp
+  - >-
+    Confirms the hard hat is Class E (or company-required class) and wears it correctly oriented with
+    suspension adjusted
+  - >-
+    Inspects safety glasses for cracks, deep scratches, and missing side protection; confirms Z87 marking
+  - >-
+    Selects gloves appropriate to the task (cut-resistant for handling lamps and sheet metal) and inspects
+    them for holes and wear
+  - >-
+    Shows that their gloves are dry, carries a spare dry pair, and states that wet gloves or wet hands
+    stop electrical work
+  - Confirms footwear is in good condition and appropriate for the site
+  - Removes or does not wear conductive jewelry (rings, watches, metal bracelets, necklaces)
+  - Removes damaged PPE from service and reports it to the supervisor
+  - >-
+    States that rubber insulating gloves and arc-rated PPE are used only by workers trained and authorized
+    for the task, and that an LT1 never performs energized repair work
+- code: LT1-S02
+  title: Inspect and set up stepladders and extension ladders
+  category: Safety
+  critical: true
+  description: |
+    Inspects a stepladder and an extension ladder before use, selects the correct ladder for the task, and sets it up and climbs it safely.
+  equipment:
+  - fiberglass stepladder
+  - fiberglass extension ladder
+  - ladder inspection tag or checklist
+  - cones or barricade tape
+  criteria:
+  - >-
+    Reads the ladder labels and confirms the duty rating covers the worker's weight plus tools and materials
+  - Confirms the ladder has nonconductive (fiberglass) side rails for electrical work
+  - >-
+    Inspects rails, rungs/steps, feet, spreaders, locks, and rope/pulley for damage, missing parts, or
+    contamination and tags out a defective ladder
+  - >-
+    Sets the stepladder fully open with spreaders locked on firm, level ground; does not use a closed
+    stepladder leaning against a wall
+  - >-
+    Sets the extension ladder at a 4:1 angle (base 1 ft out for every 4 ft of working height) with locks
+    engaged
+  - >-
+    Extends an extension ladder used for access at least 3 ft above the landing or secures it to a grab
+    point
+  - Barricades or controls the area around the ladder base in traffic areas and doorways
+  - Maintains three points of contact, faces the ladder, and carries tools in a pouch or hoists them
+  - >-
+    Does not stand on the top cap or the step below it on a stepladder (or as marked by the manufacturer)
+    and keeps belt buckle between the rails
+  - >-
+    Identifies overhead hazards and keeps the ladder and body clear of exposed energized parts and overhead
+    lines
+- code: LT1-S03
+  title: Verify absence of voltage with a DMM using live-dead-live
+  category: Testing
+  critical: true
+  description: |
+    Uses a CAT-rated digital multimeter to verify absence of voltage on a de-energized lighting circuit, proving the meter on a known live source before and after the test.
+  equipment:
+  - CAT III 600 V or higher digital multimeter
+  - test leads with probe guards and shrouded connectors
+  - proving unit or known live source
+  - non-contact voltage tester
+  - PPE per S01
+  - >-
+    voltage-rated gloves and other PPE required by the company electrical safety program for voltage testing
+  criteria:
+  - >-
+    Performs the test under the direct supervision of a qualified person (until documented as qualified
+    for this task) and wears the PPE required by the company electrical safety program
+  - Inspects meter case, test leads, and probes for cracks, exposed metal, and damaged insulation
+  - >-
+    Confirms the meter and leads have a CAT rating and voltage rating suitable for the circuit (CAT III
+    600 V minimum for building lighting circuits)
+  - Plugs leads into the correct jacks (COM and V) and selects AC voltage
+  - Tests the meter on a known live source or proving unit and gets a correct reading (first "live")
+  - >-
+    Tests the de-energized circuit phase-to-neutral, phase-to-ground, and neutral-to-ground (and phase-to-phase
+    where applicable) and reads zero / no significant voltage ("dead")
+  - Re-tests the meter on the known live source immediately after testing (second "live")
+  - States that a non-contact voltage tester alone is not acceptable for verifying absence of voltage
+  - Keeps fingers behind probe guards and uses one-hand technique where practical
+  - Reports any unexpected voltage reading immediately and stops work
+- code: LT1-S04
+  title: Apply personal lockout/tagout to a lighting circuit
+  category: Safety
+  critical: true
+  description: |
+    Follows the company energy control procedure to isolate, lock, tag, and verify a lighting branch circuit before work, then removes LOTO and restores power correctly.
+  equipment:
+  - personal lock with single key
+  - danger tag
+  - breaker lockout devices (assorted)
+  - multi-lock hasp
+  - DMM and proving unit
+  - panel schedule
+  - flashlight
+  criteria:
+  - >-
+    Identifies the circuit(s) feeding the work using the panel schedule and field verification, and notifies
+    affected persons
+  - >-
+    Turns fixtures off at the switch, then opens the correct breaker or disconnect (personally under direct
+    supervision, or has a qualified person operate it) while standing to the side
+  - Applies the correct breaker lockout device so the breaker cannot be switched on
+  - >-
+    Applies a personal lock and a completed danger tag (name, date, reason, contact) to the lockout device
+  - >-
+    Attempts to operate the switch to confirm the fixtures do not energize (try step), then returns switch
+    to off
+  - Verifies absence of voltage at the work location using live-dead-live
+  - >-
+    Checks for additional sources (multiple circuits, emergency battery packs, generator-fed circuits)
+    before declaring the fixture safe
+  - >-
+    At job completion, removes tools, reinstalls covers, confirms all workers are clear, notifies affected
+    persons, then removes only own lock and tag
+  - >-
+    States that only the person who applied a lock may remove it, except under the company's supervised
+    lock-removal procedure
+- code: LT1-S05
+  title: Handle spent and broken lamps as universal waste
+  category: Environmental
+  critical: false
+  description: |
+    Packages, labels, stores, and documents spent mercury-containing lamps, and cleans up a broken lamp using the company's broken-lamp procedure.
+  equipment:
+  - original lamp boxes or approved recycling containers
+  - universal waste labels
+  - broken-lamp cleanup kit (stiff cardboard
+  - tape
+  - sealable bag or jar
+  - damp wipes)
+  - marker
+  - work order
+  criteria:
+  - Places intact spent lamps in a closed, structurally sound container that prevents breakage
+  - >-
+    Labels containers with "Universal Waste - Lamps" (or approved wording) and the accumulation start
+    date
+  - Keeps containers closed except when adding lamps and does not tape lamps together or crush them
+  - >-
+    For a broken lamp, clears people from the area, ventilates, and shuts off forced-air HVAC if possible
+    before cleanup
+  - >-
+    Picks up debris with stiff paper and tape (no vacuum or broom for the initial cleanup) and seals it
+    in a closed container
+  - Labels and manages broken-lamp debris per company procedure and reports the breakage
+  - Records lamp count and container information for the recycling manifest or bill of lading
+- code: LT1-S06
+  title: Complete a work order and closeout report
+  category: Professional Practice
+  critical: false
+  description: |
+    Accurately completes a work order from arrival to closeout, including customer communication, findings, materials, photos, and follow-up recommendations.
+  equipment:
+  - work order system (tablet/phone app or paper form)
+  - camera or phone
+  - flashlight
+  criteria:
+  - Checks in with the site contact on arrival and confirms the scope and location of work
+  - Records arrival and departure times accurately
+  - Documents the problem found using specific, factual language (location, fixture type, symptom)
+  - Records all materials used with correct quantities and part numbers
+  - Takes clear before and after photos showing the location and work performed
+  - >-
+    Notes any unsafe conditions, code concerns, or additional work needed and reports them to the supervisor
+  - >-
+    Reviews the completed work with the customer and obtains a signature or acknowledgment per company
+    policy
+  - Submits the work order the same day with no missing required fields
+- code: LT1-S07
+  title: Inspect, fit and tie off a company fall-protection harness and lanyard
+  category: Safety
+  critical: true
+  description: |
+    Inspect a company full-body harness, shock-absorbing lanyard and double-leg lanyard before use, put the harness on and adjust it for a correct fit, and tie off to a rated anchor following the company fall protection policy (5,000-lb or engineered anchor, high and tight, 100% tie-off, 18½-ft clearance rule), per OSHA 29 CFR 1910.140 / 1926.502 and the manufacturer's instructions.
+  equipment:
+  - full-body harness with relief steps installed
+  - 6-ft shock-absorbing lanyard
+  - double-leg (100% tie-off) lanyard
+  - self-retracting lifeline if issued
+  - tagged engineered anchor or training anchor
+  - manufacturer's instructions
+  - DANGER - DO NOT USE tags
+  - whistle
+  - phone
+  - company harness and lanyard checklist
+  criteria:
+  - >-
+    Reads the harness and lanyard labels and confirms they are legible and the equipment is company-issued
+  - >-
+    Inspects all webbing by bending it, and all stitching, D-rings, buckles, grommets and impact indicators,
+    identifying any defect that fails the equipment
+  - >-
+    Confirms relief steps (trauma straps) are installed on the harness and the lanyard has an intact deceleration
+    device
+  - >-
+    Checks snap hooks and carabiners self-close and self-lock and that an SRL retracts smoothly and locks
+    on a sharp pull
+  - >-
+    Tags out and removes from service any failed item, or any item that has arrested a fall, and states
+    that it is reported to the supervisor immediately
+  - >-
+    Dons the harness without twists, with the back D-ring between the shoulder blades, chest strap at
+    mid-chest, leg straps snug (flat hand fits under) and loose ends in keepers
+  - >-
+    Connects the lanyard to the back (dorsal) D-ring and states why the company recommends it for fall
+    arrest
+  - >-
+    Selects an anchor rated 5,000 lb or engineered and tagged, at shoulder height or above where possible,
+    and rejects conduit, pipe, fixtures, ductwork and unrated rails
+  - >-
+    Calculates required clearance for a 6-ft lanyard (18½ ft) and states an alternative method when clearance
+    is less
+  - >-
+    Demonstrates moving between two anchors with a double-leg lanyard so at least one leg is connected
+    at all times
+  - States the rescue plan for the task and confirms a whistle and phone are carried
+- code: LT1-S08
+  title: Perform the company ladder and extension cord pre-use inspection
+  category: Safety
+  critical: true
+  description: |
+    Inspect the ladders, ladder rack and extension cords on a service vehicle using the company Ladder and Extension Cord Inspection checklists, complete the inspection form, and remove any failed ladder or cord from service per OSHA 29 CFR 1910.23(b)(9)-(10) and 1910.334(a)(2).
+  equipment:
+  - service vehicle with stepladders
+  - extension ladder and ladder rack
+  - numbered extension cords
+  - company Ladder and Extension Cord Inspection Form or app checklist
+  - DANGER - DO NOT USE tags
+  - rags and cleaner
+  - flashlight
+  - GFCI or receptacle tester
+  - pull sheet
+  criteria:
+  - Records date, vehicle or location and each ladder size on the form and has both technicians sign
+  - >-
+    Checks every ladder against every company checklist line (non-slip feet, clean surfaces, tight joints,
+    secure hardware, moving parts, spreaders, cracks or crushing, insulator pads, sharp edges, legible
+    stickers, non-skid steps) and marks each pass or fail
+  - Checks extension-ladder rung locks, rope, pulley, guide brackets and spur spikes
+  - >-
+    Identifies painted ladders and metal ladders as not permitted for use around exposed electrical equipment
+    under company policy
+  - Inspects the ladder rack mounts, welds, rollers, locks and straps and records any damage
+  - >-
+    Uncoils and inspects each extension cord for breaks, burns, cuts, cracks, tape or splices, and checks
+    the plug, ground pin, connector, strain relief and rating label
+  - Lists each cord number on the form and initials each cord inspected
+  - >-
+    Red tags "DO NOT USE" and removes from service any failed ladder, cuts both ends off any failed cord
+    and puts it in the garbage, and cleans and re-inspects a ladder that only failed for contamination
+  - Reports failed equipment or rack damage to the supervisor and writes replacements on the pull sheet
+  - >-
+    States that a ladder is re-inspected after it is dropped, falls or comes loose, and that any tech
+    may retire an unsafe ladder at any time
+- code: LT1-S09
+  title: Plan fall protection for an elevated task and deploy harness relief steps
+  category: Safety
+  critical: true
+  description: |
+    Before an elevated task, walk through the four phases of a fall (before the fall, arrest, suspension, rescue), set up protection for people below, and, at ground level under trainer supervision, demonstrate deploying harness relief steps and the actions to take while suspended, per company fall protection training and OSHA prompt-rescue requirements (29 CFR 1910.140(c)(21); 1926.502(d)(20)).
+  equipment:
+  - inspected harness with relief steps installed
+  - lanyard
+  - training anchor allowing suspension only inches off the floor
+  - trainer spotter
+  - cones
+  - caution tape or barricade
+  - signs
+  - hard hat
+  - whistle
+  - phone
+  - written rescue plan or job safety sheet
+  criteria:
+  - >-
+    Identifies the fall hazard and applies the order eliminate, guard, restrain, then arrest, including
+    the 4-ft general-industry trigger
+  - States the four phases of a fall and one planning question for each
+  - Confirms anchorage rating and the 18½-ft clearance for a 6-ft lanyard, or selects a different method
+  - Describes how the site manager is involved in the work and safety plan for an occupied space
+  - >-
+    Sets up a controlled zone below the work with cones, tape, barricades or signs, keeps loose items
+    off the platform, and states that work stops if anyone enters the zone
+  - States that a spotter is required for interior lift work, especially during business hours
+  - Explains suspension trauma (blood pooling in the legs) and why minutes matter
+  - >-
+    While suspended at ground level under supervision, deploys both relief steps, stands in them and keeps
+    the legs moving before calling for help
+  - >-
+    Signals for help with a whistle or phone and states what to tell 911 (fall and suspension in a harness,
+    and for how long)
+  - >-
+    States that untrained coworkers do not climb out to a victim, that rescue follows the plan, and that
+    equipment that arrested a fall is removed from service
+- code: LT1-S10
+  title: Apply the company lockout/tagout procedure on a lighting circuit, including verification
+  category: Safety
+  critical: true
+  description: |
+    Following the company LOTO policy, identifies the equipment and every source, de-energizes, locks and tags the breaker with a company personal lock and tag, performs the safety review, and verifies absence of voltage at the fixture wearing the required gloves, then removes LOTO using the company removal sequence.
+  equipment:
+  - company personal lock and danger tags
+  - breaker lockout devices (assorted)
+  - wall-switch lock (optional)
+  - multi-lock hasp or group lockbox
+  - CAT III or higher DMM and proving unit
+  - rubber insulating gloves with leather protectors
+  - safety glasses
+  - Class E hard hat
+  - panel schedule
+  - portable work light
+  criteria:
+  - >-
+    States the company rule to treat all wiring as live and names at least three causes of live wiring
+    in a "dead" fixture (other circuits, miswiring, battery backup, 24-hour circuits, back-fed neutral)
+  - >-
+    Identifies the fixtures, every feeding circuit and any controls (time clock, contactor, automation)
+    that could re-energize them, and notifies the site contact
+  - >-
+    Turns fixtures off at the normal control, then opens the breaker (or has a qualified person do it)
+    while standing to the side
+  - Locks out at the breaker, not the switch; uses a wall-switch lock only as an additional warning
+  - >-
+    Completes the tag with name, date, time, company and description of work, and places a lock and tag
+    on every point the circuit can be energized
+  - >-
+    Performs the safety review (breaker physically inoperative, battery packs and capacitors isolated
+    or discharged)
+  - >-
+    Tries the switch, returns it to off, then verifies absence of voltage on every conductor using live-dead-live
+    while wearing rubber gloves with protectors and eye protection, under direct supervision
+  - >-
+    Stops and calls the supervisor if the breaker cannot be locked, voltage is found or the circuit behaves
+    unexpectedly
+  - >-
+    At completion, clears personnel and tools, checks for hazards, notifies affected persons, removes
+    only own lock and tag, and (if last off a group lock) notifies the supervisor
+  - >-
+    States the forgotten-lock rule and that unauthorized lock removal results in severe discipline and
+    probable dismissal
+- code: LT1-S11
+  title: Assess overhead and underground power-line hazards before site lighting work
+  category: Safety
+  critical: true
+  description: |
+    Before pole, sign or other exterior work, walks the site to identify overhead and underground lines, applies the company clearance rules, plans equipment placement, barriers and a spotter, and confirms locate requirements before any digging.
+  equipment:
+  - site drawings
+  - work order
+  - cones or portable barriers
+  - measuring wheel or rangefinder
+  - white marking paint or flags
+  - 811 ticket (or a mock ticket)
+  - PPE
+  criteria:
+  - >-
+    Looks up and around every pole and sign in the work area, including into trees, and identifies all
+    overhead lines, service drops and communication lines
+  - >-
+    Treats every line as energized and uncovered, and states the company 10-foot minimum for lines 50
+    kV and under
+  - >-
+    States that lines above 50 kV must be shielded by the utility before work under them and that unknown
+    voltages are confirmed with the utility, not guessed
+  - >-
+    Plans truck position, boom swing and long-object handling to keep the required clearance for the whole
+    job, or stops and calls the supervisor
+  - >-
+    Sets a clearance boundary with cones or barriers and assigns a spotter whose only job is watching
+    clearance (spot, not guide)
+  - >-
+    Briefs the crew on line locations and the contact response (stay on equipment, warn others, jump clear
+    and shuffle only if necessary, call 911 and the utility)
+  - Identifies pad-mount transformers and keeps work and digging clear of them
+  - >-
+    For any digging (trench, base, anchor, ground rod), states that an 811 locate is required before work,
+    white-lines the area, reads the color code, and plans hand-digging inside the tolerance zone
+  - >-
+    States that private site lighting circuits are not marked by 811 and identifies the drawings or private
+    locate needed
+- code: LT1-S12
+  title: Perform the company electrical pre-job check of tools, cords, ladders and hot gloves
+  category: Safety
+  critical: false
+  description: |
+    Inspects the electrical tools, extension cords, ladder and hot gloves for a lighting service call against company rules and removes defective items from service.
+  equipment:
+  - extension cords
+  - power tools
+  - fiberglass ladder
+  - rubber insulating gloves with liners and leather protectors
+  - red tags
+  - Class C fire extinguisher
+  criteria:
+  - >-
+    Inspects each extension cord for breaks, burns, cuts, cracks and plug condition, and cuts both ends
+    off any cord that fails and puts it in the garbage
+  - >-
+    Confirms tools are grounded (intact ground pin) or double insulated and that cord ratings match the
+    tool
+  - >-
+    Selects a non-conductive ladder for electrical work and explains why rubber feet on a metal-rail articulating
+    ladder are not shock protection
+  - >-
+    Inspects and air-tests rubber insulating gloves, checks the test date, and assembles liner, rubber
+    glove and leather protector correctly
+  - >-
+    States the company hot glove rule (wear them on any circuit you have not personally locked and tagged)
+    and that damaged gloves are reported to the office immediately
+  - >-
+    Locates the Class C extinguisher on the truck and confirms 3 feet of clear working space in front
+    of the panel
+- code: LT1-S13
+  title: Perform a heat or cold job-start check
+  category: Safety
+  critical: true
+  description: |
+    At the start of an outdoor or unconditioned-space job in hot or cold weather, checks the conditions, the crew's water, clothing and PPE, sets the break and buddy-check plan, and states the warning signs and first aid for heat or cold illness, following the company heat and cold practices taught in LT1-C05.
+  equipment:
+  - weather or OSHA-NIOSH Heat Safety Tool app
+  - heat index and wind chill charts
+  - water cooler and cups
+  - sunscreen
+  - full-brim hard hat or sunshade
+  - UV-rated safety glasses
+  - insect repellent
+  - winter layers
+  - hard-hat liner
+  - liner and insulated gloves
+  - spare dry gloves and socks
+  - ice cleats
+  - pre-task plan form
+  criteria:
+  - >-
+    Looks up the current and forecast heat index (adding for direct sun) or temperature and wind chill,
+    and states the risk level out loud
+  - >-
+    States the work that will be in full sun, aloft, in a hot attic, or exposed to wind, and schedules
+    the hardest exposed work for the cooler part of the day where possible
+  - >-
+    Confirms enough cool water is on the van for the whole crew for the whole day (heat) or warm, non-alcoholic
+    drinks and a heated warm-up space (cold)
+  - >-
+    Heat: states the drinking plan (about a cup every 15–20 minutes), the shade or AC rest location and
+    break schedule, and identifies any new or returning worker who needs a gradual acclimatization schedule
+  - >-
+    Heat: checks sun protection (full-brim hard hat or sunshade, sleeves, SPF 30+ sunscreen, UV-blocking
+    glasses) and insect repellent for dusk work
+  - >-
+    Cold: checks C-O-L-D layering with a non-cotton base layer, hard-hat liner that does not affect hard-hat
+    fit, liner and insulated gloves, waterproof boots, and spare dry gloves and socks
+  - >-
+    Cold: checks the walking surfaces, vehicle steps, lift platform and ladder for ice and snow, confirms
+    wind is within the lift's rating, and confirms the harness is refit over winter layers
+  - Sets a buddy-check plan (who checks whom, and how often) for signs of heat illness or frostbite
+  - >-
+    Correctly states the signs that separate heat exhaustion from heat stroke (or frostbite and hypothermia)
+    and the first aid for each, including when to call 911 and when not to give drinks
+  - >-
+    States that any crew member can stop work for heat or cold, and records the conditions and controls
+    on the pre-task plan
+- code: LT1-S14
+  title: Handle, label and load spent lamps, ballasts, batteries and chemicals for transport
+  category: Safety
+  critical: false
+  description: |
+    At the end of a service call (real or staged), uses the company HazCom practices to read an SDS and label a secondary container, then packs, separates, counts and secures spent lamps, removed ballasts, exit and emergency batteries and materials of trade in the company vehicle, and walks through the company leaking-ballast procedure.
+  equipment:
+  - SDS binder or SDS app
+  - a chemical product with GHS label
+  - small secondary container and blank label
+  - lamp recycling boxes
+  - sealed broken-lamp container
+  - closed ballast container
+  - battery bags or electrical tape
+  - nitrile or rubber chemical-resistant gloves
+  - safety glasses
+  - heavy plastic bags for double-bagging
+  - cargo straps
+  - service order
+  criteria:
+  - >-
+    Locates the SDS for an assigned product in the shop binder or app and finds the hazard, first-aid,
+    spill and PPE sections
+  - Reads the product label and states the signal word, pictograms and required PPE
+  - >-
+    Transfers or simulates transferring the product into a smaller container and labels it with the product
+    name and hazards (no drink bottles)
+  - Wears gloves and safety glasses to handle lamps and ballasts
+  - >-
+    Packs spent lamps intact in closed, sturdy boxes without taping, breaking or crushing them, and places
+    any broken lamp debris in the designated sealed container
+  - >-
+    Keeps "No PCBs" ballasts separate from ballasts without a "No PCBs" label and records the count of
+    each on the service order
+  - >-
+    Tapes the terminals of or individually bags each battery, keeps batteries away from metal tools, and
+    sets aside any damaged or swollen lithium battery and reports it
+  - >-
+    Secures all containers, the gas can and aerosol cans upright and closed in the vehicle so they cannot
+    tip, slide or be crushed
+  - >-
+    States that lamps, ballasts and batteries never go in the company's or the customer's dumpster and
+    come straight back to the shop
+  - >-
+    Walks through the leaking-ballast procedure: stop, keep people away, notify the office and site contact,
+    get instructions, LOTO and verify dead, chemical-resistant gloves and eye protection, double-bag with
+    the gloves in the outer bag, have the site contact inspect the fixture, and report to the supervisor
+    who handles PCB waste
+  - >-
+    States that preparing or signing DOT hazmat shipping papers is done only by staff with DOT hazmat
+    training
+- code: LT1-S15
+  title: Prepare for a project from a project specifics sheet
+  category: Project Readiness
+  critical: false
+  description: >-
+    Given a project specifics sheet, survey and service order for a retrofit or fixture-replacement project,
+    the technician prepares for kickoff without being reminded, listing the questions, materials, tools,
+    access and safety needs before leaving the shop.
+  equipment:
+  - project specifics sheet, survey and service order (sample or real)
+  - Project Specifics Sheet Template and Project Kickoff Checklist (library)
+  - project vehicle or staged load-out area
+  criteria:
+  - >-
+    Reads the specifics sheet, survey and service order and explains in their own words the scope, special
+    instructions and what "done" looks like
+  - Compares survey counts with the material list and identifies any mismatch to report
+  - >-
+    Lists pre-kickoff questions covering people, schedule, access and security, site conditions, lifts,
+    material, tools, special fixture instructions, shutdowns, recycling and reporting, and answers those
+    the packet already covers
+  - Identifies the site contact, the supervisor contact and the after-hours backup
+  - >-
+    Builds a load-out list with a drill, bits, meter and lockout kit for every crew member, plus spare
+    parts, protection, cleaning and recycling supplies
+  - >-
+    Identifies lift or ladder needs by area, including fit, storage and any site lift rules such as spotters
+  - >-
+    States the safety needs for the job (lockout and live-dead-live verification on every circuit, barricades,
+    lift inspection, hazard survey if ceilings are disturbed, work-hour and driving limits)
+  - Inspects new material for shipping damage and reports damage with photos before leaving the shop
+  - States how emergency fixtures will be handled and does not plan to alter them without direction
+- code: LT1-S16
+  title: Document a project day
+  category: Project Readiness
+  critical: false
+  description: >-
+    During a project shift (real or simulated), the technician records counts, photos, issues and customer
+    communication, and submits a complete daily recap by the method and time on the specifics sheet.
+  equipment:
+  - service order and survey
+  - daily recap sheet (Project Kickoff Checklist section D)
+  - camera or phone
+  - recycle boxes, labels and marker
+  criteria:
+  - Takes before photos of each work area, including existing damage, and after photos that match them
+  - >-
+    Records installed counts by area (fixtures or kits, drivers or ballasts, disconnects, sockets, extra
+    hardware) and any parts used from truck stock
+  - Compares production with the bid expectation and writes down specific reasons if behind
+  - Marks and lists skipped or problem fixtures with location and reason
+  - Corrects the survey where quantities, types or areas differ
+  - Records damage found or caused with photos and the name of the manager informed
+  - >-
+    Records customer comments and out-of-scope requests and passes requests to the supervisor rather than
+    doing the work
+  - >-
+    Records recycling (boxes or pallets, PCB ballast count kept separate, location) and photographs pallets
+  - Talks with the site contact at the end of the shift about what was done and what is next
+  - Submits a clear, legible recap (done, remaining, counts, problems, plan for next shift) on time
+- code: LT1-S17
+  title: Plan and load for a project from its size, job type and specifics
+  category: Project Readiness
+  critical: false
+  description: >-
+    Given a project specifics sheet, survey and service order (sample or real), the technician plans and
+    loads for the job without prompting from the supervisor, working from the project size, the job type
+    and the project specifics, arranging the right vehicle or trailer, and following the company's recycling
+    rules.
+  equipment:
+  - project specifics sheet, survey and service order (sample or real)
+  - Project Load Lists guide and the job playbook for the job type (library)
+  - project vehicle or staged load-out area with shop stock
+  criteria:
+  - >-
+    Builds the load from the project size (small, medium, large), the job type and the project specifics
+    (core kit, size needs and job-type items) without prompting from the supervisor, and brings retrofit
+    parts only when the project specifics call for them
+  - >-
+    States whether the job needs a project-style vehicle or a trailer (capacity for ladders, lifts, material
+    and recycle) and arranges it with the supervisor before load day
+  - >-
+    Scales quantities from the survey and shows the working (recycle containers sized from each container's
+    capacity and the lamp count, rounded up; disconnects and connectors per fixture plus spares)
+  - >-
+    Loads recycling supplies (recycle containers, tape gun and tape, marker, shrink wrap) and states the
+    boxing and labeling, keep-recycle-together, ask-before-a-new-pallet, ticket note and pallet photo
+    rules
+  - >-
+    Identifies job-specific needs from the specifics (supports to keep new wiring off ceiling tile, seismic
+    wire and lags or beam clamps for lay-in fixtures as the job requires)
+  - >-
+    Loads safety equipment for the job (cones and caution tape, ladders or lift equipment for each ceiling
+    height, lockout kit and meter for every person) and secures the load, ladders and any lift
+  - Checks items off as they are loaded and counts expensive or customer-supplied material
+  - Reports shortages or proposed substitutions to the supervisor before leaving the shop
+- code: LT1-S18
+  title: Perform MEWP pre-use and workplace inspections
+  category: Aerial Work Platforms
+  critical: true
+  description: |
+    Conduct a manufacturer-based pre-use inspection and function test of a scissor or boom lift and a workplace inspection before operating it.
+  equipment:
+  - MEWP with operator's manual and decals
+  - manufacturer pre-use checklist
+  - harness and lanyard (boom-type)
+  - wheel chocks if required
+  - cones/barricades
+  criteria:
+  - >-
+    Confirms they hold current authorized training for the MEWP type and have been familiarized with this
+    specific model
+  - Verifies the operator's manual is on the machine and decals/capacity plates are legible
+  - >-
+    Inspects tires/wheels, hydraulics (leaks), structure, welds, pins, guardrails, gate, and platform
+    per the checklist
+  - Inspects batteries, fluid levels, and emergency lowering/descent controls
+  - Function-tests ground and platform controls, emergency stop, tilt alarm, and lowering
+  - >-
+    Inspects the workplace for drop-offs, holes, slopes, overhead obstructions, energized lines, weather/wind
+    and pedestrian traffic
+  - Removes a defective MEWP from service and tags/reports it rather than operating it
+  - Completes the inspection record
+- code: LT1-S19
+  title: Operate a MEWP to service an overhead luminaire
+  category: Aerial Work Platforms
+  critical: true
+  description: |
+    Position and operate a MEWP to reach a high luminaire, perform work at height, and return the machine to its stowed position, following ANSI A92.22 safe-use practices.
+  equipment:
+  - inspected MEWP
+  - harness and lanyard per manufacturer and employer rules
+  - cones/barricades
+  - tool lanyards/tool bag
+  - radio or spotter as needed
+  criteria:
+  - >-
+    Establishes a controlled area with cones/barricades and uses a spotter where visibility, traffic or
+    obstructions require it
+  - >-
+    Wears and attaches fall protection to the manufacturer's designated anchorage as required for the
+    MEWP type
+  - >-
+    Keeps both feet on the platform floor and never climbs or stands on guardrails or uses ladders/planks
+    on the platform
+  - Travels and elevates only on surfaces within the manufacturer's slope and ground-bearing limits
+  - >-
+    Maintains at least the required minimum approach distance from overhead power lines (10 ft for lines
+    up to 50 kV for unqualified persons)
+  - Does not exceed the rated platform capacity, including tools and materials
+  - Secures tools and parts against dropping and keeps people out of the area beneath the platform
+  - Lowers, stows, and shuts down the machine correctly and secures keys at the end of the task
+- code: LT1-S20
+  title: Assemble, inspect and safely use a rolling scaffold
+  category: Aerial Work Platforms
+  critical: true
+  description: |
+    Assemble a rolling (mobile) scaffold per the manufacturer's instructions, perform a pre-use inspection, work from it, and move it safely, in compliance with OSHA 29 CFR 1926 Subpart L and company policy.
+  equipment:
+  - rolling scaffold with manufacturer's instructions and load label
+  - casters
+  - outriggers or stabilizers
+  - decks/planks
+  - guardrails and toeboards
+  - scaffold tag
+  - cones or barricade
+  - hard hat
+  - safety glasses
+  - gloves
+  criteria:
+  - >-
+    Reads the manufacturer's instructions and load/height label and confirms all components are from the
+    same manufacturer
+  - >-
+    Inspects frames, braces, casters, decks, guardrails and pins and removes any damaged component from
+    service
+  - >-
+    Checks the floor for level, holes, openings, cords and overhead hazards (including power lines) and
+    barricades the work area
+  - Seats and pins casters and locks every caster before climbing
+  - Levels the base with adjusting screws within the manufacturer's extension limit, never with blocks
+  - >-
+    Installs outriggers or restraint when the height-to-base ratio exceeds 4:1 or the manufacturer requires
+    them
+  - >-
+    Fully decks the platform and installs top rails, midrails and toeboards on all open sides before working
+    at height
+  - >-
+    Climbs only by the built-in or attached ladder, never on cross braces, and stays within the rated
+    load
+  - >-
+    Has everyone climb down and secures material before moving, pushes at the base, and relocks all casters
+    and re-checks level before reuse
+  - Applies LOTO and verifies absence of voltage at the fixture before working on it from the scaffold
+- code: LT1-S21
+  title: Perform the company minimum lift inspection and set up a boom or scissor lift
+  category: Aerial Work Platforms
+  critical: true
+  description: |
+    Before use, inspect a boom or scissor lift to the company minimum list and the manufacturer's checklist, red-tag a lift that fails, and set it up for work following company tie-off, spotter and power-line rules.
+  equipment:
+  - boom or scissor lift with operator's manual
+  - manufacturer pre-use checklist
+  - red "Out of Service" tag
+  - full-body harness and lanyard (boom; scissor if required by manual or site)
+  - trauma (relief) straps
+  - cones or barricade
+  - hard hat
+  - safety glasses
+  criteria:
+  - >-
+    Confirms the operator's manual is on the machine and that the trainee is qualified and authorized
+    for that lift type
+  - >-
+    Checks battery and connections, hydraulics (leaks, hoses, cylinders, valves), wiring and connectors,
+    rails, midrails, toe boards, gates or chains, ladder steps, decals and a current annual inspection
+    tag
+  - >-
+    Function-tests ground, platform and emergency controls, including each function on each panel and
+    emergency lowering
+  - Red-tags and reports a lift that fails any item and does not use it
+  - >-
+    Performs a workplace inspection (surface, slope, holes, drop-offs, overhead obstructions and power
+    lines) and confirms 10 ft clearance from lines 50 kV and under, or calls the supervisor
+  - Sets brakes and, if equipped and required, outriggers on solid ground or pads before raising
+  - >-
+    In a boom, inspects and dons a harness and clips to the platform anchor before any operation; in a
+    scissor, closes the chain or gate immediately and stays inside the rails
+  - Arranges a spotter and barricades for interior work during business hours
+  - >-
+    Lowers the platform before traveling, faces the direction of travel and never travels across the site
+    elevated

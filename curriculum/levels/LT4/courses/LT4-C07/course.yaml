@@ -1,348 +1,257 @@
 code: LT4-C07
-title: NFPA 70E & Qualified Worker Safety
+title: Neon & Cold-Cathode Signage
 order: 7
-estimated_hours: 10
-description: >
-  Moves the senior lighting technician from NFPA 70E awareness to task-specific qualified-worker
-  practice for the specific lighting tasks they are trained and authorized to perform:
-  the qualified person, the electrical safety program and hierarchy of risk controls, shock and
-  arc-flash risk assessment, approach and arc-flash boundaries, equipment labels, establishing an
-  electrically safe work condition, energized work justification and permits, and selection and
-  care of PPE, insulated tools and test instruments, plus the company's energized work rules and
-  Energized Electrical Work Permit. Qualification here is for lighting tasks only; work that state
-  or local law reserves for licensed electricians stays with them. References NFPA 70E (2024
-  edition) and OSHA; the employer's adopted edition and electrical safety program govern.
+estimated_hours: 6
+description: >-
+  How neon and cold-cathode signs work and how to troubleshoot them safely: gas-discharge tubes, neon
+  sign transformers and electronic power supplies, secondary ground-fault protection (SGFP), GTO cable,
+  electrode boots, PK housings, tube supports and tie wire, exposed vs channel-letter neon, enclosures,
+  flex and the NEC Article 600 sign disconnect. Covers the company neon troubleshooting procedure rewritten
+  for safety (observe and listen only, de-energized bypass and split-half isolation), parts ordering,
+  and LED neon alternatives and retrofits. High-voltage neon work is restricted to qualified persons or
+  sign specialists in many jurisdictions.
 objectives:
-  - Define a qualified person and explain why qualification is task-specific and limited to the lighting tasks a technician is trained and authorized for
-  - Recognize work that local law reserves for licensed electricians and escalate it
-  - Describe the elements of an electrical safety program and apply the hierarchy of risk controls
-  - Perform a shock risk assessment and determine limited and restricted approach boundaries
-  - Perform an arc-flash risk assessment using incident energy analysis or the PPE category method
-  - Interpret arc-flash equipment labels
-  - Establish an electrically safe work condition, including verifying absence of voltage
-  - Determine when energized work is justified and complete an energized electrical work permit
-  - Select, inspect and care for rubber insulating gloves, arc-rated PPE, insulated tools and meters
-  - Apply the company's energized work rules and complete each part of the company Energized Electrical Work Permit
-  - Apply the company's electrical scope limits and correct outdated arc-flash PPE and glove practices to current NFPA 70E and OSHA requirements
+- Explain how a cold-cathode gas tube strikes and runs and why neon units are wired in series
+- >-
+  Identify every neon sign component (glass units, boots, GTO, transformer, PK housings, standoffs, channels,
+  tie wire, enclosures, flex) and describe how each fails
+- >-
+  Describe the hazards of neon secondary voltage, stored charge and arcing, and why energized glass, electrodes
+  and GTO are never touched
+- >-
+  Explain what SGFP does and why many SGFP or electronic transformers will not produce output with the
+  secondary open
+- >-
+  Troubleshoot exposed and channel-letter neon using observation, lockout, de-energized inspection, rated
+  bypass jumpers and the split-half method
+- >-
+  Gather correct parts-ordering data and describe LED neon alternatives, listed retrofit kits and the
+  retrofit marking requirement
 lessons:
-  - 01-qualified-persons-and-the-electrical-safety-program.md
-  - 02-shock-and-arc-flash-risk-assessment.md
-  - 03-electrically-safe-work-condition-and-energized-work-permits.md
-  - 04-ppe-tools-and-test-instruments.md
-  - 05-company-energized-work-rules-and-permit.md
-  - 06-company-scope-limits-and-arc-flash-lessons-learned.md
+- 01-how-neon-and-cold-cathode-work.md
+- 02-transformers-sgfp-gto-and-installation-hardware.md
+- 03-safe-neon-troubleshooting-procedure.md
+- 04-repairs-parts-ordering-and-led-neon-retrofits.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT4-C07-Q01
-      type: single
-      q: Which statement about being a "qualified person" under NFPA 70E is correct?
-      choices:
-        - Any licensed electrician is qualified for all electrical tasks
-        - Qualification is task-specific and based on training and demonstrated skills and knowledge
-        - Workers still in training can never be considered qualified
-        - Completing an awareness-level class makes a worker qualified
-      answer: 1
-      explanation: A person may be qualified for some tasks and not others. A worker in on-the-job training who has demonstrated the ability to perform specific duties safely and works under the direct supervision of a qualified person is considered qualified for those duties.
-      ref: NFPA 70E (2024) Article 100, Article 110
-    - id: LT4-C07-Q02
-      type: single
-      q: At what maximum interval must employees receive retraining in safety-related work practices under NFPA 70E?
-      choices:
-        - Every year
-        - Every 5 years
-        - Every 3 years
-        - Only when hired
-      answer: 2
-      explanation: Retraining is required at intervals not exceeding three years, and sooner if supervision or inspections show it is needed, new technology or procedures are introduced, or job duties change.
-      ref: NFPA 70E (2024) Article 110
-    - id: LT4-C07-Q03
-      type: single
-      q: Which is the most effective control in the NFPA 70E hierarchy of risk controls?
-      choices:
-        - Arc-rated PPE
-        - Administrative controls such as permits
-        - Elimination, such as establishing an electrically safe work condition
-        - Warning labels
-      answer: 2
-      explanation: The hierarchy is elimination, substitution, engineering controls, awareness, administrative controls, then PPE. De-energizing eliminates the hazard.
-      ref: NFPA 70E (2024) Article 110 (hierarchy of risk controls)
-    - id: LT4-C07-Q04
-      type: single
-      q: What is the restricted approach boundary for exposed fixed circuit parts on a 480 V system?
-      choices:
-        - Avoid contact
-        - 3 ft 6 in
-        - 10 ft 0 in
-        - 1 ft 0 in
-      answer: 3
-      explanation: For 151–750 V, NFPA 70E Table 130.4(E)(a) lists a restricted approach boundary of 1 ft 0 in and a limited approach boundary of 3 ft 6 in for exposed fixed circuit parts.
-      ref: NFPA 70E (2024) Table 130.4(E)(a)
-    - id: LT4-C07-Q05
-      type: single
-      q: Who may cross the limited approach boundary?
-      choices:
-        - Qualified persons, and unqualified persons only when continuously escorted by a qualified person and advised of the hazards
-        - Anyone wearing a hard hat and safety glasses
-        - Only the electrical engineer of record
-        - Unqualified persons whenever the panel cover is closed
-      answer: 0
-      explanation: Unqualified persons may cross the limited approach boundary only when advised of the hazards and continuously escorted by a qualified person; they may never cross the restricted approach boundary.
-      ref: NFPA 70E (2024) 130.4
-    - id: LT4-C07-Q06
-      type: single
-      q: The arc-flash boundary is the distance from an arc source at which the incident energy equals
-      choices:
-        - 4 cal/cm²
-        - 1.2 cal/cm²
-        - 8 cal/cm²
-        - 0.5 cal/cm²
-      answer: 1
-      explanation: The arc-flash boundary is where incident energy equals 1.2 cal/cm² (5 J/cm²), the approximate onset of a second-degree burn on unprotected skin.
-      ref: NFPA 70E (2024) Article 100, 130.5
-    - id: LT4-C07-Q07
-      type: single
-      q: Equipment has an arc-flash label based on an incident energy analysis. May the worker instead select PPE using the PPE category table for that equipment?
-      choices:
-        - Yes, whichever gives the lower PPE category
-        - Yes, as long as both methods are documented
-        - No, the two methods may not be used on the same equipment
-        - Yes, but only for voltages below 240 V
-      answer: 2
-      explanation: NFPA 70E permits either the incident energy analysis method or the PPE category method, but not both on the same piece of equipment.
-      ref: NFPA 70E (2024) 130.5, 130.7(C)(15)
-    - id: LT4-C07-Q08
-      type: single
-      q: What is the minimum arc rating of PPE for PPE category 2?
-      choices:
-        - 4 cal/cm²
-        - 25 cal/cm²
-        - 40 cal/cm²
-        - 8 cal/cm²
-      answer: 3
-      explanation: PPE category minimum arc ratings are 1 = 4, 2 = 8, 3 = 25, and 4 = 40 cal/cm².
-      ref: NFPA 70E (2024) Table 130.7(C)(15)(c)
-    - id: LT4-C07-Q09
-      type: multi
-      q: Which conditions must be known and within the table limits before using the PPE category method (Table 130.7(C)(15)(a)) for a piece of equipment? (Select all that apply.)
-      choices:
-        - Available fault current
-        - Fault clearing time of the upstream protective device
-        - Minimum working distance
-        - The color of the equipment enclosure
-      answer: [0, 1, 2]
-      explanation: The PPE category table applies only when the equipment's available fault current and clearing time are within the listed parameters and the stated working distance is maintained. Otherwise an incident energy analysis is required.
-      ref: NFPA 70E (2024) Table 130.7(C)(15)(a)
-    - id: LT4-C07-Q10
-      type: single
-      q: Which is an acceptable justification for performing energized work?
-      choices:
-        - The customer prefers not to lose power during business hours
-        - Troubleshooting a control circuit that requires the circuit to be energized to diagnose it
-        - The job is behind schedule
-        - Overtime for an after-hours shutdown is not in the budget
-      answer: 1
-      explanation: Infeasibility (e.g., diagnostics that require energized circuits) and greater hazard are acceptable justifications. Convenience, schedule and cost are not.
-      ref: NFPA 70E (2024) 130.2(A)
-    - id: LT4-C07-Q11
-      type: multi
-      q: Which items must be included on an energized electrical work permit? (Select all that apply.)
-      choices:
-        - Justification for why the work must be performed energized
-        - Results of the shock risk assessment and the arc-flash risk assessment
-        - Means used to restrict access of unqualified persons
-        - The worker's home address
-        - Evidence of completion of a job briefing and energized work approval signatures
-      answer: [0, 1, 2, 4]
-      explanation: The permit includes the circuit and work description, justification, safe work practices, shock and arc-flash assessment results, access restriction, job briefing evidence and approvals.
-      ref: NFPA 70E (2024) 130.2(B)
-    - id: LT4-C07-Q12
-      type: single
-      q: Which task can a qualified person perform without an energized electrical work permit (while still using appropriate PPE and safe work practices)?
-      choices:
-        - Replacing a breaker in an energized panelboard
-        - Re-terminating a feeder on energized bus
-        - Measuring voltage at a panelboard to verify a supply
-        - Drilling a new knockout in an energized switchboard
-      answer: 2
-      explanation: Testing, troubleshooting and voltage measuring are exempt from the written permit requirement but still require risk assessments, PPE and safe work practices.
-      ref: NFPA 70E (2024) 130.2(B)
-    - id: LT4-C07-Q13
-      type: multi
-      q: When verifying absence of voltage as part of establishing an electrically safe work condition, which practices are required? (Select all that apply.)
-      choices:
-        - Verify the test instrument on a known voltage source before and after testing
-        - Test each phase conductor phase-to-phase and phase-to-ground
-        - Use a non-contact voltage tester as the only verification method
-        - Use an adequately rated test instrument
-      answer: [0, 1, 3]
-      explanation: Absence of voltage is verified with an adequately rated instrument, testing phase-to-phase and phase-to-ground, with the instrument verified on a known source before and after (live-dead-live). Non-contact testers are screening tools only.
-      ref: NFPA 70E (2024) Article 120
-    - id: LT4-C07-Q14
-      type: single
-      q: What is the maximum AC use voltage for Class 0 rubber insulating gloves?
-      choices:
-        - 1,000 V
-        - 500 V
-        - 7,500 V
-        - 17,000 V
-      answer: 0
-      explanation: Class 00 = 500 V, Class 0 = 1,000 V, Class 1 = 7,500 V, Class 2 = 17,000 V maximum use voltage AC.
-      ref: OSHA 29 CFR 1910.137; ASTM D120
-    - id: LT4-C07-Q15
-      type: single
-      q: Rubber insulating gloves in service must be electrically retested at intervals not exceeding
-      choices:
-        - 3 months
-        - 12 months
-        - 6 months
-        - 3 years
-      answer: 2
-      explanation: OSHA 1910.137 requires rubber insulating gloves to be electrically tested before first issue and every 6 months thereafter; they must also be air-tested and inspected before each day's use.
-      ref: OSHA 29 CFR 1910.137
-    - id: LT4-C07-Q16
-      type: single
-      q: Under company policy, what must be in place before any panel is worked hot?
-      choices:
-        - A verbal OK from the customer
-        - A written safety plan (the Energized Electrical Work Permit) approved by a supervisor
-        - Only a hot glove inspection
-        - Nothing, if the technician is qualified
-      answer: 1
-      explanation: The handbook requires a written safety plan and supervisor approval before work commences on any panel worked hot. The company's permit is that written plan.
-      ref: Company energized work policy; NFPA 70E 130.2(B)
-    - id: LT4-C07-Q17
-      type: single
-      q: Part I of the company's Energized Electrical Worksheet is completed by whom, and what must it justify?
-      choices:
-        - The qualified worker; the PPE category
-        - The requester; why the circuit cannot be de-energized or the work deferred until the next scheduled outage
-        - The customer; the cost of an outage
-        - The safety manager; the arc-flash boundary
-      answer: 1
-      explanation: Part I describes the circuit, equipment, location and work and gives the justification. Convenience or customer preference is not a justification.
-      ref: Company Energized Electrical Work Permit; NFPA 70E 130.2(A)
-    - id: LT4-C07-Q18
-      type: single
-      q: The qualified technician reviewing Part II decides the work cannot be done safely and checks NO. What happens?
-      choices:
-        - The supervisor signs over the NO
-        - The work proceeds with extra PPE
-        - The permit is returned to the requester
-        - The technician finds a coworker who will check YES
-      answer: 2
-      explanation: The form says if NO, return to requester. The qualified worker always has the right to refuse energized work they judge unsafe.
-      ref: Company Energized Electrical Work Permit
-    - id: LT4-C07-Q19
-      type: multi
-      q: Which items does Part II of the company worksheet require the qualified person to complete? (Select all that apply.)
-      choices:
-        - Shock risk assessment results and shock protection boundaries
-        - Arc-flash risk assessment results and the arc-flash boundary
-        - Means used to restrict access of unqualified persons
-        - Evidence of a job briefing covering job-related hazards
-        - The customer's monthly electric bill
-      answer: [0, 1, 2, 3]
-      explanation: Part II also includes the detailed procedure, safe work practices and PPE, and ends with the "can this be done safely" decision.
-      ref: Company Energized Electrical Work Permit; NFPA 70E 130.2(B)(2)
-    - id: LT4-C07-Q20
-      type: single
-      q: The company's Energized Work Checklist is valid for
-      choices:
-        - The whole project
-        - Any qualified worker on the crew for one week
-        - Only the named workers and the day it is issued
-        - Until the panel is replaced
-      answer: 2
-      explanation: The checklist is reviewed by the foreman before work starts and covers only the named workers and the day issued; it also records maximum voltage, number of sources, PPE and completion time.
-      ref: Company Energized Work Checklist
-    - id: LT4-C07-Q21
-      type: single
-      q: The company's older handbook required flame-resistant clothing at 4 cal/cm². What rule does this program follow?
-      choices:
-        - The 4 cal/cm² rule, because it is company policy
-        - Arc-rated clothing and face protection rated at or above the incident energy whenever working inside the arc-flash boundary (1.2 cal/cm²)
-        - No arc-rated clothing below 8 cal/cm²
-        - Cotton work clothes are always enough on lighting panels
-      answer: 1
-      explanation: Where older company material conflicts with current NFPA 70E, the current, safer requirement is followed. The arc-flash boundary is the distance where incident energy reaches 1.2 cal/cm².
-      ref: NFPA 70E (2024) 130.5, 130.7
-    - id: LT4-C07-Q22
-      type: single
-      q: A store manager asks you to replace a fixture driver during business hours without turning the lights off. Which response best follows company policy?
-      choices:
-        - Cut the hot and neutral live and fit an in-line disconnect, since it is quicker
-        - First look for alternatives (temporary lighting, de-energizing only the affected fixtures, after-hours work); energized work proceeds only with a justified, approved permit
-        - Work live wearing dry leather gloves
-        - Refuse and leave the site without telling anyone
-      answer: 1
-      explanation: Removing illumination can be a greater hazard, but if the area can be lit temporarily, the circuit split, or the work scheduled, energized work is not justified.
-      ref: OSHA 29 CFR 1910.333(a)(1); NFPA 70E 130.2(A)
-    - id: LT4-C07-Q23
-      type: multi
-      q: Which are company bus-room rules? (Select all that apply.)
-      choices:
-        - Do not enter or work in a bus room alone
-        - Do not leave bus room doors open
-        - Do not carry tools or materials above your waist in the bus room
-        - Work on bus only after it is de-energized and grounded
-        - Prop the doors open for ventilation
-      answer: [0, 1, 2, 3]
-      explanation: These handbook rules reduce the chance of dropped tools into live bus, unauthorized entry and working on ungrounded bus.
-      ref: Company bus room policy; NFPA 70E Article 120
-    - id: LT4-C07-Q24
-      type: single
-      q: Under company policy, what is the default scope for a qualified technician or electrician working in panels?
-      choices:
-        - Any voltage, if wearing a Category 2 suit
-        - 480 V and below with incident energy of 4 cal/cm² or less, unless management has qualified the person for more
-        - Up to 15 kV switchgear
-        - Lighting fixtures only
-      answer: 1
-      explanation: Company policy limits electricians to panels, switchgear and cabinets at 480 V and below and 4 cal/cm² or less unless management deems them qualified for more. Medium voltage is outside company scope entirely.
-      ref: Company safety manual (qualifications); NFPA 70E 110.2
-    - id: LT4-C07-Q25
-      type: single
-      q: An older company slide says electricians carry a Category 1 suit "without a face shield." What is the current requirement?
-      choices:
-        - The slide is correct; Category 1 needs no face protection
-        - PPE Category 1 includes an arc-rated face shield or arc-flash suit hood; without it the kit is not Category 1
-        - Safety glasses replace the face shield at Category 1
-        - Face shields are needed only above 40 cal/cm²
-      answer: 1
-      explanation: NFPA 70E's PPE category table requires arc-rated face protection at Category 1 (face shield or hood) and Category 2 (face shield plus balaclava, or hood).
-      ref: NFPA 70E Table 130.7(C)(15)(c)
-    - id: LT4-C07-Q26
-      type: single
-      q: The label on a panel shows 6.2 cal/cm². You have an AR shirt rated 4 cal/cm² and AR pants rated 4 cal/cm². Is that enough?
-      choices:
-        - Yes; 4 + 4 = 8 cal/cm²
-        - No; the clothing must be rated at or above 6.2 cal/cm² wherever it covers you, and separate garment ratings are not added together
-        - Yes, if you also wear a cotton T-shirt
-        - Yes, because anything above 1.2 cal/cm² is enough
-      answer: 1
-      explanation: Arc-rated clothing must be rated at or above the incident energy. Ratings are not added; only a tested layered system has a combined rating. A 6.2 cal/cm² label is also above the company's 4 cal/cm² scope limit without management approval.
-      ref: NFPA 70E 130.5(G), 130.7(C)
-    - id: LT4-C07-Q27
-      type: single
-      q: Which gloves meet the current requirement for shock protection on a 277 V lighting circuit inside the restricted approach boundary?
-      choices:
-        - Any "UL approved" insulated work gloves, and only above 300 V
-        - ASTM D120 rubber insulating gloves of the right voltage class with leather protectors, air-tested before use and electrically tested within 6 months
-        - Dry leather gloves
-        - Nitrile gloves under cut-resistant gloves
-      answer: 1
-      explanation: OSHA 1910.137 and NFPA 70E require class-rated rubber insulating gloves with protectors whenever there is shock exposure (50 V and up), not only above 300 V.
-      ref: OSHA 29 CFR 1910.137; ASTM D120; NFPA 70E 130.7(C)(7)
-    - id: LT4-C07-Q28
-      type: single
-      q: The circuit you need is fed from medium-voltage switchgear on the property. What do you do?
-      choices:
-        - Operate it in your Category 2 kit
-        - Stop, photograph the label and call your supervisor; medium-voltage equipment is outside company PPE and scope
-        - Open the cabinet to read the nameplate
-        - Ask a lighting technician to help
-      answer: 1
-      explanation: Our company does not have the PPE, training or scope for medium-voltage equipment. Work is referred to the customer's or utility's qualified personnel.
-      ref: Company safety manual; NFPA 70E 110.2, 130.2
+  - id: LT4-C07-Q01
+    type: single
+    q: Why does one broken neon tube cause every unit on that transformer to go dark?
+    choices:
+    - The units on one transformer are wired in series, so one open breaks the whole circuit
+    - The SGFP shuts down any transformer with a broken tube connected anywhere in the building
+    - Broken glass shorts the primary winding
+    - Neon units are wired in parallel and share a common fuse
+    answer: 0
+    explanation: >-
+      The glass units on a transformer are in series and carry the same current. A broken tube, lost gas
+      or open connection opens the series circuit, so the whole string goes dark.
+  - id: LT4-C07-Q02
+    type: single
+    q: >-
+      The company guide says to "listen/look/feel for voltage in the glass." How must this step be performed
+      in this program?
+    choices:
+    - Feel the glass lightly with the back of the hand only
+    - Touch the glass with an insulated screwdriver to see if it sparks
+    - Feel the glass only while wearing leather gloves
+    - >-
+      Observe for glow and listen for hum from a safe distance; never touch energized glass, electrodes
+      or GTO
+    answer: 3
+    explanation: >-
+      Touching energized neon can be fatal; cracked glass or tracked boots can carry thousands of volts
+      and high voltage can arc before contact. The "feel" part is removed — observe and listen only, and
+      use rated testers or de-energized checks.
+  - id: LT4-C07-Q03
+    type: single
+    q: >-
+      A 15,000 V midpoint-grounded neon transformer is installed. About how much voltage is there between
+      either secondary lead and ground?
+    choices:
+    - 120 V
+    - About 7,500 V
+    - 15,000 V on one lead and zero on the other
+    - 30,000 V
+    answer: 1
+    explanation: >-
+      With a grounded midpoint, each output lead is at roughly half the rated open-circuit voltage to
+      ground — still lethal.
+  - id: LT4-C07-Q04
+    type: single
+    q: >-
+      An SGFP transformer shows no output when its secondary leads are disconnected. What does this tell
+      you?
+    choices:
+    - The transformer is definitely bad and must be replaced
+    - The sign disconnect is open
+    - >-
+      Nothing conclusive; many SGFP and electronic units are designed to shut off with an open secondary,
+      so test it by the manufacturer's method
+    - The GTO is burned through
+    answer: 2
+    explanation: >-
+      Open-circuit and test/"bypass" behavior varies by manufacturer. Many SGFP units sense an open secondary
+      and will not output. Test only by the manufacturer's procedure with rated equipment.
+  - id: LT4-C07-Q05
+    type: single
+    q: A neon sign lights for a few seconds, then shuts off, over and over. What is the most likely cause?
+    choices:
+    - The SGFP is tripping on a secondary ground fault such as a tracked boot, burned GTO or water
+    - A tube has lost its gas
+    - The photocell is set too sensitive
+    - The transformer secondary voltage is too low
+    answer: 0
+    explanation: >-
+      Repeated shutdown is classic SGFP behavior. Find the leakage path to ground; do not keep resetting
+      or bypass the protection.
+  - id: LT4-C07-Q06
+    type: single
+    q: Which GTO cable is appropriate for a transformer with a 12,000 V open-circuit secondary?
+    choices:
+    - GTO-5
+    - GTO-10
+    - Standard THHN rated 600 V
+    - GTO-15
+    answer: 3
+    explanation: >-
+      The GTO voltage rating must be at least the secondary open-circuit voltage. GTO-15 is rated for
+      up to 15,000 V; GTO-10 is too low.
+  - id: LT4-C07-Q07
+    type: single
+    q: >-
+      You find a section of GTO with a black carbon track where it touches a metal letter can. What is
+      the correct repair?
+    choices:
+    - Wrap it with several layers of electrical tape
+    - >-
+      Lock out, discharge, and replace the GTO with correctly rated cable routed off metal on proper supports,
+      with new boots
+    - Coat it with silicone sealant while the sign is running
+    - Leave it if the sign still lights
+    answer: 1
+    explanation: >-
+      Burn-through means the insulation has failed. Burned GTO is replaced, never taped, and re-routed
+      so it does not contact metal.
+  - id: LT4-C07-Q08
+    type: single
+    q: The company guide says to check the "first piece of neon off the transformer." Why start there?
+    choices:
+    - It carries full lead voltage and is a frequent failure point
+    - It is always the longest tube
+    - It is the only tube with electrodes
+    - The transformer fuse is mounted inside it
+    answer: 0
+    explanation: >-
+      The glass nearest the transformer sees the highest stress and is commonly where breaks and electrode
+      failures occur. It is inspected (de-energized) early in the procedure.
+  - id: LT4-C07-Q09
+    type: single
+    q: >-
+      The company guide describes going "from GTO to ground" on the center unit's leads to split a channel-letter
+      sign. Which method replaces this in the training program?
+    choices:
+    - Ground the lead with an insulated screwdriver while wearing rubber gloves
+    - Disable the SGFP first so grounding the lead does not trip it
+    - >-
+      With the sign locked out, install a rated bypass jumper across half the letters, re-energize from
+      a safe position and observe
+    - Have a second person hold the GTO against the letter can
+    answer: 2
+    explanation: >-
+      Grounding an energized secondary creates a live high-voltage fault, trips SGFP and endangers the
+      tech. Bypass jumpers are installed and removed only while locked out; the sign is observed while
+      energized.
+  - id: LT4-C07-Q10
+    type: multi
+    q: Which steps are required before touching any neon secondary component? (Select all that apply.)
+    choices:
+    - Open and lock out the sign disconnect
+    - Verify absence of voltage at the transformer primary using live-dead-live
+    - Wait for and discharge stored energy per the employer's procedure
+    - Connect a standard multimeter across the secondary leads to confirm zero volts
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      LOTO, verification on the primary and discharge of stored charge are required. A standard multimeter
+      must never be connected to a neon secondary.
+  - id: LT4-C07-Q11
+    type: single
+    q: On a channel-letter sign, how should you check which letters are lit?
+    choices:
+    - Insert a screwdriver into the drain holes to feel for vibration
+    - Open each letter face while energized
+    - Touch each PK housing
+    - Observe each letter through its face and drain holes from a safe distance
+    answer: 3
+    explanation: >-
+      Observation through the face and drain holes is the corrected method. Never put tools or fingers
+      into drain holes of an energized letter.
+  - id: LT4-C07-Q12
+    type: multi
+    q: Which statements about the sign disconnect are correct? (Select all that apply.)
+    choices:
+    - The NEC requires a disconnecting means for each sign that opens all ungrounded conductors
+    - It is generally required within sight of the sign or lockable in the open position
+    - A sign with no lockable disconnect is written up before work proceeds
+    - Signs on a time clock do not need a disconnect
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      NEC Article 600 requires a sign disconnect, generally within sight or lockable. A time clock is
+      not a disconnecting means.
+    ref: NEC 2023 Article 600 (600.6)
+  - id: LT4-C07-Q13
+    type: single
+    q: What is the purpose of electrode boots ("booties")?
+    choices:
+    - To hold the glass to the tube supports
+    - To insulate and seal the electrode-to-GTO connection against arcing and water
+    - To limit the transformer current
+    - To ground the electrode to the letter can
+    answer: 1
+    explanation: >-
+      Boots cover the electrode and GTO connection. Cracked or missing boots allow arcing and water entry
+      and are a common cause of SGFP trips.
+  - id: LT4-C07-Q14
+    type: single
+    q: A customer's channel-letter sign is being retrofitted from neon to LED. Which statement is correct?
+    choices:
+    - Any LED strip and any power supply may be used as long as the letters light
+    - The existing NST can power the LED modules directly
+    - >-
+      Use a listed retrofit kit installed per its instructions, remove unused high-voltage parts as directed,
+      and apply the retrofit marking
+    - Retrofits never need a disconnect because LED is low voltage
+    answer: 2
+    explanation: >-
+      Retrofits use listed kits (UL 879A), the NEC requires the modified sign to be marked, and the disconnect
+      remains required for the line-voltage supply.
+    ref: UL 879A; NEC 2023 Article 600
+  - id: LT4-C07-Q15
+    type: single
+    q: >-
+      One exposed neon unit glows dimly and is a slightly different color from the rest. What is the most
+      likely cause?
+    choices:
+    - The tube is losing its gas fill (leak) and needs to be replaced
+    - The transformer has failed
+    - The sign disconnect is half open
+    - The tie wire is too loose
+    answer: 0
+    explanation: >-
+      A tube that is dim, flickers or changes color while its neighbors are normal is typically losing
+      gas. Confirm by bypassing it (locked out) and observing; glass is replaced by a neon fabricator.
+lessons_to_add:
+- title: Induction Lighting
+  hours: 0.5
+  covers: >-
+    How induction lamps work (no electrodes, a generator powers the lamp), where they are found (high-bay,
+    parking, tunnels and signs), long life and failure symptoms, safe replacement of the generator or
+    the whole system, and repair or replace with LED.

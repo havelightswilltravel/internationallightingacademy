@@ -1,314 +1,242 @@
 code: LT3-C03
-title: Lighting Controls I
+title: Outlets & Switches
 order: 3
-estimated_hours: 7
-description: 'Stand-alone lighting control devices and the wiring that connects them: occupancy and
-  vacancy sensors (PIR, ultrasonic, dual-technology), photocells, time clocks, relays and lighting
-  contactors, and low-voltage (Class 2) control wiring practices. Networked lighting controls and
-  energy-code requirements build on this course in LT4.'
+estimated_hours: 4
+description: |
+  Introduces the switches and receptacles lighting technicians find on every job. Covers device types and NEMA configurations, ratings and markings, backstab versus screw versus back-wire terminations, inspecting for burned, loose and damaged parts, the company's outlet and switch procedure expanded into a safe de-energized replacement procedure, GFCI testing, the limits of plug-in testers, and the line between what a technician may do and what must be written up for an electrician.
 objectives:
 - >-
-  Distinguish occupancy, vacancy and partial-on modes and select PIR, ultrasonic or dual-technology
-  sensors for a space
-- Install, place, walk-test and adjust occupancy sensors and power packs
-- Wire, mount and test photocells, and program digital and astronomical time clocks
-- Explain electrically held and mechanically held contactors and select correct replacements
-- Troubleshoot contactor circuits using HAND/OFF/AUTO, coil voltage and pole voltage checks
+  Identify switches and receptacles (single-pole, 3-way, dimmer, 5-15R, 5-20R, GFCI, AFCI, TR, WR, IG,
+  USB) and read their markings
+- Name every component of the outlet and switch system and describe how each one fails
 - >-
-  Install Class 2 control wiring with correct separation, support, plenum ratings and labeling
-- "Troubleshoot wall-switch and ceiling occupancy sensors, isolating the power pack from the sensor, using the company procedure"
-- "Troubleshoot mechanical, digital and astronomical time clocks and photocells, including line/load identification, bypass and cover tests, and photocell sleeve and orientation"
+  Explain why backstab connections fail and make correct screw-terminal and back-wire clamp connections
+- >-
+  Inspect devices for burned, loose or damaged parts and recognize conditions that go beyond the device
+- >-
+  Describe the safe like-for-like replacement procedure, including LOTO, live-dead-live verification,
+  torque and testing
+- Test a GFCI and use a plug-in receptacle tester while explaining its limits
+- Distinguish tasks a trained and authorized technician may perform from items that must be written up
 lessons:
-- 01-occupancy-and-vacancy-sensors.md
-- 02-photocells-and-time-clocks.md
-- 03-relays-and-contactors.md
-- 04-low-voltage-control-wiring.md
-- 05-troubleshooting-motion-sensors.md
+- 01-device-types-ratings-and-markings.md
+- 02-terminations-and-inspecting-devices.md
+- 03-safe-replacement-procedure.md
+- 04-gfci-testing-testers-and-limits.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
   - id: LT3-C03-Q01
     type: single
-    q: What is the difference between a vacancy sensor and an occupancy sensor?
+    q: How can you recognize a NEMA 5-20R receptacle?
     choices:
-    - >-
-      A vacancy sensor requires the occupant to turn lights on manually, then turns them off automatically
-    - A vacancy sensor turns lights on automatically and off manually
-    - A vacancy sensor uses ultrasonic technology; an occupancy sensor uses PIR
-    - There is no difference; the names are interchangeable
-    answer: 0
+    - It has two round slots
+    - Its neutral slot has a sideways T shape
+    - It has no ground hole
+    - It has an orange triangle on the face
+    answer: 1
     explanation: >-
-      Vacancy = manual-on, auto-off. Occupancy = auto-on, auto-off. Both can use any sensing technology.
+      The 5-20R has a T-shaped neutral slot so it accepts 20 A plugs. An orange triangle marks an isolated-ground
+      receptacle.
+    ref: LT3-C03 Lesson 1
   - id: LT3-C03-Q02
     type: single
     q: >-
-      Restroom lights controlled by a wall-box PIR sensor turn off while people are in the stalls.
-      Which change is most likely to fix it?
+      Which receptacle marking means the device has internal shutters that block objects from being inserted
+      into one slot?
     choices:
-    - >-
-      Replace with a ceiling-mounted ultrasonic or dual-technology sensor positioned to cover the
-      stalls
-    - Switch the sensor to vacancy mode
-    - Lower the PIR sensitivity
-    - Shorten the time delay to 1 minute
-    answer: 0
+    - WR
+    - CO/ALR
+    - IG
+    - TR
+    answer: 3
     explanation: >-
-      PIR needs line of sight; stall partitions block it. Ultrasonic or dual-tech sensors detect motion
-      around obstructions. Lowering sensitivity or shortening the delay would make it worse.
+      TR means tamper-resistant. WR is weather-resistant, CO/ALR is rated for aluminum wire, and IG is
+      isolated ground.
+    ref: 2023 NEC 406.12
   - id: LT3-C03-Q03
     type: single
     q: >-
-      A ceiling ultrasonic sensor keeps turning the lights on in an empty conference room at night.
-      It is mounted 2 ft from an HVAC supply diffuser. What is the most likely cause?
+      You are replacing a switch on a commercial lighting circuit that operates at 277 V. What must the
+      replacement switch be rated for?
     choices:
-    - The power pack is wired to the wrong circuit
-    - The time delay is too long
-    - The photocell is facing south
-    - Air movement from the diffuser is being detected as motion
-    answer: 3
-    explanation: >-
-      Ultrasonic sensors detect Doppler shifts and can be triggered by moving air. Relocate the sensor
-      away from diffusers per the manufacturer's guidance or reduce sensitivity.
-  - id: LT3-C03-Q04
-    type: single
-    q: Which direction should a stem-mounted photocell window face in the northern hemisphere?
-    choices:
-    - East, to switch at sunrise
-    - Toward the lights it controls
-    - South, to get the most light
-    - North, to avoid direct sunlight
-    answer: 3
-    explanation: >-
-      Facing north avoids direct sun, which can cause erratic switching. It must never face the lights
-      it controls, which would cause self-cycling.
-  - id: LT3-C03-Q05
-    type: single
-    q: >-
-      You cover a photocell with opaque tape and the lights do not come on immediately. What should
-      you do next?
-    choices:
-    - Wait for the photocell's built-in time delay before deciding it has failed
-    - Put the HOA switch in HAND permanently
-    - Uncover and recover it rapidly several times
-    - Replace the photocell immediately
+    - At least 277 V, such as a switch marked 120-277 V AC
+    - 125 V only
+    - 12 V DC
+    - Any voltage, because switches do not have voltage ratings
     answer: 0
     explanation: >-
-      Photocells include a delay (seconds to a couple of minutes) to ignore lightning and headlights.
-      Wait through the delay before concluding anything.
+      Many residential switches are rated 120 V only. Switches on 277 V lighting circuits must carry a
+      277 V rating.
+    ref: LT3-C03 Lesson 1
+  - id: LT3-C03-Q04
+    type: single
+    q: Why are backstab (push-in) connections a common cause of device failures?
+    choices:
+    - They are only allowed on aluminum wire
+    - They cannot carry any current
+    - The small spring clip gives a small contact area that can loosen and overheat over time
+    - They are always installed on the ground conductor
+    answer: 2
+    explanation: >-
+      The spring clip's small contact area loosens with heat cycling, leading to heating and burned devices.
+      Use screw terminals or back-wire clamps instead.
+    ref: LT3-C03 Lesson 2
+  - id: LT3-C03-Q05
+    type: single
+    q: How should a wire hook be placed under a device screw terminal?
+    choices:
+    - Counterclockwise, so it unwinds as the screw tightens
+    - Clockwise, about three-quarters of the way around, with no bare copper past the screw head
+    - Straight, with no hook
+    - With two or more wires twisted together under one screw
+    answer: 1
+    explanation: >-
+      A clockwise hook tightens with the screw. Strip to the strip gauge and use one wire per screw unless
+      the device is marked otherwise.
+    ref: LT3-C03 Lesson 2
   - id: LT3-C03-Q06
     type: single
     q: >-
-      A photocell and a time clock contact are wired in series in a contactor coil circuit. When will
-      the lights be on?
+      The company procedure says to "replace if line voltage is good." What does it mean if line voltage
+      at the device is NOT good?
     choices:
-    - Only during daylight
-    - Only when the photocell sees darkness and the clock is in an ON period
-    - When either the photocell sees darkness or the clock is in an ON period
-    - Always, because series contacts bypass each other
-    answer: 1
+    - Replace the device anyway
+    - Install a higher-rated device
+    - Replace the device with a GFCI
+    - The problem is upstream, so a new device will not fix it; check for a tripped GFCI or write it up
+    answer: 3
     explanation: >-
-      Series contacts act as AND logic — both must be closed to energize the coil. This is the common
-      "dusk to a set time" scheme.
+      No voltage reaching the device points to an upstream cause such as a tripped breaker, upstream GFCI
+      or loose splice. Replacing the device would not help.
+    ref: Company Master Troubleshooting Guide, Outlets & Switches
   - id: LT3-C03-Q07
     type: single
-    q: >-
-      What is an advantage of an astronomical time clock over a standard 7-day time clock for exterior
-      lighting?
+    q: Who may perform the energized line-voltage check before a device is replaced?
     choices:
-    - It requires no programming
-    - >-
-      It automatically adjusts on/off times to sunset and sunrise through the year based on location
-      and date
-    - It does not need a backup battery
-    - It can switch any size load directly without a contactor
-    answer: 1
+    - A person qualified under the company's NFPA 70E program, wearing the required PPE
+    - Any technician with a non-contact tester
+    - The customer
+    - Anyone, as long as they stand on a fiberglass ladder
+    answer: 0
     explanation: >-
-      Astronomical clocks calculate sunrise/sunset from location and date. They still need setup (location,
-      time zone, DST), backup power, and correctly rated contacts.
+      Energized testing is performed only by qualified persons. The replacement itself is always done
+      de-energized after LOTO and live-dead-live verification.
+    ref: NFPA 70E; company scope of work
   - id: LT3-C03-Q08
-    type: single
-    q: >-
-      What happens to an electrically held lighting contactor when its control (coil) power is lost?
+    type: multi
+    q: Which steps are part of the safe replacement of a receptacle? (Select all that apply.)
     choices:
-    - The contacts close and the lights turn on
-    - The contacts open and the lights turn off
-    - The contacts stay in their last position
-    - The contactor switches to HAND mode
-    answer: 1
+    - Lock out and tag the breaker
+    - Verify absence of voltage with a meter, live-dead-live, on every conductor in the box
+    - Photograph the wiring before disconnecting
+    - Use the backstab holes to save time
+    answer:
+    - 0
+    - 1
+    - 2
     explanation: >-
-      An electrically held contactor needs continuous coil power to hold its contacts closed. A mechanically
-      held contactor stays in its last position.
+      LOTO, live-dead-live verification and photos are required steps. Backstabs should not be used on
+      replacements.
+    ref: LT3-C03 Lesson 3
   - id: LT3-C03-Q09
     type: single
     q: >-
-      Parking lot lights stay on all day. When you switch the HOA to OFF they go out, and in AUTO
-      they come back on in full daylight. Where is the problem?
+      After locking out the breaker, you find voltage on one of the wires in the receptacle box. What
+      should you do?
     choices:
-    - The AUTO control path — such as a failed-on photocell or a time clock override
-    - Welded contactor contacts
-    - A ground fault on the branch circuit
-    - An open contactor coil
-    answer: 0
-    explanation: >-
-      Since OFF de-energizes the coil and the lights go out, the contactor and circuits work. Something
-      in the AUTO path is holding the coil on.
+    - Work carefully around that wire
+    - Cap it with tape and continue
+    - Stop; there is another source in the box. Do not work, and write it up
+    - Turn off a random breaker and try again
+    answer: 2
+    explanation: Voltage after lockout means another circuit or source is present. Stop and escalate;
+      do not proceed.
+    ref: LT3-C03 Lesson 3
   - id: LT3-C03-Q10
+    type: multi
+    q: >-
+      Which findings should be written up for an electrician instead of simply replacing the device? (Select
+      all that apply.)
+    choices:
+    - Charred or brittle insulation on the conductors behind the device
+    - Aluminum branch-circuit wiring
+    - A device with a loose cover plate screw and no other damage
+    - A shared neutral (multiwire branch circuit) in the box
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Wire damage, aluminum wire and multiwire circuits go beyond the device. A loose cover plate screw
+      can simply be tightened.
+    ref: LT3-C03 Lessons 2 and 4
+  - id: LT3-C03-Q11
     type: single
     q: >-
-      With the HOA in HAND, a contactor pulls in (you hear it close), line voltage is present on all
-      poles, but one pole has no voltage on its load side. What is the likely fault?
+      On the old duplex receptacle, the brass break-off tab between the two hot terminals was removed.
+      What should you do on the new receptacle?
     choices:
-    - Open coil
-    - Failed photocell
-    - Burned or pitted contact on that pole
-    - HOA switch failure
-    answer: 2
+    - Leave the tab in place
+    - Remove the same tab so the split wiring is preserved, or write it up if unsure
+    - Remove both tabs on both sides
+    - Install the hot wire on the silver screw
+    answer: 1
     explanation: >-
-      The coil works (contactor closes) and line voltage is present, so a missing load-side voltage
-      on a closed pole indicates a failed contact.
-  - id: LT3-C03-Q11
-    type: multi
-    q: >-
-      When replacing a lighting contactor, which ratings must match or be suitable? (Select all that
-      apply.)
-    choices:
-    - Number of poles and contact current rating
-    - Coil voltage
-    - Electrically held vs mechanically held type
-    - Contact rating for lighting/electronic (LED) loads
-    - The color of the enclosure
-    answer: [0, 1, 2, 3]
-    explanation: >-
-      Coil voltage, poles, current rating, load-type rating and holding type all affect correct operation.
-      Enclosure color does not (enclosure type/NEMA rating does).
+      A removed tab means the receptacle was split-wired or half-switched. Match the original configuration.
+    ref: LT3-C03 Lesson 3
   - id: LT3-C03-Q12
-    type: multi
-    q: >-
-      Before replacing a contactor coil, which sources must you lock out and verify de-energized?
-      (Select all that apply.)
+    type: single
+    q: Several receptacles in a restroom and hallway are dead. What should you check first?
     choices:
-    - Only the main breaker for the building
-    - The control circuit power feeding the coil, which may come from a separate breaker
-    - Any other circuit present in the contactor enclosure
-    - The lighting branch circuits switched by the contactor
-    answer: [1, 2, 3]
+    - Replace all the receptacles
+    - Open the panel and replace the breaker
+    - Use a plug-in tester to verify the circuit is dead for LOTO
+    - Look for a tripped GFCI that protects them and reset it
+    answer: 3
     explanation: >-
-      Every source in the enclosure — load circuits, control power and anything else present — must
-      be locked out and verified. Relying on a single assumed source is a common cause of shock injuries;
-      shutting the main is not required and may not isolate separately derived sources.
-    ref: OSHA 29 CFR 1910.147; 1910.333
+      Dead outlets are often downstream of a tripped GFCI. Look for GFCI devices and "GFCI Protected"
+      labels before replacing anything.
+    ref: LT3-C03 Lesson 4
   - id: LT3-C03-Q13
     type: single
-    q: Which installation of Class 2 occupancy sensor cable is correct?
+    q: >-
+      A plug-in tester shows "Correct" on an outlet in an old building fed by two-wire cable. What is
+      true?
     choices:
-    - Pulled into the same EMT as the 277 V lighting branch circuit
-    - >-
-      Supported from the building structure with listed supports and kept separate from line-voltage
-      wiring
-    - Laid loose on top of the ceiling tiles
-    - Zip-tied to a sprinkler pipe
-    answer: 1
+    - The tester cannot confirm a real ground path; a bootleg ground can show "Correct"
+    - The outlet is definitely properly grounded
+    - The outlet has been verified dead for LOTO
+    - The GFCI is working
+    answer: 0
     explanation: >-
-      Class 2 cable must be supported by the structure (not ceiling tiles, grid wires or other systems'
-      piping) and kept separate from power conductors unless properly reclassified or separated.
-    ref: NFPA 70 (2023) Articles 300 and 725
+      A neutral jumpered to the ground terminal reads "Correct" on a plug-in tester. Doubtful grounds
+      are written up for proper testing.
+    ref: LT3-C03 Lesson 4
   - id: LT3-C03-Q14
     type: single
-    q: >-
-      Why should a power pack for an occupancy sensor be checked for an LED or electronic ballast
-      load rating?
+    q: What should happen when you press TEST on a working GFCI receptacle?
     choices:
-    - LED loads reverse the polarity of the relay
-    - Power packs cannot be used with LED loads at all
-    - LED drivers draw high inrush current that can weld relay contacts not rated for it
-    - LED loads require a higher coil voltage
+    - Nothing visible
+    - The breaker in the panel trips
+    - The GFCI trips and cuts power; pressing RESET restores it
+    - The outlet's voltage doubles
     answer: 2
     explanation: >-
-      Many LED drivers switching on together create high inrush current. Relays must be rated for
-      electronic/LED loads to avoid welded contacts.
+      TEST simulates a ground fault. A working GFCI trips and RESET restores power. A GFCI that does not
+      trip or reset has failed or has no power.
+    ref: LT3-C03 Lesson 4
   - id: LT3-C03-Q15
     type: single
-    q: >-
-      What is the correct cable type for Class 2 control wiring run exposed in a return-air plenum
-      above a ceiling?
+    q: When replacing a GFCI receptacle, where does the incoming power conductor connect?
     choices:
-    - Outdoor-rated direct burial cable
-    - Any CL2 cable
-    - Standard thermostat wire
-    - Plenum-rated cable such as CL2P, or another permitted wiring method
-    answer: 3
+    - To the LOAD terminals
+    - To the LINE terminals
+    - To the green ground screw
+    - To either side; it does not matter
+    answer: 1
     explanation: >-
-      Air-handling spaces require plenum-rated cable (e.g., CL2P) or a wiring method permitted for
-      plenums, because of smoke and flame spread.
-    ref: NFPA 70 (2023) Article 725 and related power-limited circuit articles
-  - id: LT3-C03-Q16
-    type: single
-    q: "A wall-switch motion sensor does nothing at all. Following the company procedure, what is checked first?"
-    choices:
-      - "The time delay setting"
-      - "Whether the fixtures' lamps are the right color"
-      - "A good ground (and neutral, where the device requires it), because many sensing switches need it to power their electronics"
-      - "The breaker panel schedule"
-    answer: 2
-    explanation: "Many motion-sensing switches require a ground or neutral connection to operate. Current listed devices generally require a neutral and must not use the ground as a return path."
-  - id: LT3-C03-Q17
-    type: single
-    q: "In a ceiling sensor system, the power pack has correct line voltage on its input but no 24 VDC on its output to the sensor. What should be replaced?"
-    choices:
-      - "The power pack"
-      - "The sensor"
-      - "The low-voltage cable"
-      - "The fixtures"
-    answer: 0
-    explanation: "A pack that receives line power but sends no low-voltage power has failed. If low voltage reached the sensor and it still didn't switch, the sensor would be replaced instead."
-  - id: LT3-C03-Q18
-    type: single
-    q: "When checking a mechanical time clock, why should you spin the dial through the trippers without using the bypass lever?"
-    choices:
-      - "The bypass lever resets the clock's time"
-      - "To confirm the trippers actually turn the switch on and off; the bypass would hide a bad tripper"
-      - "Spinning with the bypass on damages the motor"
-      - "The bypass lever is only used for photocells"
-    answer: 1
-    explanation: "The test proves the trippers operate the switch mechanism. Using bypass forces the contacts on regardless of the trippers."
-  - id: LT3-C03-Q19
-    type: single
-    q: "A photocell has good line voltage across hot and neutral, but with its window completely covered (and its delay allowed) there is no voltage on the load lead. What is the conclusion?"
-    choices:
-      - "The contactor coil has failed"
-      - "The lights need new lamps"
-      - "Line and load are correct, so nothing is wrong"
-      - "The photocell has failed and should be replaced"
-    answer: 3
-    explanation: "Covering the photocell forces it on. Line in with no load out means the photocell is not switching — replace it."
-  - id: LT3-C03-Q20
-    type: multi
-    q: "Site lights controlled by a photocell cycle on and off at dusk. Which corrective actions are appropriate? (Select all that apply.)"
-    choices:
-      - "Look for nearby light sources shining on the photocell"
-      - "Adjust or add the photocell sleeve (shield) to block the light source"
-      - "Re-orient the photocell window away from the lights it controls, typically facing north"
-      - "Wire the lights to bypass the photocell permanently"
-    answer: [0, 1, 2]
-    explanation: "Self-cycling is caused by light reaching the photocell. Shield it, re-orient it or relocate it; bypassing the control wastes energy and defeats the design."
-  - id: LT3-C03-Q21
-    type: single
-    q: "A new exterior LED fixture with a factory photocell is installed on a circuit already switched by a time clock and contactor. What happens, and what is the company rule?"
-    choices:
-      - "Nothing changes; the photocell is ignored. Leave it."
-      - "The two controls act in series, so the light only runs when both allow it, creating apparent random faults - disconnect the redundant photocell unless told to keep it"
-      - "The photocell overrides the time clock completely; remove the time clock"
-      - "The fixture will strobe; replace the driver"
-    answer: 1
-    explanation: "A second control wired in series makes behavior hard to diagnose. Company policy is to disconnect the factory photocell unless specifically told otherwise, and note it."
-  - id: LT3-C03-Q22
-    type: single
-    q: "You finish an exterior LED upgrade during the day. How do you meet the company rule to check function?"
-    choices:
-      - "Skip it; exterior lights are only checked at night"
-      - "Operate the lights through their control (photocell cover test, time-clock override or HOA by a qualified person); if impossible, note that function was not tested"
-      - "Wire the fixtures to bypass all controls"
-      - "Ask the customer to call if they do not work"
-    answer: 1
-    explanation: "Exterior upgrades must be tested like interior ones. If the controls cannot be found or operated, the work order must say function was not tested."
+      Incoming power goes on LINE. LOAD is used only to feed and protect downstream receptacles, matching
+      the original wiring.
+    ref: LT3-C03 Lessons 1 and 3

@@ -7,7 +7,7 @@ last_reviewed: 2026-11-09
 review_interval_months: 12
 ---
 
-> **DRAFT - pending SME review.** Ballast-bypass conversions change the fixture: follow LT2-C05,
+> **DRAFT - pending SME review.** Ballast-bypass conversions change the fixture: follow LT2-C09,
 > label the fixture, and lock out before you start.
 
 *Toolbox talk (about 5 minutes) - an operations issue from our company's monthly safety meetings,
@@ -27,7 +27,7 @@ and a repair that breaks the customer's standard has to be redone.
 ## How we deal with it
 
 - **Failed HID with no truck-stock fix?** Use an approved LED replacement lamp only where it fits
-  the fixture and the customer allows it, wired per LT2-C05 and labeled. If in doubt, write it up.
+  the fixture and the customer allows it, wired per LT2-C09 and labeled. If in doubt, write it up.
 - **What to document:** measured supply voltage, fixture location on the property, pole type,
   whether a photocell is needed, photos, and the count of matching fixtures.
 - **Lens needed?** Take a precise measurement and a count. For a wrap lens, trace it or bring a
@@ -44,4 +44,4 @@ and a repair that breaks the customer's standard has to be redone.
 ## References
 
 - UL 1598C and manufacturer instructions for LED HID-replacement lamps
-- Program courses: LT1-C05 Light Sources & Fixture Basics; LT2-C05 LED Retrofit Fundamentals
+- Program courses: LT2-C05 Light Sources & Fixture Basics; LT2-C09 LED Retrofit Fundamentals

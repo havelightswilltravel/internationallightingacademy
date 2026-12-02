@@ -71,7 +71,7 @@ over an area where the public drives and walks. The site usually stays open.
   the rear bumper. Cone the whole area and agree on closures with the manager (case study *Bucket Over a
   Store Entrance*).
 - **Loose fixtures left behind.** A loose fixture over a fuel island can fall long after you leave. If
-  you are not certain it is secure, do not leave it (LT2-C12 Lesson 5).
+  you are not certain it is secure, do not leave it (LT2-C03 Lesson 5).
 
 ## Paperwork and photos at close-out
 
@@ -102,7 +102,7 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT2-C12 Project Readiness (Lesson 5, case study 4); LT2-C05 LED Retrofit Fundamentals
-- LT3-C05 Lesson 6 (exterior upgrade rules); LT3-C06 Aerial Work Platforms
+- LT2-C03 Project Readiness (Lesson 5, case study 4); LT2-C09 LED Retrofit Fundamentals
+- LT3-C13 Lesson 6 (exterior upgrade rules); LT2-C02 Aerial Work Platforms
 - Toolbox talks: *Control the Area Below You*, *Meter First - Every Time*
 - Library: *Project Specifics Sheet Template*, *Project Kickoff Checklist*

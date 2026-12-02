@@ -59,4 +59,4 @@ sure nothing is left strobing.)
 ## References
 
 - IEEE 1789 (recommended practices on LED flicker); manufacturer driver data sheets
-- Program courses: LT2-C06 Troubleshooting Methodology; LT3-C01 LED Technology & Drivers
+- Program courses: LT2-C16 Troubleshooting Methodology; LT2-C13 LED Technology & Drivers

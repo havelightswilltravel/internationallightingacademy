@@ -57,4 +57,4 @@ meeting agenda himself so everyone would learn from it. Anyone can stop an unsaf
 
 - NIOSH Revised Lifting Equation (applications manual)
 - OSHA General Duty Clause, Section 5(a)(1) (ergonomic hazards)
-- Program courses: LT1-C01 Orientation & Safety Culture; LT1-C02 Ladders & Fall Protection
+- Program courses: LT1-C02 Orientation & Safety Culture; LT1-C04 Ladders & Fall Protection

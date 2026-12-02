@@ -36,4 +36,4 @@ Saving a minute felt more important than getting a second person.
 
 ## Related training
 
-LT1-C01 Lesson 6; toolbox talk *Lifting, Carrying and Team Lifts*
+LT1-C02 Lesson 6; toolbox talk *Lifting, Carrying and Team Lifts*

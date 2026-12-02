@@ -9,7 +9,7 @@ review_interval_months: 12
 
 > **DRAFT - pending SME review.**
 
-*Company job-type playbook. The field-by-field instructions are in LT5-C06 Lesson 7 and the library's
+*Company job-type playbook. The field-by-field instructions are in LT5-C09 Lesson 7 and the library's
 Exterior Lighting Survey Checklist; this page sets the expectations around them.*
 
 ## What this job is
@@ -61,7 +61,7 @@ from your survey, so a missing field becomes their problem.
 - **Emergency wall packs quoted as standard.** 13 of 20 on one of our jobs (case study *Emergency Wall
   Packs Quoted as Standard*). Check every label or test button.
 - **Missing tenon or mount size.** The most common reason a replacement head arrives and does not fit
-  (LT5-C06 Lesson 7).
+  (LT5-C09 Lesson 7).
 - **Unknown voltage.** New fixtures are destroyed when voltage is assumed (case study *New Fixtures
   Destroyed on Power-Up*). Measure it where you are qualified to, or write "not verified."
 - **Canopy housings that did not match the kit.** Note can sizes and housing condition (case study
@@ -96,8 +96,8 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT5-C06 LED-Era Maintenance & Retrofit/Replacement Planning (Lessons 3, 4 and 7)
-- LT5-C01 Lighting Audits, Project Planning & Estimating
-- LT3-C05 Lesson 6 (replacement write-ups); LT3-C04 Lesson 6 (emergency inspection)
+- LT5-C09 LED-Era Maintenance & Retrofit/Replacement Planning (Lessons 3, 4 and 7)
+- LT5-C04 Lighting Audits, Project Planning & Estimating
+- LT3-C13 Lesson 6 (replacement write-ups); LT3-C12 Lesson 6 (emergency inspection)
 - Library: *Exterior Lighting Survey Checklist*, *Emergency Lighting Inspection Checklist (90-Minute)*,
   *Project Specifics Sheet Template*

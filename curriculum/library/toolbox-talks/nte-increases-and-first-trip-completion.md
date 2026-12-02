@@ -44,4 +44,4 @@ See case study *Two NTE Overruns in Two Days*.
 ## References
 
 - Company work-order and NTE procedures
-- Program courses: LT1-C07 Professionalism, Customer Service & Work Orders
+- Program courses: LT1-C13 Professionalism, Customer Service & Work Orders

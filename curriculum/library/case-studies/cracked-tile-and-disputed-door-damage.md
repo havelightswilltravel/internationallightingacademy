@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Scissor Lifts - Floors, Doors and Chargers*; LT3-C06 Lesson 8.
+**Source:** toolbox talk *Scissor Lifts - Floors, Doors and Chargers*; LT2-C02 Lesson 8.
 
 ## What happened
 
@@ -36,4 +36,4 @@ A slab scissor concentrates a lot of weight (our standard 19-ft slab scissor wei
 
 ## Related training
 
-LT3-C06 Lesson 8; toolbox talk *Scissor Lifts - Floors, Doors and Chargers*
+LT2-C02 Lesson 8; toolbox talk *Scissor Lifts - Floors, Doors and Chargers*

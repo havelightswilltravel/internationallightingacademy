@@ -13,7 +13,7 @@ review_interval_months: 12
 from our company's past project load lists. Those lists were written for real jobs, so treat them as
 **examples of general needs**, not as lists to copy: the goal is that a tech who has worked through
 this guide knows which items to grab to do a job efficiently, without being told. Use it with the
-**Project Specifics Sheet Template** and the **Project Kickoff Checklist**. Taught in LT2-C12 Lesson 6.
+**Project Specifics Sheet Template** and the **Project Kickoff Checklist**. Taught in LT2-C03 Lesson 6.
 Each job playbook (category **Job Playbooks**) has a short load list that points back here.*
 
 ## Full change-outs and retrofits

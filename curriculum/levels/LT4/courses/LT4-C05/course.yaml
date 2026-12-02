@@ -1,208 +1,240 @@
 code: LT4-C05
-title: Advanced Troubleshooting
+title: Networked Lighting Controls
 order: 5
-estimated_hours: 9
-description: >
-  Takes the systematic troubleshooting method from LT2-C06 to the senior level: structured
-  root-cause analysis (fishbone and 5 Whys), capturing intermittent faults with data logging,
-  thermal imaging and controls event logs, diagnosing system-level and controls interactions,
-  and applying these skills through realistic field case studies.
+estimated_hours: 8
+description: |
+  Builds on the standalone controls and dimming systems from LT3 to cover networked lighting control (NLC) systems: wired and wireless mesh architectures, gateways, luminaire-level lighting control, zoning and sequences of operation, step-by-step zone commissioning, and integration with building management systems using BACnet.
 objectives:
-  - Distinguish symptom, direct cause and root cause, and write a specific problem statement.
-  - Use a fishbone diagram and 5 Whys to identify correctable root causes.
-  - Select and safely install data-logging instruments to capture intermittent events.
-  - Use thermal imaging and controls event logs as diagnostic evidence.
-  - Diagnose interactions between control inputs, dimming equipment, sensors and the electrical system.
-  - Document corrective and preventive actions in an RCA report.
-  - "Coach technicians through the company troubleshooting procedures using the 1–4 competency scale, catch common shortcut errors, and write effective electrician referrals"
+- Identify the components of an NLC system and describe wired, DALI-2 and wireless mesh architectures.
+- Explain luminaire-level lighting control (LLLC) and its impact on commissioning.
+- Translate a sequence of operations into zoning and software settings.
+- Commission an NLC zone, including trim, daylight calibration and functional testing.
+- >-
+  Describe BACnet devices, objects and points lists and perform point-to-point verification with a BMS
+  technician.
+- Apply LOTO correctly when software controls can energize equipment.
 lessons:
-  - 01-root-cause-analysis.md
-  - 02-intermittent-faults.md
-  - 03-system-and-controls-interactions.md
-  - 04-case-studies.md
-  - 05-leading-company-troubleshooting-procedures.md
+- 01-nlc-architectures-and-components.md
+- 02-zoning-and-sequences-of-operation.md
+- 03-commissioning-an-nlc-zone.md
+- 04-bms-integration-and-bacnet.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT4-C05-Q01
-      type: single
-      q: A driver in the same fixture has been replaced three times this year. What is the best next step?
-      choices:
-        - Replace the driver again with the same model
-        - Perform a root-cause analysis to determine why the drivers are failing
-        - Replace the entire fixture with an identical one
-        - Tell the customer LEDs are unreliable
-      answer: 1
-      explanation: Repeat failures indicate an unaddressed root cause (heat, voltage, surge, wrong product). Replacing parts without finding the cause guarantees recurrence.
-    - id: LT4-C05-Q02
-      type: single
-      q: Which is the best problem statement for an RCA?
-      choices:
-        - Lights keep failing in the warehouse
-        - The new LEDs are junk
-        - Since the March retrofit, 14 of 120 high-bay drivers in Aisles 20–28 have failed, clustered in June–August; other aisles had 1 failure
-        - Somebody needs to fix the lights
-      answer: 2
-      explanation: A good problem statement states what, where, when, how many and how often, which guides evidence collection.
-    - id: LT4-C05-Q03
-      type: single
-      q: What is the purpose of a fishbone (Ishikawa) diagram in troubleshooting?
-      choices:
-        - To organize possible causes into categories so the team does not fixate on the first idea
-        - To calculate voltage drop
-        - To schedule the repair crew
-        - To document BACnet points
-      answer: 0
-      explanation: A fishbone diagram organizes candidate causes (power, equipment, environment, installation, controls, people/process) for systematic evaluation.
-    - id: LT4-C05-Q04
-      type: single
-      q: Why is parts-swapping a poor method for diagnosing a recurring problem?
-      choices:
-        - It is always slower than testing
-        - Manufacturers prohibit it
-        - It requires a MEWP
-        - It costs money, destroys evidence and rarely identifies the root cause
-      answer: 3
-      explanation: Swapping parts until symptoms stop does not reveal why parts fail and can mask intermittent problems.
-    - id: LT4-C05-Q05
-      type: single
-      q: The "5 Whys" technique is used to?
-      choices:
-        - Interview five occupants
-        - Keep asking why until reaching a cause that, if corrected, prevents recurrence
-        - Test five fixtures in a row
-        - Verify five BACnet points
-      answer: 1
-      explanation: Repeatedly asking why moves from the symptom through contributing causes to a correctable root cause, often a process or specification gap.
-    - id: LT4-C05-Q06
-      type: single
-      q: What is the preferred way to install a clamp-on data logger in a lighting panel?
-      choices:
-        - With the circuit de-energized under LOTO and verified dead, then close covers and re-energize; energized installation only by a qualified person in PPE
-        - Energized by any technician wearing safety glasses
-        - Leave the panel cover off so the logger display can be read
-        - Clip voltage leads onto the bus with the panel energized and no PPE
-      answer: 0
-      explanation: Installing instruments in an energized panel is energized work. De-energized installation under LOTO is preferred; otherwise a qualified person with arc-flash PPE must perform it.
-      ref: NFPA 70E
-    - id: LT4-C05-Q07
-      type: single
-      q: A data logger shows a voltage sag on the lighting circuit at the exact times occupants report flicker. What does this suggest?
-      choices:
-        - The drivers are defective
-        - The occupancy sensor timeout is too short
-        - The cause is upstream – for example, a large load starting on a shared feeder or a supply problem
-        - The CCT is incorrect
-      answer: 2
-      explanation: A sag coinciding with events points upstream of the luminaire. Normal voltage during events would point to the luminaire, driver or controls.
-    - id: LT4-C05-Q08
-      type: multi
-      q: Which statements about thermal imaging for lighting troubleshooting are correct? (Select all that apply.)
-      choices:
-        - Connections should be scanned under load to reveal high resistance
-        - Comparing similar components (e.g., three phases) helps identify abnormal heating
-        - Removing an energized panel cover for scanning requires a qualified person and appropriate PPE, or IR windows
-        - Thermal imaging works best with the circuit de-energized
-      answer: [0, 1, 2]
-      explanation: High-resistance connections heat only when carrying current, so scans are done under load and by qualified persons with PPE or through IR windows.
-    - id: LT4-C05-Q09
-      type: single
-      q: Classroom lights turn on at 2 a.m. The NLC event log shows the commands came from the occupancy sensors, coinciding with HVAC operation. What is the most likely cause?
-      choices:
-        - A failed driver
-        - A schedule set to 2 a.m.
-        - An open neutral
-        - HVAC airflow triggering ultrasonic sensing in sensors configured to turn ON when either technology detects motion
-      answer: 3
-      explanation: Airflow can trigger ultrasonic detection. Requiring both technologies for ON, reducing sensitivity or relocating sensors resolves it.
-    - id: LT4-C05-Q10
-      type: single
-      q: A high-impedance DMM reads 40 V on a switched-off switch leg and the LED fixture glows faintly. What is the best next diagnostic step?
-      choices:
-        - Use the meter's low-impedance (LoZ) function to determine whether it is induced ghost voltage or a real backfeed
-        - Assume it is ghost voltage and start work
-        - Replace the driver
-        - Call the utility
-      answer: 0
-      explanation: A LoZ function loads the circuit so capacitively coupled ghost voltage collapses while real voltage remains. Either way, LOTO and verification are required before work.
-    - id: LT4-C05-Q11
-      type: single
-      q: After a retrofit, lights on different circuits of the same 120/208 V MWBC show different brightness that changes as loads switch. What should you suspect?
-      choices:
-        - Wrong CCT
-        - A loose or open shared neutral
-        - Daylight harvesting
-        - Low CRI
-      answer: 1
-      explanation: Unequal, shifting voltages across MWBC circuits are a classic open/high-resistance neutral symptom.
-    - id: LT4-C05-Q12
-      type: single
-      q: A parking lot circuit trips only after heavy rain. What test is most likely to find the cause?
-      choices:
-        - Footcandle survey
-        - Inrush measurement on a dry day
-        - Insulation-resistance testing of underground segments (drivers disconnected, under LOTO) when wet
-        - Checking the photocell CCT
-      answer: 2
-      explanation: Wet-only trips suggest insulation damage plus water. Test when the condition exists, segment by segment, with drivers disconnected.
-    - id: LT4-C05-Q13
-      type: multi
-      q: Which are good steps when diagnosing a controls interaction problem? (Select all that apply.)
-      choices:
-        - Map every input that can command the luminaires
-        - Compare current settings to the as-commissioned record and check the event log
-        - Disable inputs one at a time with permission, then restore them
-        - Permanently disable all sensors so lights stay on
-      answer: [0, 1, 2]
-      explanation: Mapping inputs, checking logs and settings, and isolating inputs one at a time identify the interaction. Disabling sensors permanently violates energy codes and the design.
-    - id: LT4-C05-Q14
-      type: single
-      q: High-bay drivers near furnaces fail far more often than elsewhere. Temperature logging shows ambient of 55 °C, and the fixtures are rated for 40 °C. What is the root cause most likely to prevent recurrence if corrected?
-      choices:
-        - The drivers are from a bad batch
-        - The circuit is overloaded
-        - The audit and product selection did not account for the high-ambient environment
-        - The occupancy sensors are set wrong
-      answer: 2
-      explanation: The product was not rated for the environment. Correcting both the fixtures (corrective) and the audit process (preventive) prevents recurrence.
-    - id: LT4-C05-Q15
-      type: single
-      q: What distinguishes a corrective action from a preventive action in an RCA?
-      choices:
-        - There is no difference
-        - Corrective actions are done by engineers; preventive actions by technicians
-        - Preventive actions are optional and never documented
-        - Corrective action fixes this instance; preventive action stops the same problem occurring elsewhere or in the future
-      answer: 3
-      explanation: Effective RCA includes both. Fix the current failure and change the process, design or specification that allowed it.
-    - id: LT4-C05-Q16
-      type: single
-      q: "On the company's 1–4 troubleshooting rating scale, what does a rating of 4 mean?"
-      choices:
-        - "I have seen it"
-        - "I understand it"
-        - "I perform it"
-        - "I can teach it"
-      answer: 3
-      explanation: "The scale runs 1 seen it, 2 understand it, 3 perform it, 4 can teach it. Lead techs aim to reach and develop level 4."
-    - id: LT4-C05-Q17
-      type: single
-      q: "A tech replaced an emergency driver in a troffer that was dark on the wall switch. The fixture still won't work on the switch but lights on the test button. What coaching point applies?"
-      choices:
-        - "The test button result shows the emergency side is good; the normal driver or switched feed is the fault"
-        - "The new emergency driver is defective and must be replaced again"
-        - "The fixture needs a 90-minute test before it will work normally"
-        - "The wall switch should be bypassed"
-      answer: 0
-      explanation: "The company test-button logic splits the fixture. Lights on test means the battery side works and the normal side (driver or switched feed) failed."
-    - id: LT4-C05-Q18
-      type: multi
-      q: "Which items belong in a good electrician referral from a lighting technician? (Select all that apply.)"
-      choices:
-        - "Location and circuit identification"
-        - "Readings taken and what was ruled out"
-        - "The safety status the circuit was left in"
-        - "A recommendation to upsize the breaker so it stops tripping"
-      answer: [0, 1, 2]
-      explanation: "Location, readings, ruled-out causes and safety status let the electrician act efficiently. Techs should never recommend upsizing protection to stop trips."
+  - id: LT4-C05-Q01
+    type: single
+    q: >-
+      A wired NLC system uses Cat5e patch cables with RJ-45 connectors between room controllers and wallstations.
+      What should you assume?
+    choices:
+    - It is standard Ethernet and can be plugged into any network switch
+    - >-
+      It is a proprietary low-voltage bus that should not be connected to Ethernet equipment unless the
+      manufacturer says so
+    - It carries line voltage and must be in conduit
+    - It is a DALI bus and is polarity-sensitive
+    answer: 1
+    explanation: >-
+      Many manufacturers use RJ-45/Cat5e for a proprietary data and Class 2 power bus. It looks like Ethernet
+      but is not; connecting it to network switches can damage equipment.
+  - id: LT4-C05-Q02
+    type: single
+    q: What best describes luminaire-level lighting control (LLLC)?
+    choices:
+    - One occupancy sensor controls all luminaires on a floor
+    - Luminaires are switched by a central contactor panel
+    - Each luminaire has its own integrated occupancy sensor, daylight sensor and networked controller
+    - Luminaires are controlled only by time schedule
+    answer: 2
+    explanation: >-
+      LLLC places sensing and networked control in every luminaire, allowing each fixture to respond to
+      its own area. DLC tracks LLLC as a designation on its NLC Qualified Products List.
+    ref: DLC NLC Technical Requirements
+  - id: LT4-C05-Q03
+    type: single
+    q: >-
+      In a wireless mesh lighting network, which devices typically do NOT relay messages for other devices?
+    choices:
+    - Battery-powered wallstations and sensors
+    - Line-powered luminaire controllers
+    - Gateways
+    - Line-powered ceiling sensors
+    answer: 0
+    explanation: >-
+      Battery devices usually sleep to save power and act as end devices that talk only to a nearby powered
+      node; line-powered nodes form the relaying mesh.
+  - id: LT4-C05-Q04
+    type: single
+    q: >-
+      You need to work on the line-voltage terminals of a luminaire controller that the NLC software shows
+      as OFF. What must you do first?
+    choices:
+    - Nothing; the relay is open so the terminals are dead
+    - Put the zone in manual override OFF in the software
+    - Ask the BMS operator to disable schedules
+    - De-energize the circuit at the breaker, apply LOTO and verify absence of voltage live-dead-live
+    answer: 3
+    explanation: >-
+      A controller relay is not a disconnecting means or energy-isolating device. Its input remains energized
+      and contacts can fail closed. LOTO and verification are required.
+    ref: OSHA 29 CFR 1910.333 / 1910.147; NFPA 70E Article 120
+  - id: LT4-C05-Q05
+    type: single
+    q: >-
+      A conference-room occupancy sensor keeps the lights on all day even when the room is empty. The
+      door is usually open to a busy hallway. The most likely cause is?
+    choices:
+    - The driver is failing
+    - The sensor is detecting hallway traffic through the door
+    - The daylight sensor is miscalibrated
+    - The high-end trim is set too low
+    answer: 1
+    explanation: >-
+      Sensors that can see through doorways respond to corridor traffic. Re-aim, mask the lens, reduce
+      sensitivity or relocate the sensor.
+  - id: LT4-C05-Q06
+    type: single
+    q: When setting high-end trim, how should the maximum output level be determined?
+    choices:
+    - Set to 80% on every project
+    - Leave at 100% so occupants never complain
+    - >-
+      Measure illuminance at the task with daylight excluded and reduce output until the design target
+      is met with margin
+    - Match the low-end trim value
+    answer: 2
+    explanation: >-
+      High-end trim (task tuning) should be set using a calibrated meter at the task location so the space
+      meets its target without wasting energy.
+  - id: LT4-C05-Q07
+    type: single
+    q: >-
+      Lights in a daylight zone repeatedly brighten and dim every few minutes on a steady sunny day. What
+      is the most likely issue?
+    choices:
+    - >-
+      The photosensor sees light from the luminaires it controls, or the deadband is too small, causing
+      hunting
+    - The occupancy timeout is too short
+    - The gateway has the wrong time zone
+    - The BACnet device instance is duplicated
+    answer: 0
+    explanation: >-
+      Hunting occurs when a closed-loop sensor responds to its own controlled light or the control deadband
+      is too tight. Re-aim or re-calibrate the sensor and widen the deadband.
+  - id: LT4-C05-Q08
+    type: multi
+    q: Which steps are part of commissioning an NLC zone? (Select all that apply.)
+    choices:
+    - Verify discovered devices match the device schedule and name each device
+    - Functionally test each sequence of operation and record results
+    - Back up or export the configuration and record as-left settings
+    - Skip documentation if all lights turn on
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Commissioning includes discovery, naming, grouping, setting parameters, functional testing and documentation.
+      "The lights turn on" is not commissioning.
+  - id: LT4-C05-Q09
+    type: single
+    q: Which emergency-lighting condition found during NLC commissioning is a life-safety deficiency?
+    choices:
+    - Emergency luminaires named per the project convention
+    - >-
+      Egress luminaires on a dimmed zone that go to full output on loss of normal power through a UL 924
+      device
+    - >-
+      Egress luminaires on a dimmable zone with no UL 924 device, so they can stay dimmed or off during
+      a power failure
+    - Exit signs on an unswitched circuit
+    answer: 2
+    explanation: >-
+      Emergency luminaires that can be dimmed or switched must be forced to full output on loss of normal
+      power by listed equipment (such as a UL 924 device). Without it egress lighting may fail.
+    ref: NEC Article 700; UL 924; NFPA 101
+  - id: LT4-C05-Q10
+    type: single
+    q: In BACnet, what must be unique for every BACnet device on the internetwork?
+    choices:
+    - The object name of each zone
+    - The device instance number
+    - The priority array
+    - The PICS document
+    answer: 1
+    explanation: >-
+      Each BACnet device needs a unique device instance number. Duplicates cause devices to disappear
+      or behave erratically.
+    ref: ASHRAE Standard 135 (BACnet)
+  - id: LT4-C05-Q11
+    type: single
+    q: A zone ON/OFF command point exposed to the BMS would most commonly be which BACnet object type?
+    choices:
+    - Analog Input
+    - Binary Input
+    - Multi-state Input
+    - Binary Value or Binary Output
+    answer: 3
+    explanation: Commandable on/off points are Binary Value or Binary Output objects. Inputs are read-only
+      status.
+  - id: LT4-C05-Q12
+    type: single
+    q: >-
+      After the BMS commands a zone ON, occupants find the wallstations no longer turn the lights off.
+      What should be checked first?
+    choices:
+    - Whether the BMS is writing at a high priority and never relinquishing the command
+    - Whether the drivers are failing
+    - Whether the occupancy sensor lens is dirty
+    - Whether the circuit breaker is undersized
+    answer: 0
+    explanation: >-
+      BACnet uses a 16-level priority array. A command written at a high priority and not relinquished
+      overrides local control indefinitely.
+  - id: LT4-C05-Q13
+    type: multi
+    q: >-
+      Which are good cybersecurity practices when installing NLC gateways on an owner's network? (Select
+      all that apply.)
+    choices:
+    - Change default passwords and store credentials in the approved company system
+    - Connect only to the network/VLAN assigned by the owner's IT department
+    - Install a remote-access tool so the office can reach the system later without telling the owner
+    - Keep firmware updated under the owner's change-control process
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Default credentials, unapproved network connections and unapproved remote access are common attack
+      paths. Coordinate with owner IT.
+  - id: LT4-C05-Q14
+    type: single
+    q: >-
+      A sequence of operations says "manual-ON to 50%, automatic OFF 15 minutes after vacancy." Which
+      sensor mode matches?
+    choices:
+    - Occupancy (auto-ON) mode with 15-minute timeout
+    - Vacancy (manual-ON) mode with 15-minute timeout and wallstation ON level 50%
+    - Daylight-only mode
+    - Schedule-only mode
+    answer: 1
+    explanation: >-
+      Manual-ON with automatic OFF is vacancy mode. The wallstation ON level and timeout are set from
+      the SOO.
+  - id: LT4-C05-Q15
+    type: single
+    q: >-
+      During discovery, two luminaires on the device schedule do not appear in the app. Which is NOT a
+      likely cause?
+    choices:
+    - The devices are unpowered
+    - The devices are out of radio range or beyond the gateway's hop limit
+    - The devices were previously claimed by another network
+    - The high-end trim is set to 85%
+    answer: 3
+    explanation: >-
+      Trim settings do not affect discovery. Missing devices usually point to power, wiring/bus, range,
+      or previous network enrollment problems.

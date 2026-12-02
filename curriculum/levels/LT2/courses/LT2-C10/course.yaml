@@ -1,195 +1,280 @@
 code: LT2-C10
-title: Low-Voltage Lighting Systems
+title: Electrical Fundamentals II
 order: 10
-estimated_hours: 5
-description: >
-  Covers 12 V and 24 V lighting systems: MR16, MR11, PAR36, G4 and GY6.35 lamps and bases;
-  magnetic and electronic transformers, VA ratings, minimum and maximum loading; MLV and ELV
-  dimming; why voltage drop matters far more at low voltage; cable, rail and monorail systems;
-  landscape lighting; remote versus integral transformers; LED MR16 replacements and
-  transformer compatibility; and Class 2 basics. Teaches the company troubleshooting procedure
-  for low-voltage fixtures — lamp continuity, socket condition, line voltage, continuity from
-  socket to transformer, transformer or fixture replacement, and intermittent connections —
-  with lockout, live-dead-live verification and the energized-testing scope rule, plus parts
-  ordering and when to write it up.
+estimated_hours: 7
+description: |
+  Builds on LT1 Electrical Fundamentals I to explain the AC power systems lighting runs on: sine waves and RMS values, single-phase and three-phase wye systems (120/208V and 277/480V), the difference between the neutral and the equipment grounding conductor, and an introduction to power factor and voltage drop — with the field reasoning a technician needs to predict and interpret meter readings.
 objectives:
-  - Identify common low-voltage lamps and bases and select the correct replacement by base, voltage, wattage and beam
-  - Compare magnetic and electronic transformers and read a transformer label (VA, min/max load, dimming, Class 2)
-  - Load a transformer correctly and explain and reduce voltage drop on 12 V systems
-  - Match dimmers to transformer type (MLV vs ELV) and resolve LED MR16 compatibility problems
-  - Troubleshoot a low-voltage fixture using the company procedure with lockout and de-energized checks first
-  - Record the details needed to order lamps, transformers and fixtures and recognize write-up conditions
+- Describe the AC sine wave and relate peak, RMS and frequency for U.S. systems
+- Explain why true-RMS meters are needed for electronic lighting loads
+- >-
+  Predict line-to-line, line-to-neutral and line-to-ground voltages on 120/240V, 208Y/120V and 480Y/277V
+  systems
+- >-
+  Distinguish the grounded (neutral) conductor from the equipment grounding conductor and explain where
+  they are bonded
+- Calculate fixture current using power factor and estimate voltage drop on a lighting branch circuit
+- >-
+  Explain how coils, capacitors and transformers work in ballasts, contactors, power packs and sign and
+  low-voltage transformers, and apply primary-then-secondary troubleshooting logic
 lessons:
-  - 01-low-voltage-systems-lamps-and-transformers.md
-  - 02-loading-voltage-drop-and-dimming.md
-  - 03-led-replacements-and-class-2-basics.md
-  - 04-troubleshooting-low-voltage-fixtures.md
+- 01-ac-waveforms.md
+- 02-single-and-three-phase-systems.md
+- 03-neutral-vs-equipment-ground.md
+- 04-power-factor-and-voltage-drop.md
+- 05-coils-capacitors-and-transformers.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT2-C10-Q01
-      type: single
-      q: Which base does a standard MR16 lamp use?
-      choices:
-        - GY6.35
-        - G4
-        - GU5.3 (or GX5.3)
-        - E26
-      answer: 2
-      explanation: MR16 lamps use a 5.3 mm bi-pin base (GU5.3 or GX5.3). G4 and GY6.35 are capsule bases; E26 is a medium screw base.
-      ref: LT2-C10 Lesson 1
-    - id: LT2-C10-Q02
-      type: single
-      q: A 300 W load runs at 12 V. Approximately how much current flows on the secondary?
-      choices:
-        - 2.5 A
-        - 25 A
-        - 12 A
-        - 250 A
-      answer: 1
-      explanation: I = P ÷ V = 300 ÷ 12 = 25 A — about ten times the current of the same load at 120 V.
-      ref: LT2-C10 Lesson 1
-    - id: LT2-C10-Q03
-      type: single
-      q: Why does voltage drop matter more in a 12 V system than a 120 V system?
-      choices:
-        - Low-voltage cable has no resistance
-        - Low-voltage systems use DC only
-        - Transformers add voltage drop
-        - The current is about ten times higher for the same load, and each volt lost is a larger percentage of the supply
-      answer: 3
-      explanation: Higher current means more drop in the same cable, and a 1 V loss is about 8% of 12 V but under 1% of 120 V.
-      ref: LT2-C10 Lesson 2
-    - id: LT2-C10-Q04
-      type: single
-      q: What type of dimmer is normally used with a magnetic low-voltage transformer?
-      choices:
-        - MLV (magnetic low-voltage) dimmer
-        - ELV (electronic low-voltage) dimmer only
-        - 0–10 V dimmer
-        - No dimmer can be used
-      answer: 0
-      explanation: Magnetic transformers are inductive loads and need an MLV-rated dimmer. Electronic transformers usually need ELV (reverse-phase) dimmers.
-      ref: LT2-C10 Lesson 2
-    - id: LT2-C10-Q05
-      type: single
-      q: Six 50 W halogen MR16 lamps were replaced with six 6 W LED MR16s on a 60–150 W electronic transformer. The lamps now flicker. What is the most likely cause?
-      choices:
-        - The LED lamps are too bright
-        - The total load (36 W) is below the transformer's minimum load
-        - The transformer is overloaded
-        - The lamps are the wrong beam angle
-      answer: 1
-      explanation: Electronic transformers often have a minimum load. 6 × 6 W = 36 W is below 60 W, causing flicker or failure to start.
-      ref: LT2-C10 Lesson 3
-    - id: LT2-C10-Q06
-      type: single
-      q: What is the maximum total lamp wattage on a 150 VA transformer, and what is a practical loading target?
-      choices:
-        - 300 W maximum; 150 W target
-        - 100 W maximum; 75 W target
-        - 150 W maximum; about 120 W target
-        - Unlimited if the cable is large
-      answer: 2
-      explanation: Lamp watts must not exceed VA; a practical target is about 75–80% of rating for life and headroom.
-      ref: LT2-C10 Lesson 2
-    - id: LT2-C10-Q07
-      type: single
-      q: According to the company procedure, what is the first check on a low-voltage fixture that will not light?
-      choices:
-        - Replace the transformer
-        - Replace the fixture
-        - Test continuity between the socket and the transformer
-        - Check lamp continuity
-      answer: 3
-      explanation: "The company procedure starts with lamp continuity, then socket condition, then line voltage, then continuity from socket to transformer. Qualified persons only: check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live."
-      ref: Company Master Troubleshooting Guide — Low voltage lighting systems
-    - id: LT2-C10-Q08
-      type: single
-      q: The company procedure calls for testing line voltage across hot and neutral. How should a non-qualified lighting technician handle this step?
-      choices:
-        - Use indirect evidence (other loads on the circuit work, breaker and switch on), then lock out and continue de-energized, or have a qualified person take the reading
-        - Open the panel and measure at the breaker
-        - Touch the conductors with a non-contact tester and treat a silent tester as proof the circuit is dead
-        - Skip it and replace the transformer
-      answer: 0
-      explanation: Measuring line voltage is energized diagnostic work for qualified persons under NFPA 70E. Others use indirect evidence and de-energized tests. A non-contact tester never proves absence of voltage.
-      ref: LT2-C10 Lesson 4
-    - id: LT2-C10-Q09
-      type: single
-      q: You have a good lamp, a good socket, continuity from socket to transformer, and line voltage at the primary. What does the company procedure say to do?
-      choices:
-        - Replace the socket
-        - Replace the transformer or the fixture
-        - Replace the lamp again
-        - Add a second transformer
-      answer: 1
-      explanation: With lamp, socket, wiring and supply proven good, the transformer is the failed part — replace it, or the fixture if the transformer is integral and not available.
-      ref: Company Master Troubleshooting Guide — Low voltage lighting systems
-    - id: LT2-C10-Q10
-      type: single
-      q: A low-voltage fixture works intermittently. You find no connection issues, and no parts were replaced to get it working. What does the company procedure call for?
-      choices:
-        - Leave it and close the call
-        - Replace the lamp with a higher wattage
-        - Replace the fixture
-        - Reset the breaker
-      answer: 2
-      explanation: Intermittent problems are usually internal connections. If none can be found and no part fixed it, replace the fixture.
-      ref: Company Master Troubleshooting Guide — Low voltage lighting systems
-    - id: LT2-C10-Q11
-      type: single
-      q: A remote transformer's lights go off, stay off for several minutes, then come back on. What should you check before replacing the transformer?
-      choices:
-        - The lamp beam angle
-        - The lamp color temperature
-        - Whether the dimmer is a 3-way
-        - Total load vs VA rating and heat around the transformer (thermal protector tripping)
-      answer: 3
-      explanation: Cycling is the classic sign of a thermal protector responding to overload or poor ventilation. The transformer may be protecting itself correctly.
-      ref: LT2-C10 Lesson 4
-    - id: LT2-C10-Q12
-      type: single
-      q: Which statement about Class 2 low-voltage lighting is correct?
-      choices:
-        - The primary side of a Class 2 transformer is still a line-voltage circuit
-        - Any 12 V transformer is Class 2
-        - Class 2 conductors may share a box with line-voltage conductors without separation
-        - A 600 VA single-output 12 V transformer is Class 2
-      answer: 0
-      explanation: Class 2 describes a limited-energy output from a listed Class 2 source. The primary is line voltage, and large single-output transformers are not Class 2.
-      ref: LT2-C10 Lesson 3
-    - id: LT2-C10-Q13
-      type: multi
-      q: Which actions reduce excessive voltage drop on a 12 V cable system? (Select all that apply.)
-      choices:
-        - Use heavier (lower AWG number) cable
-        - Split the load into multiple shorter home runs
-        - Add more lamps to the end of the run
-        - Tighten and seal corroded connections
-      answer: [0, 1, 3]
-      explanation: Heavier cable, shorter split runs and good connections reduce drop. Adding more lamps increases current and drop.
-      ref: LT2-C10 Lesson 2
-    - id: LT2-C10-Q14
-      type: multi
-      q: When ordering a replacement low-voltage transformer, which details must match? (Select all that apply.)
-      choices:
-        - Magnetic or electronic type and dimming method
-        - VA rating and minimum/maximum load
-        - Output voltage (12 V or 24 V) and Class 2 rating if required
-        - The color of the lamp's reflector
-      answer: [0, 1, 2]
-      explanation: Type, dimming, VA and load range, output voltage and Class 2 status determine compatibility. Reflector color does not.
-      ref: LT2-C10 Lesson 3
-    - id: LT2-C10-Q15
-      type: single
-      q: Why should halogen G4 and GY6.35 capsules not be handled with bare fingers?
-      choices:
-        - They carry line voltage
-        - Skin oils on the quartz create hot spots that shorten lamp life
-        - They are magnetic
-        - It changes the beam angle
-      answer: 1
-      explanation: Oils on the quartz envelope cause hot spots and early failure. Handle with a clean cloth or gloves.
-      ref: LT2-C10 Lesson 1
+  - id: LT2-C10-Q01
+    type: single
+    q: A circuit is described as "277 volts." What does the 277 V value represent?
+    choices:
+    - The peak voltage of the sine wave
+    - The RMS (effective) voltage
+    - The peak-to-peak voltage
+    - The average voltage over a half cycle
+    answer: 1
+    explanation: Named AC voltages are RMS values. A 277 V circuit actually peaks at about 277 × 1.414
+      ≈ 392 V.
+  - id: LT2-C10-Q02
+    type: single
+    q: What is the approximate peak voltage of a 120 V RMS sine wave?
+    choices:
+    - 85 V
+    - 120 V
+    - 208 V
+    - 170 V
+    answer: 3
+    explanation: Peak = RMS × 1.414, so 120 × 1.414 ≈ 170 V.
+  - id: LT2-C10-Q03
+    type: single
+    q: On a 480Y/277V three-phase system, what voltage should you read between phase A and phase C?
+    choices:
+    - About 480 V
+    - About 277 V
+    - About 240 V
+    - About 554 V
+    answer: 0
+    explanation: Line-to-line voltage on a wye system is the line-to-neutral voltage × 1.732. 277 × 1.732
+      ≈ 480 V.
+  - id: LT2-C10-Q04
+    type: single
+    q: On a 208Y/120V panel, what voltage should you read from phase B to the neutral?
+    choices:
+    - 208 V
+    - 104 V
+    - 120 V
+    - 240 V
+    answer: 2
+    explanation: Each phase of a 208Y/120V wye system measures 120 V to neutral and 208 V phase-to-phase.
+  - id: LT2-C10-Q05
+    type: single
+    q: Why do most commercial buildings run fluorescent and LED lighting at 277 V rather than 120 V?
+    choices:
+    - 277 V lamps produce more lumens per watt than 120 V lamps
+    - >-
+      Higher voltage means less current for the same load, allowing longer runs, smaller conductors and
+      less voltage drop
+    - The NEC prohibits 120 V lighting in commercial buildings
+    - 277 V circuits do not require an equipment grounding conductor
+    answer: 1
+    explanation: >-
+      For the same wattage, current falls as voltage rises, which reduces conductor size, voltage drop
+      and the number of circuits needed.
+  - id: LT2-C10-Q06
+    type: single
+    q: Which statement about the neutral (grounded conductor) is correct?
+    choices:
+    - It carries current only during a ground fault
+    - It may be connected to the fixture housing to improve grounding
+    - It carries normal load current and can be energized relative to ground
+    - It is bonded to the equipment ground at every junction box
+    answer: 2
+    explanation: >-
+      The neutral is the normal return path for load current. Opening an energized neutral can put a worker
+      in series with the load. It is bonded to ground only at the service or separately derived system.
+    ref: NFPA 70 (2023) Article 250
+  - id: LT2-C10-Q07
+    type: single
+    q: Where are the neutral and the equipment grounding system intentionally bonded together?
+    choices:
+    - >-
+      At the service disconnect (main bonding jumper) or at a separately derived system such as a transformer
+    - At every subpanel
+    - At each luminaire
+    - At the last junction box on each branch circuit
+    answer: 0
+    explanation: >-
+      Bonding downstream of the service or separately derived system creates parallel paths for neutral
+      current on grounding conductors and metal parts (objectionable current).
+    ref: NFPA 70 (2023) Article 250
+  - id: LT2-C10-Q08
+    type: single
+    q: What is the main job of the equipment grounding conductor (EGC)?
+    choices:
+    - To carry the return current from the ballast or driver
+    - To drain static electricity from lamps
+    - To provide a reference for dimming control signals
+    - >-
+      To provide a low-impedance fault path so the overcurrent device trips quickly and metal parts stay
+      near ground potential
+    answer: 3
+    explanation: >-
+      The EGC carries current only during a fault, returning it to the source so the breaker opens quickly.
+      Earth alone has too much resistance to do this.
+    ref: NFPA 70 (2023) Article 250
+  - id: LT2-C10-Q09
+    type: single
+    q: A fixture draws 0.40 A at 120 V and its real power is 38 W. What is its approximate power factor?
+    choices:
+    - 0.48
+    - 0.79
+    - 0.95
+    - 1.26
+    answer: 1
+    explanation: Apparent power = 120 × 0.40 = 48 VA. PF = W ÷ VA = 38 ÷ 48 ≈ 0.79.
+  - id: LT2-C10-Q10
+    type: single
+    q: >-
+      Under the NEC, lighting that is expected to operate for 3 hours or more is considered what kind
+      of load, and what is the practical loading limit on a standard 20 A breaker?
+    choices:
+    - Continuous load; about 16 A
+    - Intermittent load; 20 A
+    - Continuous load; 20 A
+    - Noncontinuous load; about 18 A
+    answer: 0
+    explanation: >-
+      Continuous loads (3 hours or more) on a standard breaker are generally limited to 80% of its rating
+      — 16 A on a 20 A breaker — because the circuit is sized at 125% of the continuous load.
+    ref: NFPA 70 (2023) Article 210
+  - id: LT2-C10-Q11
+    type: single
+    q: >-
+      The NEC informational note on voltage drop recommends a maximum of what percentage on a branch circuit
+      to the farthest outlet?
+    choices:
+    - 1%
+    - 3%
+    - 5%
+    - 10%
+    answer: 1
+    explanation: >-
+      The informational note recommends 3% for the branch circuit and 5% total for feeder plus branch.
+      It is a recommendation, though specifications and energy codes may make it mandatory.
+    ref: NFPA 70 (2023) Article 210 informational note
+  - id: LT2-C10-Q12
+    type: single
+    q: >-
+      Using VD = 2 × K × I × L ÷ CM with K = 12.9, what is the voltage drop on a 12 AWG copper (6,530
+      cmil) circuit carrying 10 A for 200 ft one way?
+    choices:
+    - About 3.9 V
+    - About 15.8 V
+    - About 7.9 V
+    - About 12.0 V
+    answer: 2
+    explanation: VD = (2 × 12.9 × 10 × 200) ÷ 6,530 = 51,600 ÷ 6,530 ≈ 7.9 V.
+  - id: LT2-C10-Q13
+    type: multi
+    q: >-
+      Which of the following are common symptoms of excessive voltage drop on a lighting circuit? (Select
+      all that apply.)
+    choices:
+    - HID or fluorescent lamps slow to start, especially when cold
+    - LED drivers flickering or dropping out at the end of a long run
+    - A breaker that will not reset at all
+    - Noticeably lower voltage at the farthest fixture than at the panel when loaded
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Voltage drop starves loads at the end of a run, causing hard starting and driver dropout. A breaker
+      that will not reset points to a fault or overload, not voltage drop.
+  - id: LT2-C10-Q14
+    type: multi
+    q: Which statements about LED drivers and electronic ballasts are true? (Select all that apply.)
+    choices:
+    - They always have a power factor of exactly 1.0
+    - They are nonlinear loads that draw distorted current
+    - An average-responding meter may read their current inaccurately; a true-RMS meter should be used
+    - Their harmonic currents can add up on the neutral of a three-phase system
+    answer:
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Electronic lighting loads are nonlinear, need true-RMS measurement, and can produce neutral currents
+      from triplen harmonics. Power factor varies by product; many are high-PF (≥0.9) but none is guaranteed
+      1.0.
+  - id: LT2-C10-Q15
+    type: single
+    q: >-
+      While testing at a fixture far from the panel with the circuit loaded, you read 277 V hot-to-neutral
+      but nearly 0 V hot-to-ground. What does this most likely indicate?
+    choices:
+    - Normal operation
+    - Excessive voltage drop on the neutral
+    - A missing or open equipment grounding conductor, which must be reported
+    - A neutral-to-ground bond at the service
+    answer: 2
+    explanation: >-
+      Hot-to-ground should read about the same as hot-to-neutral on a wye system. Near 0 V hot-to-ground
+      means the EGC path is missing or open — a shock hazard because faults will not clear.
+  - id: LT2-C10-Q16
+    type: single
+    q: A de-energized contactor coil reads OL (open) on the ohms range. What does this indicate?
+    choices:
+    - The coil is normal
+    - The coil has a broken (open) winding
+    - The coil is shorted
+    - The contacts are welded
+    answer: 1
+    explanation: A healthy coil reads a low resistance. OL means the winding is broken and the coil cannot
+      pull in.
+  - id: LT2-C10-Q17
+    type: single
+    q: Which replacement is acceptable for a failed HID ballast capacitor marked 24 µF 280 VAC?
+    choices:
+    - 30 µF 280 VAC, to make the lamp brighter
+    - 24 µF 240 VAC
+    - 24 µF 400 VAC
+    - Any capacitor that physically fits
+    answer: 2
+    explanation: >-
+      Use the same microfarad value and an equal or higher voltage rating. Changing the µF value changes
+      lamp operation; a lower voltage rating can fail.
+  - id: LT2-C10-Q18
+    type: single
+    q: >-
+      An LED sign power supply reads 0 V on its output with all modules disconnected, but correct input
+      voltage. What should you conclude first?
+    choices:
+    - >-
+      Many electronic supplies cut out with no load; reconnect the load and check secondary connections
+      before condemning it
+    - The power supply has definitely failed
+    - The input breaker is off
+    - The modules are shorted
+    answer: 0
+    explanation: >-
+      Many electronic supplies have protective cut-outs and show no output unloaded or with poor secondary
+      connections. Test under load after checking connections.
+  - id: LT2-C10-Q19
+    type: multi
+    q: Which are true of capacitors in lighting equipment? (Select all that apply.)
+    choices:
+    - They can hold a dangerous charge after power is removed
+    - They are tested de-energized on the meter's capacitance range
+    - A bulged or leaking case means the capacitor should be replaced
+    - Bleed resistors always discharge them, so verification is unnecessary
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Capacitors store charge and bleed resistors can fail — discharge and verify 0 V. Physical damage
+      is a clear replacement indicator.

@@ -1,192 +1,267 @@
 code: LT4-C06
-title: The NEC for Lighting Work
+title: Refrigerated Case Lighting
 order: 6
-estimated_hours: 9
-description: >
-  Teaches senior lighting technicians to navigate the National Electrical Code (NFPA 70, 2023
-  edition as the reference; the AHJ-adopted edition governs) and apply the articles that matter
-  most for lighting: code structure and language, Article 410 luminaires, Article 404 switches,
-  Article 411 low-voltage lighting, Article 225 outside branch circuits, underground wiring in
-  300.5, Article 250 grounding basics for poles and luminaires, Article 600 signs, and Article
-  700 emergency systems.
+estimated_hours: 6
+description: >-
+  Lighting in grocery and convenience-store refrigerated display cases: reach-in door, open multideck,
+  island and deli/service cases; how defrost cycles affect the lights; the components of case lighting
+  including remote ballasts and drivers, harnesses, sockets, tube guards and distribution blocks; cold-temperature
+  ratings and LED door-mullion retrofits; and the company's step-by-step case lighting troubleshooting
+  procedure, including when to stop rather than break refrigeration seals. Also covers food safety, customer
+  etiquette and documentation in occupied stores.
 objectives:
-  - Explain the arrangement of the NEC and how Chapters 5–7 modify Chapters 1–4.
-  - Distinguish mandatory rules, permissive rules, exceptions and informational notes.
-  - Locate and apply Article 410 requirements for listing, locations, closets, support, recessed luminaires and disconnects.
-  - Apply Article 404 rules for switching, neutrals at switch locations, device ratings and voltage between adjacent devices, and Article 411 limits.
-  - Apply Article 225, 300.5 and 250 requirements to outdoor and pole lighting, including the role of the EGC.
-  - Identify Article 600 sign requirements and the Article 700 emergency-system rules that lighting work must preserve.
+- >-
+  Identify reach-in, open multideck, island/coffin and deli/service cases and where each keeps its lighting
+- >-
+  Recognize a defrost cycle and apply the company rule to mark the location and return in about 30 minutes
+- >-
+  Name each case lighting component (case, lamps, sockets, ballasts, wire harness, reflectors, tube guards,
+  lenses, distribution block) and describe how it fails
+- >-
+  Select a correct remote-rated, cold-temperature ballast or driver and identify LED door-mullion retrofit
+  parts
+- >-
+  Troubleshoot a case lighting outage in the company's order under LOTO, repairing the harness only when
+  no refrigeration seals must be broken
+- Work in an occupied store following food-safety, glass and customer etiquette practices
+- >-
+  Escalate seal-breaking work to a case specialist and unexplained voltage problems to an electrician,
+  and document the call
 lessons:
-  - 01-navigating-the-code-book.md
-  - 02-article-410-luminaires.md
-  - 03-articles-404-and-411.md
-  - 04-articles-225-and-250-outdoor-lighting.md
-  - 05-articles-600-and-700.md
+- 01-refrigerated-cases-and-defrost.md
+- 02-case-lighting-components.md
+- 03-troubleshooting-case-lighting.md
+- 04-working-in-occupied-stores.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT4-C06-Q01
-      type: single
-      q: Which edition of the NEC governs an installation?
-      choices:
-        - The most recently published edition
-        - The edition adopted by the local authority having jurisdiction, with any local amendments
-        - The edition the technician learned in training
-        - The edition printed on the luminaire's listing label
-      answer: 1
-      explanation: The NEC is enforced as adopted by the AHJ. Editions and section numbers change every three years, and jurisdictions adopt on their own schedules.
-      ref: NEC Article 90
-    - id: LT4-C06-Q02
-      type: single
-      q: How do Chapters 5, 6 and 7 of the NEC relate to Chapters 1 through 4?
-      choices:
-        - They replace Chapters 1–4 entirely
-        - They apply only to dwellings
-        - They supplement or modify the general rules of Chapters 1–4 for special occupancies, equipment and conditions
-        - They are informative and not enforceable
-      answer: 2
-      explanation: Per Article 90, Chapters 1–4 apply generally; Chapters 5–7 supplement or modify them for special situations such as signs (600) and emergency systems (700).
-      ref: NEC 90.3
-    - id: LT4-C06-Q03
-      type: single
-      q: An NEC Informational Note recommends limiting voltage drop to 3% on a branch circuit. What is its status?
-      choices:
-        - Explanatory and not an enforceable requirement of the NEC (though a specification may make it mandatory)
-        - A mandatory requirement equivalent to "shall"
-        - A permissive rule meaning "shall be permitted"
-        - Enforceable only on exterior circuits
-      answer: 0
-      explanation: Informational notes are explanatory material and not enforceable requirements of the code. Specifications or other codes can make such limits mandatory.
-    - id: LT4-C06-Q04
-      type: single
-      q: What is the minimum clearance required between a non-Type IC recessed luminaire and thermal insulation?
-      choices:
-        - 1/2 in
-        - 6 in
-        - 12 in
-        - 3 in
-      answer: 3
-      explanation: Non-Type IC recessed luminaires must be at least 3 in (75 mm) from thermal insulation and 1/2 in (13 mm) from combustible materials except at points of support.
-      ref: NEC 410.116
-    - id: LT4-C06-Q05
-      type: single
-      q: How must a troffer installed in a suspended ceiling be secured?
-      choices:
-        - Laid in the grid; its weight holds it in place
-        - Securely fastened to the ceiling framing members by mechanical means such as bolts, screws, rivets or listed clips
-        - Supported only by the fixture whip
-        - Taped to the ceiling tile
-      answer: 1
-      explanation: Luminaires in suspended ceilings must be mechanically fastened to securely installed framing members.
-      ref: NEC 410.36(B)
-    - id: LT4-C06-Q06
-      type: multi
-      q: Which items are NOT permitted within the bathtub and shower zone (3 ft horizontally, 8 ft vertically from the tub rim or shower threshold)? (Select all that apply.)
-      choices:
-        - Pendant luminaires
-        - Lighting track
-        - Cord-connected luminaires
-        - A recessed luminaire listed for damp locations (wet if subject to shower spray)
-      answer: [0, 1, 2]
-      explanation: Pendants, track, cord-connected and cord/chain/cable-suspended luminaires and ceiling fans are prohibited in the zone. Luminaires listed for damp (or wet where subject to spray) locations are permitted.
-      ref: NEC 410.10(D)
-    - id: LT4-C06-Q07
-      type: single
-      q: A fluorescent luminaire with a field-serviceable ballast in a commercial building is supplied by a multiwire branch circuit. What must its disconnecting means do?
-      choices:
-        - Open only the ungrounded conductor
-        - Open only the grounded conductor
-        - Simultaneously open all supply conductors, including the grounded conductor
-        - No disconnect is required on MWBCs
-      answer: 2
-      explanation: For ballasted luminaires on MWBCs, the disconnecting means must simultaneously break all supply conductors including the grounded conductor.
-      ref: NEC 410.130(G)
-    - id: LT4-C06-Q08
-      type: single
-      q: Two 277 V switches fed from different phases of a 480Y/277 V system are to be installed in the same two-gang box. What is required?
-      choices:
-        - Identified barriers between the devices, because the voltage between them exceeds 300 V
-        - Nothing; both are 277 V switches
-        - The switches must be on separate circuit breakers
-        - The box must be nonmetallic
-      answer: 0
-      explanation: Switches on different phases of 480Y/277 V have 480 V between them. Devices ganged with more than 300 V between adjacent devices require identified, securely installed barriers.
-      ref: NEC 404.8(B)
-    - id: LT4-C06-Q09
-      type: single
-      q: Why does the NEC generally require a grounded (neutral) conductor at switch locations that control lighting?
-      choices:
-        - To allow the neutral to be switched
-        - So electronic control devices such as occupancy sensors can be powered without using the equipment grounding conductor
-        - To reduce voltage drop
-        - To provide a backup equipment ground
-      answer: 1
-      explanation: Electronic switches need a power return. The neutral at the switch avoids placing current on the EGC, which listed electronic lighting control switches must not do.
-      ref: NEC 404.2(C), 404.22
-    - id: LT4-C06-Q10
-      type: single
-      q: A general-use dimmer switch not otherwise listed for other loads may be used to control?
-      choices:
-        - Any LED luminaire
-        - Fluorescent ballasts
-        - Receptacle outlets
-        - Permanently installed incandescent luminaires only
-      answer: 3
-      explanation: General-use dimmers are limited to permanently installed incandescent luminaires unless listed for other loads and installed accordingly. Use dimmers listed and compatible for LED loads.
-      ref: NEC 404.14(E)
-    - id: LT4-C06-Q11
-      type: single
-      q: Article 411 low-voltage lighting systems operate at not more than?
-      choices:
-        - 50 V AC or 120 V DC
-        - 30 V AC or 60 V DC
-        - 12 V AC only
-        - 120 V AC
-      answer: 1
-      explanation: Article 411 covers lighting systems operating at not more than 30 V AC or 60 V DC; systems must be listed or assembled from listed parts.
-      ref: NEC Article 411
-    - id: LT4-C06-Q12
-      type: single
-      q: A parking-lot pole has a ground rod at its base but no equipment grounding conductor in the circuit. Why is this unacceptable?
-      choices:
-        - Ground rods are prohibited at poles
-        - The rod must be copper-clad
-        - The earth is not an effective ground-fault current path, so a fault may not trip the breaker and the pole can remain energized
-        - The rod should be connected to the neutral instead
-      answer: 2
-      explanation: An effective ground-fault current path requires an EGC back to the source. A ground rod is permitted only as an auxiliary electrode and cannot serve as the sole EGC.
-      ref: NEC 250.4(A)(5), 250.54
-    - id: LT4-C06-Q13
-      type: single
-      q: What is the minimum burial depth for underground lighting circuits under a parking lot, regardless of wiring method?
-      choices:
-        - 24 in
-        - 6 in
-        - 12 in
-        - 18 in
-      answer: 0
-      explanation: Table 300.5 requires 24 in minimum cover in or under streets, highways, roads, alleys, driveways and parking lots for all listed wiring methods.
-      ref: NEC Table 300.5
-    - id: LT4-C06-Q14
-      type: multi
-      q: Which are requirements of Article 600 for electric signs? (Select all that apply.)
-      choices:
-        - Signs and retrofit kits must be listed
-        - A sign retrofitted with a field-installed kit must be marked to indicate the modification
-        - Each sign must have a disconnect within sight or capable of being locked in the open position
-        - Sign circuits must be connected to the emergency system
-      answer: [0, 1, 2]
-      explanation: Article 600 requires listing, retrofit marking and an accessible disconnect within sight (or lockable). Signs are not connected to emergency systems by default.
-      ref: NEC 600.3, 600.4, 600.6
-    - id: LT4-C06-Q15
-      type: single
-      q: During a retrofit, the crew wants to pull normal-power lighting conductors into an existing emergency lighting raceway. What does Article 700 say?
-      choices:
-        - It is permitted if the conductors are a different color
-        - It is permitted if the raceway has spare fill capacity
-        - It is permitted if the circuits are on the same phase
-        - Emergency wiring must be kept entirely independent of other wiring, except in specifically permitted locations
-      answer: 3
-      explanation: Emergency circuit wiring must be kept independent and not share raceways, cables, boxes or cabinets with normal wiring except where specifically permitted (such as transfer equipment or dual-supply luminaires).
-      ref: NEC 700.10(B)
+  - id: LT4-C06-Q01
+    type: single
+    q: >-
+      A full lineup of frozen-food reach-in cases is dark, and the case controller shows "DEF." What does
+      the company procedure say to do?
+    choices:
+    - Replace the ballasts in each case
+    - Mark the location and come back in about half an hour
+    - Reset the case breakers
+    - Turn the defrost off at the controller
+    answer: 1
+    explanation: >-
+      Defrost cycles can turn case lights off. Mark the location and return in about 30 minutes; never
+      change refrigeration settings.
+  - id: LT4-C06-Q02
+    type: single
+    q: Why is a case in defrost NOT a safe condition for working on lighting wiring?
+    choices:
+    - Defrost makes the case too cold to work in
+    - Defrost always turns the lighting circuit on
+    - >-
+      The controller can restore power to lights, heaters and fans at any moment; only LOTO with verification
+      makes it safe
+    - Defrost doubles the circuit voltage
+    answer: 2
+    explanation: >-
+      Controllers switch loads on schedule. Switches and defrost are not lockouts; lock out the breaker
+      and verify absence of voltage live-dead-live.
+    ref: OSHA 29 CFR 1910.147
+  - id: LT4-C06-Q03
+    type: single
+    q: On a glass-door reach-in freezer, where are the lights most commonly mounted?
+    choices:
+    - On the door mullions between doors
+    - Under the kick plate
+    - Behind the evaporator coil
+    - On the store ceiling only
+    answer: 0
+    explanation: >-
+      Reach-in cases light the shelves from vertical lamps or LED strips on the mullions, sometimes with
+      a top canopy light.
+  - id: LT4-C06-Q04
+    type: single
+    q: What is the main purpose of a tube guard on a case lamp?
+    choices:
+    - To increase light output
+    - To dim the lamp during defrost
+    - To act as the lamp holder
+    - To contain glass if the lamp breaks and help protect the lamp from cold
+    answer: 3
+    explanation: >-
+      Tube guards are shatter-resistant sleeves; they protect food from glass and also help the lamp operate
+      in the cold.
+  - id: LT4-C06-Q05
+    type: single
+    q: >-
+      You find a case ballast mounted in the canopy several feet from the lamps it powers. What must its
+      replacement be?
+    choices:
+    - Any ballast with the same input voltage
+    - The correct remote-rated ballast for the lamp application, with a suitable starting temperature
+    - An LED driver of any wattage
+    - A ballast with a higher wattage than the original
+    answer: 1
+    explanation: >-
+      The company procedure says to replace with the correct remote ballast for the lamp application.
+      Remote rating, lamp type/count and cold-starting temperature all matter.
+  - id: LT4-C06-Q06
+    type: single
+    q: Per the company procedure, after checking switches and ruling out defrost, what is the next check?
+    choices:
+    - Wiring harness continuity
+    - Remote ballast replacement
+    - The lamps
+    - Line voltage at the breaker panel
+    answer: 2
+    explanation: 'Order: switches, defrost, lamps, sockets, ballast, harness. Start with the easy, likely
+      items.'
+  - id: LT4-C06-Q07
+    type: single
+    q: >-
+      You have replaced the ballast but the case is still dark. Harness continuity testing shows an open
+      wire that runs inside a foam-insulated mullion. Replacing it would require breaking the case seals.
+      What do you do?
+    choices:
+    - Turn the service over to the manager to call a case specialist or refrigeration company
+    - Drill through the mullion and run a new wire
+    - Remove the seals and reseal with silicone afterward
+    - Install a second ballast to bypass the open wire
+    answer: 0
+    explanation: >-
+      Repair the harness only if it can be done without breaking seals. Otherwise the company procedure
+      is to turn it over to the manager for a case specialist or refrigeration company.
+  - id: LT4-C06-Q08
+    type: single
+    q: >-
+      There is no proper line voltage at the case ballast, and the case is not in defrost. What is the
+      next step in the company procedure?
+    choices:
+    - Replace the wiring harness
+    - Check for tripped breakers, then write it up for an electrician if not resolved
+    - Replace the lamps
+    - Change the case defrost schedule
+    answer: 1
+    explanation: 'No line voltage: verify not in defrost, check breakers, write it up for an electrician.'
+  - id: LT4-C06-Q09
+    type: single
+    q: Which item is a "distribution block" in case lighting?
+    choices:
+    - A plastic stop that keeps doors from swinging too far
+    - The case controller display
+    - A spacer under the shelves
+    - A terminal block where the incoming circuit splits to the lights in each section
+    answer: 3
+    explanation: >-
+      The distribution block divides the incoming circuit; loose or corroded terminals there can darken
+      a whole section.
+  - id: LT4-C06-Q10
+    type: single
+    q: >-
+      Fluorescent lamps in a low-temperature freezer case are slow to start and flicker. What should you
+      check first on the ballast label?
+    choices:
+    - The manufacturer's address
+    - The minimum starting temperature rating
+    - The ballast's color
+    - The date code only
+    answer: 1
+    explanation: Ballasts not rated to start lamps at freezer temperatures cause slow starts and flicker.
+  - id: LT4-C06-Q11
+    type: single
+    q: A lamp breaks over open product in a deli case while you are working. What should you do?
+    choices:
+    - Pick out the glass and continue
+    - Stop, keep customers away, and tell the manager, who decides about the product under store policy
+    - Wipe the product off and leave it
+    - Finish the job, then mention it on the service order
+    answer: 1
+    explanation: >-
+      Broken glass and lamp contents over food are a food-safety issue. Stop and notify the manager, and
+      follow the company's broken-lamp cleanup procedure.
+  - id: LT4-C06-Q12
+    type: multi
+    q: >-
+      When ordering an LED door-mullion strip for a reach-in case, which details matter? (Select all that
+      apply.)
+    choices:
+    - Strip length to match the door height
+    - Single-sided (end) or double-sided (center) mullion
+    - Temperature rating for the case (for example freezer)
+    - Connector type and driver compatibility
+    - The color of the shelf labels
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: Length, sides, temperature rating, connectors and driver all determine fit and function.
+  - id: LT4-C06-Q13
+    type: multi
+    q: >-
+      Which practices are correct when working on case lighting in an open grocery store? (Select all
+      that apply.)
+    choices:
+    - Check in with the manager and let store staff move product
+    - Leave your ladder in the aisle while you go to the van
+    - Cover exposed food before opening a canopy
+    - Adjust the case thermostat to make the case easier to work in
+    - Block off the work area and keep the aisle passable
+    answer:
+    - 0
+    - 2
+    - 4
+    explanation: >-
+      Ladders in stores must be attended, and refrigeration settings belong to the refrigeration contractor.
+  - id: LT4-C06-Q14
+    type: single
+    q: Before inspecting socket contacts for burns in a case, what must you do?
+    choices:
+    - Turn off the case light switch only
+    - Wait for a defrost cycle
+    - Lock out the case lighting circuit and verify absence of voltage live-dead-live
+    - Ask the manager to unplug the case
+    answer: 2
+    explanation: Socket contacts may be at 120 V or 277 V. Switches and defrost are not lockouts.
+    ref: OSHA 29 CFR 1910.147; 1910.333
+  - id: LT4-C06-Q15
+    type: single
+    q: Why do refrigerated case sockets and connectors often show corrosion and burned contacts?
+    choices:
+    - Condensation from warm store air meeting cold surfaces gets into them
+    - Case lamps use higher voltage than ceiling lamps
+    - LED strips create too much heat
+    - Cases are always on 480 V circuits
+    answer: 0
+    explanation: >-
+      Moisture and ice cause corrosion and arcing; that is why cases use sealed sockets, gaskets and moisture-rated
+      connectors.
+  - id: LT4-C06-Q16
+    type: multi
+    q: >-
+      A case uses a discontinued ballast line you cannot source. What should you send the office so it
+      can find an LED option or another ballast? (Select all that apply.)
+    choices:
+    - Photos of the case, including the plug and receptacle
+    - Measurements and the color temperature
+    - Lamp type and quantity per ballast
+    - Nothing; just leave the case dark
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      With photos of the plug and receptacle, measurements, CCT, and lamp type and quantity per ballast,
+      the office can choose an LED retrofit or an alternate ballast.
+    ref: Company parts procedure
+  - id: LT4-C06-Q17
+    type: single
+    q: One LED stick in a cooler door is strobing and you cannot repair it on this trip. What do you do?
+    choices:
+    - Leave it strobing; the store can live with it
+    - Lock out, disconnect that stick or its driver safely, label it and write up the return
+    - Unplug the whole case lineup
+    - Cover it with tape
+    answer: 1
+    explanation: >-
+      A door stick counts as a fixture under the flashing-fixture procedure, and a fixture is never left
+      strobing.
+    ref: Company flashing-fixture procedure; LT2-C16

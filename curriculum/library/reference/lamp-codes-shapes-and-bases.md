@@ -12,7 +12,7 @@ review_interval_months: 12
 > govern. When in doubt, bring the old lamp or a photo to the supply house.
 
 *Company reference: adapted from the company "Lighting 101" product training, with corrections
-noted in the SME review notes. Taught in LT1-C05, LT1-C08 and LT1-C10.*
+noted in the SME review notes. Taught in LT2-C05, LT2-C06 and LT2-C12.*
 
 ## Lighting terms
 
@@ -106,7 +106,7 @@ early or rupture.
 | **Corn lamp / LED HID replacement** | Screw-in (E26/E39) LED lamp replacing an HID lamp, usually ballast bypass | Must physically fit and be rated for enclosed fixtures if the fixture is enclosed; check weight, burn position and the fixture's label |
 
 Integrated LED fixtures have no lamp code; record the fixture's full catalog number and the
-driver label (LT1-C10).
+driver label (LT2-C12).
 
 ## Lamp shape series
 

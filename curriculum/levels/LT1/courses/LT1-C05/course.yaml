@@ -1,355 +1,283 @@
 code: LT1-C05
-title: Light Sources & Fixture Basics
+title: Working Safely in Heat, Cold & with Hazardous Materials
 order: 5
-estimated_hours: 9.0
-description: >
-  Introduces the light sources and fixtures a lighting technician services every day:
-  incandescent and halogen, linear and compact fluorescent, HID (mercury vapor, metal halide,
-  high-pressure sodium), and LED. Covers the key lighting metrics (lumens, watts, efficacy,
-  CCT, CRI), lamp bases, the role of ballasts and drivers, and common fixture types and
-  ratings.
+estimated_hours: 4
+description: |
+  Teaches new technicians how our company protects field crews from weather and materials hazards. Covers heat illness prevention (water, rest, shade, acclimatization and the heat index), recognizing and responding to heat exhaustion and heat stroke, sun protection and insects, cold stress and the C-O-L-D layering system, frostbite and hypothermia first aid, winter slips and falls, lifts, ladders, vehicles and batteries in the cold, and the company's hazardous materials training: OSHA Hazard Communication, SDS and labels, lamps and ballasts, site hazards, and DOT awareness for carrying hazardous materials in company vehicles.
 objectives:
-  - Define lumens, watts, efficacy, CCT, and CRI and use them to select matching replacements
-  - Describe how incandescent, halogen, fluorescent, HID, and LED sources work and where each is used
-  - Decode common fluorescent lamp designations and identify T12, T8, and T5 lamps
-  - Explain HID warm-up, restrike, end-of-life symptoms, and metal halide rupture precautions
-  - Identify common lamp bases and explain the role of ballasts, ignitors, transformers, and drivers
-  - Identify common fixture types and read fixture and ballast labels and ratings
-  - "Apply the first steps of the company fluorescent/CFL troubleshooting sequence and record parts information for the work order"
-  - "Recognize discontinued and changing lamp, ballast, driver and lens parts and gather the photos, measurements and counts the office needs to replace them"
-  - "Identify the 24 common indoor and exterior commercial fixture types by name and record the fixture type, access needs and details on the work order"
+- Use the heat index and the company's water, rest and shade practices to plan hot-weather work
+- Explain acclimatization and apply the gradual build-up for new and returning workers
+- Tell heat exhaustion from heat stroke and give the correct first aid for each
+- Protect skin and eyes from UV and protect yourself from mosquitoes and stinging insects
+- Read wind chill, dress using C-O-L-D layering and protect hands and feet in the cold
+- Recognize frostbite, trench foot and hypothermia and give correct first aid
+- Prevent winter slips and falls in parking lots, at vehicles, on lifts and on ladders
+- >-
+  Read a GHS label and SDS, label secondary containers and follow the company leaking-ballast procedure
+- Carry lamps, ballasts, batteries and small amounts of fuel and chemicals in a company vehicle safely
 lessons:
-  - 01-lighting-terms-and-metrics.md
-  - 02-incandescent-halogen-and-fluorescent.md
-  - 03-hid-and-led-sources.md
-  - 04-bases-ballasts-drivers-and-fixtures.md
-  - 05-first-response-fluorescent-and-cfl.md
-  - 06-company-field-notes-changing-parts.md
-  - 07-commercial-fixture-types-indoor-and-exterior.md
+- 01-heat-illness-prevention.md
+- 02-heat-illness-recognition-sun-and-insects.md
+- 03-cold-stress-and-cold-injuries.md
+- 04-winter-slips-lifts-vehicles-and-equipment.md
+- 05-hazardous-materials-communication.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT1-C05-Q01
-      type: single
-      q: What does a lumen rating tell you about a lamp?
-      choices:
-        - How much power the lamp uses
-        - The total visible light the lamp produces
-        - The color appearance of the light
-        - How long the lamp will last
-      answer: 1
-      explanation: Lumens measure light output. Watts measure power consumed; CCT describes color appearance.
-    - id: LT1-C05-Q02
-      type: single
-      q: A fixture produces 5,000 lumens and uses 40 watts. What is its efficacy?
-      choices:
-        - 200 lm/W
-        - 8 lm/W
-        - 125 lm/W
-        - 5,040 lm/W
-      answer: 2
-      explanation: Efficacy = lumens ÷ watts = 5,000 ÷ 40 = 125 lm/W.
-    - id: LT1-C05-Q03
-      type: single
-      q: Which color temperature looks the warmest (most yellow)?
-      choices:
-        - 5000 K
-        - 4000 K
-        - 3500 K
-        - 2700 K
-      answer: 3
-      explanation: Lower kelvin values appear warmer. 2700 K is similar to incandescent light.
-    - id: LT1-C05-Q04
-      type: single
-      q: Which light source has the poorest color rendering of the choices listed?
-      choices:
-        - High-pressure sodium
-        - Incandescent
-        - 90 CRI LED
-        - Halogen
-      answer: 0
-      explanation: HPS has a CRI of roughly 20-25, making colors hard to distinguish. Incandescent and halogen are near 100.
-      ref: IES Lighting Handbook
-    - id: LT1-C05-Q05
-      type: single
-      q: In the lamp code F32T8/841, what does "41" indicate?
-      choices:
-        - 41 watts
-        - A 41-inch lamp
-        - 4100 K color temperature
-        - 41,000-hour rated life
-      answer: 2
-      explanation: In this common format, the first digit after the slash indicates CRI in the 80s, and "41" indicates 4100 K.
-    - id: LT1-C05-Q06
-      type: single
-      q: What is the diameter of a T8 fluorescent lamp?
-      choices:
-        - 5/8 inch
-        - 1 inch
-        - 1.5 inches
-        - 8 inches
-      answer: 1
-      explanation: The T number is the diameter in eighths of an inch; 8/8 = 1 inch. T12 is 1.5 inches and T5 is 5/8 inch.
-    - id: LT1-C05-Q07
-      type: single
-      q: Why should you avoid touching the quartz capsule of a halogen lamp with bare fingers?
-      choices:
-        - Skin oils can create hot spots that cause early failure or shattering
-        - The capsule carries line voltage on its surface at all times
-        - Fingerprints change the color temperature permanently
-        - It voids the UL listing of the fixture
-      answer: 0
-      explanation: Oils from skin create hot spots on the quartz when the lamp heats up, which can cause early failure or rupture. Handle with gloves or the sleeve.
-    - id: LT1-C05-Q08
-      type: single
-      q: A customer reports that a metal halide high-bay did not come back on right after a brief power outage. What is the most likely explanation?
-      choices:
-        - The ballast has failed and must be replaced immediately
-        - The lamp needs to cool before it can restrike, which can take 10-20 minutes
-        - The breaker has tripped from the outage
-        - The lamp is the wrong color temperature
-      answer: 1
-      explanation: Hot metal halide lamps cannot restart until they cool, often 10-20 minutes. Wait before troubleshooting.
-    - id: LT1-C05-Q09
-      type: single
-      q: What is the classic end-of-life symptom of a high-pressure sodium lamp?
-      choices:
-        - It turns bright blue
-        - It hums but never strikes on the first day
-        - It flickers rapidly at 60 Hz
-        - It cycles on and off repeatedly
-      answer: 3
-      explanation: Aging HPS lamps require more voltage to operate until the ballast cannot sustain the arc, so they go out, cool, restrike, and repeat.
-    - id: LT1-C05-Q10
-      type: multi
-      q: Which light sources contain mercury and must be handled and recycled accordingly? (Select all that apply.)
-      choices:
-        - Linear fluorescent lamps
-        - Compact fluorescent lamps
-        - Metal halide lamps
-        - Integrated LED fixtures
-      answer: [0, 1, 2]
-      explanation: Fluorescent, CFL, and HID lamps contain mercury. LEDs do not.
-      ref: EPA universal waste rule (40 CFR 273)
-    - id: LT1-C05-Q11
-      type: multi
-      q: Which are functions of a fluorescent or HID ballast? (Select all that apply.)
-      choices:
-        - Provide a high voltage to start the lamp
-        - Limit lamp current once the arc is established
-        - Convert AC to DC for LED chips
-        - Increase the color rendering of the lamp
-      answer: [0, 1]
-      explanation: Ballasts start gas discharge lamps and limit their current. Converting AC to DC for LEDs is the job of an LED driver.
-    - id: LT1-C05-Q12
-      type: single
-      q: Which lamp base is used on standard T8 and T12 linear fluorescent lamps?
-      choices:
-        - E26 medium screw
-        - G5 miniature bi-pin
-        - G13 medium bi-pin
-        - E39 mogul screw
-      answer: 2
-      explanation: T8 and T12 lamps use the G13 medium bi-pin base. T5 uses G5; E39 is common for HID.
-    - id: LT1-C05-Q13
-      type: single
-      q: Which base is commonly used on HID lamps such as 400 W metal halide?
-      choices:
-        - E39 mogul
-        - E12 candelabra
-        - GU24
-        - GU5.3
-      answer: 0
-      explanation: Most larger HID lamps use the E39 mogul screw base.
-    - id: LT1-C05-Q14
-      type: single
-      q: What does an IC rating on a recessed downlight mean?
-      choices:
-        - The fixture is rated for interior ceilings only
-        - The fixture includes an integrated controller
-        - The fixture is suitable for wet locations
-        - The fixture is rated for direct contact with thermal insulation
-      answer: 3
-      explanation: IC (insulation contact) rated recessed luminaires may be in contact with insulation. Non-IC fixtures require clearance to prevent overheating.
-      ref: NFPA 70 (NEC) Article 410
-    - id: LT1-C05-Q15
-      type: single
-      q: A metal halide lamp's outer glass bulb is broken but the lamp is still lit. What should you do?
-      choices:
-        - Leave it until the next scheduled relamp
-        - Turn it off and replace it immediately because it can emit harmful UV radiation
-        - Tape the broken glass and leave it on
-        - Lower the fixture so the light is less intense
-      answer: 1
-      explanation: A lamp with a broken outer bulb can emit UV radiation that burns skin and eyes. De-energize and replace immediately.
-    - id: LT1-C05-Q16
-      type: single
-      q: "You arrive at a dark fluorescent troffer and see that both lamps have heavily blackened ends. According to the company procedure, what do you do first?"
-      choices:
-        - "Replace the ballast"
-        - "Change the lamps"
-        - "Trace the circuit to the first junction box"
-        - "Replace the sockets"
-      answer: 1
-      explanation: "Blackened ends show worn-out cathodes. The company sequence says change blackened lamps before any other testing."
-    - id: LT1-C05-Q17
-      type: single
-      q: "Power is confirmed at a two-lamp fluorescent fixture, and one lamp lights while the other does not even with a new lamp. Where should the problem be looked for next?"
-      choices:
-        - "The breaker"
-        - "The wall switch"
-        - "The sockets and wiring for the dark lamp"
-        - "The building's main service"
-      answer: 2
-      explanation: "If some lamps work, power and much of the ballast are working; the company procedure points to the sockets and wiring of the dark lamp."
-    - id: LT1-C05-Q18
-      type: single
-      q: "On a 2-pin compact fluorescent lamp (such as a G23 or G24d base), where is the starter (igniter)?"
-      choices:
-        - "Inside the lamp base, so a new lamp includes a new starter"
-        - "In a separate plug-in can on the fixture"
-        - "In the wall switch"
-        - "There is no starter on any CFL"
-      answer: 0
-      explanation: "2-pin CFLs have the starter built into the base. 4-pin CFLs are started by an electronic ballast in the fixture."
-    - id: LT1-C05-Q19
-      type: single
-      q: "You relamp a T5 fixture with correct new lamps but it stays dark. What simple step often brings it back?"
-      choices:
-        - "Rotate the lamps a quarter turn more"
-        - "Swap to T8 lamps"
-        - "Remove the lens"
-        - "Turn the fixture's power off, wait as the ballast label says, and turn it back on to reset the ballast"
-      answer: 3
-      explanation: "Many T5 ballasts shut down when a lamp fails or is removed and stay off until input power is cycled."
-    - id: LT1-C05-Q20
-      type: single
-      q: "A metal halide ballast has failed and the company no longer stocks that ballast. What are the company's two replacement paths?"
-      choices:
-        - "A new HID ballast or a new HID lamp"
-        - "An LED HID-replacement lamp (where the fixture and customer allow it) or a new LED fixture"
-        - "A higher-wattage HID ballast"
-        - "Leave the fixture off and close the ticket"
-      answer: 1
-      explanation: "Metal halide is being phased out. The company is using up its HID ballast stock and moving to LED replacement lamps or new LED fixtures."
-    - id: LT1-C05-Q21
-      type: single
-      q: "Why must you record the shape and size of the existing HID lamp and photograph the fixture before an LED replacement lamp is ordered?"
-      choices:
-        - "LED replacement lamps come in different body sizes, and the lamp chosen has to fit inside the fixture"
-        - "The customer bills by lamp size"
-        - "LED lamps only come in one size"
-        - "It is required for the recycling log"
-      answer: 0
-      explanation: "HID lamps come in different envelopes (for example BT and ED shapes), and LED replacements have different body sizes. A lamp that does not fit, or blocks the optic, is the wrong lamp."
-    - id: LT1-C05-Q22
-      type: multi
-      q: "A refrigerated case uses a ballast from a discontinued product line. What should you bring back so the office can find an LED option or another ballast? (Select all that apply.)"
-      choices:
-        - "Photos of the case, plug and receptacle"
-        - "Measurements and color temperature"
-        - "Lamp type and quantity per ballast"
-        - "Only the customer's phone number"
-      answer: [0, 1, 2]
-      explanation: "Photos, measurements, color temperature and lamp type and quantity per ballast let the office pick an LED retrofit or a substitute ballast without another visit."
-    - id: LT1-C05-Q23
-      type: single
-      q: "A wrap lens is cracked. Besides tracing the lens and bringing a sample, what does the company want?"
-      choices:
-        - "Nothing else"
-        - "A photo of the fixture and a count of the matching fixtures in the area, in case the lens is unavailable and fixtures must be replaced"
-        - "A price quote from a hardware store"
-        - "Cut a flat lens to fit instead"
-      answer: 1
-      explanation: "Wrap lenses are not guaranteed to be available. If the fix becomes new fixtures, the office needs to know how many are in the area so one new fixture does not look out of place."
-    - id: LT1-C05-Q24
-      type: single
-      q: "What does the company expect when you open a fixture and find bugs and dust inside?"
-      choices:
-        - "Close it; cleaning is not part of service"
-        - "Clean it while it is open (locked out) and note on the work order that you cleaned it"
-        - "Tell the customer to call a cleaning company"
-        - "Clean it only if the customer asks"
-      answer: 1
-      explanation: "Fixture cleaning is still part of the service. Bugs and dust bunnies are the giveaway, and the notes show the customer the work was done."
-    - id: LT1-C05-Q25
-      type: single
-      q: "A linear fixture in a stairwell has an acrylic lens that curves around the bottom and both sides. What is it called?"
-      choices:
-        - "Strip light"
-        - "Wraparound"
-        - "Linear slot"
-        - "Troffer"
-      answer: 1
-      explanation: "A wraparound's lens wraps around the bottom and sides. A strip light is narrow with bare lamps or a small lens; a troffer is recessed or set in a grid."
-    - id: LT1-C05-Q26
-      type: single
-      q: "Which fixture is a box fixed flat to a building wall, aimed down and out, and cannot be tilted?"
-      choices:
-        - "Flood light"
-        - "Area light"
-        - "Wallpack"
-        - "Sign light"
-      answer: 2
-      explanation: "A wallpack mounts flat to the wall and is not aimable. A flood sits on a knuckle or yoke and can be aimed; an area light sits on a pole arm."
-    - id: LT1-C05-Q27
-      type: single
-      q: "Dispatch says \"six fixtures out at the canopy\" at a gas station. What should you plan for before you arrive?"
-      choices:
-        - "A stepladder only; canopy lights are mounted at about 8 ft"
-        - "A lift or tall ladder, traffic control around the pumps, and noting the canopy cutout size for any replacement kit"
-        - "A bucket truck to reach the pole tops"
-        - "Nothing special; canopy lights are serviced from the ground"
-      answer: 1
-      explanation: "Canopy lights are mounted in the canopy deck over traffic. You need access equipment and traffic control, and replacement kits must match the cutout size and shape."
-    - id: LT1-C05-Q28
-      type: single
-      q: "A round, flat LED fixture with cooling fins on top hangs from a hook in a warehouse. What is it most likely called?"
-      choices:
-        - "LED high bay (\"UFO\" style)"
-        - "Pendant"
-        - "Recessed can"
-        - "HID high bay"
-      answer: 0
-      explanation: "The round, finned \"UFO\" shape is a typical LED high bay. An HID high bay has a dome reflector under a ballast housing."
-    - id: LT1-C05-Q29
-      type: multi
-      q: "Which of these are written the way the company wants a fixture recorded on a work order? (Select all that apply.)"
-      choices:
-        - "Troffer, 2x4, 3-lamp T8, lens door, office 214"
-        - "Light out by the door"
-        - "Area light, pole P7, 2 heads, about 25 ft, both out"
-        - "Some kind of outside light"
-      answer: [0, 2]
-      explanation: "Start with the common fixture name, then size, count, height and location. Vague descriptions do not tell the office what access or parts are needed."
-    - id: LT1-C05-Q30
-      type: single
-      q: "You find a fluorescent lamp marked F96T12. What does the 96 mean?"
-      choices:
-        - "96 watts"
-        - "96 inches long (an 8-ft lamp)"
-        - "9600 K color temperature"
-        - "A CRI of 96"
-      answer: 1
-      explanation: "For tubes longer than 4 ft, the number after the F is usually the length in inches. For tubes 4 ft and shorter it is usually the wattage (F32T8 = 32 W)."
-    - id: LT1-C05-Q31
-      type: single
-      q: "Two lamps make 5,000 lumens inside a fixture that is 80% efficient. About how much light leaves the fixture?"
-      choices:
-        - "5,000 lumens; fixtures do not lose light"
-        - "6,250 lumens"
-        - "4,000 lumens"
-        - "1,000 lumens"
-      answer: 2
-      explanation: "5,000 x 0.80 = 4,000 lumens. Reflectors, lenses and dirt absorb some light; no fixture is 100% efficient."
-    - id: LT1-C05-Q32
-      type: single
-      q: "On a service call you notice the LED troffers in an office, installed years ago, look dim next to two new ones. What should you do?"
-      choices:
-        - "Nothing; LEDs never lose output"
-        - "Swap the new fixtures for old ones so they match"
-        - "Note the fixture type, location and count on the work order and tell the customer our company can look at it, without promising a price"
-        - "Turn the old fixtures off"
-      answer: 2
-      explanation: "LEDs slowly lose output (L70 is the point where they reach 70% of initial lumens). Customers forget how bright the space was, so noting it is a service opportunity."
+  - id: LT1-C05-Q01
+    type: single
+    q: >-
+      The heat index chart is based on shade and a light breeze. How much can working in direct sun add
+      to the heat index?
+    choices:
+    - About 2 °F
+    - About 5 °F
+    - Up to about 15 °F
+    - Nothing; sun does not change the heat index
+    answer: 2
+    explanation: >-
+      Our company's heat chart notes that direct sunlight can raise the heat index by up to about 15 °F,
+      so a "caution" day in the shade can be a "danger" day in a bucket in full sun.
+    ref: NWS heat index; LT1-C05 Lesson 1
+  - id: LT1-C05-Q02
+    type: single
+    q: How much water should you drink while working in the heat?
+    choices:
+    - Only when you feel thirsty
+    - About 1 cup (8 oz) every 15–20 minutes, even if not thirsty
+    - A full gallon at lunch to catch up
+    - One energy drink per hour
+    answer: 1
+    explanation: >-
+      Thirst shows up late. Steady drinking of about a cup every 15–20 minutes keeps you ahead. Don't
+      try to catch up all at once, and avoid alcohol and heavy caffeine.
+    ref: OSHA heat guidance (Water. Rest. Shade.)
+  - id: LT1-C05-Q03
+    type: single
+    q: >-
+      A new technician starts work during a heat wave. Following NIOSH acclimatization guidance, what
+      should the lead do?
+    choices:
+    - Nothing special; young workers handle heat fine
+    - >-
+      Limit the new tech to about 20% of a full heat exposure on day one and increase by no more than
+      about 20% a day
+    - Give the new tech the hardest outdoor tasks so they toughen up quickly
+    - Have the new tech work alone so they learn their limits
+    answer: 1
+    explanation: >-
+      Most heat deaths happen in a worker's first few days. NIOSH recommends about 20% exposure on day
+      one for new workers, increasing gradually, with extra breaks and a buddy.
+    ref: NIOSH Criteria for a Recommended Standard, Occupational Exposure to Heat and Hot Environments
+  - id: LT1-C05-Q04
+    type: single
+    q: Which statement about federal heat rules is correct?
+    choices:
+    - OSHA has a final heat standard that sets one temperature limit nationwide
+    - There is no way OSHA can cite an employer for heat hazards
+    - >-
+      OSHA enforces heat hazards under the General Duty Clause; a federal heat rule was proposed but not
+      final, and some states have their own heat rules
+    - Only state rules apply; OSHA has no role in heat
+    answer: 2
+    explanation: >-
+      Without a final federal heat standard, OSHA uses the General Duty Clause (Section 5(a)(1)) and its
+      heat emphasis program. OSHA proposed a heat rule in 2024. Several states, such as California, Washington
+      and Oregon, have their own rules.
+    ref: OSH Act Section 5(a)(1)
+  - id: LT1-C05-Q05
+    type: single
+    q: >-
+      A crew member in the heat becomes confused and starts slurring his words. His skin is hot. What
+      do you do first?
+    choices:
+    - Have him drink a large bottle of water and get back to work after 10 minutes
+    - Call 911 and start cooling him immediately with cold water, ice packs and fanning
+    - Let him sleep it off in the van with the engine off
+    - Drive him home
+    answer: 1
+    explanation: >-
+      Confusion or any change in mental state in the heat means heat stroke until proven otherwise. Call
+      911 and cool fast. Do not give drinks to someone who is confused or unconscious.
+    ref: OSHA Heat Stress Quick Card; LT1-C05 Lesson 2
+  - id: LT1-C05-Q06
+    type: multi
+    q: Which are typical signs of heat exhaustion (not yet heat stroke)? Select all that apply.
+    choices:
+    - Heavy sweating with cool, clammy skin
+    - Headache, dizziness or light-headedness
+    - Seizures
+    - Nausea or vomiting
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Heat exhaustion brings heavy sweating, clammy skin, headache, dizziness, weakness and nausea. Seizures,
+      confusion and loss of consciousness point to heat stroke, a medical emergency.
+    ref: OSHA Heat Stress Quick Card
+  - id: LT1-C05-Q07
+    type: single
+    q: Which is the best sun protection for a tech working a parking lot all day?
+    choices:
+    - A ball cap and no sunscreen on cloudy days
+    - >-
+      A full-brim hard hat or sunshade, sleeves, broad-spectrum SPF 30+ sunscreen reapplied at least every
+      two hours, and UV-blocking safety glasses
+    - Sunscreen applied once in the morning
+    - Dark, heavy clothing to block the sun
+    answer: 1
+    explanation: >-
+      Ball caps leave ears and neck exposed. Up to about 80% of UV passes through clouds and pavement
+      reflects it. Reapply sunscreen at least every two hours, more often when sweating.
+    ref: LT1-C05 Lesson 2
+  - id: LT1-C05-Q08
+    type: single
+    q: When using insect repellent for dusk work on outdoor lighting, which practice is correct?
+    choices:
+    - Spray repellent on skin under your shirt for extra protection
+    - Spray it directly on your face
+    - Use DEET or picaridin on exposed skin and the outside of clothing, and wash it off after work
+    - Use it inside the van with the windows closed
+    answer: 2
+    explanation: >-
+      OSHA's West Nile guidance says to use DEET or picaridin on exposed skin and on the outside of clothing,
+      never on skin under clothing, on the face directly or in enclosed spaces.
+    ref: OSHA West Nile Virus Quick Card
+  - id: LT1-C05-Q09
+    type: single
+    q: What does the cold stress equation in our training say?
+    choices:
+    - Cold only matters below 0 °F
+    - Low temperature + wind speed + wetness = injuries and illness
+    - Wind only matters on the ground
+    - Wet clothing keeps you warmer
+    answer: 1
+    explanation: >-
+      Temperature, wind and wetness add up. That is why hypothermia can happen above freezing, for example
+      in a cold rain with a breeze.
+    ref: OSHA Cold Stress card
+  - id: LT1-C05-Q10
+    type: single
+    q: In the C-O-L-D system for cold-weather clothing, what does "O" stand for, and why?
+    choices:
+    - Outer shell only, because one layer is enough
+    - Avoid Overheating, because sweat soaks your layers and wet clothing loses insulation
+    - Open your coat all day
+    - Oil your boots
+    answer: 1
+    explanation: >-
+      C-O-L-D is Clean, avoid Overheating, Loose and in Layers, Dry. Open or remove a layer before you
+      start sweating so your clothing stays dry.
+    ref: LT1-C05 Lesson 3
+  - id: LT1-C05-Q11
+    type: single
+    q: >-
+      A coworker's fingertips are white, waxy and hard after handling cold metal fixtures. Which first
+      aid is correct?
+    choices:
+    - Rub them hard with snow to get circulation going
+    - Hold them near the van heater vent or a propane heater
+    - >-
+      Get to a warm place, do not rub, and rewarm gently in warm (not hot) water, unless they could refreeze
+    - Ignore it; numbness goes away
+    answer: 2
+    explanation: >-
+      Rubbing damages frozen tissue and numb skin burns easily near heaters. Rewarm gently in warm (about
+      99–104 °F) water or with body heat, do not thaw if it may refreeze, and get medical care.
+    ref: OSHA/NIOSH cold stress guidance
+  - id: LT1-C05-Q12
+    type: single
+    q: >-
+      A worker who was shivering hard has stopped shivering, is drowsy and is slurring words. What does
+      this mean?
+    choices:
+    - He has warmed up and is fine
+    - Possible serious hypothermia; call 911, get him warm and dry, warm the core gently
+    - He needs a cup of coffee and a cigarette
+    - He should do jumping jacks in the snow
+    answer: 1
+    explanation: >-
+      Shivering stopping along with confusion or drowsiness is a sign of worsening hypothermia, a medical
+      emergency. Call 911, move to warmth, remove wet clothing, warm the center of the body and give warm
+      sweet drinks only if alert.
+    ref: OSHA Cold Stress card
+  - id: LT1-C05-Q13
+    type: multi
+    q: Which practices help prevent winter slips and falls? Select all that apply.
+    choices:
+    - Short, slow steps with feet pointed slightly outward
+    - Hands in your pockets to keep them warm
+    - Three points of contact getting in and out of the van
+    - Treating any "wet" spot in freezing weather as black ice
+    answer:
+    - 0
+    - 2
+    - 3
+    explanation: >-
+      Keep your hands free for balance, take short "penguin" steps, use three points of contact at vehicles
+      and assume shaded wet spots are black ice.
+    ref: LT1-C05 Lesson 4
+  - id: LT1-C05-Q14
+    type: single
+    q: >-
+      You pour electrical contact cleaner from a large can into a small spray bottle for the van. What
+      does company policy and OSHA HazCom require?
+    choices:
+    - Nothing, as long as you remember what is in it
+    - Label the small container with the product name and its hazards
+    - Use an old drink bottle so it is easy to grab
+    - Write your initials on the cap
+    answer: 1
+    explanation: >-
+      Our company rule, consistent with OSHA 1910.1200, is that any chemical moved into a smaller container
+      is labeled. Never use drink bottles for chemicals.
+    ref: OSHA 29 CFR 1910.1200
+  - id: LT1-C05-Q15
+    type: single
+    q: You find a ballast leaking oil in a customer's fixture. What is the company procedure?
+    choices:
+    - Wipe it up with a rag and throw the ballast in the customer's dumpster
+    - >-
+      Stop, notify the office and the site contact and get instructions; when removing it, wear chemical-resistant
+      gloves and safety glasses, double-bag it, and put the gloves in the outer bag
+    - Judge it by color; if the oil is black it is harmless, so continue
+    - Leave it and do not mention it on the service order
+    answer: 1
+    explanation: >-
+      A leaking ballast is a stop-work condition. Notify the office and site contact, follow their instructions,
+      use chemical-resistant gloves and eye protection, double-bag with the gloves in the outer bag, and
+      record it so it is packaged to the recycler's instructions.
+    ref: 40 CFR Part 761; company HazCom training
+  - id: LT1-C05-Q16
+    type: single
+    q: >-
+      Your crew is setting a pole base in an open parking lot on a 95 °F afternoon. Which company practice
+      provides shade where the work is?
+    choices:
+    - Wait in the store until evening
+    - Set up one of the company's pop-up canopies over the work area and rest in the A/C cab on breaks
+    - Work faster to finish before anyone overheats
+    - Shade is only required above 110 °F
+    answer: 1
+    explanation: >-
+      The company provides pop-up canopies for unshaded work like digging and pole bases, and idling the
+      truck to cool off with the A/C is an approved reason to idle.
+    ref: OSHA heat illness prevention guidance (water, rest, shade); company heat-stress training
+  - id: LT1-C05-Q17
+    type: single
+    q: In winter you notice hydraulic fluid dripping from a scissor lift onto a tile floor. What do you
+      do?
+    choices:
+    - Keep working and wipe it up at the end of the day
+    - >-
+      Treat it as an out-of-service item, report it, clean the spill and put out a wet-floor sign until
+      it is clean
+    - Cover it with cardboard and continue
+    - Top off the fluid and keep using the lift
+    answer: 1
+    explanation: >-
+      A leaking lift is a defect that takes it out of service, and oil on tile or ice is a serious slip
+      hazard. Report it, clean it up and warn others until the floor is dry.
+    ref: ANSI A92.22 (inspection and defects); OSHA 29 CFR 1910.22(a)

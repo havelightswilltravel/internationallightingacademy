@@ -36,4 +36,4 @@ The NTE was not tracked during the job, and the increase was not requested while
 
 ## Related training
 
-LT1-C07 Professionalism, Customer Service & Work Orders; toolbox talk *NTE Increases, Quotes and Finishing on the First Trip*; playbook *Service Call*
+LT1-C13 Professionalism, Customer Service & Work Orders; toolbox talk *NTE Increases, Quotes and Finishing on the First Trip*; playbook *Service Call*

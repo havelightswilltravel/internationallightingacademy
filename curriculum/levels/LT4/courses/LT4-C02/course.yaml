@@ -1,200 +1,246 @@
 code: LT4-C02
-title: Energy Codes & Standards
+title: Dimming Systems
 order: 2
-estimated_hours: 7
-description: >
-  Explains how commercial energy codes regulate lighting and what that means for field work:
-  ASHRAE 90.1, the IECC and California Title 24 Part 6, code adoption and compliance paths,
-  alteration triggers, lighting power density calculations, mandatory interior and exterior
-  controls, functional testing, DLC Qualified Products Lists and utility incentive program
-  requirements.
+estimated_hours: 6
+description: >-
+  The dimming methods a lighting technician meets in the field — forward- and reverse-phase, 0–10V, DALI
+  and an introduction to DMX — with emphasis on compatibility, correct wiring, low-end trim, and systematic
+  troubleshooting of dimming complaints such as flicker, drop-out, ghosting and fixtures that will not
+  dim.
 objectives:
-  - Identify the energy codes that regulate lighting and explain that the AHJ-adopted edition governs.
-  - Recognize when a retrofit or alteration is likely to trigger energy-code requirements.
-  - Calculate installed lighting power density and compare it to code allowances using building area and space-by-space methods.
-  - Identify the mandatory interior and exterior lighting control categories and perform functional tests.
-  - Verify products on the DLC SSL and NLC Qualified Products Lists and distinguish DLC qualification from NRTL safety listing.
-  - Collect the field documentation needed for utility incentive programs.
+- Explain how forward-phase and reverse-phase dimmers control light output and which loads each suits
+- Apply LED load ratings, ganging derates and neutral requirements when selecting phase dimmers
+- Wire and measure a 0–10V dimming circuit and interpret open, short and normal readings
+- Describe DALI addressing, groups, scenes and bus power, and basic DMX addressing and termination
+- Check driver/control compatibility and set low-end trim to eliminate low-level flicker and drop-out
+- Troubleshoot common dimming complaints systematically under LOTO
 lessons:
-  - 01-how-energy-codes-work.md
-  - 02-lighting-power-density.md
-  - 03-mandatory-lighting-controls.md
-  - 04-dlc-and-utility-incentives.md
+- 01-phase-dimming-forward-and-reverse.md
+- 02-0-10v-dimming.md
+- 03-dali-and-dmx-intro.md
+- 04-compatibility-low-end-trim-troubleshooting.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT4-C02-Q01
-      type: single
-      q: A customer asks which version of the energy code applies to their retrofit. What is the correct answer?
-      choices:
-        - The newest edition of ASHRAE 90.1
-        - The edition adopted by the state or local AHJ, including any local amendments
-        - Whatever edition the fixture manufacturer lists on its spec sheet
-        - The edition in effect when the building was originally built
-      answer: 1
-      explanation: Energy codes are enforced as adopted by the jurisdiction. Many jurisdictions lag behind the latest model code and may amend it.
-    - id: LT4-C02-Q02
-      type: single
-      q: Which section of ANSI/ASHRAE/IES Standard 90.1 contains the lighting requirements?
-      choices:
-        - Section 6
-        - Section 7
-        - Section 8
-        - Section 9
-      answer: 3
-      explanation: Section 9 of Standard 90.1 covers lighting. (Section 6 is HVAC, 7 service water heating, 8 power.)
-      ref: ANSI/ASHRAE/IES Standard 90.1, Section 9
-    - id: LT4-C02-Q03
-      type: single
-      q: Which energy code requires lighting control acceptance tests to be performed by a certified Acceptance Test Technician?
-      choices:
-        - California Title 24, Part 6
-        - IECC
-        - NFPA 101
-        - NEC Article 410
-      answer: 0
-      explanation: California's Building Energy Efficiency Standards (Title 24, Part 6) require acceptance testing of lighting controls by certified technicians, documented on specific forms.
-    - id: LT4-C02-Q04
-      type: single
-      q: When calculating installed lighting power density, which wattage should you use for a 2-lamp T8 troffer?
-      choices:
-        - 64 W (two 32 W lamps)
-        - The "equivalent" wattage printed on the replacement lamp carton
-        - The complete luminaire input watts including ballast (roughly 55–60 W, from data or measurement)
-        - The breaker rating divided by the number of fixtures
-      answer: 2
-      explanation: LPD uses luminaire input power including ballast or driver losses, not lamp watts or equivalent watts.
-    - id: LT4-C02-Q05
-      type: single
-      q: A 4,000 ft² space has 2,020 W of installed lighting. What is the installed LPD?
-      choices:
-        - 0.51 W/ft²
-        - 1.98 W/ft²
-        - 0.20 W/ft²
-        - 5.05 W/ft²
-      answer: 0
-      explanation: LPD = 2,020 W ÷ 4,000 ft² = 0.505, about 0.51 W/ft².
-    - id: LT4-C02-Q06
-      type: single
-      q: What is the main advantage of the space-by-space method over the building area method?
-      choices:
-        - It ignores mandatory controls
-        - It allows trade-offs between spaces and better reflects the actual space types in the building
-        - It does not require any calculations
-        - It applies only to exterior lighting
-      answer: 1
-      explanation: Space-by-space assigns allowances per space type and lets savings in one space offset higher power in another, within the total allowance.
-    - id: LT4-C02-Q07
-      type: single
-      q: Your crew wants to substitute a 40 W troffer for the 32 W model listed on the energy compliance documents because it is in stock. What should happen?
-      choices:
-        - Install it; brighter is better for the customer
-        - Install it and update the compliance form after inspection
-        - Install half of each model
-        - Submit the substitution in writing with the spec sheet so the designer can verify LPD compliance before installing
-      answer: 3
-      explanation: Higher-wattage substitutions can push the project over the LPD allowance and may affect incentives. Get approval first.
-    - id: LT4-C02-Q08
-      type: multi
-      q: Which are common mandatory interior lighting control categories in current energy codes? (Select all that apply.)
-      choices:
-        - Local manual control in the space
-        - Automatic shutoff by occupancy sensing or schedule
-        - Daylight-responsive control in daylight zones
-        - Requiring all luminaires to be on a single switch per floor
-      answer: [0, 1, 2]
-      explanation: Energy codes require local control, automatic shutoff, multi-level/daylight control and similar functions. A single switch per floor would violate local-control requirements.
-    - id: LT4-C02-Q09
-      type: single
-      q: What does "restricted ON" (manual-ON or partial auto-ON) accomplish?
-      choices:
-        - It keeps lights from turning on automatically to full output when they may not be needed
-        - It prevents occupants from turning lights off
-        - It forces emergency lights to full output
-        - It sets the maximum installed wattage
-      answer: 0
-      explanation: Restricted ON requires manual-ON or limits automatic-ON to a partial level, saving energy when daylight or partial light is sufficient.
-    - id: LT4-C02-Q10
-      type: multi
-      q: Which exterior lighting control functions are commonly required by energy codes? (Select all that apply.)
-      choices:
-        - Automatic shutoff when daylight is available
-        - Late-night reduction of lighting power
-        - Scheduled shutoff of façade and landscape lighting during late-night hours
-        - Exterior lighting on continuously 24 hours a day
-      answer: [0, 1, 2]
-      explanation: Exterior controls typically include daylight shutoff, scheduled façade/landscape shutoff and late-night reduction (often via motion-sensing dimming).
-    - id: LT4-C02-Q11
-      type: single
-      q: Energy-code automatic shutoff controls are being installed in a stairwell. What is the key life-safety concern?
-      choices:
-        - The sensor color must match the walls
-        - Light levels must still meet egress illumination requirements and emergency lighting must not be disabled
-        - The stairwell must use the building area method
-        - Stairwell lights must be on a time clock only
-      answer: 1
-      explanation: Energy-saving controls must not reduce egress illumination below NFPA 101 requirements or defeat emergency lighting.
-      ref: NFPA 101 (egress illumination)
-    - id: LT4-C02-Q12
-      type: single
-      q: What does DLC qualification of an LED troffer indicate?
-      choices:
-        - It is safety-listed by an NRTL and meets NEC 110.3
-        - It is approved by the AHJ for all installations
-        - It meets DLC performance requirements such as efficacy, lumen maintenance and color quality
-        - It is exempt from energy-code LPD limits
-      answer: 2
-      explanation: DLC is a performance qualification used by incentive programs. Safety listing by an NRTL (e.g., UL 1598/UL 8750) is separate and still required.
-    - id: LT4-C02-Q13
-      type: single
-      q: A troffer model family appears on the DLC QPL. What must you verify before telling the customer it qualifies for an incentive?
-      choices:
-        - The exact model number and configuration (lumen package, CCT, options) is listed and meets the program's rules at the time of purchase
-        - Only that the manufacturer name appears on the list
-        - That the carton says "energy efficient"
-        - That the product is less than 50 W
-      answer: 0
-      explanation: Listings are configuration-specific, products can be delisted, and programs have their own rules. Verify the exact model and save the listing.
-    - id: LT4-C02-Q14
-      type: single
-      q: 100 fixtures are reduced from 112 W to 45 W and operate 4,000 hours per year. What is the annual energy savings?
-      choices:
-        - 6,700 kWh
-        - 268,000 kWh
-        - 2,680 kWh
-        - 26,800 kWh
-      answer: 3
-      explanation: (112 − 45) × 100 × 4,000 ÷ 1,000 = 26,800 kWh per year.
-    - id: LT4-C02-Q15
-      type: single
-      q: A utility prescriptive program requires pre-approval. The crew installs fixtures before approval arrives. What is the most likely consequence?
-      choices:
-        - The incentive is increased for faster installation
-        - The customer may lose the incentive
-        - Nothing; pre-approval is only a suggestion
-        - The AHJ will fail the electrical inspection
-      answer: 1
-      explanation: Many programs deny incentives for equipment purchased or installed before pre-approval. Follow program rules exactly.
-    - id: LT4-C02-Q16
-      type: single
-      q: A 10,000 ft² warehouse has 8,000 W of lighting that operates 5,000 hours per year. What is its lighting energy-use intensity (EUI)?
-      choices:
-        - 0.8 kWh/ft²·yr
-        - 4.0 kWh/ft²·yr
-        - 40 kWh/ft²·yr
-        - 0.8 W/ft²
-      answer: 1
-      explanation: 8,000 W × 5,000 h ÷ 1,000 = 40,000 kWh per year; 40,000 ÷ 10,000 ft² = 4.0 kWh/ft²·yr. 0.8 W/ft² is the LPD, not the EUI.
-      ref: LT4-C02 Lesson 2 — power vs energy
-    - id: LT4-C02-Q17
-      type: single
-      q: Adding occupancy sensors to an existing LED retrofit (no fixture changes) will most likely
-      choices:
-        - lower the LPD but not the EUI
-        - lower both the LPD and the EUI by the same percentage
-        - lower the EUI but leave the LPD unchanged
-        - leave both unchanged
-      answer: 2
-      explanation: LPD counts only installed watts, so controls don't change it. EUI includes operating hours, so reduced run time lowers it.
-      ref: LT4-C02 Lesson 2 — power vs energy
+  - id: LT4-C02-Q01
+    type: single
+    q: How does a reverse-phase (trailing-edge) dimmer reduce light output?
+    choices:
+    - It turns on part-way into each AC half-cycle, cutting off the beginning of the wave
+    - It lowers the voltage with a variable transformer
+    - It turns on at the start of each half-cycle and turns off early, cutting off the end of the wave
+    - It sends a 0–10V DC signal to the driver
+    answer: 2
+    explanation: >-
+      Reverse-phase (trailing-edge, ELV) dimmers conduct from the zero crossing and cut off the end of
+      each half-cycle. Forward-phase dimmers cut the beginning.
+  - id: LT4-C02-Q02
+    type: single
+    q: >-
+      A dimmer is marked "600 W incandescent / 150 W LED." What is the maximum LED load you may connect
+      (single-gang installation)?
+    choices:
+    - 150 W
+    - 300 W
+    - 450 W
+    - 600 W
+    answer: 0
+    explanation: >-
+      Use the LED rating, not the incandescent rating. LED drivers have high peak and inrush currents
+      that stress the dimmer. Further derating applies if dimmers are ganged.
+  - id: LT4-C02-Q03
+    type: single
+    q: >-
+      LED downlights on a two-wire dimmer glow faintly when the dimmer is off. What is the most likely
+      cause?
+    choices:
+    - The LEDs have reached L70
+    - The breaker is defective
+    - Leakage current through the two-wire dimmer's electronics
+    - The 0–10V leads are shorted
+    answer: 2
+    explanation: >-
+      Two-wire dimmers power their electronics by leaking a small current through the load. LEDs can glow
+      ("ghost") on that current. A neutral-wire dimmer or a manufacturer-approved load correction device
+      typically fixes it.
+  - id: LT4-C02-Q04
+    type: single
+    q: >-
+      In a typical commercial 0–10V system, what happens when the control lowers the dimming voltage to
+      about 1 V?
+    choices:
+    - The breaker trips
+    - The driver turns completely off
+    - The driver goes to full output
+    - The driver goes to its minimum dim level but stays on
+    answer: 3
+    explanation: >-
+      0–10V dims to the driver's minimum level; it does not switch the light off. A relay, switch or power
+      pack provides the off function.
+  - id: LT4-C02-Q05
+    type: single
+    q: >-
+      A 0–10V zone is stuck at full brightness and the dimming voltage at the fixtures reads about 10
+      V regardless of the slider position. Which is a likely cause?
+    choices:
+    - The dimming pair is shorted together
+    - The drivers have no line voltage
+    - The dimming pair is open between the control and the fixtures
+    - The low-end trim is set too high
+    answer: 2
+    explanation: >-
+      With an open pair the control cannot sink current, so the drivers see their own ~10 V and run at
+      full. A short would hold them at minimum; no line power would leave the drivers (and their 10 V
+      source) dead.
+  - id: LT4-C02-Q06
+    type: single
+    q: What are the most common wire colors for the 0–10V dimming positive and negative leads?
+    choices:
+    - Violet/purple (+) and gray (−)
+    - Blue (+) and white (−)
+    - Red (+) and black (−)
+    - Yellow (+) and green (−)
+    answer: 0
+    explanation: >-
+      Violet/purple is commonly dimming positive and gray (sometimes pink) is negative. Always confirm
+      on the driver label.
+  - id: LT4-C02-Q07
+    type: multi
+    q: >-
+      Which conditions require the 0–10V dimming conductors to be treated and installed as Class 1 rather
+      than Class 2? (Select all that apply.)
+    choices:
+    - The dimmer is mounted at a height above 48 inches
+    - Any driver on the circuit marks its dimming leads as Class 1
+    - The zone has more than three fixtures
+    - >-
+      The dimming conductors run in the same raceway as line-voltage conductors without a permitted barrier
+      or listed method
+    answer:
+    - 1
+    - 3
+    explanation: >-
+      A Class 1-marked driver or a shared raceway/enclosure with power conductors (without a permitted
+      separation method) means the circuit must be wired as Class 1. Fixture count and mounting height
+      do not change the classification.
+    ref: NFPA 70 (2023) Article 725 and related power-limited circuit articles
+  - id: LT4-C02-Q08
+    type: single
+    q: How many control gear addresses are available on one DALI bus?
+    choices:
+    - '16'
+    - '32'
+    - '64'
+    - '512'
+    answer: 2
+    explanation: >-
+      DALI supports 64 short addresses for control gear, 16 groups and 16 scenes. 512 is the channel count
+      of a DMX universe.
+    ref: IEC 62386
+  - id: LT4-C02-Q09
+    type: single
+    q: >-
+      An entire DALI bus stops responding, though every driver has line voltage. What should you check
+      first?
+    choices:
+    - The DALI bus power supply and bus voltage
+    - The CCT of each fixture
+    - The DMX terminator
+    - Whether each driver's dimming leads are violet and gray
+    answer: 0
+    explanation: >-
+      The DALI bus needs its own power supply (about 16 VDC). If it fails or the bus is shorted, no device
+      can communicate even with drivers powered.
+  - id: LT4-C02-Q10
+    type: single
+    q: >-
+      A DMX chain of color-changing fixtures responds erratically and flickers. The fixtures are wired
+      in a star from a central point and no terminator is installed. What is the correct fix?
+    choices:
+    - Connect every fixture to the same start address
+    - Rewire as a daisy chain and install a 120 Ω terminator at the last fixture
+    - Add a 0–10V dimmer to each branch
+    - Replace the RS-485 data cable with microphone cable
+    answer: 1
+    explanation: >-
+      DMX512 requires daisy-chain topology with termination (120 Ω) at the end. Star wiring and missing
+      termination cause reflections and erratic behavior. Use proper data cable, not microphone cable.
+    ref: ANSI E1.11 (DMX512-A)
+  - id: LT4-C02-Q11
+    type: single
+    q: >-
+      An RGB fixture uses three DMX channels and is set to start address 1. What start address should
+      the next RGB fixture use so it can be controlled independently?
+    choices:
+    - '1'
+    - '2'
+    - '3'
+    - '4'
+    answer: 3
+    explanation: The first fixture occupies channels 1, 2 and 3, so the next independent fixture starts
+      at 4.
+  - id: LT4-C02-Q12
+    type: single
+    q: >-
+      LED fixtures on a dimmer turn off before the slider reaches the bottom and won't come back on until
+      the slider is raised high. What adjustment usually fixes this, assuming the products are compatible?
+    choices:
+    - Raise the low-end trim
+    - Lower the high-end trim
+    - Swap the line and load wires on the dimmer
+    - Lower the low-end trim
+    answer: 0
+    explanation: >-
+      Drop-out and pop-on happen when the control's minimum is below what the drivers can handle. Raising
+      the low-end trim keeps the signal within the driver's stable range.
+  - id: LT4-C02-Q13
+    type: multi
+    q: >-
+      Which are good compatibility practices when installing a phase dimmer for LED loads? (Select all
+      that apply.)
+    choices:
+    - Use non-dimmable LED lamps as long as the dimmer stays at full
+    - Apply the ganging derate when dimmers share a multi-gang box
+    - Use the same make and model of LED lamp throughout the zone
+    - Check the manufacturer's tested compatibility list for the lamp/dimmer combination
+    answer:
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      Tested combinations, uniform products and proper derating improve performance and dimmer life. Non-dimmable
+      LED products should not be on dimmers, even at full.
+  - id: LT4-C02-Q14
+    type: single
+    q: >-
+      Why is an electronic dimmer in the "off" position not an acceptable means of de-energizing a fixture
+      for service?
+    choices:
+    - It is acceptable if the lights are visibly off
+    - >-
+      The dimmer may leave the load conductors energized through its electronics, and it is not a disconnecting
+      means for LOTO
+    - Dimmers in the off position create arc flash
+    - Dimmers reverse the polarity of the circuit when off
+    answer: 1
+    explanation: >-
+      A dimmer is not a disconnect; leakage through its electronics can leave the load side energized.
+      Lock out the circuit breaker and verify absence of voltage.
+    ref: OSHA 29 CFR 1910.333 and 1910.147
+  - id: LT4-C02-Q15
+    type: single
+    q: >-
+      A 0–10V dimmer has a 50 mA sink rating, and each driver sources 0.5 mA on its dimming leads. The
+      dimmer's built-in relay is rated 8 A, and each fixture draws 0.4 A at 277 V. What limits the number
+      of fixtures on this dimmer?
+    choices:
+    - The number of violet wires that fit in the wire nut
+    - There is no limit for 0–10V
+    - The signal limit of 100 drivers
+    - The relay limit of 20 fixtures
+    answer: 3
+    explanation: >-
+      Signal capacity allows 50 ÷ 0.5 = 100 drivers, but the relay allows only 8 A ÷ 0.4 A = 20 fixtures.
+      The lower limit governs; check both ratings. (Also follow any continuous-load derating the manufacturer
+      specifies.)

@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** toolbox talk *Mounting Fixtures in Drywall and Finished Ceilings*; LT2-C05 Lesson 5.
+**Source:** toolbox talk *Mounting Fixtures in Drywall and Finished Ceilings*; LT2-C09 Lesson 5.
 
 ## What happened
 
@@ -36,4 +36,4 @@ The fixtures were fastened to something that could not hold them: bare drywall w
 
 ## Related training
 
-LT2-C05 Lesson 5 (company install standards); toolbox talk *Mounting Fixtures in Drywall and Finished Ceilings*; playbook *Fixture Replacement Project (Interior)*
+LT2-C09 Lesson 5 (company install standards); toolbox talk *Mounting Fixtures in Drywall and Finished Ceilings*; playbook *Fixture Replacement Project (Interior)*

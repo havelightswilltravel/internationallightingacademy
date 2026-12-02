@@ -7,7 +7,7 @@ last_reviewed: 2026-11-09
 review_interval_months: 12
 ---
 
-> **DRAFT - pending SME review.** Follow LT1-C06 for lamp breakage, universal waste and PCB
+> **DRAFT - pending SME review.** Follow LT1-C09 for lamp breakage, universal waste and PCB
 > ballast handling.
 
 *Toolbox talk (about 10 minutes) - adapted from our company's monthly safety meetings.*
@@ -22,7 +22,7 @@ on the work order, the company pays for it.**
 ## Key points - the safety and compliance rules
 
 - **All lamps are recycled**, including low-mercury lamps, and **never crushed** unless the
-  company has an approved, state-allowed system. Broken lamps follow the cleanup steps in LT1-C06.
+  company has an approved, state-allowed system. Broken lamps follow the cleanup steps in LT1-C09.
 - **Magnetic ballasts go to the recycler, kept separate from suspect PCB ballasts.** No "No PCBs"
   label on an older ballast? Treat it as suspect, and don't handle a leaking one without gloves.
 - **Emergency batteries and emergency ballasts/drivers never go in the trash**, AA and AAA cells
@@ -46,4 +46,4 @@ on the work order, the company pays for it.**
 
 - EPA Universal Waste Rule, 40 CFR Part 273 (lamps, batteries) and your state's universal-waste rules
 - EPA 40 CFR 761 (PCBs); DOT 49 CFR 173.185 (lithium battery shipping)
-- Program courses: LT1-C06 (lamp breakage, universal waste and PCBs); LT3-C04 Emergency & Egress Lighting
+- Program courses: LT1-C09 (lamp breakage, universal waste and PCBs); LT3-C12 Emergency & Egress Lighting

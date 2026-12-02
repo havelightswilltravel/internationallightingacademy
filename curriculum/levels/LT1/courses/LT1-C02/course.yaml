@@ -1,395 +1,650 @@
 code: LT1-C02
-title: Ladders & Fall Protection
+title: Orientation, Safety Culture & PPE
 order: 2
-estimated_hours: 8
-description: >
-  Teaches our company's ladder and fall protection program: how to select, inspect, set up,
-  and climb portable ladders safely using the company ladder and extension cord inspection
-  checklist; how to work from a ladder near electrical equipment; and the company's fall
-  protection policies for harnesses, lanyards, anchorage, 100% tie-off, fall clearance,
-  working surfaces, falling-object protection, suspension trauma, and rescue. OSHA and ANSI
-  requirements are cited throughout. Includes an awareness-level introduction to mobile
-  elevating work platforms (MEWPs); operator training is covered in LT3-C06.
+estimated_hours: 7
+description: |
+  Introduces new lighting technicians to the company's safety culture and the hazards of lighting work. Covers hazard recognition and pre-task planning, OSHA basics and worker rights, incident and near-miss reporting, PPE selection and inspection, and awareness-level training on electrical shock and arc flash based on NFPA 70E.
 objectives:
-  - Select a ladder by type, material, height, and duty rating, and apply company rules on metal, painted, and two-person ladders
-  - Inspect stepladders and extension ladders with the company checklist and red tag defective ladders out of service
-  - Set up stepladders correctly and extension ladders at a 4:1 angle with proper extension, spikes, and securing
-  - Climb and work from a ladder using three points of contact, facing the ladder, with the torso between the rails
-  - Keep ladders and the body clear of energized parts and overhead power lines
-  - Inspect extension cords before use, remove defective cords from service, and complete the company inspection form
-  - Apply company fall protection rules for anchorage, tie-off height, 100% tie-off, and the 18½-ft clearance rule
-  - Describe the four phases of a fall, suspension trauma, relief-step use, and prompt rescue
-  - Protect people below elevated work with housekeeping, toe boards, a controlled work zone, and a spotter
-  - Explain MEWP groups and the requirement for training and authorization before operating
+- Explain stop-work authority and the hierarchy of controls
+- Identify common hazards on lighting jobs and complete a pre-task plan
+- >-
+  Distinguish OSHA general industry (1910) and construction (1926) standards and describe worker rights
+- Report injuries, shocks, property damage, and near misses correctly and promptly
+- Select, inspect, wear, and care for standard PPE for lighting service work
+- >-
+  Describe the effects of electric shock and arc flash and the NFPA 70E approach boundaries that apply
+  to unqualified persons
+- >-
+  Apply the company's everyday electrical safety rules for hot gloves, ladders, tools, extension cords,
+  panels and shock rescue
+- >-
+  Follow the company's ten safety commandments, enforcement policy, incident procedure and fire and health-hazard
+  rules
+- >-
+  Inspect, drive and tow with company vehicles safely and follow the company's accident and winter-driving
+  procedures
 lessons:
-  - 01-ladder-types-and-ratings.md
-  - 02-ladder-inspection-and-setup.md
-  - 03-climbing-and-working-safely.md
-  - 04-fall-protection-and-mewp-awareness.md
-  - 05-our-fall-protection-program.md
-  - 06-suspension-trauma-and-rescue.md
-  - 07-ladder-and-extension-cord-inspection-checklist.md
+- 01-safety-culture-and-hazard-recognition.md
+- 02-osha-basics-and-incident-reporting.md
+- 03-ppe-selection-and-inspection.md
+- 04-shock-and-arc-flash-awareness.md
+- 05-company-electrical-safety-rules.md
+- 06-company-safety-rules-enforcement-and-incidents.md
+- 07-company-vehicles-and-driving-safety.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
   questions:
-    - id: LT1-C02-Q01
-      type: single
-      q: Why must ladders used for lighting and electrical work have fiberglass side rails?
-      choices:
-        - Fiberglass is lighter than aluminum
-        - Fiberglass side rails are nonconductive when clean and dry
-        - Fiberglass ladders never need inspection
-        - Fiberglass ladders have higher duty ratings than all other types
-      answer: 1
-      explanation: OSHA requires nonconductive side rails on portable ladders where the worker or ladder could contact exposed energized parts. Aluminum conducts electricity.
-      ref: OSHA 29 CFR 1910.333(c)(7); 1926.1053(b)(12)
-    - id: LT1-C02-Q02
-      type: single
-      q: A technician weighs 215 lb and will carry 30 lb of tools and materials. Which is the lowest ladder duty rating that is acceptable?
-      choices:
-        - Type III (200 lb)
-        - Type II (225 lb)
-        - Type I (250 lb)
-        - Any type, if the ladder is fiberglass
-      answer: 2
-      explanation: The total load is 245 lb, so a Type I (250 lb) or higher ladder is required. The duty rating includes the worker, clothing, tools, and materials.
-      ref: ANSI A14 ladder standards
-    - id: LT1-C02-Q03
-      type: single
-      q: An extension ladder touches the wall 16 ft above the ground. How far from the wall should the base be?
-      choices:
-        - 2 ft
-        - 8 ft
-        - 6 ft
-        - 4 ft
-      answer: 3
-      explanation: Using the 4:1 rule, the base is 1 ft out for every 4 ft of working length; 16 / 4 = 4 ft.
-      ref: OSHA 29 CFR 1926.1053(b)(5)
-    - id: LT1-C02-Q04
-      type: single
-      q: When an extension ladder is used to reach a roof, how far must the side rails extend above the landing?
-      choices:
-        - At least 3 ft
-        - At least 1 ft
-        - At least 6 ft
-        - It does not need to extend if a coworker holds it
-      answer: 0
-      explanation: Ladder side rails must extend at least 3 ft above the upper landing (or the ladder must be secured and a grab device provided).
-      ref: OSHA 29 CFR 1926.1053(b)(1)
-    - id: LT1-C02-Q05
-      type: single
-      q: What is the correct action when a ladder inspection reveals a cracked side rail?
-      choices:
-        - Wrap the crack with electrical tape and use it carefully
-        - Use the ladder only for short tasks
-        - Tag it "Do Not Use," remove it from service, and notify the supervisor
-        - Return it to the truck for the next person to evaluate
-      answer: 2
-      explanation: Defective ladders must be tagged and removed from service until repaired or discarded. Field repairs are not allowed.
-      ref: OSHA 29 CFR 1926.1053(b)(16)
-    - id: LT1-C02-Q06
-      type: multi
-      q: Which are correct practices while climbing a ladder? (Select all that apply.)
-      choices:
-        - Face the ladder
-        - Keep three points of contact
-        - Carry a box of lamps in one hand
-        - Use a tool pouch or hand line for tools and materials
-      answer: [0, 1, 3]
-      explanation: Face the ladder, keep three points of contact, and do not carry objects that could cause loss of balance. Use a pouch, hand line, or helper.
-      ref: OSHA 29 CFR 1926.1053(b)(21)-(22)
-    - id: LT1-C02-Q07
-      type: single
-      q: On a standard stepladder, which is the highest place you are allowed to stand (unless the manufacturer marks otherwise)?
-      choices:
-        - The top cap
-        - The step directly below the top cap
-        - The pail shelf
-        - The second step below the top cap
-      answer: 3
-      explanation: Do not stand on the top cap or the step directly below it. The pail shelf is never a step.
-      ref: OSHA 29 CFR 1926.1053(b)(13)
-    - id: LT1-C02-Q08
-      type: single
-      q: What is wrong with using a closed stepladder leaned against a wall?
-      choices:
-        - The feet are not designed for that angle and the ladder can slip out
-        - Nothing, if the ladder is fiberglass
-        - It is only wrong outdoors
-        - It reduces the duty rating by half
-      answer: 0
-      explanation: Stepladders are designed to be used fully open with spreaders locked. Used closed, the feet can kick out.
-    - id: LT1-C02-Q09
-      type: single
-      q: An unqualified worker is carrying an extension ladder near an overhead line of 13.8 kV. What minimum distance must the worker and ladder maintain?
-      choices:
-        - 3 ft
-        - 10 ft
-        - 5 ft
-        - 2 ft
-      answer: 1
-      explanation: Unqualified persons and conductive objects they handle must stay at least 10 ft from overhead lines up to 50 kV, plus more for higher voltages.
-      ref: OSHA 29 CFR 1910.333(c)(3)
-    - id: LT1-C02-Q10
-      type: single
-      q: What is the fall protection trigger height at an unprotected edge in construction work?
-      choices:
-        - 4 ft
-        - 10 ft
-        - 6 ft
-        - 15 ft
-      answer: 2
-      explanation: Construction (29 CFR 1926.501) triggers at 6 ft. General industry (29 CFR 1910.28) triggers at 4 ft.
-      ref: OSHA 29 CFR 1926.501(b)(1)
-    - id: LT1-C02-Q11
-      type: single
-      q: Which of these is an acceptable anchorage for a personal fall arrest system?
-      choices:
-        - An electrical conduit run
-        - A sprinkler pipe
-        - A light fixture's support rod
-        - A structural member capable of supporting 5,000 lb per worker
-      answer: 3
-      explanation: Anchorages must support 5,000 lb per worker (or be designed by a qualified person with a safety factor of two). Conduit, piping, and fixtures are never anchors.
-      ref: OSHA 29 CFR 1926.502(d)(15)
-    - id: LT1-C02-Q12
-      type: single
-      q: The impact indicator on a fall arrest lanyard is deployed. What should you do?
-      choices:
-        - Remove the lanyard from service
-        - Reset the indicator and continue using it
-        - Use it only for restraint
-        - Use it only on scissor lifts
-      answer: 0
-      explanation: A deployed impact indicator means the equipment has arrested a fall or been shock-loaded. It must be removed from service.
-    - id: LT1-C02-Q13
-      type: single
-      q: Where should an occupant of a boom lift attach their lanyard?
-      choices:
-        - To the nearest building beam
-        - To the platform guardrail top rail
-        - To the manufacturer's designated anchor point on the platform
-        - To a coworker's harness
-      answer: 2
-      explanation: Boom lift occupants attach to the anchor point designated by the manufacturer on the platform, never to adjacent structures.
-      ref: ANSI A92.22
-    - id: LT1-C02-Q14
-      type: multi
-      q: Which statements about MEWPs are correct for an LT1? (Select all that apply.)
-      choices:
-        - Scissor lifts are Group A MEWPs
-        - Boom lifts are Group B MEWPs
-        - An LT1 may operate any lift after watching a coworker do it once
-        - Operators must be trained, familiarized with the model, and authorized before use
-      answer: [0, 1, 3]
-      explanation: Group A platforms stay within the tipping lines (scissor lifts); Group B can extend beyond them (booms). Training, familiarization, and authorization are required before operating.
-      ref: ANSI A92.22 / A92.24
-    - id: LT1-C02-Q15
-      type: single
-      q: While working on a stepladder, the next fixture is just out of reach to the side. What should you do?
-      choices:
-        - Lean out while keeping one foot on the ladder
-        - Climb down and move the ladder
-        - Shift the ladder by rocking it while standing on it
-        - Stand on the top cap for more reach
-      answer: 1
-      explanation: Keep your belt buckle between the rails. Climb down and reposition the ladder rather than overreaching or "walking" it.
-    - id: LT1-C02-Q16
-      type: single
-      q: Under our company policy, which ladder is NOT used around exposed electrical equipment?
-      choices:
-        - A clean, dry fiberglass stepladder
-        - An aluminum multi-position ladder
-        - A fiberglass extension ladder with rung locks engaged
-        - A fiberglass platform ladder
-      answer: 1
-      explanation: Metal ladders are not used around exposed electrical equipment, and the aluminum multi-position ladders are not electrically rated by the manufacturer. Power is shut down and locked out before working on or around electrical systems.
-      ref: Company safety handbook; OSHA 29 CFR 1910.333(c)(7)
-    - id: LT1-C02-Q17
-      type: single
-      q: Why does our company not use painted ladders?
-      choices:
-        - Paint makes the ladder conductive
-        - Paint voids the duty rating label
-        - Paint can hide cracks and other defects the inspection needs to find
-        - Painted ladders are too slippery to carry
-      answer: 2
-      explanation: Paint can cover cracks, crushing, and other damage, so a painted ladder cannot be properly inspected.
-      ref: Company safety handbook
-    - id: LT1-C02-Q18
-      type: single
-      q: Which ladder jobs are strictly two-person work under company policy?
-      choices:
-        - Any stepladder over 6 ft
-        - Carrying and setting up the large multi-position ladder and extension ladders over 30 ft (every 32-ft ladder)
-        - Only ladders used outdoors
-        - Only ladders used during business hours
-      answer: 1
-      explanation: The large multi-position ladder and extension ladders over 30 ft (every 32-ft ladder) require two people to transport and set up. Do not attempt it alone.
-      ref: Company fall protection training
-    - id: LT1-C02-Q19
-      type: multi
-      q: Which items are on our company's ladder pre-use checklist? (Select all that apply.)
-      choices:
-        - Non-slip material on the bottoms of all four rails
-        - Spreader bars straight and locking securely
-        - All stickers in place and legible
-        - Ladder painted a bright color for visibility
-      answer: [0, 1, 2]
-      explanation: The checklist includes non-slip feet, clean surfaces, tight joints, secure hardware, smooth moving parts, straight locking spreaders, no cracks or crushing, insulator pads on metal ladders, no sharp edges, legible stickers, and non-skid steps. Painted ladders are not used at all.
-      ref: Company ladder and extension cord inspection form
-    - id: LT1-C02-Q20
-      type: single
-      q: An extension ladder is used as a work platform to reach a wall pack and is not used to get onto a roof. Must it extend 3 ft above the point of contact?
-      choices:
-        - Yes, every extension ladder must extend 3 ft above its top support
-        - No, the 3-ft extension applies when the ladder is used for access to an upper landing
-        - Yes, unless a coworker holds the base
-        - No, extension ladders never need to extend past the support
-      answer: 1
-      explanation: The 3-ft rule applies to ladders used to access a roof or landing. A ladder used only as a work platform does not need to extend past the point of contact, but it must still be set at 4:1 and secured.
-      ref: OSHA 29 CFR 1926.1053(b)(1); company fall protection training
-    - id: LT1-C02-Q21
-      type: single
-      q: Using our company rule, how high above the level below must your tie-off point be when you use a 6-ft shock-absorbing lanyard?
-      choices:
-        - 6 ft
-        - 10 ft
-        - 12 ft
-        - 18½ ft
-      answer: 3
-      explanation: 6 ft of lanyard + 3½ ft of shock absorber stretch + 6 ft from D-ring to feet + 3 ft of safety margin = 18½ ft. Closer to the floor, choose another method such as restraint or a short-clearance SRL.
-      ref: Company fall protection training; OSHA 29 CFR 1926.502(d)(16)
-    - id: LT1-C02-Q22
-      type: single
-      q: You need to move from one anchor to another on a platform with no guardrail. What does our 100% tie-off rule require?
-      choices:
-        - Unclip quickly and reclip at the new anchor
-        - Use a double-leg lanyard and connect to the new anchor before disconnecting from the old one
-        - Hold onto the structure while you move
-        - Have a coworker watch you while you are unclipped
-      answer: 1
-      explanation: Company policy requires 100% tie-off at all times. A double-leg lanyard lets you stay connected while transitioning, unless a cage or guardrail protects the move.
-      ref: Company safety handbook
-    - id: LT1-C02-Q23
-      type: single
-      q: How can you tell that an anchor point is rated for fall arrest?
-      choices:
-        - It looks heavy enough
-        - It is a pipe at least 1 in. in diameter
-        - It is an engineered anchor that is listed or tagged with its rating, or approved by a qualified person
-        - It held your weight when you pulled on it
-      answer: 2
-      explanation: Anchors must hold 5,000 lb per worker or be designed by a qualified person. Engineered anchors are tagged. If you cannot confirm the rating, it is not an anchor.
-      ref: OSHA 29 CFR 1926.502(d)(15); 1910.140(c)(13)
-    - id: LT1-C02-Q24
-      type: single
-      q: Where should you tie off whenever possible under company policy?
-      choices:
-        - At foot level, so the lanyard is out of the way
-        - At waist level
-        - As high and tight as the work permits, at shoulder height or above
-        - To the guardrail top rail
-      answer: 2
-      explanation: A high anchor shortens the free fall and the clearance needed. Company policy is high and tight, at shoulder height whenever possible.
-      ref: Company safety handbook
-    - id: LT1-C02-Q25
-      type: single
-      q: Which harness attachment does our company recommend for fall arrest in almost all cases?
-      choices:
-        - The back (dorsal) D-ring between the shoulder blades
-        - A side D-ring
-        - A belt loop
-        - Whichever D-ring is easiest to reach
-      answer: 0
-      explanation: The back D-ring best supports the spine during arrest. Front D-rings are used only for what the manufacturer lists, such as ladder climbing systems.
-      ref: Company fall protection training; ANSI/ASSP Z359.11
-    - id: LT1-C02-Q26
-      type: single
-      q: You have fallen and are hanging in your harness, uninjured. What should you do first?
-      choices:
-        - Unclip and try to climb down
-        - Hang still to save energy
-        - Deploy your relief steps and stand in them, then call for help
-        - Wait quietly until someone notices you
-      answer: 2
-      explanation: Company training is to deploy the relief steps first, then call for help with a whistle or phone. Standing in the steps and moving the legs slows suspension trauma.
-      ref: Company fall protection training
-    - id: LT1-C02-Q27
-      type: single
-      q: What causes suspension trauma?
-      choices:
-        - The shock of the arrest breaking bones
-        - Blood pooling in the legs while hanging upright and still, reducing blood flow back to the heart and brain
-        - Lack of oxygen at height
-        - Low blood sugar from skipping lunch
-      answer: 1
-      explanation: Hanging upright with relaxed legs, and leg straps pressing on veins, lets blood pool in the legs. The worker can faint and cannot fall flat in the harness, which can be fatal within minutes.
-      ref: OSHA Safety and Health Information Bulletin on suspension trauma
-    - id: LT1-C02-Q28
-      type: multi
-      q: Which are our company requirements for protecting people below elevated work? (Select all that apply.)
-      choices:
-        - Take only the tools and materials needed for the task and remove loose items from the platform
-        - Set up and watch a controlled zone below the work with cones, tape, or barricades
-        - Discuss the work and the safety plan with the site manager
-        - Rely on caution tape alone and keep working if someone walks under you
-      answer: [0, 1, 2]
-      explanation: Housekeeping, a controlled zone that you watch the whole time you are elevated, and involving the site manager are company requirements. If someone enters the zone, stop work until they are clear.
-      ref: Company fall protection training
-    - id: LT1-C02-Q29
-      type: single
-      q: A contractor on site offers to let you finish a job from their scaffold. You have not been trained on scaffolds. What do you do?
-      choices:
-        - Use it carefully since someone else set it up
-        - Tell them you have not been trained on that scaffold and call your supervisor
-        - Use it only if it has guardrails
-        - Use it if you stay below 10 ft
-      answer: 1
-      explanation: Company policy is do not use scaffolding unless trained. Scaffold work is allowed only when the supervisor determines there is no other way and the worker is trained.
-      ref: Company safety handbook; OSHA 29 CFR 1926.454
-    - id: LT1-C02-Q30
-      type: single
-      q: During your van inspection, an extension cord has a missing ground pin and electrical tape over a nick in the jacket. What is the correct action?
-      choices:
-        - Use it only for light-duty tools
-        - Add more tape and use it on GFCI-protected outlets only
-        - Tag it "DO NOT USE," remove it from service, report it, and write it on your pull sheet
-        - Use a two-prong adapter
-      answer: 2
-      explanation: A missing ground pin or a taped or spliced jacket is a failed cord. Remove it from service, report it, and order a replacement on your pull sheet.
-      ref: OSHA 29 CFR 1910.334(a)(2)-(3); 1926.416(e)(1); company inspection form
-    - id: LT1-C02-Q31
-      type: single
-      q: According to our company's safety meetings, what is the single most common ladder infraction?
-      choices:
-        - Leaving ladders unlocked on the rack
-        - Using the wrong size ladder
-        - Forgetting to sign the inspection form
-        - Using a ladder outdoors
-      answer: 1
-      explanation: The biggest infraction is using a ladder that is too short or too tall for the task. Every van carries an extension ladder plus 12-ft, 8-ft and 6-ft ladders so the right one is always available. A tech fell from an 8-ft A-frame trying to reach a photocell.
-      ref: Company ladder safety training; OSHA 29 CFR 1926.1053(b)(4)
-    - id: LT1-C02-Q32
-      type: single
-      q: Which ladders are standard in our company's fleet?
-      choices:
-        - Any ladder rated Type II or better
-        - Orange fiberglass Type IA (300 lb) heavy-duty ladders; report any other ladder found in the fleet
-        - Aluminum extension ladders for exterior work
-        - Painted wooden stepladders for indoor work
-      answer: 1
-      explanation: Company standard is orange fiberglass Type IA. Painted ladders are not used, and aluminum multi-position ladders are not electrically rated.
-      ref: ANSI A14.5; company ladder policy
-    - id: LT1-C02-Q33
-      type: single
-      q: You are servicing lights on a tall sign structure and the extension ladder will not reach safely. What does company policy say?
-      choices:
-        - Stand on the top rung and stretch
-        - Climb onto the platform without a harness, since it has a rail
-        - Write the job up for the right lift; if you must step onto the platform, wear a harness and stay tied off
-        - Lash two ladders together
-      answer: 2
-      explanation: Elevated structures are serviced from the ladder or lift, or with a harness on the platform. If a ladder will not reach, write it up for the right lift.
-      ref: Company fall protection program; OSHA 29 CFR 1910.28
+  - id: LT1-C02-Q01
+    type: single
+    q: >-
+      In the hierarchy of controls, which option is the MOST effective way to protect a technician from
+      shock when servicing a light fixture?
+    choices:
+    - Wearing insulated gloves
+    - Posting a warning sign at the panel
+    - De-energizing the circuit and locking it out
+    - Having a coworker watch while you work
+    answer: 2
+    explanation: >-
+      Elimination of the hazard (de-energizing and locking out) is at the top of the hierarchy of controls.
+      PPE and administrative controls are less effective.
+    ref: NFPA 70E (risk control hierarchy)
+  - id: LT1-C02-Q02
+    type: single
+    q: >-
+      A new LT1 notices a coworker about to work on a fixture without testing it first. What should the
+      LT1 do?
+    choices:
+    - Use stop-work authority, calmly state the concern, and involve the supervisor if needed
+    - Say nothing because the coworker has more experience
+    - Mention it at next week's safety meeting
+    - Leave the area so they are not involved
+    answer: 0
+    explanation: >-
+      Every employee has the authority and duty to stop work when they see an unsafe act. Experience does
+      not make skipping a test safe.
+  - id: LT1-C02-Q03
+    type: single
+    q: >-
+      Which OSHA standard generally covers routine maintenance work such as relamping in an existing building?
+    choices:
+    - 29 CFR 1926 (Construction)
+    - 29 CFR 1904 (Recordkeeping)
+    - 29 CFR 1915 (Shipyards)
+    - 29 CFR 1910 (General Industry)
+    answer: 3
+    explanation: >-
+      Routine maintenance in existing facilities generally falls under 29 CFR 1910, General Industry.
+      Construction, alteration, and many major retrofits fall under 1926.
+    ref: OSHA 29 CFR 1910
+  - id: LT1-C02-Q04
+    type: single
+    q: What is a near miss?
+    choices:
+    - An injury that requires only first aid
+    - An event that could have caused injury or damage but did not
+    - A hazard that has already been corrected
+    - A violation found during an OSHA inspection
+    answer: 1
+    explanation: >-
+      A near miss is an unplanned event that did not result in harm but could have. Reporting near misses
+      allows causes to be fixed before someone is hurt.
+  - id: LT1-C02-Q05
+    type: single
+    q: >-
+      A technician receives a brief shock from a fixture but says they feel fine. What is the correct
+      response?
+    choices:
+    - Continue working if there are no visible burns
+    - Wait until the end of the shift and see how they feel
+    - Notify the supervisor immediately and get the technician medically evaluated
+    - Record it on the work order only
+    answer: 2
+    explanation: >-
+      Electrical shock can cause internal injuries and delayed heart rhythm problems. Every shock is reported
+      immediately and the person should be medically evaluated.
+  - id: LT1-C02-Q06
+    type: single
+    q: Which hard hat class is required for electrical work because it is tested to 20,000 volts?
+    choices:
+    - Class C
+    - Class G
+    - Class A
+    - Class E
+    answer: 3
+    explanation: >-
+      ANSI/ISEA Z89.1 Class E hard hats are tested to 20,000 V. Class G is tested to 2,200 V; Class C
+      offers no electrical protection.
+    ref: ANSI/ISEA Z89.1
+  - id: LT1-C02-Q07
+    type: single
+    q: What marking shows that safety glasses meet the ANSI impact standard?
+    choices:
+    - Z87 (or Z87+)
+    - UL 94
+    - ASTM F2413
+    - NRR 25
+    answer: 0
+    explanation: >-
+      Eye protection meeting ANSI/ISEA Z87.1 is marked "Z87"; "Z87+" indicates high-impact rating. ASTM
+      F2413 is for footwear; NRR is for hearing protection.
+    ref: ANSI/ISEA Z87.1
+  - id: LT1-C02-Q08
+    type: multi
+    q: Which conditions mean a hard hat must be removed from service? (Select all that apply.)
+    choices:
+    - A crack in the shell
+    - A chalky, faded surface from sun exposure
+    - A company logo sticker applied per manufacturer guidance
+    - A broken suspension clip
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Cracks, UV damage (chalking), and damaged suspension compromise protection. Approved stickers applied
+      per the manufacturer's guidance do not.
+  - id: LT1-C02-Q09
+    type: single
+    q: Why should technicians avoid wearing polyester or nylon clothing for electrical work?
+    choices:
+    - These fabrics conduct electricity
+    - These fabrics can melt onto the skin if exposed to an arc flash or flame
+    - These fabrics are not allowed by OSHA under any circumstances
+    - These fabrics attract mercury vapor
+    answer: 1
+    explanation: >-
+      Synthetic fabrics can melt and drip, causing severe burns. Natural-fiber or arc-rated clothing is
+      preferred.
+    ref: NFPA 70E
+  - id: LT1-C02-Q10
+    type: single
+    q: >-
+      Approximately how much current at 60 Hz can cause a person to lose muscle control and be unable
+      to let go of a conductor?
+    choices:
+    - Less than 0.1 mA
+    - About 1 mA
+    - Roughly 10 to 30 mA
+    - At least 20 A
+    answer: 2
+    explanation: >-
+      The let-go threshold is in the range of roughly 6 to 30 mA. A 20 A breaker trips at 20,000 mA, far
+      above levels that can kill, so breakers do not protect people from shock.
+    ref: OSHA electrical safety training materials
+  - id: LT1-C02-Q11
+    type: single
+    q: >-
+      Under NFPA 70E, what must an unqualified person do with respect to the limited approach boundary
+      of exposed energized parts?
+    choices:
+    - Stay outside it unless continuously escorted and advised by a qualified person
+    - Cross it freely if wearing a Class E hard hat
+    - Cross it only to read the arc-flash label
+    - Ignore it; it only applies to voltages above 600 V
+    answer: 0
+    explanation: >-
+      Unqualified persons must stay outside the limited approach boundary unless escorted and advised
+      by a qualified person, and may never cross the restricted approach boundary.
+    ref: NFPA 70E Article 130
+  - id: LT1-C02-Q12
+    type: single
+    q: The arc flash boundary is the distance at which a person could receive what?
+    choices:
+    - A fatal shock
+    - Hearing damage from the blast
+    - A second-degree burn (incident energy of 1.2 cal/cm²)
+    - Exposure to toxic smoke
+    answer: 2
+    explanation: >-
+      The arc flash boundary is where incident energy equals 1.2 cal/cm², the onset of a second-degree
+      burn on bare skin.
+    ref: NFPA 70E
+  - id: LT1-C02-Q13
+    type: multi
+    q: Which items belong on a pre-task plan / job hazard analysis? (Select all that apply.)
+    choices:
+    - The steps of the job
+    - Hazards at each step
+    - Controls and PPE for each hazard
+    - Emergency contacts and the nearest medical facility
+    answer:
+    - 0
+    - 1
+    - 2
+    - 3
+    explanation: >-
+      A JHA lists the job steps, the hazards of each step, the controls to prevent harm, and what to do
+      in an emergency.
+  - id: LT1-C02-Q14
+    type: single
+    q: Within what time must an employer report a work-related fatality to OSHA?
+    choices:
+    - 24 hours
+    - 72 hours
+    - 7 days
+    - 8 hours
+    answer: 3
+    explanation: >-
+      Fatalities must be reported within 8 hours; in-patient hospitalization, amputation, or loss of an
+      eye within 24 hours.
+    ref: OSHA 29 CFR 1904.39
+  - id: LT1-C02-Q15
+    type: single
+    q: >-
+      Someone is being shocked and is still in contact with an energized fixture. What should you do first?
+    choices:
+    - Grab the person and pull them free
+    - Do not touch them; de-energize the circuit if you can do so quickly and safely, then call 911
+    - Throw water on the fixture to cool it
+    - Wait until they let go on their own
+    answer: 1
+    explanation: >-
+      Touching a person in contact with an energized source can make you a second victim. Remove the source
+      of power if it can be done safely, call 911, and begin CPR/AED if trained and needed.
+  - id: LT1-C02-Q16
+    type: single
+    q: It is raining and your work gloves are soaked. You are about to open a fixture. What should you
+      do?
+    choices:
+    - Keep working; the circuit is probably off
+    - >-
+      Change into a dry pair of gloves before touching the fixture, and still lock out and verify absence
+      of voltage
+    - Wring the gloves out and continue
+    - Take the gloves off and work bare-handed
+    answer: 1
+    explanation: >-
+      Water lowers your body's resistance to electric current, so wet gloves greatly increase shock risk.
+      Always change into dry gloves, and remember dry gloves never replace lockout and verifying absence
+      of voltage.
+    ref: OSHA 29 CFR 1910.335; company PPE practice
+  - id: LT1-C02-Q17
+    type: single
+    q: When does the company provide rubber insulating ("hot") gloves?
+    choices:
+    - For every job, instead of lockout
+    - For handling broken lamps
+    - >-
+      For situations where a fixture cannot be worked dead, used only by trained and authorized technicians
+    - Only for working outdoors in cold weather
+    answer: 2
+    explanation: >-
+      Working dead is always the first choice. Hot gloves, with leather protectors and a current test
+      date, are for work that cannot be done de-energized, such as testing for absence of voltage, and
+      only by technicians trained and authorized for it.
+    ref: OSHA 29 CFR 1910.137; NFPA 70E
+  - id: LT1-C02-Q18
+    type: single
+    q: What is the company's rule for when to wear hot gloves?
+    choices:
+    - Only when the customer asks
+    - If you have not personally locked and tagged out the circuit you are servicing, wear them
+    - Only on circuits over 480 V
+    - Never during verification
+    answer: 1
+    explanation: >-
+      The company provides hot gloves to electrical and lighting service people. If you did not personally
+      lock and tag the circuit, wear them; for an LT1, the work itself still happens only on circuits
+      you have locked out and verified.
+    ref: Company hot glove policy; OSHA 29 CFR 1910.137
+  - id: LT1-C02-Q19
+    type: single
+    q: How are hot gloves worn, according to company training?
+    choices:
+    - Rubber glove alone, so you can feel the wires
+    - Leather glove alone
+    - Liner, then rubber insulating glove, then leather protector, with the protector worn at all times
+    - Two pairs of work gloves
+    answer: 2
+    explanation: >-
+      The rubber glove insulates; the leather protector protects the rubber from cuts and punctures and
+      is worn at all times with hot gloves. Inspect before and after each use.
+    ref: OSHA 29 CFR 1910.137; ASTM F696
+  - id: LT1-C02-Q20
+    type: multi
+    q: Which are examples from company training of when hot gloves should be worn? (Select all that apply.)
+    choices:
+    - Working in panels, switchgear or ground boxes
+    - Reaching through a T-bar ceiling or into a hand hole where you could become grounded
+    - Working on neon or climbing inside a sign
+    - Sweeping up the work area
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: These are the company's listed examples. Use your judgment and ask your supervisor when
+      unsure.
+    ref: Company hot glove policy
+  - id: LT1-C02-Q21
+    type: single
+    q: An extension cord fails your pre-use inspection (cut jacket). What does company policy say to do?
+    choices:
+    - Wrap it with electrical tape and keep using it
+    - Use it only for small tools
+    - Cut both ends off and put it in the garbage so it can never be used again
+    - Return it to the truck for later
+    answer: 2
+    explanation: >-
+      Company policy is that a failed or damaged cord gets both ends cut off and goes in the garbage,
+      so it cannot come back into service. Tell the shop so it is replaced.
+    ref: Company extension cord policy; OSHA 29 CFR 1926.405(g)
+  - id: LT1-C02-Q22
+    type: multi
+    q: Which extension cord practices are against company policy? (Select all that apply.)
+    choices:
+    - Plugging one extension cord into another
+    - Running a cord through a hole in a ceiling or a doorway
+    - Unplugging the cord when finished
+    - Using a cord as permanent power for a fixture
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Cords are temporary power only. No daisy-chaining, no running through doorways, walls, ceilings
+      or floors, and always unplug when done.
+    ref: Company extension cord policy; OSHA 29 CFR 1910.305(g)
+  - id: LT1-C02-Q23
+    type: single
+    q: >-
+      Why does company policy treat rubber feet on an articulating ladder as not enough electrical protection?
+    choices:
+    - Rubber feet wear out in a week
+    - >-
+      Many have aluminum rails, and wires or conductive material bridging the ladder to ground can still
+      complete a circuit
+    - Rubber conducts electricity
+    - Articulating ladders are banned on all jobs
+    answer: 1
+    explanation: >-
+      Use non-conductive (fiberglass) ladders for electrical work and talk to your supervisor before using
+      a metal-rail articulating ladder near electrical equipment.
+    ref: OSHA 29 CFR 1926.1053(b)(12); 1910.333(c)(7)
+  - id: LT1-C02-Q24
+    type: single
+    q: You find cloth-insulated wiring in an older fixture. What is the company rule?
+    choices:
+    - Work on it live, since it is low voltage
+    - Always lock out, and wear hot gloves along with your normal PPE; report it
+    - Wrap it in tape and continue
+    - Leave the cover off so it can cool
+    answer: 1
+    explanation: >-
+      Cloth insulation is brittle and can crumble when moved, exposing bare copper. Lock out, wear hot
+      gloves, and tell your supervisor.
+    ref: Company electrical safety policy
+  - id: LT1-C02-Q25
+    type: single
+    q: A coworker is frozen on an energized conductor. What should you do first?
+    choices:
+    - Grab them and pull them away
+    - >-
+      Shut off the power if you can do it quickly; if not, separate them with a dry non-conductive item,
+      then call 911
+    - Throw water on them
+    - Wait for the breaker to trip
+    answer: 1
+    explanation: >-
+      Touching the victim can make you part of the circuit. Stop the current, call for help, then give
+      CPR/first aid if trained.
+    ref: Company electrical safety training
+  - id: LT1-C02-Q26
+    type: single
+    q: >-
+      Under our company's enforcement policy, what happens after a second same or similar violation of
+      a trained-on safety rule within one year?
+    choices:
+    - Another verbal reminder
+    - Suspension
+    - Nothing, if no one was hurt
+    - Retraining only
+    answer: 1
+    explanation: >-
+      The first violation brings a written warning and refresher training; a second same or similar violation
+      within a year brings suspension; a third within a year brings termination. Willful or life-threatening
+      violations can mean immediate termination.
+    ref: Company safety manual (enforcement policy)
+  - id: LT1-C02-Q27
+    type: single
+    q: >-
+      You cut your hand on a fixture housing. It needs stitches but is not an emergency. What is the company
+      procedure?
+    choices:
+    - Bandage it and finish the day; report it if it gets infected
+    - >-
+      Tell your supervisor first, go to the company's designated occupational clinic, and complete the
+      incident investigation form
+    - Go to any urgent care and tell no one, to protect the safety record
+    - Call 911 for every injury
+    answer: 1
+    explanation: >-
+      Non-emergency injuries are reported to the supervisor first and treated at the designated occupational
+      clinic. Anything beyond first aid needs the incident investigation form. Emergencies go to 911 or
+      the ER.
+    ref: Company incident procedure; OSHA 29 CFR 1904
+  - id: LT1-C02-Q28
+    type: single
+    q: What is the scope of work for a lighting technician under our company's qualification rules?
+    choices:
+    - Any electrical work up to 480 V
+    - Work inside the lighting fixture; anything beyond needs supervisor or management approval
+    - Panel work, as long as gloves are worn
+    - Anything the customer asks for
+    answer: 1
+    explanation: >-
+      Lighting technicians are limited to working inside the lighting fixture. Branch circuits, panels
+      and building wiring need approval and the right qualification.
+    ref: Company safety manual (qualifications)
+  - id: LT1-C02-Q29
+    type: multi
+    q: Which of these are company fire-prevention rules? (Select all that apply.)
+    choices:
+    - Extinguishers in vehicles and the shop are visible, inspected and charged
+    - Flammable liquids over one gallon go in approved safety cans
+    - Propane may be stored indoors if the cylinder is small
+    - No unvented open-flame heaters in enclosed spaces
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      Extinguishers must be ready, flammables over one gallon go in safety cans, and unvented salamanders
+      and indoor LPG storage are not allowed.
+    ref: OSHA 29 CFR 1910.157; 1926.150-.152; company safety manual
+  - id: LT1-C02-Q30
+    type: single
+    q: A product on your truck has no Safety Data Sheet in the company binder. What do you do?
+    choices:
+    - Use it carefully
+    - Don't use it until an SDS is available
+    - Pour it into an unlabeled spray bottle
+    - Read the old MSDS from another product
+    answer: 1
+    explanation: >-
+      Company rule - no SDS, no use. The SDS tells you the hazards, PPE and first aid before you need
+      them.
+    ref: OSHA 29 CFR 1910.1200(g)
+  - id: LT1-C02-Q31
+    type: single
+    q: Who may operate a forklift on a customer's site?
+    choices:
+    - Any technician who has driven one before
+    - Only someone trained and authorized; otherwise stay clear and ask trained staff to move the material
+    - Anyone, for short moves
+    - The lead technician, always
+    answer: 1
+    explanation: >-
+      Company rule and OSHA 1910.178(l) require training and authorization before operating a powered
+      industrial truck.
+    ref: OSHA 29 CFR 1910.178(l)
+  - id: LT1-C02-Q32
+    type: single
+    q: When must the driver vehicle inspection report (DVIR) be completed?
+    choices:
+    - Only for trips across state lines
+    - Every shift, for every vehicle and every trailer, with defects reported before use
+    - Once a month
+    - Only when a warning light is on
+    answer: 1
+    explanation: >-
+      The DVIR is company policy every day, whether or not a trip is under DOT jurisdiction. Defects are
+      reported to the supervisor before the vehicle is used.
+    ref: FMCSA 49 CFR 396.11, 396.13; company Safe Driving policy
+  - id: LT1-C02-Q33
+    type: single
+    q: >-
+      Why does our company follow federal DOT standards even on in-state trips that may fall below the
+      state's threshold?
+    choices:
+    - It doesn't; DVIRs are optional in-state
+    - In-state thresholds vary by state, the rules can change, and a trip can cross a state line
+    - Federal rules apply to every vehicle regardless of weight
+    - Only to avoid parking tickets
+    answer: 1
+    explanation: >-
+      Federal rules generally apply over 10,000 lb in interstate commerce, and each state sets its own
+      in-state thresholds. Following the federal standards everywhere keeps every truck ready for an inspection.
+    ref: FMCSA 49 CFR 390.5; company Safe Driving policy
+  - id: LT1-C02-Q34
+    type: single
+    q: What is the specific hazard of driving our bucket and lift trucks?
+    choices:
+    - They cannot use mirrors
+    - The front-mounted bucket and step platform overhang and can catch objects when turning and backing
+    - They have no backup alarm
+    - They cannot be parked on a hill
+    answer: 1
+    explanation: >-
+      A company lift truck was totaled when its front-mounted bucket caught a structure during a turn.
+      Watch your swing and use an observer to back.
+    ref: Company Safe Driving policy
+  - id: LT1-C02-Q35
+    type: single
+    q: >-
+      Another driver bumps your truck in a parking lot. No one is hurt and the police will not come out.
+      What do you do?
+    choices:
+    - Shake hands and leave, since there is no damage
+    - >-
+      Call your supervisor, call both insurance companies from the scene, photograph everything and fill
+      out the accident form
+    - Apologize and admit fault to keep things friendly
+    - Wait until the end of the week to report it
+    answer: 1
+    explanation: >-
+      The other driver may later claim damage or injury. Company procedure is to report to the insurers
+      no matter how minor, document everything, fill out the form and never admit fault.
+    ref: Company vehicle accident procedure
+  - id: LT1-C02-Q36
+    type: multi
+    q: Before towing a lift trailer, which checks are required? (Select all that apply.)
+    choices:
+    - Brake controller installed and its gain set for this truck and trailer
+    - Coupler latched and every hitch pin in place
+    - Safety chains crossed under the coupler and the breakaway cable attached
+    - Spare tire strapped on with wire if its mount is broken
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      No brake controller means no heavy braked trailer; pins in holes, crossed chains and the breakaway
+      cable are part of the trailer DVIR. A broken mount is repaired the manufacturer's way or the spare
+      comes off - never a homemade fix.
+    ref: FMCSA 49 CFR 393.42-.43, 393.70; company towing rules
+  - id: LT1-C02-Q37
+    type: single
+    q: Why must company diesel trucks be kept at least half full in winter?
+    choices:
+    - To add weight for traction
+    - >-
+      Diesel fuel lines and filters can gel when the tank runs low in the cold, leaving the truck stranded
+      and needing an expensive repair
+    - Because fuel prices rise in winter
+    - It is a DOT rule for all vehicles
+    answer: 1
+    explanation: >-
+      Company rule - never run a diesel low or out of fuel in winter, especially overnight or with a lift
+      elevated. Gelled fuel cannot be quickly fixed on site.
+    ref: Company winter driving rules
+  - id: LT1-C02-Q38
+    type: single
+    q: >-
+      Your box truck breaks down on the shoulder of a two-lane highway. After turning on the hazard flashers,
+      what is next?
+    choices:
+    - Stand behind the truck and wave traffic around it
+    - >-
+      Within 10 minutes, set the three reflective triangles (about 10 ft and 100 ft behind, 100 ft ahead),
+      then wait clear of traffic and call your supervisor
+    - Crawl under the truck to look for the problem before calling anyone
+    - Leave the truck and walk to the nearest town
+    answer: 1
+    explanation: >-
+      Flashers first, then triangles within 10 minutes at about 10 ft and 100 ft behind and 100 ft ahead
+      on a two-way road (49 CFR 392.22). Wait clear of traffic and call your supervisor; the office arranges
+      the tow.
+    ref: FMCSA 49 CFR 392.22; company breakdown procedure
+  - id: LT1-C02-Q39
+    type: single
+    q: >-
+      Your van is stuck in mud at a job site. A helpful customer offers to pull it out with a tow strap
+      tied to his pickup's bumper. What should you do?
+    choices:
+    - Accept, and stand beside the strap to guide him
+    - Spin the wheels harder first to dig out
+    - Thank him, stay clear, and call your supervisor so a proper tow can be arranged
+    - Hook the strap to the van's tie-down loop and let him pull
+    answer: 2
+    explanation: >-
+      An improvised pull with a strap on whatever is handy can snap or tear off a hook and strike someone.
+      Don't spin the wheels; call for a proper tow. Company vehicles are not driven off road.
+    ref: Company vehicle rules; LT1-C02 Lesson 7
+  - id: LT1-C02-Q40
+    type: multi
+    q: Which of these are company material-handling rules? (Select all that apply.)
+    choices:
+    - Get help when a load is over 50 lb or the lifting is repetitive
+    - >-
+      The large multi-position ladder and extension ladders over 30 ft are team lifts for everyone, managers
+      included
+    - Tell your supervisor before your shift if you are sore or stiff
+    - Lift with a twist so the load stays balanced
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Size up the load and get help over 50 lb; team-lift the big ladders whatever your title; report
+      soreness before the shift. Don't twist - step.
+    ref: Company safety manual (material handling); LT1-C02 Lesson 6
+  - id: LT1-C02-Q41
+    type: single
+    q: According to our company's material-handling training, when are back strains most likely to happen?
+    choices:
+    - In the middle of the afternoon, when you are warmed up
+    - At the start of a shift, when muscles are cold, and right after lunch
+    - Only when lifting more than 100 lb
+    - Only on ladders
+    answer: 1
+    explanation: >-
+      Cold muscles at the start of a shift and the after-lunch slump are the high-risk times. A few minutes
+      of stretching before the first heavy lift helps.
+    ref: Company material-handling training; LT1-C02 Lesson 6
+  - id: LT1-C02-Q42
+    type: single
+    q: >-
+      You're on a three-day out-of-town job and everything is going well. How often should you talk with
+      your supervisor?
+    choices:
+    - Only if something goes wrong
+    - When you get back to the shop
+    - Every day, covering location, progress, vehicle condition and tomorrow's plan
+    - Only at the start of the trip
+    answer: 2
+    explanation: >-
+      Our company requires a daily check-in on every out-of-town trip, so help can be sent quickly if
+      something goes wrong.
+    ref: Company travel policy

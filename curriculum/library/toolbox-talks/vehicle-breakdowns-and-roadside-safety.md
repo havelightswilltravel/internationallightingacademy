@@ -64,4 +64,4 @@ that should have waited for the shop.
 - FMCSA 49 CFR 396.7 (unsafe operations forbidden) and 396.11 (DVIR)
 - Case studies: *Engine Died in Traffic*; *Out-of-Town Breakdown and a Bad Parking Brake*;
   *Stuck in the Mud, Twice*
-- Program courses: LT1-C01 Lesson 7 (Company Vehicles & Driving Safety); LT3-C06 (lift trucks)
+- Program courses: LT1-C02 Lesson 7 (Company Vehicles & Driving Safety); LT2-C02 (lift trucks)

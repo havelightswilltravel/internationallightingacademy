@@ -1,5 +1,5 @@
 {
- "summary": "Program layout for team review, November 2026.",
+ "summary": "Program layout after team review, December 2026.",
  "splits": {
   "LT2-C04": [
    {
@@ -49,8 +49,8 @@
    "target": "LT2-C12",
    "src": "meeting",
    "hours": 0.5,
-   "title": "Calling a Job: Stop, Regroup and Get Your Manager's OK",
-   "covers": "Full authority to stop a job for a safety concern; for problems with efficiency or quality (wrong labor, materials or equipment), get your manager's buy-off before calling the job, then regroup so the next trip is productive. Real examples from our safety meetings."
+   "title": "Calling a Job: Stop for Safety, Regroup, and When You Need Your Manager's OK",
+   "covers": "Full authority to stop a job for a safety concern, no permission needed; for problems with efficiency or quality (wrong labor, materials or equipment), get your manager's buy-off before calling the job, then regroup so the next trip is productive. Never leave a critical fixture out without a plan agreed with the site manager. Real examples from our safety meetings."
   },
   "firstaid": {
    "kind": "course",
@@ -144,7 +144,7 @@
    "src": "claude",
    "hours": 1,
    "title": "Attics, Crawl Spaces and Tight Spaces",
-   "covers": "Working safely in attics, crawl spaces and other tight spaces: heat, insulation and dust, footing on joists, lighting and communication, getting out quickly, and recognizing a space that needs a permit (stop and call)."
+   "covers": "Working safely in attics, crawl spaces and other tight spaces: heat, insulation and dust, footing on joists, lighting and communication, getting out quickly, and recognizing a space that needs a permit (stop and call). Moved to LT1: first-year techs regularly work in attics and crawl spaces."
   },
   "traffic": {
    "kind": "course",
@@ -175,14 +175,6 @@
    "title": "Industrial and High-Security Customer Sites",
    "covers": "Using a real plant project as the example: site orientation, training cards and badging; customer-controlled lockout (customer locks first, then the contractor, then each of us); daily JSA, toolbox talk and the customer's task analysis, and redoing them when conditions change; barricades (red vs yellow chain, gates, signs); first-fixture approval before production; delivery checks, material staging and asset control; site conduct (no photos without approval, approved knives only, phones, food); hot work and confined space only with the customer's permit."
   },
-  "mindset1": {
-   "kind": "lesson",
-   "src": "meeting",
-   "hours": 0.5,
-   "target": "LT1-C01",
-   "title": "The Job Mindset: Safe, Planned, Ahead",
-   "covers": "Introduced on day one: safety first (hazards and the hierarchy of controls); plan the whole job before you leave the shop, worst cases included (tools, equipment, manpower, parts); think several steps ahead; keep every hand busy; never be caught off guard."
-  },
   "refreshLT3": {
    "kind": "course",
    "src": "meeting",
@@ -203,20 +195,86 @@
    "hours": 0.5,
    "title": "Job Mindset Refresher (LT5)",
    "covers": "Opens the level: the five Job Mindset habits applied to the work in this level, with a scenario from this level's tasks."
+  },
+  "refreshLT2": {
+   "kind": "course",
+   "src": "claude",
+   "hours": 0.5,
+   "title": "Job Mindset Refresher (LT2)",
+   "covers": "A short refresher of the Foundation course habits (safety first and the hierarchy of controls, plan the whole job, think ahead, no idle hands, never caught off guard) applied to LT2 work: lifts, light sources and troubleshooting."
+  },
+  "photo": {
+   "kind": "course",
+   "src": "review",
+   "hours": 1,
+   "title": "Basic Job-Site Photography",
+   "covers": "Photos that do their job: before and after shots, labels and nameplates readable, wide-context and close-up, lighting and focus with a phone, what not to photograph on customer sites, naming and attaching photos to the work order."
+  },
+  "assoc": {
+   "kind": "course",
+   "src": "review",
+   "hours": 1,
+   "title": "Professional Associations and Certifications (NALMCO, PLASMA, IES)",
+   "covers": "What the lighting industry associations are, what they offer technicians (certifications such as NALMCO CLT/CLMC, training, events, standards), and how they fit a technician's own growth."
+  },
+  "savings": {
+   "kind": "course",
+   "src": "review",
+   "hours": 2,
+   "title": "Understanding Energy and Maintenance Savings",
+   "covers": "How customers save money with lighting work: energy use (watts x annual burning hours / 1,000 = kWh; kWh x rate = cost), the difference in watts between old and new, maintenance savings from longer life and fewer service calls, and how to explain savings simply. Example rates only."
+  },
+  "sales": {
+   "kind": "course",
+   "src": "review",
+   "hours": 2,
+   "title": "Spotting Opportunities: Sales and Upsell for Technicians",
+   "covers": "The technician's role in sales without being a salesperson: noticing old technology and failing equipment, recommendations on the work order, asking the site manager if a sales rep may quote an upgrade, handing leads to sales, what not to promise."
+  },
+  "incentives": {
+   "kind": "course",
+   "src": "review",
+   "hours": 2,
+   "title": "Basic Utility Incentive Programs",
+   "covers": "What utility incentives (rebates) are, why they can lower the cost of an upgrade a lot, the basic information sales needs from the field (fixture counts, wattages, burn hours, photos, nameplates), and why techs always ask whether a quote for an upgrade is wanted."
+  },
+  "signinstall": {
+   "kind": "course",
+   "src": "review",
+   "hours": 4,
+   "title": "Sign Installation",
+   "covers": "Installing signs: reading the sign permit and drawings, survey and wall/structure check, mounting methods and anchors, raceways and channel letters, power and disconnect at the sign, lift and rigging for sign sections, weatherproofing and penetrations, final test and photos. Structural welding is never done in house."
+  },
+  "induction": {
+   "kind": "lesson",
+   "target": "LT3-C09",
+   "src": "review",
+   "hours": 0.5,
+   "title": "Induction Lighting",
+   "covers": "How induction lamps work (no electrodes, a generator powers the lamp), where they are found (high-bay, parking, tunnels and signs), long life and failure symptoms, safe replacement of the generator or the whole system, and repair or replace with LED."
+  },
+  "bug": {
+   "kind": "lesson",
+   "target": "LT4-C03",
+   "src": "review",
+   "hours": 0.5,
+   "title": "Distribution Types and BUG Ratings",
+   "covers": "IES distribution types (Type I to V, forward throw), reading a BUG (backlight, uplight, glare) rating on a cut sheet, why it matters for light trespass, neighbors and dark-sky rules, and choosing the right optic for a replacement."
   }
  },
  "levels": {
   "LT1": {
-   "theme": "Safety foundation: safety, first aid, ladders and lifts, tools, vehicles, customer service, basic electricity and project readiness",
+   "theme": "Foundation and safety: work ethic and the Job Mindset first, then safety, first aid, ladders, tools, vehicles, work orders and customer service, and electrical fundamentals",
    "courses": [
+    "LT2-C13",
     "LT1-C01",
-    "ADD:mindset1",
     "ADD:firstaid",
     "LT1-C02",
     "ADD:mpladder",
     "LT1-C11",
     "ADD:recycling",
     "ADD:biohaz",
+    "ADD:attics",
     "LT1-C06",
     "ADD:toolfund",
     "LT1-C03",
@@ -224,16 +282,17 @@
     "ADD:vehicles",
     "LT1-C07",
     "ADD:siterules",
-    "LT1-C04",
-    "LT3-C06",
-    "LT2-C12",
-    "ADD:stopwork"
+    "LT1-C04"
    ]
   },
   "LT2": {
-   "theme": "Lighting systems: the Foundation course, light sources from incandescent to LED, measurement, parts, LED drivers, repair or replace, truck stock and troubleshooting",
+   "theme": "Lifts, projects and lighting systems: aerial work platforms, project readiness, light sources from incandescent to LED, measurement, parts, repair or replace, truck stock and troubleshooting",
    "courses": [
-    "LT2-C13",
+    "ADD:refreshLT2",
+    "LT3-C06",
+    "LT2-C12",
+    "ADD:stopwork",
+    "ADD:photo",
     "LT1-C05",
     "LT1-C08",
     "LT2-C04a",
@@ -245,7 +304,8 @@
     "LT3-C01",
     "ADD:repair",
     "ADD:truckstock",
-    "LT2-C06"
+    "LT2-C06",
+    "ADD:assoc"
    ]
   },
   "LT3": {
@@ -263,10 +323,10 @@
     "LT2-C10",
     "LT3-C11",
     "LT3-C04",
-    "ADD:attics",
     "LT3-C05",
     "ADD:traffic",
     "ADD:industrial",
+    "ADD:savings",
     "LT3-C12"
    ]
   },
@@ -280,8 +340,11 @@
     "LT4-C01",
     "LT3-C08",
     "LT3-C09",
+    "ADD:induction",
     "LT3-C10",
     "LT4-C02",
+    "ADD:incentives",
+    "ADD:sales",
     "LT4-C05",
     "LT4-C07",
     "ADD:largetools",
@@ -293,6 +356,7 @@
    "courses": [
     "ADD:refreshLT5",
     "LT4-C03",
+    "ADD:bug",
     "LT4-C06",
     "LT5-C01",
     "LT5-C02",
@@ -300,6 +364,7 @@
     "LT5-C03",
     "LT5-C04",
     "LT5-C06",
+    "ADD:signinstall",
     "LT5-C05"
    ]
   }
@@ -590,5 +655,15 @@
     2
    ]
   ]
+ },
+ "course_hours": {
+  "LT1-C07": 8,
+  "LT1-C04": 20,
+  "LT2-C07": 8
+ },
+ "course_hours_note": {
+  "LT1-C07": "Kyle: very in-depth work orders and parts; 7 practice work orders (our BuildOps work order training).",
+  "LT1-C04": "Kyle: electrical fundamentals need more than 9 hours.",
+  "LT2-C07": "Chris M: tenant improvements and ground-up projects need more print reading."
  }
 }

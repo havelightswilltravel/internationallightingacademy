@@ -59,4 +59,4 @@ fixtures - and the second trip to replace it - could have been saved by a 30-sec
 
 - NFPA 70E (2024) Article 110 (test instruments and equipment) and Article 120 (verifying absence of voltage)
 - OSHA 29 CFR 1910.333(b)(2)(iv)(B) (verifying de-energized parts with a test instrument)
-- Program courses: LT1-C03 Tools & Basic Meter Use; LT2-C03 Test Instruments; LT2-C06 Troubleshooting
+- Program courses: LT1-C11 Tools & Basic Meter Use; LT2-C11 Test Instruments; LT2-C16 Troubleshooting

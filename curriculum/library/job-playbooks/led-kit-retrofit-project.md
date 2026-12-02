@@ -63,7 +63,7 @@ bid at a production rate that covers all paid time.
 
 ## Common problems we see and how we handle them
 
-From our company's past project files (LT2-C12 Lesson 5) and safety meetings:
+From our company's past project files (LT2-C03 Lesson 5) and safety meetings:
 
 - **The survey said two-lamp fixtures; many had four.** Match what is in each fixture, record where the
   differences are, and report the shortfall as soon as possible (case study *Survey Said Two-Lamp
@@ -110,9 +110,9 @@ Full guide, with needs by project size and job type and the recycling rules: lib
 
 ## Related training
 
-- LT2-C12 Project Readiness (all lessons); LT2-C05 LED Retrofit Fundamentals, especially Lessons 4-5
-- LT1-C06 Lockout/Tagout & Safe Relamping (Lesson 5: lamp breakage, universal waste and PCBs)
-- LT3-C06 Aerial Work Platforms
+- LT2-C03 Project Readiness (all lessons); LT2-C09 LED Retrofit Fundamentals, especially Lessons 4-5
+- LT1-C09 Lockout/Tagout & Safe Relamping (Lesson 5: lamp breakage, universal waste and PCBs)
+- LT2-C02 Aerial Work Platforms
 - Library: *Project Specifics Sheet Template*, *Project Kickoff Checklist*; toolbox talk *Recycling What
   We Remove*
 - Case studies in the **Case Studies** library category

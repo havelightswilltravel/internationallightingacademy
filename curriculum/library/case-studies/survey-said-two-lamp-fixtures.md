@@ -12,7 +12,7 @@ review_interval_months: 12
 *Company case study for safety and operations meetings. Anonymized; drawn only from company material
 already in this curriculum.*
 
-**Source:** LT2-C12 Lesson 5 (past company project files).
+**Source:** LT2-C03 Lesson 5 (past company project files).
 
 ## What happened
 
@@ -35,4 +35,4 @@ The survey did not match what was in the ceiling.
 
 ## Related training
 
-LT2-C12 Project Readiness (Lessons 3 and 5); LT5-C06 Lesson 7; playbooks *LED Kit Retrofit Project* and *Site Survey*
+LT2-C03 Project Readiness (Lessons 3 and 5); LT5-C09 Lesson 7; playbooks *LED Kit Retrofit Project* and *Site Survey*
