@@ -3,10 +3,12 @@ title: Matching & Replacing an LED Driver
 minutes: 35
 video:
 video_suggestion: >
-  Field footage of a technician replacing a failed driver in a 2x4 LED troffer: LOTO and
+  Field footage of a technician replacing a failed driver in a 100 W LED wall pack (an exterior fixture
+  up to 150 W, where our decision guide says to use a matching stocked driver first): LOTO and
   live-dead-live, photographing the old driver label and wiring, checking the LED board label,
   selecting a replacement from the truck stock, setting its output current, mounting it, and
-  testing full output and dimming.
+  testing full output. A short opening shot shows a dark 2x4 troffer being swapped for the fixture
+  from the vehicle instead, with the narrator explaining why.
 ---
 
 ## Why Matching Matters

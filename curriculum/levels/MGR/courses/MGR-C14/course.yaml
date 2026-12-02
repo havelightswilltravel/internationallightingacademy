@@ -1,0 +1,114 @@
+code: MGR-C14
+title: "Never Caught Off Guard: Planning at the Manager Level"
+order: 14
+estimated_hours: 2
+description: >
+  The Job Mindset every technician learns, applied to the whole operation. Covers planning at three horizons (this week,
+  the next few months and the year), treating surprises as information, running a pre-mortem to find worst cases and
+  write a plan B, building slack into the system, and keeping a look-ahead calendar with a 30-60-90 day view for the
+  weekly leadership meeting.
+objectives:
+  - Apply the Job Mindset to the whole operation, including the hierarchy of controls at the planning stage.
+  - Plan at three horizons and add a check wherever a surprise could have been caught.
+  - Run a pre-mortem and write prevention steps and plan Bs with owners.
+  - Build sensible slack into scheduling, inventory, suppliers and staffing.
+  - Keep a look-ahead calendar and bring a 30-60-90 day view to leadership.
+lessons:
+  - 01-the-job-mindset-at-the-manager-level.md
+  - 02-worst-case-planning.md
+  - 03-the-look-ahead-calendar.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 8
+  questions:
+    - id: MGR-C14-Q01
+      type: single
+      q: Why is planning described as the best safety tool?
+      choices:
+        - It replaces PPE
+        - The highest controls (elimination and substitution) are usually only possible before the job starts
+        - Planning is required by law
+        - It makes jobs shorter
+      answer: 1
+      explanation: Once a crew is on site, choices shrink to barricades, procedures and PPE.
+    - id: MGR-C14-Q02
+      type: single
+      q: A missing part cost your office a full day last week. What is the best manager response after fixing it?
+      choices:
+        - Blame the tech
+        - Find where in the process it could have been caught and add a check there
+        - Order extra of everything
+        - Nothing; it was a one-off
+      answer: 1
+      explanation: Surprises are information. Add a check at the point where it could have been seen coming.
+    - id: MGR-C14-Q03
+      type: single
+      q: What question starts a pre-mortem?
+      choices:
+        - '"What is the budget?"'
+        - '"It is the end of this job and it went badly. Why?"'
+        - '"Who is to blame?"'
+        - '"Can we start early?"'
+      answer: 1
+      explanation: Imagining the failure has already happened helps people find risks faster.
+    - id: MGR-C14-Q04
+      type: single
+      q: The crew cannot get the part for a freezer case light on a project's final night. What plan B must be in place before the crew leaves?
+      choices:
+        - None; flag it and leave
+        - A plan discussed with the site manager, such as taking parts or a fixture from a less critical location, with a return date
+        - Leave the case dark and call in the morning
+        - Install any fixture that fits
+      answer: 1
+      explanation: Never leave a site with a critical fixture out unless a plan has been discussed with the site manager.
+      ref: Our company policy
+    - id: MGR-C14-Q05
+      type: multi
+      q: Which are examples of building slack into the system? (Select all that apply.)
+      choices:
+        - Open capacity on the board each day
+        - Safety stock and a second supplier for critical parts
+        - More than one person authorized on key equipment
+        - Booking every hour of every tech's day with no gaps
+      answer: [0, 1, 2]
+      explanation: Cushions look like waste on a good day and save you on a bad one.
+    - id: MGR-C14-Q06
+      type: single
+      q: Which item belongs on the look-ahead calendar?
+      choices:
+        - Each boom's annual inspection due date
+        - The color of the trucks
+        - Last year's weather
+        - Every tech's lunch order
+      answer: 0
+      explanation: Equipment inspection due dates are predictable and must never be missed.
+    - id: MGR-C14-Q07
+      type: single
+      q: What does the 30-60-90 day look-ahead at the weekly leadership meeting cover?
+      choices:
+        - Only last month's results
+        - What is starting, due or at risk in the next 30 days, what to schedule now for 31-60, and decisions needed soon for 61-90
+        - Vacation requests only
+        - Sales commissions
+      answer: 1
+      explanation: The look-ahead turns predictable events into scheduled actions and decisions.
+    - id: MGR-C14-Q08
+      type: single
+      q: A large exterior project starts in late fall. Using a safety pre-mortem ("someone got hurt; how?"), which plan best applies the hierarchy of controls?
+      choices:
+        - Hand out gloves
+        - Schedule lift work in daylight and outside forecast high winds, use the right lift for the ground conditions, barricade below, then PPE
+        - Tell the crew to be careful in the cold
+        - Work faster to finish before winter
+      answer: 1
+      explanation: Remove or reduce exposure through planning first, then engineering and administrative controls, then PPE.
+    - id: MGR-C14-Q09
+      type: single
+      q: Why is an out-of-date look-ahead calendar worse than none?
+      choices:
+        - It takes up space
+        - People trust it, so missing or wrong dates cause surprises
+        - It costs money
+        - It is not worse
+      answer: 1
+      explanation: Assign owners and review it weekly so people can trust it.

@@ -25,11 +25,11 @@ Track systems from different makers are **not** universally interchangeable. In 
 there are three common configurations, known in the trade by letters that trace back to the
 original manufacturers:
 
-| Type | Also called | Distinguishing features (commonly described — confirm with the maker's literature) |
-|---|---|---|
-| **H** | Halo style | Usually **three** contact points on the adapter |
-| **J** | Juno style | **Two** contacts, set closer together than L |
-| **L** | Lightolier style | **Two** contacts, set farther apart than J |
+| Type | Distinguishing features (commonly described — confirm with the maker's literature) |
+|---|---|
+| **H** | Usually **three** contact points on the adapter |
+| **J** | **Two** contacts, set closer together than L |
+| **L** | **Two** contacts, set farther apart than J |
 
 A head made for one type **may physically fit** another type's track but make poor or no contact,
 or even reverse polarity. Some makers sell heads with interchangeable adapters, and some

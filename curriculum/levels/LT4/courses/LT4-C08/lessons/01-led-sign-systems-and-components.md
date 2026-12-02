@@ -11,8 +11,9 @@ video_suggestion: >
 ---
 
 ## Where You Find LED Signage
-LED has replaced neon and fluorescent lamps in most new signs. On the service route you will
-find it in:
+LED has replaced neon and fluorescent lamps in most new signs. When you service an older sign
+cabinet, our rule is that its HO fluorescent lamps are always replaced with Type B LED tubes or an
+LED retrofit bar. On the service route you will find LED in:
 
 - **Channel letters** — rows of small LED modules stuck or fastened to the inside of each letter
   can, shining through an acrylic or polycarbonate face (face-lit) or against the wall

@@ -60,6 +60,9 @@ controlled by time clocks and photocells that make a sign look "out" when it is 
 - **Connections, not parts.** The company guide says secondary connections are "more often than not the
   issue." Check and recheck before replacing a supply (the LED Signage & Specialty LED Systems course, lesson "LED Sign Troubleshooting & Parts Ordering").
 - **Some supplies read nothing with no load.** Test with modules connected.
+- **Fluorescent sign cabinets.** Our rule: HO fluorescent lamps in signs are **always** replaced with
+  Type B LED tubes or an LED retrofit bar, not relamped with new HO lamps. Record the cabinet size, lamp
+  length and count so the right product comes out.
 - **Small LED signs under warranty.** Treat even one LED out as a failure, photograph the face and label
   so the office can claim the warranty.
 - **Elevated sign structures.** Company rule: service from the ladder or lift, or wear the harness and

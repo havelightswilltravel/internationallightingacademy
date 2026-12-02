@@ -85,7 +85,7 @@ over the same period for every option.
 > For real estimates and proposals, always use your company's current figures.
 
 **Example:** 40 first-generation LED high-bays, 9 years old, 30 ft mounting, 6,000 hours per year,
-$0.12 per kWh. The failure log shows 7 driver failures last year and rising; readings are 62% of
+$0.12 per kWh. The failure log shows 8 driver failures last year and rising; readings are 62% of
 initial. Ten-year comparison, not discounted:
 
 | | Maintain | Retrofit kit | Replace |

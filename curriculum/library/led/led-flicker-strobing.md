@@ -43,7 +43,7 @@ review_interval_months: 12
 | Dimmer/driver incompatibility (phase-cut dimmer on non-compatible driver, or wrong dimmer type) | Flicker only when dimmed; dimmer not on driver's compatibility list | Use a listed-compatible dimmer; set trim/low-end; see dimming guides |
 | Low-end dimming below the driver's stable range | Flicker only near bottom of range | Raise low-end trim on the control |
 | Loose connection (neutral especially) | Flicker varies when connections are disturbed; voltage fluctuates; heat at splice | Remake connections (de-energized); check the whole circuit if multiple fixtures |
-| Failing driver (aging capacitors, thermal stress) | Single fixture; worse when hot; other fixtures on same circuit fine | Replace driver with matching spec |
+| Failing driver (aging capacitors, thermal stress) | Single fixture; worse when hot; other fixtures on same circuit fine | Follow the repair-or-replace guide: interior troffers and cans get the fixture from the vehicle; otherwise a driver with matching spec where the guide allows |
 | Supply voltage fluctuation / sags (large motor loads, overloaded or long circuit) | Min/max recording shows sags that coincide with flicker | Correct the supply problem; see voltage drop and open neutral guides |
 | Induced voltage on dim leads or switched leg (long parallel runs) | Faint flicker/glow when "off"; 0-10V reads a few volts with control off | Separate Class 2 control wiring from power; use a relay to break line voltage |
 | Leakage through electronic switch/sensor without neutral | Flash or glow when off; fixture fed by 2-wire sensor or smart switch | Use a control with a neutral connection, or a load correction device per manufacturer |

@@ -27,9 +27,11 @@ wattages are already gone from our stock, and the last 400 W MH lamp types are g
 Our company is working through its remaining HID ballasts and will not restock them. Going
 forward, a failed HID system is fixed with:
 
-1. **An LED HID-replacement lamp** - usually a ballast-bypass lamp - when the fixture can take it
-   and the customer allows it (the LED Retrofit Fundamentals course), or
-2. **A new LED fixture.**
+1. **An LED ballast-bypass ("corn cob") lamp** stocked on the vehicle, for fixtures **up to 400 W**,
+   when the fixture can take it and the customer allows it (the LED Retrofit Fundamentals course), or
+2. For fixtures **larger than 400 W**, or where a bypass lamp will not work: gather information on
+   the fixture and ballast, including the line voltage measured with a meter by a qualified person,
+   and **the office decides** (often a new LED fixture).
 
 What this means for you on an HID call:
 

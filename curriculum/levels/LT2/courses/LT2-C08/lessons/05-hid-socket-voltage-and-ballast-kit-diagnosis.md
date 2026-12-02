@@ -29,7 +29,7 @@ correct OCV, the ballast circuit is very likely working and the lamp is the susp
 | 4 | No proper line voltage → test fuses, including fuses in the pole base | Lock out the circuit, then check in-line fuses out of their holders (continuity) |
 | 5 | Line voltage correct → check the capacitor | De-energized capacitance test is the standard method (see below) |
 | 6 | Capacitor bad → replace the capacitor | Same µF rating; voltage rating equal or higher |
-| 7 | Ballast not producing output → replace the ballast kit | Kit = core and coil, capacitor, ignitor matched to the lamp ANSI code |
+| 7 | Ballast not producing output → follow the decision guide (LED bypass lamp up to 400 W; office decides above 400 W), or replace the ballast kit when that is the decision | Kit = core and coil, capacitor, ignitor matched to the lamp ANSI code |
 | 8 | Capacitor and ballast good → check the socket | Burnt, pitted, loose center contact, cracked porcelain, heat-damaged leads |
 | 9 | Socket good → replace the ignitor | Ignitor failure is common on HPS and pulse-start MH |
 | 10 | After any ballast kit replacement → install a fresh lamp | An old lamp may have caused or been damaged by the failure; a new kit deserves a new lamp |

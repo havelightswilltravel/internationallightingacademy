@@ -2,10 +2,157 @@ code: LT3-C16
 title: Understanding Energy and Maintenance Savings
 order: 16
 estimated_hours: 2
-status: to be written
 description: >-
-  How customers save money with lighting work: energy use (watts x annual burning hours / 1,000 = kWh;
-  kWh x rate = cost), the difference in watts between old and new, maintenance savings from longer life
-  and fewer service calls, and how to explain savings simply. Example rates only.
-objectives: []
-lessons: []
+  Teaches technicians how customers save money with lighting work and how to explain it simply. It covers
+  energy use (kWh = watts x annual operating hours / 1,000, and cost = kWh x rate), using input watts and
+  real operating hours, the savings from the difference in watts between old and new fixtures, and
+  maintenance savings from longer life and fewer service calls (lamps, ballasts, labor and lifts). It ends
+  with a simple way to explain savings to a site manager and when to hand off to sales, including our
+  upgrade-conversation rule. All rates, prices and costs are example figures only.
+objectives:
+- Calculate annual kWh and cost for a fixture using input watts, operating hours and an example rate
+- Find input watts on labels and spec sheets and estimate annual operating hours for common sites
+- Calculate annual energy savings from the difference in watts between an old and a new fixture
+- Explain maintenance savings from longer life and fewer service calls without promising no maintenance
+- Gather the field facts sales needs to build an upgrade proposal
+- Explain savings to a site manager in plain language using clearly labeled example figures
+- Hand off to sales at the right time and apply our upgrade-conversation rule
+lessons:
+- 01-how-lighting-uses-energy-watts-hours-kwh-and-cost.md
+- 02-old-versus-new-working-out-energy-savings.md
+- 03-maintenance-savings.md
+- 04-explaining-savings-simply-and-handing-off-to-sales.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 9
+  questions:
+  - id: LT3-C16-Q01
+    type: single
+    q: A fixture draws 100 W and runs 5,000 hours a year. How many kWh does it use per year?
+    choices:
+    - 5 kWh
+    - 50 kWh
+    - 500 kWh
+    - 500,000 kWh
+    answer: 2
+    explanation: 100 x 5,000 / 1,000 = 500 kWh.
+  - id: LT3-C16-Q02
+    type: single
+    q: >-
+      Using a hypothetical rate of $0.10 per kWh, what does 500 kWh cost?
+    choices:
+    - $5
+    - $50
+    - $500
+    - $5,000
+    answer: 1
+    explanation: Cost = kWh x rate = 500 x $0.10 = $50 (example rate only).
+  - id: LT3-C16-Q03
+    type: single
+    q: >-
+      An old 4-lamp T8 troffer has four 32 W lamps. Which wattage should you use for its energy
+      calculation?
+    choices:
+    - 32 W, one lamp
+    - 128 W, the lamp watts added up
+    - The input (system) watts from the ballast label or spec, about 108 to 115 W
+    - 277 W, the circuit voltage
+    answer: 2
+    explanation: >-
+      Use input watts: what the whole fixture draws including the ballast. Lamp watts alone are not the
+      real draw.
+  - id: LT3-C16-Q04
+    type: single
+    q: A stairwell light is on 24 hours a day, every day. How many operating hours a year is that?
+    choices:
+    - 4,380
+    - 5,110
+    - 8,760
+    - 2,860
+    answer: 2
+    explanation: 24 x 365 = 8,760 hours.
+  - id: LT3-C16-Q05
+    type: single
+    q: >-
+      A 458 W (input) metal halide pole light is replaced by a 150 W LED head. The light runs 4,000 hours a
+      year. About how many kWh are saved per year?
+    choices:
+    - 308 kWh
+    - 1,232 kWh
+    - 1,832 kWh
+    - 12,320 kWh
+    answer: 1
+    explanation: (458 - 150) x 4,000 / 1,000 = 308 x 4 = 1,232 kWh.
+  - id: LT3-C16-Q06
+    type: multi
+    q: >-
+      Which are part of the maintenance savings when old metal halide pole lights are replaced with LED?
+      (Select all that apply.)
+    choices:
+    - Fewer trips with a lift to replace lamps and ballasts
+    - Fewer lamps to recycle
+    - A guarantee the fixtures never need service
+    - Fewer dark or failing lights in the lot waiting for repair
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      LED fixtures need far fewer service calls but still need some service. Never promise no maintenance.
+  - id: LT3-C16-Q07
+    type: single
+    q: What does an L70 rating of 60,000 hours on an LED fixture mean?
+    choices:
+    - The fixture will fail at exactly 60,000 hours
+    - The light output is expected to drop to 70% of its starting level at about 60,000 hours
+    - The fixture uses 70 W for 60,000 hours
+    - The driver is guaranteed for 60,000 hours
+    answer: 1
+    explanation: >-
+      L70 is the time until output drops to 70% of initial. Drivers can still fail earlier.
+  - id: LT3-C16-Q08
+    type: single
+    q: >-
+      A site manager asks, "How much would it cost to switch all these lights to LED, and what rebate would
+      we get?" What is the best response?
+    choices:
+    - Give a price from a past job and a typical rebate amount
+    - >-
+      Explain simply what would change, say you cannot quote prices or incentives, and ask whether a sales
+      rep may contact them
+    - Tell them it is too expensive
+    - Promise the rebate will cover the cost
+    answer: 1
+    explanation: >-
+      Prices, payback and incentive amounts belong to sales. Hand off with the customer's permission.
+  - id: LT3-C16-Q09
+    type: single
+    q: >-
+      On a site with all old technology and no notes in the service software, the manager declines a quote
+      for an upgrade. What do you do?
+    choices:
+    - Nothing; the manager said no
+    - Ask again before you leave
+    - >-
+      Record the date, directions for future service and the manager's name in the software, and flag it
+      for a sales follow-up in 3 to 6 months
+    - Upgrade one fixture anyway to show the difference
+    answer: 2
+    explanation: That is our upgrade-conversation rule.
+    ref: Our company policy
+  - id: LT3-C16-Q10
+    type: single
+    q: >-
+      You plan to gather savings facts on your next service call at an old-technology site. Which plan uses
+      the job time best?
+    choices:
+    - Skip it if the repair runs long
+    - >-
+      Plan it before you leave the shop: photograph each fixture type's label, count fixtures by area, and
+      ask the manager about operating hours after the repair
+    - Estimate everything from memory back at the shop
+    - Climb every fixture to read every label
+    answer: 1
+    explanation: >-
+      Planning the whole call ahead lets you gather the facts sales needs without an extra trip or extra
+      climbing.

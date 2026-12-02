@@ -1,6 +1,6 @@
 ---
 title: Power Factor and Voltage Drop Basics
-minutes: 35
+minutes: 40
 video:
 video_suggestion: >
   A tech measures voltage at the panel and then at the last fixture on a long 277 V parking
@@ -8,6 +8,29 @@ video_suggestion: >
   formula on a clipboard. Then a power meter shows watts vs volt-amps on a high-PF LED driver
   and an old normal-power-factor magnetic ballast.
 ---
+
+## Start Simple: Amps = Watts ÷ Volts
+
+Before adding power factor, make sure the basic amperage calculation is automatic. When you know a
+load's watts and the circuit voltage, the current is:
+
+> **Amps = Watts ÷ Volts**  (I = P ÷ E)
+
+| Load | Calculation | Current |
+|---|---|---|
+| 120 W on 120 V | 120 ÷ 120 | **1 A** |
+| 277 W on 277 V | 277 ÷ 277 | **1 A** |
+| 60 W fixture on 120 V | 60 ÷ 120 | 0.5 A |
+| 60 W fixture on 277 V | 60 ÷ 277 | about 0.22 A |
+| 1,920 W of lighting on 120 V | 1,920 ÷ 120 | 16 A (the 80% limit of a 20 A circuit) |
+
+Keep the reference point in your head: **at 120 V, every 120 W is 1 amp; at 277 V, every 277 W is 1
+amp.** That lets you check a clamp-meter reading or a circuit's load at a glance. For example, a 120 V
+circuit with twenty 60 W fixtures carries 20 × 60 = 1,200 W, and 1,200 ÷ 120 = 10 A.
+
+This simple calculation assumes a power factor of 1 (true for incandescent and other resistive loads,
+and close for good high-power-factor drivers). The rest of this lesson shows how to refine it for
+ballasts and drivers.
 
 ## Real Power, Apparent Power and Power Factor
 

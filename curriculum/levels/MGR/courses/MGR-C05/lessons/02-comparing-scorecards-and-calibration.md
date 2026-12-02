@@ -78,7 +78,7 @@ Poor:
 |---|---|
 | The highest-ranking person speaks first and everyone agrees | Junior-first order |
 | Lowering the bar because the position has been open a long time | Revisit the must-haves openly; if you change them, change them for everyone and reopen consideration |
-| Comparing candidates to a former employee ("he's no Mike") | Compare to the profile and anchors |
+| Comparing candidates to a former employee ("he's not as good as our last senior tech") | Compare to the profile and anchors |
 | Ignoring a low safety score because everything else is high | Caution is a must-have in our trade |
 | Deciding before references are complete | Make the decision conditional, or wait |
 

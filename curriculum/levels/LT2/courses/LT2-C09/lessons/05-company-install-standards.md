@@ -65,8 +65,9 @@ Drywall (gypsum board) has almost no holding power for screws.
 
 Lesson 4 covered LED HID-replacement lamps. Our company's field notes add:
 
-- **Metal halide ballasts are being phased out.** We are using up our HID ballast stock and will
-  move to LED replacement lamps or new fixtures.
+- **Metal halide ballasts are being phased out.** Our decision guide: a failed HID ballast up to
+  400 W gets an LED ballast-bypass lamp stocked on the vehicle; above 400 W, gather fixture, ballast and
+  measured line-voltage information and the office decides (often a new fixture).
 - **Fit matters.** Replacement lamps come in different body sizes (for example, sized for a
   BT-shape or a smaller ED-shape envelope). Choose the one the fixture can actually hold without
   blocking the optic.

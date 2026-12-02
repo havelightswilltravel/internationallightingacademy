@@ -278,3 +278,27 @@ quiz:
     explanation: >-
       Capacitors store charge and bleed resistors can fail — discharge and verify 0 V. Physical damage
       is a clear replacement indicator.
+  - id: LT2-C10-Q20
+    type: single
+    q: A 120 W load is connected to a 120 V circuit. Using amps = watts ÷ volts, what current does it draw?
+    choices:
+    - 0.5 A
+    - 1 A
+    - 2 A
+    - 120 A
+    answer: 1
+    explanation: I = P ÷ E = 120 W ÷ 120 V = 1 A. At 120 V, every 120 W is 1 amp.
+  - id: LT2-C10-Q21
+    type: single
+    q: >-
+      A 120 V lighting circuit feeds twenty fixtures rated 60 W each (power factor close to 1). About what
+      current does the circuit carry?
+    choices:
+    - 3 A
+    - 5 A
+    - 10 A
+    - 20 A
+    answer: 2
+    explanation: >-
+      Total watts = 20 × 60 = 1,200 W. I = P ÷ E = 1,200 ÷ 120 = 10 A, within the 16 A continuous limit
+      of a 20 A circuit.

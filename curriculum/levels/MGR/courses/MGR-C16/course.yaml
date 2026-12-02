@@ -1,0 +1,104 @@
+code: MGR-C16
+title: "One Playbook Across Offices"
+order: 16
+estimated_hours: 2
+description: >
+  The closing course of Part B, Operations Leadership. It explains why every office runs one company playbook, which
+  rules and standards must be the same everywhere and which may legitimately differ by office (min/max, equipment,
+  vendors, local law), how to apply the stricter of company policy and local rules, how to keep a short office addendum,
+  and how to change the playbook through the program lead instead of freelancing.
+objectives:
+  - Explain the costs of office-by-office practices to customers, technicians, training and leadership.
+  - Separate company-wide rules and standards from legitimate local differences using the customers, place or law test.
+  - Apply the stricter of company policy and local rules, and brief traveling crews on local differences.
+  - Keep a short office addendum that records only legitimate local differences.
+  - Propose and roll out playbook changes through the program lead, and share lessons across offices.
+lessons:
+  - 01-why-one-playbook.md
+  - 02-local-rules-and-the-stricter-rule.md
+  - 03-changing-the-playbook.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 8
+  questions:
+    - id: MGR-C16-Q01
+      type: multi
+      q: Which may legitimately differ from one office to another? (Select all that apply.)
+      choices:
+        - Inventory min/max levels
+        - The certified welder and crane service the office uses
+        - Large tools and equipment on hand
+        - Whether techs may stop work for safety
+      answer: [0, 1, 2]
+      explanation: Min/max, vendors and equipment vary by office and customer base. Safety rules such as stop work are the same everywhere.
+      ref: Our company policy
+    - id: MGR-C16-Q02
+      type: single
+      q: Which test helps decide whether a practice may be local?
+      choices:
+        - Whether the OM prefers it
+        - Whether the difference comes from the customers, the place or the law
+        - Whether it is cheaper
+        - Whether it is older
+      answer: 1
+      explanation: Differences from customers, place or law may be local; differences from preference should become one company way.
+    - id: MGR-C16-Q03
+      type: single
+      q: A city reserves a task for licensed electricians that our techs do elsewhere. What applies?
+      choices:
+        - Company policy, because it is ours
+        - The stricter of company policy and local rules
+        - Whatever the customer prefers
+        - The tech decides
+      answer: 1
+      explanation: Scope varies by state and city; the technician follows the stricter of company policy and local rules.
+    - id: MGR-C16-Q04
+      type: single
+      q: An OM thinks the canopy load list is missing an item her crews keep needing. What should she do?
+      choices:
+        - Quietly change her office's version
+        - Send a short change suggestion to the program lead, keep crews supplied meanwhile, and roll out the change when made
+        - Ignore it
+        - Tell crews to buy it at the counter every time
+      answer: 1
+      explanation: Do not freelance; one playbook changes through the program lead.
+    - id: MGR-C16-Q05
+      type: single
+      q: Which belongs in an office addendum?
+      choices:
+        - A rewrite of the stop-work rule
+        - This office's subs, local licensing limits, permits and min/max list
+        - The company's repair-or-replace guide
+        - Each tech's personal preferences
+      answer: 1
+      explanation: The addendum records only what is legitimately local; restating company rules turns it into a second playbook.
+    - id: MGR-C16-Q06
+      type: single
+      q: A tech from another office will help on a job next week at a site that requires hard hats and a site safety orientation. What should the OM do?
+      choices:
+        - Nothing; the tech will find out on arrival
+        - Brief the tech before they travel on site rules, local rules and hazards, and make sure the orientation is scheduled
+        - Skip the orientation for visiting techs
+        - Ask the customer to brief them
+      answer: 1
+      explanation: Tell traveling crews before they go. If a site rule is stricter than ours, it is followed.
+    - id: MGR-C16-Q07
+      type: single
+      q: The truck stock sheet moves from paper to a digital form. What does a complete rollout include?
+      choices:
+        - Sending one email
+        - Announcing what changed and when, updating lessons and tools, training everyone affected and retiring the paper form
+        - Letting each office decide whether to switch
+        - Keeping both forever
+      answer: 1
+      explanation: A change is not done when the document is updated; it is done when the field works the new way.
+    - id: MGR-C16-Q08
+      type: single
+      q: Why is a multi-site customer a strong reason for one playbook?
+      choices:
+        - They pay more
+        - They should get the same service, paperwork and quality whichever office shows up
+        - They prefer different methods at each site
+        - It is not a reason
+      answer: 1
+      explanation: Inconsistent offices give multi-site customers inconsistent service.

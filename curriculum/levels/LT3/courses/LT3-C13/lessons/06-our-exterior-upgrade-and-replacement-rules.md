@@ -43,7 +43,12 @@ Then lock out and verify absence of voltage before you touch conductors (Lesson 
 
 ## Rule 2: Write Up Replacements So the Office Can Order Once
 
-When a pole or area light needs a new fixture rather than a repair, the office needs:
+First apply our repair-or-replace guide. A wall pack or pole fixture **up to 150 W** with a failed LED
+driver gets a **matching stocked driver** if there is one; otherwise replace it with the fixture on your
+vehicle. Decorative fixtures, larger fixtures, or anything you have no replacement for on the vehicle
+are written up with photos and information on both the driver and the fixture, and the office decides.
+
+When a pole or area light needs a new fixture that the office will order, the office needs:
 
 | Item | Why |
 |---|---|
@@ -116,10 +121,11 @@ Take before-and-after photos and note what you trimmed and that the customer app
 
 ## HID Calls
 
-Metal halide ballasts in the common wattages are no longer stocked. For a failed HID fixture,
-our first choices are an **LED HID-replacement lamp** sized to fit the fixture (check the lamp
-envelope, for example a larger BT-shape versus a smaller ED-shape, before choosing) or a **new
-fixture**. Some customers do not allow ballast-bypass lamps in exterior fixtures; know the
+Metal halide ballasts in the common wattages are no longer stocked. For a failed HID ballast **up
+to 400 W**, install an **LED ballast-bypass ("corn cob") lamp** stocked on your vehicle, sized to fit
+the fixture (check the lamp envelope, for example a larger BT-shape versus a smaller ED-shape, before
+choosing). **Larger than 400 W:** gather information on the fixture and the ballast, including the line
+voltage measured with a meter by a qualified person, and the office decides. Some customers do not allow ballast-bypass lamps in exterior fixtures; know the
 customer's standard. On color-selectable lamps, set and record the color. The wiring details are
 in the LED Retrofit Fundamentals course.
 

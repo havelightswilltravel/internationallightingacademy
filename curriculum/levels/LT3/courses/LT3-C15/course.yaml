@@ -2,13 +2,201 @@ code: LT3-C15
 title: Industrial and High-Security Customer Sites
 order: 15
 estimated_hours: 3
-status: to be written
 description: >-
-  Using a real plant project as the example: site orientation, training cards and badging; customer-controlled
-  lockout (customer locks first, then the contractor, then each of us); daily JSA, toolbox talk and the
-  customer's task analysis, and redoing them when conditions change; barricades (red vs yellow chain,
-  gates, signs); first-fixture approval before production; delivery checks, material staging and asset
-  control; site conduct (no photos without approval, approved knives only, phones, food); hot work and
-  confined space only with the customer's permit.
-objectives: []
-lessons: []
+  Prepares technicians to work at manufacturing plants and high-security sites, using a real plant
+  high-bay lighting project (names removed) as the example. It covers planning for the site before the
+  first day, orientation, training cards and badging; customer-controlled lockout, where the customer
+  locks first, then the contractor, then each worker; the daily JSA, toolbox talk and customer task
+  analysis, and redoing them when conditions change; red and yellow barricades, gates and signs; hot work
+  and confined space only with the customer's permit; site conduct rules; and first-fixture approval,
+  delivery checks, material staging and asset control.
+objectives:
+- Plan training cards, orientation, badging and prohibited items before the first day on an industrial or secure site
+- Follow badge, escort and no-tailgating rules and know the alarms and muster point
+- Apply customer-controlled lockout in the order customer, contractor, each worker, and verify absence of voltage personally
+- Complete a daily JSA with hazards and controls in hierarchy order, a toolbox talk and the customer's task analysis, and redo them when conditions change
+- Explain red and yellow barricade rules and set a tagged, gated barricade
+- Recognize hot work and confined space entry and do them only with the customer's permit and the right training
+- Follow site conduct rules on photos, knives, phones, food and restricted areas
+- Obtain first-fixture approval, check deliveries, stage material and control assets
+lessons:
+- 01-before-the-gate-orientation-training-cards-and-badging.md
+- 02-customer-controlled-lockout.md
+- 03-daily-jsa-toolbox-talk-and-customer-task-analysis.md
+- 04-barricades-permits-and-site-conduct.md
+- 05-first-fixture-approval-deliveries-staging-and-asset-control.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT3-C15-Q01
+    type: single
+    q: >-
+      A new plant project starts Monday. One crew member has not completed the background check the site
+      requires for a badge. When should this be found and fixed?
+    choices:
+    - At the gate on Monday morning
+    - A week or more ahead, while planning the job before leaving the shop
+    - After the first week
+    - It does not matter; the guard will let him in with the crew
+    answer: 1
+    explanation: >-
+      No card, no badge, no work. Cards, orientation and badging are planned before the first day.
+  - id: LT3-C15-Q02
+    type: single
+    q: You badge through a secure door and someone you do not know walks up behind you. What do you do?
+    choices:
+    - Hold the door; it is polite
+    - Let the door close so they badge in themselves
+    - Ask them to show you their badge, then let them in
+    - Prop the door open for the crew
+    answer: 1
+    explanation: >-
+      No tailgating. Each person badges in so the site knows who is inside, especially in an emergency.
+  - id: LT3-C15-Q03
+    type: single
+    q: On a site with customer-controlled lockout, what is the correct order for applying locks?
+    choices:
+    - Each worker, then the contractor, then the customer
+    - The customer, then the contractor, then each worker's personal lock
+    - Only the customer's lock is needed
+    - Only our company's lock is needed
+    answer: 1
+    explanation: >-
+      The customer locks first, then the contractor, then each of us. Removal runs in reverse.
+  - id: LT3-C15-Q04
+    type: single
+    q: >-
+      The customer has locked out the high-bay circuits and our crew lead has placed the company lock.
+      Do you still need your own lock and a voltage check?
+    choices:
+    - No, two locks are enough
+    - Yes. Your personal lock and tag go on, and you verify absence of voltage live-dead-live at the point of work
+    - Only the voltage check
+    - Only if the customer asks
+    answer: 1
+    explanation: >-
+      No one else's lock protects you, and lockout is not complete until you verify absence of voltage
+      yourself.
+    ref: OSHA 29 CFR 1910.147(f)(2), (f)(3)
+  - id: LT3-C15-Q05
+    type: single
+    q: >-
+      At 10 am the customer moves your crew to a new aisle beside a running conveyor. What happens before
+      work starts there?
+    choices:
+    - Nothing; the morning JSA covers the whole day
+    - The crew stops and redoes the JSA and the customer's task analysis for the new area
+    - The crew lead just tells everyone to be careful
+    - The crew starts and updates the paperwork at the end of the day
+    answer: 1
+    explanation: >-
+      When the area, task, equipment, crew or conditions change, the plan no longer fits. Redo it before
+      starting.
+  - id: LT3-C15-Q06
+    type: single
+    q: >-
+      You are writing the JSA line for removing a 40 lb high-bay fixture from a lift over a walkway. Which
+      line puts the controls in the right order?
+    choices:
+    - "PPE: gloves and hard hat; be careful"
+    - >-
+      Eliminate exposure below by red-barricading the drop zone; two people handle the fixture; tool
+      lanyards; then gloves, glasses and hard hat
+    - Work quickly so no one walks under
+    - Ask a production worker to watch the walkway
+    answer: 1
+    explanation: >-
+      Name the real hazard and use controls in hierarchy order, with PPE last.
+  - id: LT3-C15-Q07
+    type: single
+    q: >-
+      You need to get to the other side of a red chain barricade tagged by another contractor. What do you
+      do?
+    choices:
+    - Step over it quickly
+    - Unhook it, go through and hook it back
+    - Find the owner named on the tag and get authorization, or go around
+    - Treat it like yellow chain
+    answer: 2
+    explanation: >-
+      Red means no entry except those authorized by the barricade's owner. The site's rules govern.
+  - id: LT3-C15-Q08
+    type: single
+    q: >-
+      Your crew needs to cut strut with an abrasive chop saw in the plant. What is required?
+    choices:
+    - Nothing; it is not welding
+    - The customer's hot work permit, with its fire watch and other conditions, or a cold-cut method that avoids sparks
+    - Only safety glasses
+    - Permission from any production worker nearby
+    answer: 1
+    explanation: >-
+      Abrasive cutting makes sparks and is hot work. No permit, no work; a cold-cut blade or band saw may
+      eliminate the need.
+    ref: OSHA 29 CFR 1910.252; NFPA 51B
+  - id: LT3-C15-Q09
+    type: single
+    q: >-
+      A coworker collapses inside a utility vault. You are not trained for confined space entry. What do
+      you do?
+    choices:
+    - Go in after him right away
+    - Do not enter; call for help and the site's confined space rescue plan
+    - Lower a ladder and climb in with a dust mask
+    - Wait until he comes out
+    answer: 1
+    explanation: >-
+      Many confined space deaths are would-be rescuers. Enter only with the customer's permit and the
+      training for your role.
+    ref: OSHA 29 CFR 1910.146
+  - id: LT3-C15-Q10
+    type: single
+    q: You want before photos of the high-bay area for the work order at a plant. What do you do first?
+    choices:
+    - Take them quickly before anyone notices
+    - Ask the customer contact what you may photograph and get approval
+    - Post them to the team chat for review
+    - Photograph everything, then delete what the customer does not like
+    answer: 1
+    explanation: >-
+      No photos without approval. Plants protect processes and secure sites protect security.
+  - id: LT3-C15-Q11
+    type: single
+    q: Why do many industrial customers require first-fixture approval before production installation?
+    choices:
+    - To slow the job down
+    - So mounting, support, aiming and wiring problems are caught after one fixture instead of all of them, with the approval written down
+    - Because the NEC requires it
+    - So the customer can choose a different fixture after every install
+    answer: 1
+    explanation: >-
+      The sample install is approved in writing and shown to the whole crew so everyone installs to the
+      same standard.
+  - id: LT3-C15-Q12
+    type: multi
+    q: >-
+      A pallet of fixtures arrives at the plant's receiving dock. Which are correct steps? (Select all that
+      apply.)
+    choices:
+    - Count it against the packing list and order
+    - Open damaged cartons and inspect them
+    - Photograph and report damage or shortages the same day, with photo permission
+    - Stage it in any open aisle near the work
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Material is staged only in the area the customer assigns, keeping aisles and exits clear.
+  - id: LT3-C15-Q13
+    type: single
+    q: The project is finished and you want to haul the old fixtures to our recycler. What must happen first?
+    choices:
+    - Nothing; old fixtures are scrap
+    - Get the customer's approval and a property pass if the site requires one
+    - Load them at night to save time
+    - Ask the guard to sign anything
+    answer: 1
+    explanation: >-
+      Nothing leaves the site without the customer's approval; many sites require a property pass.

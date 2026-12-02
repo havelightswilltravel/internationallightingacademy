@@ -2,11 +2,222 @@ code: LT5-C10
 title: Sign Installation
 order: 10
 estimated_hours: 4
-status: to be written
 description: >-
-  Installing signs: reading the sign permit and drawings, survey and wall/structure check, mounting methods
-  and anchors, raceways and channel letters, power and disconnect at the sign, lift and rigging for sign
-  sections, weatherproofing and penetrations, final test and photos. Structural welding is never done
-  in house.
-objectives: []
-lessons: []
+  Teaches how to install signs from the paperwork to the final photos. Technicians learn to check the sign
+  permit, approved drawings, structural details, landlord criteria and installation pattern; to survey the
+  site and verify the wall or structure; and to mount signs with the anchors and brackets the drawings
+  specify, including raceway and direct-mounted channel letters. The course covers sign power and the NEC
+  Article 600 sign disconnect in general terms, lifting and rigging sign sections, weatherproofing every
+  penetration, and the final test, photos and closeout. Structural welding is never done in house, and sign
+  licensing, permits and inspections vary by state and city.
+objectives:
+- Check a sign permit, approved drawing, structural details, landlord criteria and pattern against the sign and the site
+- Survey a storefront for wall type, structure behind the wall, power, access, overhead lines and the public
+- Mount signs with the anchors and brackets the drawings specify, following the anchor maker's instructions and silica controls
+- Install raceway-mounted and direct-mounted channel letters level, centered, with sealed penetrations and accessible power supplies
+- Describe the NEC Article 600 sign disconnect requirement and stop when a sign has no lockable disconnect
+- Plan and carry out the lift of sign sections with rated equipment and rigging, without using a MEWP as a crane
+- Weatherproof penetrations, test every section and the controls, and document the job with photos and a complete work order
+- Name the hazards of a sign installation and choose controls in hierarchy order, and recognize scope limits set by local licensing
+lessons:
+- 01-permits-drawings-and-site-survey.md
+- 02-structure-check-mounting-and-anchors.md
+- 03-raceways-and-channel-letters.md
+- 04-sign-power-and-the-disconnect.md
+- 05-lifting-weatherproofing-test-and-photos.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 10
+  questions:
+  - id: LT5-C10-Q01
+    type: single
+    q: >-
+      On install day, you notice the approved drawing shows the sign on the left side of the fascia, but the
+      store manager wants it centered. What do you do?
+    choices:
+    - Center it; the customer is always right
+    - Install it on the left and tell the manager to call the city
+    - Stop and call the office before installing, because the permit and drawing may need to change
+    - Split the difference
+    answer: 2
+    explanation: >-
+      A sign installed against the permit may have to come down. Changes go through the office before
+      installation.
+    ref: LT5-C10 Lesson 1
+  - id: LT5-C10-Q02
+    type: single
+    q: >-
+      Who decides whether our company may install and wire a sign in a given city?
+    choices:
+    - The technician on site
+    - >-
+      The stricter of company policy and local licensing, permit and inspection rules, confirmed with your
+      supervisor
+    - The landlord
+    - The sign manufacturer
+    answer: 1
+    explanation: >-
+      Sign licensing varies by state and city. Follow the stricter of company policy and local rules, and
+      confirm scope with your supervisor.
+    ref: Our company policy
+  - id: LT5-C10-Q03
+    type: single
+    q: >-
+      The drawing calls for wedge anchors into concrete, but the fascia turns out to be foam-backed exterior
+      finish over studs. What is correct?
+    choices:
+    - Use longer wedge anchors in the foam
+    - Use construction adhesive on the foam
+    - Stop, photograph it and call the office; the mounting must reach solid structure as redesigned
+    - Install with half the anchors
+    answer: 2
+    explanation: >-
+      Foam holds nothing. Never anchor into foam alone. When the wall differs from the drawing, stop and get
+      the mounting decided before the sign goes up.
+    ref: LT5-C10 Lesson 2
+  - id: LT5-C10-Q04
+    type: single
+    q: >-
+      You need to drill twenty anchor holes in a brick wall for a sign. What must be in place before
+      drilling, by our company rule?
+    choices:
+    - A voluntary dust mask
+    - A JSA completed and approved by the foreman or safety supervisor
+    - A fire watch
+    - The landlord's signature
+    answer: 1
+    explanation: >-
+      Any silica-dust job needs an approved JSA. Use a shroud and extractor and HEPA cleanup.
+    ref: Our company policy; OSHA 29 CFR 1926.1153
+  - id: LT5-C10-Q05
+    type: single
+    q: >-
+      A wedge anchor spins in its hole and will not reach its torque. What do you do?
+    choices:
+    - Hang the sign; the other anchors will carry it
+    - Fill the hole with sealant and reinstall the anchor
+    - Do not load it; relocate the hole as the drawings allow and call if unsure
+    - Use a larger wrench
+    answer: 2
+    explanation: >-
+      An anchor that will not set has not reached its rating. Follow the drawings and the anchor maker's
+      instructions, and call when in doubt.
+    ref: LT5-C10 Lesson 2
+  - id: LT5-C10-Q06
+    type: single
+    q: Where should the drain (weep) holes on a channel letter be after installation?
+    choices:
+    - On top so the letter can breathe
+    - At the bottom of the return, open
+    - Sealed with silicone
+    - It does not matter
+    answer: 1
+    explanation: >-
+      Weep holes let water drain out. Holes on top or plugged let letters fill with water.
+    ref: LT5-C10 Lesson 3
+  - id: LT5-C10-Q07
+    type: multi
+    q: Which statements about a sign disconnect are correct? (Select all that apply.)
+    choices:
+    - It must open all ungrounded (hot) conductors supplying the sign
+    - It is generally required within sight of the sign, or lockable in the open position where it is not
+    - A time clock or photocell can serve as the disconnect
+    - It is the lockout point for future service on the sign
+    answer:
+    - 0
+    - 1
+    - 3
+    explanation: >-
+      NEC Article 600 requires a disconnect for each sign, generally within sight or lockable. Controls such
+      as time clocks are not disconnects.
+    ref: NEC Article 600 (600.6)
+  - id: LT5-C10-Q08
+    type: single
+    q: >-
+      A 16 ft raceway with letters must go up 18 ft onto a storefront. Which lifting method is acceptable?
+    choices:
+    - Hang it from the boom lift's guardrail with ratchet straps
+    - >-
+      Lift it with equipment rated for lifting loads, using rated slings, two pick points or a spreader bar
+      and a tag line
+    - Have two techs carry it up a ladder
+    - Tie it to the basket and boom up slowly
+    answer: 1
+    explanation: >-
+      A MEWP is never used as a crane unless designed for it. Use rated lifting equipment and rigging, a tag
+      line, and keep everyone out from under the load.
+    ref: LT5-C10 Lesson 5
+  - id: LT5-C10-Q09
+    type: single
+    q: >-
+      A pylon sign's steel support is cracked at a weld. Your crew includes a tech the supervisor has deemed
+      qualified for minor welding. Who repairs it?
+    choices:
+    - The qualified tech, on site
+    - A certified welder vendor or the sign fabricator; structural welding is never done in house
+    - Anyone with a MIG welder
+    - Nobody; leave it
+    answer: 1
+    explanation: >-
+      Nothing structural is ever welded in house. Make it safe, document it and report it.
+    ref: Our company policy
+  - id: LT5-C10-Q10
+    type: single
+    q: >-
+      The drawings show the sign's conduit entering through the roof parapet cap. The building owner has not
+      approved a roof penetration. What do you do?
+    choices:
+    - Drill it and seal it well
+    - Do not penetrate the roof or parapet cap until the owner approves it and the method (often their roofer) is decided
+    - Run the conduit over the parapet without sealing
+    - Ask the tenant for permission
+    answer: 1
+    explanation: >-
+      Roof penetrations can void warranties and cause leaks. They need the owner's approval and the right
+      flashing.
+    ref: LT5-C10 Lesson 5
+  - id: LT5-C10-Q11
+    type: multi
+    q: >-
+      You are planning a channel-letter install over a busy sidewalk. Which controls are listed in the correct
+      hierarchy category? (Select all that apply.)
+    choices:
+    - Scheduling the lift before the store opens so no shoppers are below is elimination
+    - Barricades and a covered walkway are engineering controls
+    - A pre-lift talk and a person watching the sidewalk are administrative controls
+    - Hard hats are the first control to plan
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Work down the hierarchy: elimination, substitution, engineering, administrative, then PPE last.
+    ref: LT5-C10 Lesson 5
+  - id: LT5-C10-Q12
+    type: single
+    q: Which set of photos best documents a finished sign install?
+    choices:
+    - One daytime photo of the finished sign
+    - >-
+      Before, anchors and brackets before covering, sealed penetrations, the disconnect and labels, and the
+      finished sign by day and night
+    - Only photos of problems
+    - No photos; the inspector takes them
+    answer: 1
+    explanation: >-
+      Photos at each stage prove the drawings were followed, the building was sealed and the sign works.
+    ref: LT5-C10 Lesson 5
+  - id: LT5-C10-Q13
+    type: single
+    q: >-
+      You arrive to install a sign and find the only switch for its circuit is inside the back office, 80 ft
+      away, and cannot be locked. What do you do?
+    choices:
+    - Install and energize it; the switch works
+    - Tape the switch off
+    - Write it up and call your supervisor before working on the sign's wiring
+    - Ask a store employee to guard the switch
+    answer: 2
+    explanation: >-
+      A disconnect out of sight must be lockable. Without a lockable disconnect there is no safe lockout point.
+    ref: NEC Article 600 (600.6)

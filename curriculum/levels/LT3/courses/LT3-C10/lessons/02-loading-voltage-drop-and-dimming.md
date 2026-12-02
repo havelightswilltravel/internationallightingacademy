@@ -3,7 +3,9 @@ title: Transformer Loading, Voltage Drop and Dimming
 minutes: 30
 video:
 video_suggestion: >
-  Instructor sets up a 12 V cable system with six MR16 lamps and a 300 VA transformer, then
+  Instructor sets up a 12 V cable system with six 35 W MR16 lamps (210 W, inside the 240 W practical
+  target for a 300 VA transformer; LED MR16s also work) and a 300 VA transformer, explains why six
+  50 W lamps would overload it, then
   measures voltage at the transformer and at the last lamp to show the drop, swaps to a
   heavier cable to show the improvement, and finally shows a flickering MLV transformer on an
   incorrect dimmer next to a smooth one on the correct dimmer.

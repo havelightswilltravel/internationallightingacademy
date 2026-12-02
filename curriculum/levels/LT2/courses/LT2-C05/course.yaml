@@ -268,17 +268,18 @@ quiz:
   - id: LT2-C05-Q20
     type: single
     q: >-
-      A metal halide ballast has failed and the company no longer stocks that ballast. What are the company's
-      two replacement paths?
+      A 250 W metal halide ballast has failed, and the company no longer stocks that ballast. What does our
+      decision guide say to do?
     choices:
     - A new HID ballast or a new HID lamp
-    - An LED HID-replacement lamp (where the fixture and customer allow it) or a new LED fixture
+    - Install an LED ballast-bypass lamp from the vehicle (where the fixture and customer allow it)
     - A higher-wattage HID ballast
     - Leave the fixture off and close the ticket
     answer: 1
     explanation: >-
-      Metal halide is being phased out. The company is using up its HID ballast stock and moving to LED
-      replacement lamps or new LED fixtures.
+      Metal halide is being phased out. Up to 400 W, a failed HID ballast gets an LED ballast-bypass lamp
+      stocked on the vehicle. Above 400 W, gather fixture, ballast and measured line-voltage information
+      and the office decides, often a new LED fixture.
   - id: LT2-C05-Q21
     type: single
     q: >-

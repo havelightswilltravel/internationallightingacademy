@@ -1,0 +1,127 @@
+code: MGR-C15
+title: "Quality, Safety and Field Visits"
+order: 15
+estimated_hours: 3
+description: >
+  How the operations manager sees and improves the real work. Covers why and how often to visit the field, a
+  step-by-step field visit with a safety and quality checklist, on-the-spot coaching, building quality in, tracking and
+  reviewing callbacks, finding root causes without blame, handling complaints, and leading safety through stop-work
+  support, incident response, near-miss reporting, case studies and fixes chosen high in the hierarchy of controls.
+objectives:
+  - Plan regular field visits that cover safety, quality, support and relationships.
+  - Run a field visit with a consistent checklist, stopping imminent hazards and coaching specifically.
+  - Track callbacks and complaints and find root causes in the process rather than blaming people.
+  - Respond to incidents in the right order and report them through our company's process.
+  - Build a near-miss reporting culture and use case studies and toolbox talks to share lessons.
+  - Choose corrective actions as high in the hierarchy of controls as possible.
+lessons:
+  - 01-why-the-om-goes-to-the-field.md
+  - 02-running-a-field-visit.md
+  - 03-quality-callbacks-and-root-cause.md
+  - 04-safety-leadership-incidents-and-near-misses.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 9
+  questions:
+    - id: MGR-C15-Q01
+      type: single
+      q: During a field visit, the OM sees a tech in a boom over a walkway with people passing underneath and no barricade. What comes first?
+      choices:
+        - Finish the visit checklist, then mention it
+        - Stop the work and correct the hazard, then talk about why it happened
+        - Take a photo for the safety meeting
+        - Tell the customer
+      answer: 1
+      explanation: Anyone may stop work for safety. Correct the hazard first, talk second, then find the cause.
+    - id: MGR-C15-Q02
+      type: single
+      q: What is the first thing an OM should do on arriving at a customer site for a field visit?
+      choices:
+        - Start correcting the crew
+        - Check in with the site contact
+        - Inspect the work order
+        - Take after photos
+      answer: 1
+      explanation: The OM is a visitor on the customer's site; check in and follow site rules.
+    - id: MGR-C15-Q03
+      type: single
+      q: Why is it useful to watch for a few minutes before speaking on a field visit?
+      choices:
+        - To catch people doing something wrong
+        - You learn more about how work is really done when people are not performing for you
+        - It is required by OSHA
+        - To save time
+      answer: 1
+      explanation: Watching first shows the real process.
+    - id: MGR-C15-Q04
+      type: single
+      q: On several visits, crews have set lift outriggers on soft ground without pads. What is the best fix?
+      choices:
+        - Correct each crew and do nothing else
+        - Correct on the spot and also fix the system, for example adding pads to the lift trailer load list and covering it in a toolbox talk
+        - Stop using lifts
+        - Write everyone up
+      answer: 1
+      explanation: Repeated findings point to a system problem; fix the behavior and the system.
+    - id: MGR-C15-Q05
+      type: single
+      q: A customer reports flickering in fixtures replaced last month. The tech used a driver incompatible with the site's dimmers because nobody recorded the dimming controls. Which is the root-cause fix?
+      choices:
+        - Tell the tech to be more careful
+        - Add dimming controls to the survey and property notes, and check compatibility before ordering
+        - Replace all dimmers
+        - Ignore it
+      answer: 1
+      explanation: Ask why until you reach a process you can fix; stopping at the tech's mistake means it will happen again.
+    - id: MGR-C15-Q06
+      type: single
+      q: A tech is hurt on a job. What is the correct order of the OM's first steps?
+      choices:
+        - Investigate, report, then first aid
+        - Care for the person (first aid, 911 if needed), make the scene safe, report the same day, then investigate causes
+        - Report to OSHA, then call the tech's family
+        - Finish the job, then report
+      answer: 1
+      explanation: People first, then safety of the scene, then reporting and investigation.
+    - id: MGR-C15-Q07
+      type: single
+      q: Why should the OM show crews what changed because of a near-miss report?
+      choices:
+        - It is not necessary
+        - If people see nothing change, they stop reporting
+        - To identify who made the mistake
+        - For insurance purposes only
+      answer: 1
+      explanation: Near misses are free lessons, but only if people keep reporting them.
+    - id: MGR-C15-Q08
+      type: single
+      q: After a pedestrian nearly walked under a scissor lift in a store, which fix is highest in the hierarchy of controls?
+      choices:
+        - Hard hats for the crew
+        - A spotter
+        - Scheduling that area's work when the store is closed
+        - A warning sign
+      answer: 2
+      explanation: Elimination (no public in the area) is the highest control; PPE for the crew does not protect the public.
+    - id: MGR-C15-Q09
+      type: single
+      q: A crew will chip and drill concrete to repair a pole base. What must be in place before the work?
+      choices:
+        - Nothing special
+        - A JSA completed and approved by the foreman or safety supervisor
+        - Only a dust mask for the operator
+        - The customer's permission only
+      answer: 1
+      explanation: Any job involving silica dust needs an approved JSA.
+      ref: Our company policy; OSHA 29 CFR 1926.1153
+    - id: MGR-C15-Q10
+      type: single
+      q: A tech wears a dust mask voluntarily while working above a ceiling. What does our policy require?
+      choices:
+        - A full respirator program and fit test
+        - That the tech receives the OSHA 1910.134 Appendix D information
+        - That the tech stops wearing it
+        - Nothing at all
+      answer: 1
+      explanation: Masks are voluntary, available and encouraged; anyone who wears one gets the Appendix D information.
+      ref: OSHA 29 CFR 1910.134 Appendix D

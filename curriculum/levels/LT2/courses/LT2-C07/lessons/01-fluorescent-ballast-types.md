@@ -32,8 +32,10 @@ them correctly you need to know **how** they work. A fluorescent ballast:
 
 You will still find magnetic T12 systems in older buildings. Most T12 lamps and magnetic
 ballasts for them are no longer manufactured for general use because of U.S. DOE efficiency
-standards. When a T12 magnetic ballast fails, the usual answer is an LED retrofit (the LED Retrofit Fundamentals course)
-or a T8 conversion — discuss options with your lead and the customer.
+standards. When a T12 magnetic ballast fails, the usual answer is an LED retrofit: our company moves aging fluorescent
+fixtures to Type B LED tubes for the most part (the LED Retrofit Fundamentals course).
+
+> **Our rule:** Aging fluorescent fixtures are moved to **Type B LED tubes** for the most part. If the facility already mixes LED and fluorescent, replace the old technology with new in most cases. If the service-order software has no note that says which product to use, ask the site manager and add a note for future service. If the site is all old technology with no notes, ask the site manager whether a sales rep may quote an upgrade (utility incentives can lower the cost a lot); if they decline, note the date, directions for future service and the manager's name, and flag it for sales follow-up in 3 to 6 months. HO fluorescent lamps in signs always get Type B LED tubes or an LED retrofit bar.
 
 ## The Three Electronic Starting Methods
 

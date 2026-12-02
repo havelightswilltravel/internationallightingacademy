@@ -69,8 +69,10 @@ on the first trip.**
 - **Flashing fixtures nobody can point to.** Ask the customer to identify the exact fixtures and call in a
   new ticket; record what you checked; never leave a fixture strobing (toolbox talk *Flashing, Strobing and
   Flickering LED Fixtures*).
-- **Wrong or vague part on the write-up.** "24 V driver" is not a part code. Capture the full label, the
-  output connector and a count of matching fixtures so the office can price repair versus a new
+- **Wrong or vague part on the write-up.** "24 V driver" is not a part code. Follow the repair-or-replace guide first
+  (interior troffers and cans: the fixture on your vehicle; exterior up to 150 W: a stocked driver, else
+  the fixture; HID up to 400 W: an LED bypass lamp). When the office decides, capture the full label,
+  the output connector and a count of matching fixtures so it can price repair versus a new
   fixture (toolbox talk *Driver Replacement or New Fixture? Writing It Up Right*).
 - **Customer told us the fixtures were dirty.** Bugs and dust left in fixtures we maintain have drawn
   repeated complaints. Clean and note it (toolbox talk *Leave It Cleaner - Fingerprints, Bugs and Professionalism*).

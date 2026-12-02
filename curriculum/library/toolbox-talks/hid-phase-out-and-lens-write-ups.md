@@ -26,8 +26,11 @@ and a repair that breaks the customer's standard has to be redone.
 
 ## How we deal with it
 
-- **Failed HID with no truck-stock fix?** Use an approved LED replacement lamp only where it fits
-  the fixture and the customer allows it, wired per the LED Retrofit Fundamentals course and labeled. If in doubt, write it up.
+- **Failed HID ballast up to 400 W?** Our decision guide: install the LED ballast-bypass ("corn
+  cob") lamp stocked on your vehicle, where it fits the fixture and the customer allows it, wired per
+  the LED Retrofit Fundamentals course and labeled. **Larger than 400 W**, or a bypass lamp will not
+  work: gather fixture and ballast information, including line voltage measured by a qualified
+  person, and the office decides. If in doubt, write it up.
 - **What to document:** measured supply voltage, fixture location on the property, pole type,
   whether a photocell is needed, photos, and the count of matching fixtures.
 - **Lens needed?** Take a precise measurement and a count. For a wrap lens, trace it or bring a

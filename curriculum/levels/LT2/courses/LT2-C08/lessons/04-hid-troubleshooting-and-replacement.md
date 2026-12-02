@@ -67,6 +67,8 @@ A known-good lamp settles it.
 
 ## HID Ballast Kit Replacement Procedure
 
+> **Our rule:** For a failed HID ballast **up to 400 W**, install an LED ballast-bypass ("corn cob") lamp stocked on your vehicle, where the customer allows bypass lamps. **Larger than 400 W:** gather information on the fixture and the ballast, including the line voltage (measured with a meter by a qualified person), and the office decides. The ballast kit procedure below is for the jobs where the office or the customer's standard calls for a ballast repair.
+
 This is skill LT2-S08.
 
 1. **Confirm the replacement.** Match the lamp's ANSI code and wattage, the ballast circuit
@@ -100,8 +102,9 @@ This is skill LT2-S08.
 
 ## When to Recommend LED Instead
 
-A failed HID ballast kit plus lamp is often a significant fraction of the cost of an LED
-replacement or retrofit, which also eliminates restrike delay, reduces energy use and
+Our decision guide already moves most failed HID systems up to 400 W to an LED ballast-bypass
+lamp. Beyond that, a failed HID ballast kit plus lamp is often a significant fraction of the cost of an LED
+fixture or retrofit, which also eliminates restrike delay, reduces energy use and
 supports controls. Many utilities offer incentives for DLC-qualified LED products. Mention
 the option to your lead and the customer — that's part of good service (the LED Retrofit Fundamentals course and
 the Lighting Audits, Project Planning & Estimating course).

@@ -91,7 +91,7 @@ Retention links back to everything in this certification:
 - **Source and screen** for people who want a long-term trade career (the Sourcing & Screening course).
 - **Interview for evidence**, not charm (the Behavior-Based Interviewing course), **legally and fairly** (the Legal & Fair Hiring course).
 - **Select carefully and place correctly** (the Reference Checks, Selection & the Offer course).
-- **Onboard, mentor, develop, recognize, and listen** (the Onboarding & Retention course).
+- **Onboard, mentor, develop, recognize, and listen** (this course).
 
 ## Key Takeaways
 - Exit interviews are best conducted by someone other than the direct supervisor, with neutral, open questions.

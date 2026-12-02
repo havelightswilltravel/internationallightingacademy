@@ -1,7 +1,7 @@
 code: LT5-C02
 title: Photometry & Lighting Quality
 order: 2
-estimated_hours: 9
+estimated_hours: 9.5
 description: |
   Teaches the photometric quantities and laws senior technicians use to measure and explain lighting performance: lumens, candela, footcandles/lux and luminance, the inverse square and cosine laws, IES recommended illuminance, conducting and reporting a light-meter survey, uniformity ratios, glare (including UGR and BUG ratings), and color quality metrics including CCT, CRI, R9 and IES TM-30.
 objectives:
@@ -17,6 +17,9 @@ objectives:
 - >-
   Explain how reflectors, lenses, diffusers and louvers shape light, classify luminaire distribution,
   and compare products by luminaire efficacy and location/IP/IK ratings.
+- >-
+  Read IES distribution types and BUG ratings on a spec sheet and use them to choose and orient a
+  replacement outdoor optic that limits light trespass, sky glow and glare.
 lessons:
 - 01-photometric-units-and-laws.md
 - 02-ies-recommendations-and-light-surveys.md
@@ -24,6 +27,7 @@ lessons:
 - 04-color-quality-cct-cri-tm30.md
 - 05-lumen-method-in-the-field.md
 - 06-luminaire-optics-classification-and-efficiency.md
+- 07-distribution-types-and-bug-ratings.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
@@ -316,10 +320,46 @@ quiz:
     explanation: >-
       Prisms refract; diffusers trade efficiency for low brightness; Type V is symmetric around the pole.
       An IP rating does not replace the UL wet-location listing the inspector checks.
-lessons_to_add:
-- title: Distribution Types and BUG Ratings
-  hours: 0.5
-  covers: >-
-    IES distribution types (Type I to V, forward throw), reading a BUG (backlight, uplight, glare) rating
-    on a cut sheet, why it matters for light trespass, neighbors and dark-sky rules, and choosing the
-    right optic for a replacement.
+  - id: LT5-C02-Q22
+    type: single
+    q: >-
+      A pole on the edge of a parking lot is aimed into the lot, and houses are right behind it. Which
+      replacement optic is usually the best fit?
+    choices:
+    - Type V, so the light is even all around the pole
+    - Type I, thrown both ways along the property line
+    - Type IV (or III) with a low backlight rating, aimed into the lot
+    - Any type, as long as the wattage matches
+    answer: 2
+    explanation: >-
+      Perimeter poles need a forward-throw pattern with little light behind. A Type V optic on the property
+      line sends light into the back yards.
+    ref: IES distribution types; LT5-C02 Lesson 7
+  - id: LT5-C02-Q23
+    type: single
+    q: A spec sheet lists B1-U0-G2. What does U0 mean?
+    choices:
+    - The fixture has no uniformity data
+    - No light is emitted above horizontal
+    - The fixture is rated for zero backlight
+    - The fixture is unlisted
+    answer: 1
+    explanation: >-
+      In IES TM-15, U is uplight. U0 means no light above horizontal, which limits sky glow.
+    ref: IES TM-15
+  - id: LT5-C02-Q24
+    type: multi
+    q: Which statements about BUG ratings are correct? (Select all that apply.)
+    choices:
+    - The same optic can have a higher BUG rating at a higher lumen package
+    - Tilting a fixture up on its arm can raise its uplight and glare beyond the published rating
+    - House-side shields can lower the backlight (B) rating
+    - A BUG rating describes the fixture's color temperature
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      BUG ratings depend on lumen output and assume the fixture is mounted as tested. Shields reduce
+      backlight. Color temperature is a separate rating.
+    ref: IES TM-15

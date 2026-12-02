@@ -67,8 +67,9 @@ for a while and then fail, overheat, or flicker.
 | Flicker or strobing | Incompatible ballast, failing ballast, or dimming ballast not supported |
 | Tube end hot, discolored socket | Poor contact, incompatible ballast, or damaged socket |
 
-A failed ballast in a Type A installation is a decision point: replace the ballast with a
-compatible model, or convert the fixture (Type B or C) with the customer's approval.
+A failed ballast in a Type A installation is a decision point. Our company's guide is to convert
+aging fluorescent fixtures to **Type B** for the most part; replace the ballast with a compatible model
+only when the property's service notes or the site manager call for keeping Type A.
 
 ## Dual-Mode (Hybrid) Tubes
 

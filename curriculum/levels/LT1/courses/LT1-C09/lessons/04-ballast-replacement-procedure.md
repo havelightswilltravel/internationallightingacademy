@@ -17,6 +17,10 @@ technician inspects your work before power is restored. In the Fluorescent Syste
 troubleshooting in depth. Here the focus is doing the replacement **safely and correctly** once a
 failed ballast has been identified.
 
+> **Our rule:** A like-for-like ballast is installed only when your supervisor, the service notes or the
+> site manager call for it. For most aging fluorescent fixtures our company installs **Type B LED tubes**
+> instead (you will learn that conversion in the LED Retrofit Fundamentals course).
+
 ## What You Need
 
 - Replacement ballast that matches (see below)

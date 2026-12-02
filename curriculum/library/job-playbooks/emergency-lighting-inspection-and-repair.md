@@ -63,8 +63,8 @@ marshal or insurance inspector, so the paperwork is the product.
 ## Common problems we see and how we handle them
 
 - **Unlabeled emergency breakers.** Company rule: do not continue the inspection. Restore what you
-  turned off and write it up for an electrician; guessing can drop a cooler or register lane (the Emergency & Egress Lighting course
-  Lesson 6).
+  turned off and write it up for an electrician; guessing can drop a cooler or register lane (the Emergency & Egress Lighting course,
+  lesson "Our Emergency Lighting Inspection Procedure").
 - **Emergency wall packs counted as standard.** On one of our jobs, 13 of 20 wall packs sold as standard
   were emergency units. Count EM units separately (case study *Emergency Wall Packs Quoted as
   Standard*).

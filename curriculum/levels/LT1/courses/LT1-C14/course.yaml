@@ -3,27 +3,38 @@ title: Electrical Fundamentals I
 order: 14
 estimated_hours: 20
 description: |
-  Builds the electrical foundation every lighting technician needs: voltage, current, resistance, and power; Ohm's law and Watt's law with practical lighting calculations; the difference between AC and DC; the common building voltage systems (120, 208, 240, 277, and 480 V); and the behavior of series and parallel circuits.
+  A thorough first-year electrical foundation for lighting technicians (not an electrician apprenticeship). Starting from atoms, charge and current flow, it builds voltage, current and resistance (with water analogies and their limits), wire gauge, insulation and ampacity, Ohm's law, and power with many worked lighting examples, including amps = watts ÷ volts (120 W ÷ 120 V = 1 A) and why the same fixture draws less current at 277 V. It covers energy in kilowatt-hours, series and parallel circuits, AC and DC and what drivers and ballasts do, the 120/240, 120/208 and 277/480 V building systems (always measured with a meter, never trusted from labels or panel schedules), the jobs of the hot, neutral and ground and why a shared neutral can be live, opens, shorts and ground faults and what breakers, fuses and GFCIs do, the path of a lighting circuit from panel to switch to fixture, voltage drop on long runs, and reading wiring diagrams and ballast and driver labels. It closes by tying meter readings to troubleshooting, a full practice-problem set and a course review.
 objectives:
-- Define voltage, current, resistance, and power with their units and symbols
-- Identify the parts of a circuit and explain open circuits, short circuits, and ground faults
-- Use Ohm's law and Watt's law to calculate current, voltage, resistance, and power
-- Calculate fixture current and energy use in kilowatt-hours
-- Distinguish AC from DC and identify the common building voltage systems
-- Match ballast, driver, and fixture input voltage to the supply circuit
-- Apply series and parallel circuit rules to explain fixture behavior
-- >-
-  Trace a lighting circuit from line to load and interpret voltage and continuity readings used in the
-  company troubleshooting procedures
+- Explain charge, current flow and the parts of a circuit, and define voltage, current, resistance, power and energy with their units
+- Use Ohm's law and the power formula to calculate current, voltage, resistance and watts for lighting loads, including amps = watts ÷ volts at 120, 208, 277 and 480 V
+- Calculate fixtures per circuit using the 80% continuous-load rule, energy use in kilowatt-hours and voltage drop on a long run
+- Apply series and parallel rules to explain fixture behavior and locate problems
+- Distinguish AC from DC, describe what LED drivers and ballasts do, and identify the common building voltage systems, always confirming voltage with a meter
+- Describe the jobs of the hot, neutral and equipment ground, explain why a shared neutral can be live, and describe what breakers, fuses and GFCIs do in opens, shorts, ground faults and overloads
+- Trace a lighting circuit from panel to switch to fixture and read a simple wiring diagram and ballast and driver labels
+- Interpret voltage, current and continuity readings used in our troubleshooting procedures
 lessons:
-- 01-voltage-current-resistance.md
-- 02-ohms-law-and-watts-law.md
-- 03-ac-dc-and-building-voltages.md
-- 04-series-and-parallel-circuits.md
-- 05-reading-a-circuit-like-a-troubleshooter.md
+- 01-why-electrical-fundamentals-matter.md
+- 02-atoms-charge-and-current-flow.md
+- 03-voltage-current-resistance.md
+- 04-conductors-insulation-wire-gauge-and-ampacity.md
+- 05-ohms-law.md
+- 06-power-and-amperage-calculations.md
+- 07-energy-and-kilowatt-hours.md
+- 08-series-and-parallel-circuits.md
+- 09-ac-dc-frequency-and-what-drivers-do.md
+- 10-building-voltage-systems.md
+- 11-hot-neutral-and-ground.md
+- 12-faults-breakers-and-fuses.md
+- 13-panel-to-switch-to-fixture.md
+- 14-voltage-drop-on-long-runs.md
+- 15-reading-wiring-diagrams-and-labels.md
+- 16-reading-a-circuit-like-a-troubleshooter.md
+- 17-practice-problems.md
+- 18-course-review.md
 quiz:
   pass_score: 80
-  questions_per_attempt: 10
+  questions_per_attempt: 15
   questions:
   - id: LT1-C14-Q01
     type: single
@@ -79,7 +90,8 @@ quiz:
     answer: 1
     explanation: >-
       By Ohm's law, lower resistance at the same voltage means higher current. Wet or broken skin can
-      reduce body resistance dramatically.
+      reduce body resistance dramatically: about 120 mA at 120 V through 1,000 Ω, compared with about
+      1.2 mA through 100,000 Ω of dry skin.
   - id: LT1-C14-Q06
     type: single
     q: A loose terminal in a lamp socket adds resistance. What is the most likely result?
@@ -90,8 +102,8 @@ quiz:
     - Nothing, because resistance only matters in DC circuits
     answer: 2
     explanation: >-
-      Current through added resistance produces heat (P = I²R). Browned or melted sockets often come from
-      loose or corroded connections.
+      Current through added resistance produces heat (P = I² × R). Browned or melted sockets often come
+      from loose or corroded connections.
   - id: LT1-C14-Q07
     type: single
     q: >-
@@ -117,7 +129,7 @@ quiz:
     - 1,500 kWh
     - 150,000 kWh
     answer: 0
-    explanation: 50 × 0.1 kW = 5 kW; 5 kW × 3,000 h = 15,000 kWh.
+    explanation: 50 × 100 W = 5,000 W = 5 kW; 5 kW × 3,000 h = 15,000 kWh.
   - id: LT1-C14-Q09
     type: single
     q: What is the standard utility frequency in North America?
@@ -139,20 +151,20 @@ quiz:
     - 208 V
     - 120 V
     answer: 1
-    explanation: In a 277/480 V wye, phase-to-neutral is 277 V and phase-to-phase is 480 V (277 × 1.732
+    explanation: In a 277/480 V wye, phase to neutral is 277 V and phase to phase is 480 V (277 × 1.732
       ≈ 480).
   - id: LT1-C14-Q11
     type: single
-    q: What does a ballast label marked "120-277 V" or "UNV" mean?
+    q: What does a ballast or driver label marked "120-277 V" or "UNV" mean?
     choices:
     - It works only on 120 V or only on 277 V, set by a jumper
     - It works only on 480 V systems
-    - It must be connected hot-to-hot
+    - It must be connected hot to hot
     - It can operate on any supply voltage from 120 V to 277 V
     answer: 3
     explanation: >-
       Universal-voltage (UNV) ballasts and drivers accept any input voltage in the marked range, typically
-      120-277 V.
+      120-277 V, which covers 120, 208, 240 and 277 V circuits.
   - id: LT1-C14-Q12
     type: multi
     q: Which statements about a series circuit are true? (Select all that apply.)
@@ -192,7 +204,7 @@ quiz:
       likely located?
     choices:
     - In each individual lamp
-    - In a component in series with all the fixtures, such as the breaker, switch, or shared wiring
+    - In a component in series with all the fixtures, such as the breaker, switch or shared wiring
     - In the fixture lenses
     - In the equipment grounding conductor only
     answer: 1
@@ -201,14 +213,18 @@ quiz:
       upstream.
   - id: LT1-C14-Q15
     type: single
-    q: Approximately what is 120 V multiplied by 1.732?
+    q: >-
+      A fixture is connected hot to hot (two phases, no neutral) on a 120/208 V three-phase system. What
+      voltage does it receive?
     choices:
+    - 120 V
+    - 208 V
     - 240 V
     - 277 V
-    - 208 V
-    - 480 V
-    answer: 2
-    explanation: 120 × 1.732 ≈ 208 V, the phase-to-phase voltage of a 120/208 V three-phase wye system.
+    answer: 1
+    explanation: >-
+      Phase to phase on a 120/208 V wye is 120 × 1.732 ≈ 208 V. Both conductors are hot, so both must be
+      locked out (a two-pole breaker).
   - id: LT1-C14-Q16
     type: single
     q: >-
@@ -237,8 +253,8 @@ quiz:
   - id: LT1-C14-Q18
     type: single
     q: >-
-      At a dark fixture, a reading shows 120 V from hot to ground but 0 V from hot to neutral. What is
-      the most likely problem?
+      At a dark fixture, a qualified person reads 120 V from hot to ground but 0 V from hot to neutral.
+      What is the most likely problem?
     choices:
     - The lamp is burned out
     - The breaker is off
@@ -246,8 +262,8 @@ quiz:
     - Everything is normal
     answer: 2
     explanation: >-
-      If hot is present (it reads to ground) but there is no voltage to neutral, the neutral path is broken.
-      Open neutrals are a hazard and should be reported.
+      If the hot is present (it reads to ground) but there is no voltage to neutral, the neutral path is
+      broken. Open neutrals are a hazard and should be reported.
   - id: LT1-C14-Q19
     type: multi
     q: Which statements about continuity testing are correct? (Select all that apply.)
@@ -263,3 +279,156 @@ quiz:
     explanation: >-
       Continuity testing uses the meter's battery and must only be done de-energized. Near 0 ohms means
       a continuous path; OL means open.
+  - id: LT1-C14-Q20
+    type: single
+    q: A 120 W load is connected to a 120 V circuit. How much current does it draw?
+    choices:
+    - 0.5 A
+    - 1 A
+    - 120 A
+    - 14,400 A
+    answer: 1
+    explanation: Amps = watts ÷ volts. I = P ÷ E = 120 W ÷ 120 V = 1 A.
+  - id: LT1-C14-Q21
+    type: single
+    q: >-
+      An LED troffer with a universal 120-277 V driver is rated 40 W input. Compared with a 120 V circuit,
+      what current does it draw on a 277 V circuit, and why?
+    choices:
+    - More current, because higher voltage always pushes more current
+    - The same current, because the wattage is the same
+    - Less current (about 0.14 A instead of 0.33 A), because the driver delivers the same watts and P = E × I
+    - No current, because the driver cannot run on 277 V
+    answer: 2
+    explanation: >-
+      The driver delivers the same 40 W either way. 40 ÷ 120 ≈ 0.33 A and 40 ÷ 277 ≈ 0.14 A. Higher voltage
+      needs less current for the same power. (A fixed resistance such as a 120 V incandescent filament
+      would instead draw more current at 277 V and fail.)
+  - id: LT1-C14-Q22
+    type: single
+    q: >-
+      A 100 W, 120 V incandescent lamp has a hot resistance of 144 Ω. If it were connected to 277 V, about
+      what current would flow, and what would happen?
+    choices:
+    - About 0.36 A; it would run dimmer
+    - About 0.83 A; it would run normally
+    - About 1.9 A; it would burn out almost immediately
+    - About 39,900 A; the breaker would trip
+    answer: 2
+    explanation: >-
+      I = E ÷ R = 277 ÷ 144 ≈ 1.9 A, more than double its normal 0.83 A. A fixed resistance draws more
+      current at higher voltage, so the filament fails. Always match equipment to the measured voltage.
+  - id: LT1-C14-Q23
+    type: single
+    q: >-
+      Using the 80% continuous-load rule, how many 0.5 A fixtures can be connected to a 20 A lighting
+      circuit?
+    choices:
+    - 20
+    - 32
+    - 40
+    - 16
+    answer: 1
+    explanation: 20 A × 0.80 = 16 A usable. 16 ÷ 0.5 = 32 fixtures.
+  - id: LT1-C14-Q24
+    type: single
+    q: >-
+      You turn off the breaker for your lighting circuit. In the junction box, your circuit's neutral is
+      spliced with the neutral of another circuit that is still on. What is true?
+    choices:
+    - The neutral is safe because your breaker is off
+    - The shared neutral may still carry the other circuit's current and can shock you if opened; lock out every circuit that shares it and verify
+    - Neutrals never carry current, only hot wires do
+    - The neutral is safe as long as it is white
+    answer: 1
+    explanation: >-
+      A shared (multiwire branch circuit) neutral carries return current from every circuit on it. Opening
+      it under load can put you in the circuit at full voltage. Lock out every circuit that shares it,
+      verify every conductor, and call your supervisor if it was unexpected.
+  - id: LT1-C14-Q25
+    type: single
+    q: >-
+      You reset a tripped lighting breaker once and it trips again immediately. What should you do?
+    choices:
+    - Keep resetting it until it holds
+    - Replace it with a larger breaker
+    - Stop, do not reset it again, and report it so the short, ground fault or overload can be found
+    - Tape the handle in the on position
+    answer: 2
+    explanation: >-
+      A breaker that trips again right after a reset means the fault is still there. Repeated resets can
+      cause a fire or arc flash, and a larger breaker would no longer protect the wire.
+    ref: Our company policy
+  - id: LT1-C14-Q26
+    type: single
+    q: What does a GFCI do?
+    choices:
+    - Trips at 20 A to protect the wire from overload
+    - Compares hot and neutral current and trips at about 5 mA of leakage to protect people from shock
+    - Converts AC to DC for LED fixtures
+    - Prevents voltage drop on long runs
+    answer: 1
+    explanation: >-
+      A GFCI trips when the current on the hot and neutral differ by about 5 mA (designed to trip between
+      4 and 6 mA), meaning current is leaking to ground, possibly through a person. Ordinary breakers
+      protect wire, not people.
+  - id: LT1-C14-Q27
+    type: single
+    q: >-
+      A 120 V circuit has 0.6 Ω of total wire resistance (out and back) and the fixtures draw 10 A. What is
+      the voltage drop, and how does it compare with the recommended 3%?
+    choices:
+    - 6 V, which is 5% and over the recommendation
+    - 0.06 V, which is negligible
+    - 16.7 V, which is 14%
+    - 6 V, which is 1.5% and acceptable
+    answer: 0
+    explanation: >-
+      VD = I × R = 10 × 0.6 = 6 V. 6 ÷ 120 = 5%, over the roughly 3% recommended for a branch circuit.
+      Larger wire, higher voltage or less load would reduce it.
+    ref: NFPA 70 (NEC) Article 210 informational note
+  - id: LT1-C14-Q28
+    type: single
+    q: >-
+      The panel schedule says a warehouse lighting circuit is 120 V, but the fixture label says 277 V. Before
+      ordering a replacement ballast, what do you do?
+    choices:
+    - Order a 120 V ballast because the panel schedule is official
+    - Order a 277 V ballast because the fixture label is always right
+    - Have the circuit voltage measured with a meter by a qualified person and record it
+    - Ask the customer what voltage they think it is
+    answer: 2
+    explanation: >-
+      Always measure voltage with a meter; never rely on panel schedules, labels or anyone's word. Qualified
+      persons only: check for live voltage only after your supervisor has deemed you qualified for this
+      task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
+    ref: Our company policy
+  - id: LT1-C14-Q29
+    type: single
+    q: >-
+      Both lamps in a two-lamp fluorescent fixture with a programmed-start ballast are dark. You replace
+      one lamp and nothing changes. What is the best next step?
+    choices:
+    - Replace the ballast immediately
+    - Try a known-good pair of lamps, since the lamps are likely wired in series
+    - Reset the breaker several times
+    - Assume the neutral is open and leave
+    answer: 1
+    explanation: >-
+      Many programmed-start and rapid-start ballasts run two lamps in series, so one bad lamp darkens both.
+      Try a known-good pair before condemning the ballast.
+  - id: LT1-C14-Q30
+    type: single
+    q: >-
+      You are about to replace a failed LED driver in a troffer. Using the hierarchy of controls, which
+      control for the shock hazard should come first?
+    choices:
+    - Wear voltage-rated gloves and work carefully on the live fixture
+    - Post a sign under the ladder
+    - De-energize the circuit, lock it out and verify absence of voltage (elimination)
+    - Ask a co-worker to watch you
+    answer: 2
+    explanation: >-
+      Elimination is the most effective control: with the circuit locked out and verified dead, there is
+      no shock hazard. Administrative controls and PPE are lower on the hierarchy and are never the first
+      plan.

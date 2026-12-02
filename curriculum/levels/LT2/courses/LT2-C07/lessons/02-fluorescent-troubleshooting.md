@@ -50,8 +50,8 @@ This follows the general method in the Troubleshooting Methodology course, appli
    fixture.
 5. **Lock out again** before touching anything inside.
 6. **Check sockets.** With power off, check continuity from each ballast output lead to its
-   socket contact. Check that shunted/non-shunted sockets match the ballast type (the Fluorescent Systems course
-   Lesson 1). Replace damaged sockets with the correct type.
+   socket contact. Check that shunted/non-shunted sockets match the ballast type (Lesson 1 of this
+   course). Replace damaged sockets with the correct type.
 7. **Evaluate the ballast.** If supply voltage is correct, sockets and wiring are good, and
    known-good lamps don't light, the ballast is the likely cause. Electronic ballasts
    generally cannot be meaningfully tested with a DMM in the field; the practical test is

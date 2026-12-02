@@ -56,7 +56,7 @@ typically include:
 
 ## The Training Ladder: Our Strongest Recruiting Tool
 
-Many employers offer "on-the-job training" that means "follow Joe around." Our program is different,
+Many employers offer "on-the-job training" that means "follow a senior tech around." Our program is different,
 and candidates should hear about it:
 
 - **A clear ladder.** Lighting Technician I through V, from day-one technician to Senior Lighting
