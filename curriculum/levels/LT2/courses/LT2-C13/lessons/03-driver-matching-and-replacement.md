@@ -14,6 +14,8 @@ A replacement driver that "fits in the box" is not necessarily a match. A wrong 
 overdrive the LEDs (early failure, voided warranty), underdrive them (dim fixture that does not
 match its neighbors), refuse to dim with the existing control, or fail to start at all.
 
+> **Our rule:** Before you replace a driver, check our repair-or-replace decision guide. Interior lay-in and surface-mount troffers and cans/downlights with a failed driver get the **fixture stocked on your vehicle**, not a new driver, unless the fixture is in a specialized setting (high-end retail, decorative). Exterior wall packs and pole fixtures up to 150 W get a **matching stocked driver** if there is one, otherwise the fixture on your vehicle. For anything else, gather photos and information on both the driver and the fixture and let the office decide. This lesson teaches the matching skill for the cases where a driver is the answer.
+
 ## Step 1 — Confirm the Driver Is Actually the Problem
 Follow the troubleshooting method from the Troubleshooting Methodology course before buying parts:
 

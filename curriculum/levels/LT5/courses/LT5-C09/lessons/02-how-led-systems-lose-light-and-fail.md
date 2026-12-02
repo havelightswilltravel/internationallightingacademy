@@ -43,7 +43,7 @@ promise anything.
 
 | Cause | What you see | Typical fix |
 |---|---|---|
-| **Driver failure** (electrolytic capacitors drying out, worse when hot) | Dark, flicker, cycling, low output | Replace driver (match per the LED Technology & Drivers course, lesson "Matching & Replacing an LED Driver") |
+| **Driver failure** (electrolytic capacitors drying out, worse when hot) | Dark, flicker, cycling, low output | Follow the repair-or-replace decision guide: vehicle fixture for interior troffers and cans; stocked driver, else fixture, for exterior up to 150 W; otherwise the office decides. When a driver is the answer, match it per the LED Technology & Drivers course, lesson "Matching & Replacing an LED Driver") |
 | **Thermal stress** (fixture in insulation, hot ceiling, blocked heat sink, high ambient) | Early driver failure, thermal foldback (dims when hot), discolored boards | Correct the installation or choose a product rated for the ambient |
 | **Surge** (lightning, utility switching, large motor loads) | Outdoor and parking fixtures failing in clusters after storms | Replace driver; recommend surge protection; check grounding with an electrician |
 | **LED board failure** (open string, solder cracks from thermal cycling) | Section of the fixture dark, or whole fixture dark with good driver output | Replace board/module or luminaire |

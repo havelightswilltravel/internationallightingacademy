@@ -43,7 +43,9 @@ disappear: refrigerated-case ballast families and programmable fluorescent balla
 discontinued. When the part is obsolete or the driver costs close to a fixture, lean toward
 **replace** or an **LED retrofit**, and make sure the survey captured what the office needs to price
 both: driver and fixture labels, a full-elevation photo, the count of matching fixtures, and any
-exterior emergency wall packs counted separately.
+exterior emergency wall packs counted separately. On individual service calls, the repair-or-replace
+decision guide still applies first (interior troffers and cans get the fixture from the vehicle;
+exterior fixtures up to 150 W get a stocked driver if one matches, otherwise the fixture).
 
 > **Scope varies by state and city.** In some areas a lighting technician may replace fixtures or
 > install retrofit kits under the company's license; in others it must be done by, or under the
