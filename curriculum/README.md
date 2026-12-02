@@ -12,7 +12,7 @@ curriculum/
     LT1/
       level.yaml                    # level metadata, requirements, hands-on skills
       courses/
-        LT1-C02/
+        LT1-C04/
           course.yaml               # course metadata, lesson order, question bank
           lessons/
             01-some-topic.md        # lesson text (Markdown + front matter)
@@ -55,7 +55,7 @@ skills:                       # hands-on skills; every one must be signed off by
 ## course.yaml
 
 ```yaml
-code: LT1-C02                 # <LEVEL>-C<NN>, matches folder name
+code: LT1-C04                 # <LEVEL>-C<NN>, matches folder name
 title: Orientation, Safety Culture & PPE
 order: 1
 estimated_hours: 6
@@ -68,7 +68,7 @@ quiz:
   pass_score: 80
   questions_per_attempt: 10   # random draw from the bank below
   questions:
-    - id: LT1-C02-Q01         # unique, stable — never reuse an id for a different question
+    - id: LT1-C04-Q01         # unique, stable — never reuse an id for a different question
       type: single            # single (one correct) | multi (all correct choices required)
       q: Question text?
       choices:

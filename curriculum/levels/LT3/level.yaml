@@ -5,29 +5,17 @@ title: Lighting Technician III
 grade: Grade 3
 typical_duration_months: 5
 description: |
-  The Lighting Technician III works with limited supervision on LED systems, dimming, basic lighting controls, emergency/egress lighting, and exterior site lighting. Building on the electrical fundamentals, meter skills, retrofit work and troubleshooting method from LT1 and LT2, an LT3 can select and match replacement LED drivers, diagnose dimming and sensor problems, install and test emergency drivers and battery units to NFPA 101 requirements, troubleshoot photocell- and contactor-controlled site lighting, inspect poles and bases, and (after the employer's authorized MEWP training and familiarization) safely inspect and operate aerial work platforms. Once certified, an LT3 can be assigned most single-trade lighting service calls on their own and can guide an LT1 on routine tasks.
+  The Lighting Technician III works with limited supervision on the circuits and systems around the luminaire. The level opens with a Job Mindset refresher and installation tools, then covers outlets and switches, breakers and overcurrent protection, branch circuits, wiring methods and panelboards, electrical safety and arc-flash awareness, print reading, 3-way and 4-way switching, track and low-voltage lighting, data and communications cabling, emergency and egress lighting, and exterior, site and pole lighting. It also prepares the technician for traffic, public-area and night work, industrial and high-security customer sites, rigging and pole light removal, and explaining energy and maintenance savings to customers. An LT3 can install and test emergency lighting to NFPA 101 requirements, troubleshoot photocell- and contactor-controlled site lighting, inspect poles and bases, and assess a tripping breaker without entering the panel. A technician may remove a dead front or swap a branch breaker only under an electrician's supervision (company stance), never works on main breakers, switchgear or medium voltage, and escalates work local law reserves for licensed electricians. Once certified, an LT3 can be assigned most single-trade lighting service calls on their own and can guide an LT1 on routine tasks.
 outcomes:
-- >-
-  Select, match and replace constant-current and constant-voltage LED drivers using driver and LED module
-  data (current, voltage window, power, dimming protocol, listing)
-- >-
-  Identify the dimming method a system uses (forward phase, reverse phase, 0–10V, DALI, DMX) and troubleshoot
-  common compatibility, polarity, wiring and low-end problems
-- >-
-  Install, wire and adjust occupancy/vacancy sensors, photocells, time clocks, relays and contactors,
-  keeping Class 2 control wiring properly separated from power wiring
-- >-
-  Install emergency drivers and battery units correctly, and perform and document NFPA 101 monthly 30-second
-  and annual 90-minute emergency lighting tests
-- >-
-  Troubleshoot exterior, site and pole lighting, including photocontrol and contactor circuits, pole and
-  base condition, underground circuits and ground faults in wet locations
-- >-
-  Perform MEWP pre-use and workplace inspections and operate a MEWP within manufacturer and ANSI A92 requirements
-  after authorized training and familiarization
-- >-
-  Apply LOTO and verification of absence of voltage to every task, including stored-energy sources such
-  as emergency batteries and inverters
+- 'Replace switches and receptacles de-energized, and wire and troubleshoot 3-way and 4-way switching'
+- 'Explain breaker and fuse ratings and types, and assess a tripping-breaker complaint without entering the panel'
+- 'Identify branch-circuit components, conductors and wiring methods, read panel schedules and lighting plans, and make code-conscious splices and fixture connections'
+- 'Recognize shock and arc-flash boundaries, labels and PPE categories, and know when work must be de-energized'
+- 'Service track, low-voltage and landscape lighting, and terminate and test data cabling used by lighting controls'
+- 'Install emergency drivers and battery units correctly, and perform and document NFPA 101 monthly 30-second and annual 90-minute emergency lighting tests'
+- 'Troubleshoot exterior, site and pole lighting, including photocontrols, pole and base condition, underground circuits and ground faults in wet locations'
+- 'Set up traffic control and work safely at night, on public sites and on industrial and high-security sites, and rig and remove a pole light by company procedure'
+- 'Explain energy and maintenance savings to a customer using example rates'
 requirements:
   course_pass_score: 80
   final_exam:

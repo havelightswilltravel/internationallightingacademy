@@ -12,19 +12,21 @@ video_suggestion: >
   She built it, one day at a time."
 ---
 
-## You Finished LT1. Now What?
+## Welcome. Here Is Where You Start
 
-You made it through Lighting Technician I. You know how to dress and protect yourself, how to set
-up a ladder, how to lock out a circuit and prove it dead, how to handle lamps and ballasts, how to
-work in heat and cold, how to treat a customer, and when to stop a job. That is a real
-accomplishment. Most people who start in this trade do not get that far.
+Welcome to our company and to the lighting technician program. Over the next couple of years you can
+go from your first day on a crew to a senior or master lighting technician who leads jobs, trains
+others and solves the problems nobody else can. Every one of those people started exactly where you
+are now: new, a little unsure, and learning what the job really is.
 
-LT2 is where you start becoming a **technician** instead of a helper. You will learn building power
-systems, meters on panels, ballasts and drivers, LED retrofits, troubleshooting and projects. The
-work gets more technical, the jobs get bigger, and people start depending on you.
+Your first months are about learning to work **safely** and to be a **useful helper** on a crew. You
+will learn how to dress and protect yourself, set up a ladder, handle lamps and ballasts, work in heat
+and cold, treat a customer, fill out a work order and stop a job when something is wrong. Later in the
+program you move into circuits, meters, ballasts and drivers, LED retrofits, troubleshooting, controls
+and project work. The work gets more technical, the jobs get bigger, and people start depending on you.
 
-This course comes first in LT2 on purpose. Before we teach you a single new task, we want you to
-understand two things:
+This course is the very first one in the program on purpose. Before we teach you a single task, we
+want you to understand two things:
 
 1. **Your growth is your responsibility.** Our company will give you training, tools, trainers and
    chances. What you do with them is up to you.
@@ -69,7 +71,7 @@ better crews and the chance to train others.
 
 ### 3. Attitude
 
-You will get corrected a lot in LT2. Your trainer will stop you, redo something you did, or tell you
+You will get corrected a lot in your first year. Your trainer will stop you, redo something you did, or tell you
 the way you have been doing it is wrong. How you take that matters more than almost anything else.
 
 | Attitude that holds you back | Attitude that moves you forward |
@@ -130,7 +132,7 @@ Here is how our company builds a technician, and how this course is laid out:
 
 1. **Safety first.** You must have a firm grasp of what it means to be safe in your everyday tasks.
    Until safety is always in the back of your head, on every task, you are not ready to progress.
-   Lessons 2 to 4 cover this.
+   Lessons 2 to 4 introduce this, and the safety courses that follow teach each part in detail.
 2. **Then the task.** Once safety is automatic, we teach the task: see the whole job, think ahead,
    ask questions, check your course, keep the pace and stay aware. Lessons 5 to 9 cover this.
 3. **Then speed.** Only after you have a firm grip on the safety factors and fully understand the

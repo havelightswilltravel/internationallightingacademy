@@ -1,0 +1,355 @@
+<title>Lighting Academy Course Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a fixed course index on the left (a job binder's tab strip), the reading pane on the right; stacks on phones. */
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #18212e; --muted: #5b6676; --line: #dde2ea;
+  --accent: #e8a317; --accent-ink: #6b4700; --accent-soft: #fdf3dc;
+  --navy: #1d3557; --navy-soft: #e7edf6;
+  --ok: #217a4b; --ok-soft: #e3f3ea; --warn: #b4531a; --warn-soft: #fbeadf; --q: #3d5fa8; --q-soft: #e6ecf8;
+  --display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  --body: "IBM Plex Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11161e; --panel: #182029; --ink: #e6eaf0; --muted: #9aa5b4; --line: #2b3542;
+  --accent: #f0b43a; --accent-ink: #f6cf7d; --accent-soft: #3a2f17;
+  --navy: #9db8e0; --navy-soft: #1f2b3c;
+  --ok: #6fcf98; --ok-soft: #173126; --warn: #f0a070; --warn-soft: #3a2519; --q: #9cb5ec; --q-soft: #1d2840; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11161e; --panel: #182029; --ink: #e6eaf0; --muted: #9aa5b4; --line: #2b3542;
+  --accent: #f0b43a; --accent-ink: #f6cf7d; --accent-soft: #3a2f17;
+  --navy: #9db8e0; --navy-soft: #1f2b3c;
+  --ok: #6fcf98; --ok-soft: #173126; --warn: #f0a070; --warn-soft: #3a2519; --q: #9cb5ec; --q-soft: #1d2840; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.6 var(--body) }
+a { color: var(--navy) }
+button, select, textarea, input { font: inherit; color: inherit }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.wrap { display: grid; grid-template-columns: 300px minmax(0, 1fr); min-height: 100vh }
+header.top { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  padding-block: 12px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  background: var(--panel); border-bottom: 3px solid var(--accent) }
+header.top h1 { font: 700 24px/1 var(--display); letter-spacing: .02em; margin: 0; text-transform: uppercase }
+header.top nav { display: flex; gap: 6px; flex-wrap: wrap; margin-left: auto }
+.tab { border: 1px solid var(--line); background: transparent; padding: 6px 12px; border-radius: 4px; cursor: pointer; text-decoration: none; color: var(--ink); font-size: 14px }
+.tab[aria-current="page"] { background: var(--ink); color: var(--bg); border-color: var(--ink) }
+.tab .n { font: 500 12px var(--mono); margin-left: 4px }
+aside { border-right: 1px solid var(--line); background: var(--panel); padding: 12px 0; overflow-y: auto; max-height: calc(100vh - 56px); position: sticky; top: 0 }
+aside details { border-bottom: 1px solid var(--line) }
+aside summary { cursor: pointer; padding: 8px 16px; display: flex; justify-content: space-between; gap: 8px; font: 600 17px var(--display); letter-spacing: .03em; text-transform: uppercase }
+aside summary .h { font: 500 12px var(--mono); color: var(--muted); text-transform: none; align-self: center }
+aside ol { list-style: none; margin: 0; padding: 0 0 8px }
+aside li a { display: grid; grid-template-columns: 62px minmax(0, 1fr) auto; gap: 6px; padding: 5px 16px; text-decoration: none; color: var(--ink); font-size: 13.5px; line-height: 1.35 }
+aside li a:hover { background: var(--navy-soft) }
+aside li a.on { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent) }
+.code { font: 500 12px var(--mono); color: var(--muted) }
+.prog { font: 500 11px var(--mono); color: var(--muted); white-space: nowrap }
+.prog.done { color: var(--ok) }
+main { padding-block: 24px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); min-width: 0 }
+.page { max-width: 820px; margin: 0 auto }
+.eyebrow { font: 600 13px var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--muted) }
+h2.title { font: 700 34px/1.1 var(--display); margin: 4px 0 8px; text-wrap: balance }
+.meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; color: var(--muted); font-size: 14px }
+.pill { display: inline-block; padding: 1px 8px; border-radius: 999px; font: 500 12px var(--body); white-space: nowrap }
+.pill.draft { background: var(--navy-soft); color: var(--navy) }
+.pill.being { background: var(--accent-soft); color: var(--accent-ink) }
+.pill.tobe { background: var(--warn-soft); color: var(--warn) }
+.pill.ok { background: var(--ok-soft); color: var(--ok) }
+table { border-collapse: collapse; width: 100% }
+.tbl { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel) }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { font: 600 13px var(--display); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); background: var(--bg) }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap }
+tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
+.lvl-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 28px 0 8px }
+.lvl-head h3 { font: 700 24px var(--display); margin: 0 }
+.body { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 8px 28px 20px; margin-top: 16px }
+.body h2 { font: 700 24px/1.2 var(--display); margin: 28px 0 8px; letter-spacing: .01em }
+.body h3 { font: 600 19px var(--display); margin: 20px 0 6px }
+.body blockquote { margin: 16px 0; padding: 10px 16px; background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 4px 4px 0 }
+.body blockquote p { margin: 4px 0 }
+.body table { margin: 12px 0; font-size: 14px; display: block; overflow-x: auto }
+.body img { max-width: 100%; height: auto }
+.body code { font: 13px var(--mono); background: var(--bg); padding: 1px 4px; border-radius: 3px }
+.video { margin-top: 16px; padding: 12px 16px; border: 1px dashed var(--line); border-radius: 6px; color: var(--muted); font-size: 14px }
+.video b { color: var(--ink) }
+.bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-top: 18px }
+.btn { border: 1px solid var(--line); background: var(--panel); padding: 7px 14px; border-radius: 4px; cursor: pointer }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #241a00; font-weight: 600 }
+.btn.ok { background: var(--ok-soft); color: var(--ok); border-color: var(--ok) }
+.btn:disabled { opacity: .5; cursor: default }
+.spacer { flex: 1 }
+.flagform { margin-top: 14px; padding: 14px; background: var(--panel); border: 1px solid var(--accent); border-radius: 6px; display: grid; gap: 10px }
+.flagform label { font-size: 13px; color: var(--muted); display: grid; gap: 4px }
+.flagform textarea, .flagform select { width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 4px; background: var(--bg) }
+.flags { display: grid; gap: 10px; margin-top: 14px }
+.flag { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--warn); border-radius: 4px; padding: 10px 14px; min-width: 0 }
+.flag.question { border-left-color: var(--q) }
+.flag.change { border-left-color: var(--accent) }
+.flag.resolved { opacity: .65; border-left-color: var(--ok) }
+.flag .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; font-size: 13px; color: var(--muted) }
+.flag .note { margin: 6px 0 0; white-space: pre-wrap; overflow-wrap: anywhere }
+.flag .quote { margin: 6px 0 0; font-style: italic; color: var(--muted); border-left: 2px solid var(--line); padding-left: 8px; overflow-wrap: anywhere }
+.kind { font: 600 12px var(--display); letter-spacing: .06em; text-transform: uppercase }
+.quiz { display: grid; gap: 10px; margin-top: 12px }
+.qq { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 12px 16px; min-width: 0 }
+.qq ol { margin: 6px 0; padding-left: 22px }
+.qq li.right { color: var(--ok); font-weight: 600 }
+.qq .ex { font-size: 14px; color: var(--muted) }
+.lessons { list-style: none; padding: 0; margin: 12px 0 0; display: grid; gap: 6px }
+.lessons a { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; gap: 8px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); text-decoration: none; color: var(--ink) }
+.lessons a:hover { border-color: var(--accent) }
+.check { color: var(--ok); font-weight: 700 }
+.banner { padding: 10px 14px; border-radius: 4px; background: var(--q-soft); color: var(--q); font-size: 14px; margin-bottom: 14px }
+.empty { color: var(--muted); padding: 18px; border: 1px dashed var(--line); border-radius: 6px; text-align: center }
+.filters { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0 }
+.hint { font-size: 13px; color: var(--muted) }
+.nav2 { display: flex; justify-content: space-between; gap: 12px; margin-top: 24px; flex-wrap: wrap }
+.nav2 a { max-width: 48%; text-decoration: none; font-size: 14px }
+@media (max-width: 860px) {
+  .wrap { grid-template-columns: minmax(0, 1fr) }
+  aside { position: static; max-height: none; border-right: 0; border-bottom: 1px solid var(--line) }
+  aside.closed { display: none }
+  .body { padding: 4px 16px 16px }
+  h2.title { font-size: 28px }
+}
+@media (min-width: 861px) { #menuBtn { display: none } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <button class="tab" id="menuBtn" aria-expanded="false" aria-controls="side">Courses</button>
+    <h1>Lighting Academy · Course Review</h1>
+    <nav>
+      <a class="tab" href="#overview" data-v="overview">Program overview</a>
+      <a class="tab" href="#flags-list" data-v="flags">Flags<span class="n" id="flagCount"></span></a>
+    </nav>
+  </header>
+  <aside id="side" class="closed"><div class="empty" style="margin:12px">Loading the course list…</div></aside>
+  <main><div class="page" id="view"><p class="hint">Loading the program…</p></div></main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/marked@4.3.0/marked.min.js"></script>
+<script>
+(function () {
+  const $ = (s, el = document) => el.querySelector(s);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const KIND = { concern: 'Concern', change: 'Change it', question: 'Question' };
+  let P = null, db = null, user = null, myId = null, isOwner = false;
+  let flags = [], reviewed = {}, names = {}, dbState = 'loading';
+  const cache = {};
+  const lessonIndex = []; // flat order of lessons for prev/next
+  const hashOf = (lid) => { const [c, f] = lid.split('/'); return c + '-L' + f.slice(0, 2); };
+  const revKey = (lid) => lid.replace('/', '~');
+
+  function md(s) { try { return window.marked ? marked.parse(s, { mangle: false, headerIds: false }) : '<pre>' + esc(s) + '</pre>'; } catch (e) { return '<pre>' + esc(s) + '</pre>'; } }
+  function statusPill(s) { return s === 'draft' ? '<span class="pill draft">Draft</span>' : s === 'being written' ? '<span class="pill being">Being written</span>' : '<span class="pill tobe">To be written</span>'; }
+  function hrs(h) { return (Math.round(h * 10) / 10).toString(); }
+  async function course(code) { if (!cache[code]) cache[code] = fetch('data/c/' + code + '.json').then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }); return cache[code]; }
+  function courseProg(c) { const n = c.lessons.filter((l) => reviewed[revKey(l.id)]).length; return { n, of: c.lessons.length }; }
+  function openFlags(target) { return flags.filter((f) => f.target === target && f.status !== 'resolved').length; }
+
+  function side() {
+    const cur = location.hash.slice(1);
+    const el = $('#side');
+    el.innerHTML = P.levels.map((L) => {
+      const h = L.courses.reduce((a, c) => a + c.hours, 0);
+      const open = L.courses.some((c) => cur.startsWith(c.code));
+      return '<details' + (open || (!cur && L.code === 'LT1') ? ' open' : '') + '><summary>' + esc(L.code === 'MGR' ? 'Manager Module' : L.code + ' · ' + L.year) +
+        '<span class="h">' + hrs(h) + ' h</span></summary><ol>' + L.courses.map((c) => {
+          const p = courseProg(c);
+          return '<li><a href="#' + c.code + '" class="' + (cur.startsWith(c.code) ? 'on' : '') + '"><span class="code">' + c.code + '</span><span>' + esc(c.title) +
+            '</span><span class="prog' + (p.of && p.n === p.of ? ' done' : '') + '">' + (p.of ? p.n + '/' + p.of : '—') + '</span></a></li>';
+        }).join('') + '</ol></details>';
+    }).join('');
+  }
+
+  function overview() {
+    const tech = P.levels.filter((l) => l.code !== 'MGR');
+    let T = { c: 0, h: 0, m: 0, o: 0, s: 0, l: 0, r: 0 };
+    const rows = tech.map((L) => {
+      const h = L.courses.reduce((a, c) => a + c.hours, 0), ls = L.courses.reduce((a, c) => a + c.lessons.length, 0);
+      const r = L.courses.reduce((a, c) => a + courseProg(c).n, 0);
+      T.c += L.courses.length; T.h += h; T.m += L.months || 0; T.o += L.ojt || 0; T.s += L.skills.length; T.l += ls; T.r += r;
+      return '<tr><td><a href="#' + L.courses[0].code + '">' + L.code + '</a></td><td>' + L.year + '</td><td class="num">' + (L.months || '') + '</td><td class="num">' + L.courses.length +
+        '</td><td class="num">' + hrs(h) + '</td><td class="num">' + (h / ((L.months || 1) * 4.33)).toFixed(1) + '</td><td class="num">' + (L.ojt || '') + '</td><td class="num">' + L.skills.length + '</td><td class="num">' + r + ' / ' + ls + '</td></tr>';
+    }).join('');
+    const mgr = P.levels.find((l) => l.code === 'MGR');
+    let html = '<div class="eyebrow">Two years · five levels</div><h2 class="title">Program overview</h2>' +
+      '<p>Every course in order, with its hours. Open a course from the list to read its lessons and quiz. Flag anything that concerns you, and mark each lesson reviewed as you go. Courses marked <span class="pill being">Being written</span> or <span class="pill tobe">To be written</span> are not ready for review yet.</p>' +
+      '<div class="tbl"><table><thead><tr><th>Level</th><th>Year</th><th class="num">Months</th><th class="num">Courses</th><th class="num">Course hours</th><th class="num">Hours / week</th><th class="num">Field hours</th><th class="num">Hands-on skills</th><th class="num">Lessons reviewed</th></tr></thead><tbody>' + rows +
+      '<tr class="total"><td>Total</td><td></td><td class="num">' + T.m + '</td><td class="num">' + T.c + '</td><td class="num">' + hrs(T.h) + '</td><td class="num">' + (T.h / (T.m * 4.33)).toFixed(1) + '</td><td class="num">' + T.o.toLocaleString() + '</td><td class="num">' + T.s + '</td><td class="num">' + T.r + ' / ' + T.l + '</td></tr></tbody></table></div>';
+    if (mgr) html += '<p class="hint">Manager Module (staff only, not part of the 2-year track): ' + mgr.courses.length + ' courses, ' + hrs(mgr.courses.reduce((a, c) => a + c.hours, 0)) + ' hours.</p>';
+    html += P.levels.map((L) => '<div class="lvl-head"><h3>' + esc(L.code === 'MGR' ? 'Manager Module' : L.code + ' · ' + L.title) + '</h3><span class="hint">' + esc(L.year) + ' · ' + hrs(L.courses.reduce((a, c) => a + c.hours, 0)) + ' h</span></div>' +
+      '<div class="tbl"><table><thead><tr><th>Code</th><th>Course</th><th class="num">Hours</th><th class="num">Lessons</th><th class="num">Quiz</th><th>Status</th><th class="num">Reviewed</th></tr></thead><tbody>' +
+      L.courses.map((c) => { const p = courseProg(c), f = flags.filter((x) => x.course === c.code && x.status !== 'resolved').length;
+        return '<tr><td class="code">' + c.code + '</td><td><a href="#' + c.code + '">' + esc(c.title) + '</a>' + (f ? ' <span class="pill tobe">' + f + ' open flag' + (f > 1 ? 's' : '') + '</span>' : '') + '</td><td class="num">' + hrs(c.hours) + '</td><td class="num">' + c.lessons.length + '</td><td class="num">' + c.questions + '</td><td>' + statusPill(c.status) + '</td><td class="num">' + (p.of ? p.n + '/' + p.of : '') + '</td></tr>'; }).join('') +
+      '</tbody></table></div>').join('');
+    return html;
+  }
+
+  function banner() {
+    if (dbState === 'ok') return '';
+    if (dbState === 'loading') return '<div class="banner">Connecting to saved flags…</div>';
+    return '<div class="banner">Flags and review marks can’t be saved in this view (sign in to claude.ai to use them). Reading still works.</div>';
+  }
+
+  function flagBlock(target, courseCode, title) {
+    const list = flags.filter((f) => f.target === target);
+    return '<div class="bar"><button class="btn primary" data-act="flag" data-target="' + esc(target) + '" data-course="' + courseCode + '" data-title="' + esc(title) + '"' + (dbState === 'ok' ? '' : ' disabled') + '>Flag a concern</button>' +
+      '<span class="hint">Tip: select text first to quote it in the flag.</span></div><div class="formslot" data-for="' + esc(target) + '"></div>' +
+      (list.length ? '<div class="flags">' + list.map(flagCard).join('') + '</div>' : '');
+  }
+
+  function flagCard(f) {
+    const who = f.by ? (names[f.by] || 'Someone') : 'Someone';
+    const when = f.at ? new Date(f.at).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : '';
+    return '<div class="flag ' + esc(f.kind) + (f.status === 'resolved' ? ' resolved' : '') + '"><div class="row"><span class="kind">' + esc(KIND[f.kind] || 'Flag') + '</span>' +
+      (f.status === 'resolved' ? '<span class="pill ok">Resolved</span>' : '') + '<span>' + esc(who) + ' · ' + esc(when) + '</span><span class="spacer"></span>' +
+      '<button class="btn" data-act="toggle" data-id="' + esc(f.id) + '">' + (f.status === 'resolved' ? 'Reopen' : 'Mark resolved') + '</button>' +
+      ((f.by && f.by === myId) || isOwner ? '<button class="btn" data-act="del" data-id="' + esc(f.id) + '">Delete</button>' : '') + '</div>' +
+      (f.quote ? '<p class="quote">“' + esc(f.quote) + '”</p>' : '') + '<p class="note">' + esc(f.note) + '</p>' +
+      (f.reply ? '<p class="note"><b>Reply:</b> ' + esc(f.reply) + '</p>' : '') + '</div>';
+  }
+
+  async function coursePage(code) {
+    const meta = P.levels.flatMap((l) => l.courses).find((c) => c.code === code);
+    const lvl = P.levels.find((l) => l.courses.includes(meta));
+    const c = await course(code);
+    let html = banner() + '<div class="eyebrow">' + esc(lvl.code === 'MGR' ? 'Manager Module' : lvl.code + ' · ' + lvl.year) + ' · ' + code + '</div><h2 class="title">' + esc(c.title) + '</h2>' +
+      '<div class="meta">' + statusPill(meta.status) + '<span>' + hrs(c.hours || 0) + ' hours</span><span>' + c.lessons.length + ' lessons</span><span>' + c.quiz.length + ' quiz questions' + (c.perAttempt ? ' (' + c.perAttempt + ' per attempt)' : '') + '</span></div>' +
+      '<div class="body"><p>' + esc(c.description) + '</p>' + (c.objectives.length ? '<h3>Objectives</h3><ul>' + c.objectives.map((o) => '<li>' + esc(o) + '</li>').join('') + '</ul>' : '') + '</div>';
+    html += '<h3 style="font:700 22px var(--display);margin:24px 0 0">Lessons</h3>' + (c.lessons.length ? '<ul class="lessons">' + c.lessons.map((l) => {
+      const f = openFlags(l.id);
+      return '<li><a href="#' + hashOf(l.id) + '"><span class="code">' + String(l.n).padStart(2, '0') + '</span><span>' + esc(l.title) + (f ? ' <span class="pill tobe">' + f + ' flag' + (f > 1 ? 's' : '') + '</span>' : '') + '</span><span class="hint">' + (reviewed[revKey(l.id)] ? '<span class="check">✓</span> ' : '') + (l.minutes || '') + ' min</span></a></li>';
+    }).join('') + '</ul>' : '<div class="empty">This course is still being written.</div>');
+    html += '<h3 style="font:700 22px var(--display);margin:24px 0 0">Quiz with answers</h3>' + (c.quiz.length ? '<div class="quiz">' + c.quiz.map((q) => {
+      const ans = Array.isArray(q.answer) ? q.answer : [q.answer];
+      const t = code + ':' + q.id;
+      return '<div class="qq"><div class="code">' + esc(q.id) + (q.type === 'multi' ? ' · select all' : '') + '</div><div>' + esc(q.q) + '</div><ol type="A">' +
+        q.choices.map((ch, i) => '<li class="' + (ans.includes(i) ? 'right' : '') + '">' + esc(ch) + (ans.includes(i) ? ' ✓' : '') + '</li>').join('') + '</ol>' +
+        '<div class="ex">' + esc(q.explanation) + (q.ref ? ' <span class="code">(' + esc(q.ref) + ')</span>' : '') + '</div>' + flagBlock(t, code, q.id) + '</div>';
+    }).join('') + '</div>' : '<div class="empty">No quiz yet.</div>');
+    html += '<h3 style="font:700 22px var(--display);margin:24px 0 0">Flags on the whole course</h3>' + flagBlock(code, code, c.title);
+    return html;
+  }
+
+  async function lessonPage(h) {
+    const m = /^(.+-C\d\d)-L(\d\d)$/.exec(h);
+    const c = await course(m[1]);
+    const l = c.lessons.find((x) => x.id.split('/')[1].startsWith(m[2] + '-')) || c.lessons.find((x) => String(x.n).padStart(2, '0') === m[2]);
+    if (!l) return '<div class="empty">Lesson not found.</div>';
+    const i = lessonIndex.indexOf(l.id), prev = lessonIndex[i - 1], next = lessonIndex[i + 1];
+    const done = !!reviewed[revKey(l.id)];
+    const titleOf = (id) => { for (const L of P.levels) for (const cc of L.courses) for (const ll of cc.lessons) if (ll.id === id) return cc.code + ' · ' + ll.title; return id; };
+    return banner() + '<div class="eyebrow"><a href="#' + c.code + '">' + c.code + ' · ' + esc(c.title) + '</a> · Lesson ' + l.n + ' of ' + c.lessons.length + '</div>' +
+      '<h2 class="title">' + esc(l.title) + '</h2><div class="meta"><span>' + (l.minutes || '?') + ' minutes</span>' + (done ? '<span class="pill ok">Reviewed</span>' : '') + '</div>' +
+      (l.video ? '<div class="video"><b>Video:</b> ' + esc(l.video) + '</div>' : '') +
+      '<article class="body" id="lessonBody">' + md(l.body) + '</article>' +
+      '<div class="bar"><button class="btn ' + (done ? 'ok' : '') + '" data-act="rev" data-id="' + esc(l.id) + '"' + (dbState === 'ok' ? '' : ' disabled') + '>' + (done ? '✓ Reviewed' : 'Mark reviewed') + '</button></div>' +
+      flagBlock(l.id, c.code, l.title) +
+      '<div class="nav2">' + (prev ? '<a href="#' + hashOf(prev) + '">← ' + esc(titleOf(prev)) + '</a>' : '<span></span>') + (next ? '<a href="#' + hashOf(next) + '" style="text-align:right">' + esc(titleOf(next)) + ' →</a>' : '') + '</div>';
+  }
+
+  let flagFilter = 'open';
+  function flagsPage() {
+    const list = flags.filter((f) => flagFilter === 'all' || (flagFilter === 'open' ? f.status !== 'resolved' : f.status === 'resolved'))
+      .sort((a, b) => (b.at || '').localeCompare(a.at || ''));
+    const link = (f) => f.target.includes('/') ? '#' + hashOf(f.target) : '#' + f.course;
+    return banner() + '<div class="eyebrow">Everything flagged so far</div><h2 class="title">Flags</h2>' +
+      '<div class="filters">' + ['open', 'resolved', 'all'].map((k) => '<button class="tab" data-act="filter" data-k="' + k + '"' + (flagFilter === k ? ' aria-current="page"' : '') + '>' + k[0].toUpperCase() + k.slice(1) + '</button>').join('') + '</div>' +
+      (list.length ? '<div class="flags">' + list.map((f) => '<div><div class="hint"><a href="' + link(f) + '">' + esc(f.course) + ' · ' + esc(f.title || '') + '</a></div>' + flagCard(f) + '</div>').join('') + '</div>' :
+        '<div class="empty">' + (dbState === 'ok' ? 'No ' + (flagFilter === 'all' ? '' : flagFilter + ' ') + 'flags yet. Open any lesson or quiz and use “Flag a concern.”' : 'Flags appear here once you are signed in.') + '</div>');
+  }
+
+  async function render() {
+    const h = location.hash.slice(1) || 'overview';
+    document.querySelectorAll('header .tab[data-v]').forEach((t) => t.toggleAttribute('aria-current', (t.dataset.v === 'overview' && h === 'overview') || (t.dataset.v === 'flags' && h === 'flags-list')));
+    document.querySelectorAll('header .tab[data-v]').forEach((t) => { if (t.hasAttribute('aria-current')) t.setAttribute('aria-current', 'page'); });
+    const open = flags.filter((f) => f.status !== 'resolved').length;
+    $('#flagCount').textContent = open ? open : '';
+    side();
+    const v = $('#view');
+    try {
+      if (h === 'overview') v.innerHTML = overview();
+      else if (h === 'flags-list') v.innerHTML = flagsPage();
+      else if (/-L\d\d$/.test(h)) v.innerHTML = await lessonPage(h);
+      else if (/^(LT\d|MGR)-C\d\d$/.test(h)) v.innerHTML = await coursePage(h);
+      else v.innerHTML = overview();
+    } catch (e) { v.innerHTML = '<div class="empty">Couldn’t load this page. Check your connection and reload.</div>'; }
+  }
+
+  let lastHash = null;
+  function route() { const changed = location.hash !== lastHash; lastHash = location.hash; render().then(() => { if (changed) window.scrollTo(0, 0); }); $('#side').classList.add('closed'); $('#menuBtn').setAttribute('aria-expanded', 'false'); }
+  window.addEventListener('hashchange', route);
+  $('#menuBtn').addEventListener('click', () => { const s = $('#side'); s.classList.toggle('closed'); $('#menuBtn').setAttribute('aria-expanded', String(!s.classList.contains('closed'))); });
+
+  document.addEventListener('click', async (ev) => {
+    const b = ev.target.closest('[data-act]'); if (!b) return;
+    const act = b.dataset.act;
+    if (act === 'filter') { flagFilter = b.dataset.k; render(); return; }
+    if (!db) return;
+    try {
+      if (act === 'rev') {
+        const k = revKey(b.dataset.id), ref = db.collection('reviewed').doc(k);
+        b.disabled = true;
+        if (reviewed[k]) await ref.delete(); else await ref.set({ lesson: b.dataset.id, by: myId || '', at: new Date().toISOString() });
+      } else if (act === 'flag') {
+        const slot = document.querySelector('.formslot[data-for="' + CSS.escape(b.dataset.target) + '"]');
+        const sel = String(window.getSelection ? window.getSelection() : '').trim().slice(0, 600);
+        slot.innerHTML = '<form class="flagform"><label for="fk">What kind of flag?<select id="fk"><option value="concern">Concern: this is wrong, unsafe or unclear</option><option value="change">Change it: say how it should read</option><option value="question">Question for the program lead</option></select></label>' +
+          '<label for="fq">Quoted text (optional)<textarea id="fq" rows="2">' + esc(sel) + '</textarea></label><label for="fn">Your note<textarea id="fn" rows="4" required placeholder="What is the problem, and what should it say instead?"></textarea></label>' +
+          '<div class="bar"><button class="btn primary" type="submit">Save flag</button><button class="btn" type="button" data-act="cancel">Cancel</button><span class="hint" id="fmsg"></span></div></form>';
+        const form = $('form', slot); $('#fn', form).focus();
+        form.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const note = $('#fn', form).value.trim(); if (!note) { $('#fmsg', form).textContent = 'Write a note first.'; return; }
+          $('button[type=submit]', form).disabled = true; $('#fmsg', form).textContent = 'Saving…';
+          try {
+            await db.collection('flags').add({ target: b.dataset.target, course: b.dataset.course, title: b.dataset.title, kind: $('#fk', form).value,
+              quote: $('#fq', form).value.trim().slice(0, 600), note: note.slice(0, 4000), status: 'open', by: myId || '', at: new Date().toISOString() });
+            slot.innerHTML = '';
+          } catch (err) { $('#fmsg', form).textContent = 'Not saved: ' + (err && err.code === 'permission_denied' ? 'you don’t have permission to add flags here.' : 'try again.'); $('button[type=submit]', form).disabled = false; }
+        });
+      } else if (act === 'cancel') { b.closest('.formslot').innerHTML = ''; }
+      else if (act === 'toggle') { const f = flags.find((x) => x.id === b.dataset.id); await db.collection('flags').doc(f.id).update({ status: f.status === 'resolved' ? 'open' : 'resolved' }); }
+      else if (act === 'del') { await db.collection('flags').doc(b.dataset.id).delete(); }
+    } catch (err) { b.disabled = false; b.textContent = 'Couldn’t save. Try again'; }
+  });
+
+  async function resolveNames() {
+    if (!user) return;
+    const ids = [...new Set(flags.map((f) => f.by).filter(Boolean))].filter((id) => !(id in names));
+    if (!ids.length) return;
+    try { const ps = await user.profiles(ids); ids.forEach((id) => { names[id] = (ps && ps[id] && ps[id].name) || 'Someone'; }); } catch (e) {}
+  }
+
+  let rt = null;
+  function rerender() { clearTimeout(rt); rt = setTimeout(() => { if (!document.querySelector('.flagform')) render(); }, 150); }
+
+  fetch('data/program.json').then((r) => r.json()).then((p) => {
+    P = p; P.levels.forEach((L) => L.courses.forEach((c) => c.lessons.forEach((l) => lessonIndex.push(l.id))));
+    route();
+  }).catch(() => { $('#view').innerHTML = '<div class="empty">Couldn’t load the program. Reload the page.</div>'; });
+
+  (async () => {
+    const timer = setTimeout(() => { if (dbState === 'loading') { dbState = 'off'; if (P) render(); } }, 10000);
+    try {
+      db = window.claude ? await window.claude.use('db') : null;
+      user = window.claude ? await window.claude.use('user') : null;
+      if (user) { try { myId = await user.id(); isOwner = !!(await user.isOwner()); } catch (e) {} }
+    } catch (e) { db = null; }
+    if (!db) { clearTimeout(timer); dbState = 'off'; if (P) render(); return; }
+    let got = 0;
+    const ready = () => { if (++got >= 2) { clearTimeout(timer); dbState = 'ok'; } };
+    db.collection('flags').onSnapshot(async (s) => { flags = s.docs.map((d) => Object.assign({ id: d.id }, d.data())); ready(); await resolveNames(); if (P) rerender(); },
+      () => { clearTimeout(timer); dbState = 'off'; if (P) render(); });
+    db.collection('reviewed').onSnapshot((s) => { reviewed = {}; s.docs.forEach((d) => { reviewed[d.id] = true; }); ready(); if (P) rerender(); },
+      () => { clearTimeout(timer); dbState = 'off'; if (P) render(); });
+  })();
+})();
+</script>

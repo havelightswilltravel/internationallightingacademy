@@ -5,36 +5,17 @@ title: Senior Lighting Technician
 grade: Grade 4
 typical_duration_months: 5
 description: |
-  The LT4 Senior Lighting Technician works independently on complex commercial and industrial lighting systems and is the go-to technician when a problem crosses the line between the luminaire, the branch circuit, and the controls. An LT4 can commission and troubleshoot networked lighting controls, read and apply energy-code lighting requirements on retrofit work, measure and report light levels against IES recommendations, diagnose power-quality problems such as LED inrush, harmonics and voltage drop, safely troubleshoot multiwire branch circuits, find the root cause of intermittent failures, and look up the NEC rules that govern everyday lighting work. LT4 technicians are trained as NFPA 70E qualified persons for the specific lighting tasks they are authorized to perform and apply the company's energized work rules and Energized Electrical Work Permit. Senior technicians lead retrofit audit walk-throughs and begin guiding LT1–LT3 technicians on the job. All work is performed under the company's electrical safety program (OSHA 29 CFR 1910 Subpart S / 1926 Subpart K, NFPA 70E) and within the scope permitted by state and local licensing rules.
+  The LT4 Senior Lighting Technician works independently on complex commercial and industrial lighting systems and is the go-to technician when a problem crosses the line between the luminaire, the branch circuit and the controls. The level opens with a Job Mindset refresher, then covers dimming systems, lighting controls, contactors, relays and lighting control panels, networked lighting controls, refrigerated case lighting, neon and cold-cathode signage, LED signage and specialty LED systems, and energy codes and standards. It adds the technician's role in sales: basic utility incentive programs and spotting upgrade opportunities to hand to a sales rep. Senior technicians apply structured root-cause analysis to intermittent and system-level failures, use large tools such as the rotary hammer and wire tugger, and do only very minor welding when deemed qualified (nothing structural is welded in house). LT4 technicians are trained as NFPA 70E qualified persons for the specific lighting tasks they are authorized to perform and apply the company's energized work rules and Energized Electrical Work Permit. All work is performed under the company's electrical safety program (OSHA 29 CFR 1910 Subpart S / 1926 Subpart K, NFPA 70E) and within the scope permitted by state and local licensing rules.
 outcomes:
-- >-
-  Commission, program and verify a networked lighting control (NLC) zone, including sensor timeouts, high/low-end
-  trim, daylight calibration and BMS handoff documentation.
-- >-
-  Explain the lighting requirements of ASHRAE 90.1, the IECC and California Title 24, determine whether
-  a retrofit triggers code compliance, and check lighting power density and mandatory controls.
-- >-
-  Perform an illuminance survey with a calibrated light meter, compare results to IES recommendations,
-  calculate uniformity ratios and write a clear light-level report.
-- >-
-  Diagnose nuisance tripping, LED inrush, harmonic and voltage-drop problems using true-RMS instruments
-  and voltage-drop calculations.
-- >-
-  Safely troubleshoot multiwire branch circuits and shared neutrals, including recognizing and correcting
-  open-neutral and same-phase faults.
-- >-
-  Apply a structured root-cause analysis to intermittent and system-level lighting failures and document
-  the findings and corrective action.
-- >-
-  Locate and apply NEC requirements for luminaires, switches, outdoor lighting, grounding, signs and emergency
-  systems, recognizing that the AHJ-adopted edition governs.
-- >-
-  Perform shock and arc-flash risk assessments, establish an electrically safe work condition and complete
-  the company Energized Electrical Work Permit as an NFPA 70E qualified person for authorized lighting
-  tasks, escalating work reserved for licensed electricians.
-- >-
-  Lead a retrofit audit walk-through with a customer, collecting the field data needed for scope, energy-code
-  and incentive decisions.
+- 'Identify the dimming method a system uses (forward phase, reverse phase, 0-10V, DALI, DMX) and troubleshoot compatibility, wiring and low-end problems'
+- 'Install, wire and troubleshoot occupancy sensors, photocells, time clocks, relays, contactors and lighting control panels, keeping Class 2 control wiring separated from power wiring'
+- 'Commission, program and verify a networked lighting control (NLC) zone, including sensor timeouts, trim, daylight calibration and BMS handoff documentation'
+- 'Service refrigerated case lighting, neon and cold-cathode signs and LED sign systems safely'
+- 'Explain the lighting requirements of ASHRAE 90.1, the IECC and California Title 24, and determine whether a retrofit triggers code compliance'
+- 'Recognize upgrade opportunities, gather the information sales and utility incentive programs need, and ask the site manager whether a sales rep may quote an upgrade'
+- 'Apply a structured root-cause analysis to intermittent and system-level lighting failures and document the findings and corrective action'
+- 'Perform shock and arc-flash risk assessments, establish an electrically safe work condition and complete the company Energized Electrical Work Permit as an NFPA 70E qualified person for authorized lighting tasks, escalating work reserved for licensed electricians'
+- 'Use large tools (rotary hammer, wire tugger) with silica-dust controls and a JSA, and weld only minor, non-structural items when deemed qualified'
 requirements:
   course_pass_score: 80
   final_exam:

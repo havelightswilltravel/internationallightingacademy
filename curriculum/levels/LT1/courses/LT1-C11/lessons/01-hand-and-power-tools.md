@@ -1,6 +1,6 @@
 ---
 title: Hand & Power Tools for Lighting Work
-minutes: 25
+minutes: 30
 video:
 video_suggestion: >
   Open a technician's tool bag and truck bin on camera and explain each tool: what it is,
@@ -41,6 +41,35 @@ you are responsible for keeping it clean, complete, and in safe condition.
    with a strip gauge on the device), typically about 1/2" to 5/8" for twist-on connectors and
    as marked for push-in connectors.
 4. Inspect: no nicks, no stray strands, insulation cut cleanly.
+
+### Wire Strippers and Cutters: Keep Your Body Off Grounded Metal
+When you strip or cut a wire, **no part of your hand, wrist or arm touches grounded metal**:
+the T-bar ceiling grid, the fixture housing, a junction box, conduit, strut, a metal ladder or
+a lift rail. If the wire turns out to be energized, grounded metal is what completes the path
+through your body. With your body clear of it, there is far less chance current has a path
+through you; with your forearm resting on the grid, the path runs hand to arm to grid.
+
+**A real example.** A technician reached into a troffer to cut a wire he believed was dead. His
+forearm was resting on the metal grid for support. The wire was fed from a different circuit
+that ran through the fixture, at **277 V**. When the cutter jaws bit into the conductor, the
+current went from the tool, through his hand and arm and into the grid. He was shocked at 277 V
+while standing on a ladder. A shock like that can kill, from the current itself or from the fall
+it causes.
+
+How it should have gone, and how you do it every time:
+1. **Lock out and verify dead** at the wire you will cut or strip, live-dead-live (Lesson 4).
+   Fixtures often have more than one circuit, emergency battery packs or night-light circuits
+   passing through.
+2. **Position yourself first.** Set the ladder so the work is in front of you and you do not need
+   to brace on the grid or housing. If you need support, hold the ladder.
+3. **Pull the wire out toward you**, away from the housing, before you cut or strip, so the tool
+   jaws are not touching metal and your hand is in clear air.
+4. **Cut one conductor at a time.** Cutting two at once can short them together through the
+   jaws.
+5. **Keep jewelry off** and gloves dry.
+
+> **Safety:** Plastic handles on strippers and cutters are for comfort, not shock protection.
+> Your protection is lockout, verification, and keeping your body out of the current's path.
 
 ### Screwdrivers and Nut Drivers
 - Use the correct tip size; a worn or wrong-size tip slips and strips screws.
@@ -88,7 +117,8 @@ band saws for strut and threaded rod.
   requires GFCIs or an assured equipment grounding conductor program for temporary
   receptacles (29 CFR 1926.404(b)(1)).
 - Inspect cords for cuts, crushed areas, missing ground pins, and taped repairs. A damaged
-  extension cord gets both ends cut off and goes in the garbage (company policy).
+  extension cord gets both ends cut off and the wire is recycled as scrap copper (company
+  policy). Cords are never repaired.
 - Do not run cords through doorways or windows where they can be pinched, or across aisles
   without protection.
 
@@ -102,5 +132,6 @@ band saws for strut and threaded rod.
 - Know every tool in your kit and use it only for its intended purpose.
 - Match the stripper notch to the wire size; nicked conductors are a failure point.
 - Plastic handles are not shock protection. Lock out and verify every time.
-- Inspect hand tools, power tools, batteries, and cords before use; tag out damaged tools, and cut both ends off a damaged cord and throw it away.
+- When you strip or cut, keep your hands and arms off grounded metal such as the grid and fixture housing.
+- Inspect hand tools, power tools, batteries, and cords before use; tag out damaged tools, and cut both ends off a damaged cord and recycle the wire.
 - Use GFCI protection for corded tools and temporary power, and secure tools at height.

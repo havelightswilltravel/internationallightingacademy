@@ -2,9 +2,133 @@ code: LT4-C01
 title: Job Mindset Refresher (LT4)
 order: 1
 estimated_hours: 0.5
-status: to be written
 description: >-
-  Opens the level: the five Job Mindset habits applied to the work in this level, with a scenario from
-  this level's tasks.
-objectives: []
-lessons: []
+  Opens the level by revisiting the five Job Mindset habits (safety first, plan the whole job, think
+  several steps ahead, no idle hands, never caught off guard) from the point of view of a technician who
+  now leads crews. Technicians learn to model each habit, coach a newer technician by asking before
+  telling, and check for habits slipping in themselves and others. A two-stop scenario from this level's
+  work, a lighting control panel call and a pole install, ties it together.
+objectives:
+- Describe what each of the five Job Mindset habits looks like when you are the crew lead
+- Model safe work by saying your hazard and control thinking out loud and using the same checklists as the crew
+- Coach a newer technician by asking first, filling gaps and giving the next steps instead of single tasks
+- Plan worst cases for a job before leaving the shop and have the helper plan them too
+- Recognize slipping habits on a crew and correct them promptly and respectfully
+- Apply the stop-work and critical-fixture rules as the lead on site
+lessons:
+- 01-leading-the-job-mindset.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 7
+  questions:
+  - id: LT4-C01-Q01
+    type: single
+    q: >-
+      You are leading a newer technician on a pole install. Before the lift, what is the best way to run
+      the hazard brief?
+    choices:
+    - Read the hazards to the helper from a list and have them sign it
+    - Ask the helper to name the hazards and controls first, then fill in what they missed
+    - Skip it, since you have done many pole installs
+    - Let the helper run it alone so they learn by themselves
+    answer: 1
+    explanation: >-
+      Coaching means asking before telling. The helper learns to think it through, and you still make
+      sure nothing is missed.
+    ref: LT4-C01 Lesson 1
+  - id: LT4-C01-Q02
+    type: single
+    q: >-
+      Your helper has been standing by the truck for several minutes while you troubleshoot a contactor.
+      What should you have done?
+    choices:
+    - Nothing; helpers should wait until called
+    - Sent them to sit in the truck out of the way
+    - Told them the next steps in advance so they could stage parts, barricade or check the other circuits
+    - Let them watch the panel work from inside the approach boundary
+    answer: 2
+    explanation: >-
+      No idle hands: a lead keeps both people working by giving the next steps, not just the next task.
+      Unqualified helpers stay outside the approach boundary.
+    ref: LT4-C01 Lesson 1
+  - id: LT4-C01-Q03
+    type: single
+    q: >-
+      During a pole set, a gust swings the pole heads toward the boom truck. Your helper hesitates
+      because "you're the lead." Who may stop the lift?
+    choices:
+    - Only the lead
+    - Only the boom truck operator
+    - Anyone on the crew, without asking permission, because it is a safety stop
+    - Only the supervisor, by phone
+    answer: 2
+    explanation: >-
+      Anyone may stop work for safety without permission. Using that authority calmly as a lead teaches
+      the crew they can use it too.
+    ref: Our company policy
+  - id: LT4-C01-Q04
+    type: single
+    q: >-
+      You arrive at a site and realize the truck has the wrong size lift for the job, so the work cannot
+      be done to our standard. What is the right step before calling the job?
+    choices:
+    - Leave and tell the office afterward
+    - Get your manager's buy-off, because this is an efficiency or quality call, not a safety stop
+    - Try the job with the lift you have
+    - Ask the customer whether they mind
+    answer: 1
+    explanation: >-
+      Calling a job for wrong labor, materials or equipment needs the manager's buy-off first. Safety
+      stops need no permission.
+    ref: Our company policy
+  - id: LT4-C01-Q05
+    type: multi
+    q: >-
+      You are planning tomorrow's lighting control panel service call with a helper. Which items belong
+      in the worst-case plan before you leave the shop? (Select all that apply.)
+    choices:
+    - A spare contactor or relay of the likely size, or a confirmed source for one
+    - Who to call if the panel turns out to be outside our scope
+    - The PPE and meter needed for the qualified tasks
+    - Nothing; you will figure it out on site
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Plan the whole job before leaving the shop, including worst cases: tools, equipment, manpower,
+      parts, and who to call.
+    ref: LT4-C01 Lesson 1
+  - id: LT4-C01-Q06
+    type: single
+    q: >-
+      You cannot repair the fixture over a store's main entrance today. The site manager is busy. What do
+      you do before leaving?
+    choices:
+    - Leave a note on the work order and go
+    - >-
+      Talk with the site manager and offer to take parts or a fixture from a less critical location; do
+      not leave with the critical fixture out until a plan is agreed
+    - Leave the fixture out and order parts
+    - Ask your helper to tell the manager later
+    answer: 1
+    explanation: >-
+      Never leave the site with a critical fixture out unless you have discussed a plan with the site
+      manager.
+    ref: Our company policy
+  - id: LT4-C01-Q07
+    type: single
+    q: >-
+      You notice your helper skipped the lift pre-use inspection. You realize you skipped it yourself
+      yesterday while they watched. What is the best response?
+    choices:
+    - Ignore it this time
+    - >-
+      Stop, do the inspection together now, own your part in setting the example, and do it every time
+      going forward
+    - Write the helper up
+    - Let the helper inspect it while you start work
+    answer: 1
+    explanation: >-
+      Newer techs copy what you do. Correct the safety issue right away and fix the example you set.
+    ref: LT4-C01 Lesson 1

@@ -1,14 +1,17 @@
 ---
 title: Ladder Inspection & Setup
-minutes: 25
+minutes: 35
 video:
 video_suggestion: >
   A technician walks through the company ladder checklist on a stepladder and an extension
   ladder, narrating each item, then red-tags a ladder with a cracked rail "DO NOT USE."
   Next, the technician sets up an extension ladder at a building using a tape measure to show
   the 4:1 angle (12-ft contact point, base 3 ft out), sets the spur spikes on soft ground,
-  extends it 3 ft above the roof edge, and ties it off against wind. End with a stepladder
-  set up next to a doorway that is locked and coned off.
+  extends it 3 ft above the roof edge, and ties it off against wind. Before the setup, show
+  the carry: one technician lifts an 8-ft stepladder off the rack and carries it closed,
+  level and at the balance point through a store aisle, slowing at a blind corner; two
+  technicians carry and "walk up" the 32-ft extension ladder. End with a stepladder set up
+  facing a troffer, next to a doorway that is locked and coned off.
 ---
 
 ## Inspect Before Every Use
@@ -53,12 +56,61 @@ and burn marks.
 > before anyone climbs it. Even a "slight dent" in a rail can mean the rail will buckle. If in
 > doubt, red tag it and tell your supervisor.
 
+## Carrying and Moving a Ladder
+
+Many ladder injuries happen before anyone climbs: a strained back pulling a ladder off the
+rack, a ladder end swung into a customer, a display or a glass door, or a long ladder tipped
+into a power line. Carrying is part of using a ladder, and it gets the same care.
+
+### Getting It Off the Rack
+1. **Look around first:** people, vehicles, and overhead lines or branches near the rack.
+2. Release the rack locks and straps, and keep the straps from flapping into your face.
+3. **Slide the ladder toward you** until you can reach its balance point, then take its
+   weight close to your body with your **legs, not your back.** Do not jerk a ladder free
+   from a high rack over your head; use the van step or ask for help.
+4. Inspect it now (the checklist above), not after you have carried it across the site.
+
+### One-Person Carry (stepladders and short ladders)
+- Carry a stepladder **closed**, with the spreaders folded so they cannot pinch your fingers
+  or snag.
+- Carry it **horizontally**, at your side or on your shoulder, **at its balance point**
+  (roughly the middle), with the **front end slightly higher** than the back so it clears
+  people's heads and does not dig into the floor.
+- Keep one hand free when you can, or use a hand truck or cart for a long walk.
+- Do not carry tools, lamps or parts on the ladder or in the same hand. Make a second trip.
+
+### Two-Person Carry (long and heavy ladders)
+Our company rule: the **large multi-position ladder** and **extension ladders over 30 ft**
+(every 32-ft ladder) are **two-person work** to carry, raise and position. For any ladder
+that feels too long or too heavy for you, ask for a second person: that is good judgment,
+not weakness.
+- One person at each end, both on the **same side** of the ladder, carrying at shoulder or
+  hip height.
+- The **front person watches ahead and calls** stops, turns and obstacles; the back person
+  watches the swing of the back end.
+- Agree on the plan before you lift: the route, where you will set it down, and the word for
+  "stop."
+
+### Moving Through Buildings and Sites
+- **Look up and around before every turn.** Outdoors, keep the ladder at least 10 ft from
+  overhead lines while you carry it, and keep it low and level.
+- **Slow down at corners, doorways and aisle ends.** The ends of a ladder swing wide; a
+  customer stepping around a corner is right in the path. In a busy store, have a helper
+  walk ahead or carry it during slower hours.
+- Never carry a ladder upright ("flagpole" style) except for the short shift during raising.
+- Watch the back end when you turn: it swings the opposite way from the front.
+- **Do not leave a ladder lying across an aisle or walkway.** Set it down against a wall, out
+  of traffic, or put it back on the vehicle.
+
 ## Setting Up a Stepladder
 
 1. Check the floor: **firm, level, dry, and clear.**
 2. Open the ladder **fully** and push the spreaders down until they lock.
 3. Check that all four feet sit flat with no rocking.
-4. Position the ladder **close to the work** so your torso stays between the rails.
+4. Position the ladder **close to the work** so your torso stays between the rails. Set it so
+   you will **face the work while facing the ladder:** the climbing side faces the fixture or
+   wall, and the work sits in front of your chest, not off to one side. Lesson 3 covers how to
+   position your body once you are up.
 5. **Never set a ladder near a door that could open into it.** Lock or block the door and post
    a person or a sign. In aisles, cone off or barricade the base.
 6. Keep the areas around the **top and bottom of the ladder clear** of clutter.
@@ -82,6 +134,12 @@ contact point = base 3 ft out.** That is about a 75-degree angle.
 ### Raising and Securing
 1. **Look up first** for power lines, then raise with the fly section retracted. Long ladders
    (over 30 ft, so every 32-ft ladder) take **two people**.
+   - **Walk it up:** lay the ladder on the ground with its feet against the base of the wall
+     (or with a second person "footing" the bottom rung). Lift the top end over your head and
+     walk toward the wall, hand over hand on the rungs, until the ladder is upright. Then pull
+     the base out to the 4:1 position. Lower it the same way in reverse.
+   - Keep the ladder **close to vertical** while you move it a short distance, and never let
+     it lean away from you where you cannot hold it.
 2. Move the base out to the 4:1 position; on soft ground, **use the spur spikes**.
 3. Extend the fly with the rope and confirm **both rung locks** are engaged and the overlap on
    the label is met.
@@ -110,6 +168,7 @@ it back on the rack, and **report any damage to the vehicle ladder rack** (Lesso
 ## Key Takeaways
 - Inspect every ladder every time with the company checklist; red tag "DO NOT USE" and remove defective ladders.
 - A competent person also inspects the fleet periodically (quarterly in our program); you can retire a ladder any time.
+- Carry ladders closed, level and at the balance point; slow down at corners, and use two people for long or heavy ladders.
 - Set extension ladders at 4:1 (12 ft up = 3 ft out) and use spikes on soft ground.
 - Extend 3 ft above a landing used for access; tie off extension ladders against wind.
 - Never set up near a door that can open; keep the top and bottom clear; put ladders away.

@@ -3,9 +3,9 @@ title: Reporting Problems & Knowing When to Escalate
 minutes: 20
 video:
 video_suggestion: >
-  A supervisor and an LT1 walk through four quick scenarios on site: a fixture with scorched
+  A supervisor and a new technician walk through four quick scenarios on site: a fixture with scorched
   wiring, an open junction box above a ceiling tile, a customer asking for extra work, and
-  an exit sign that is dark. For each, the LT1 explains what they would do, who they would
+  an exit sign that is dark. For each, the technician explains what they would do, who they would
   call, and what they would write. The supervisor gives feedback on camera.
 ---
 
@@ -39,8 +39,14 @@ company.
 5. Document it with written notes and, if it is safe, photos.
 
 > **Safety:** Do not try to fix a hazard you are not qualified to fix, even if it seems simple. For
-> example, do not push exposed wires back into an open box or re-terminate a burned connection. An
-> LT1's job is to make the area safe from a distance, report, and wait for a qualified person.
+> example, do not push exposed wires back into an open box or re-terminate a burned connection. A
+> new technician's job is to make the area safe from a distance, report, and wait for a qualified person.
+
+> **Our rule:** If a **critical fixture** (one the site needs to operate safely, such as an
+> entrance, stair, cash wrap or loading dock light) is out and you cannot fix it, ask the site
+> manager whether they want you to take parts, or the whole fixture, from a less critical fixture
+> (a back room or corner). **Never leave the site with a critical fixture out unless you have
+> discussed a plan with the site manager.**
 
 ### Level 2: Report Today
 **For conditions that are not immediately dangerous but need attention**, such as a failing
@@ -52,7 +58,8 @@ emergency light, a damaged socket in another fixture, or an obsolete fixture typ
 ### Level 3: Recommend
 **For improvement opportunities**, such as fixtures that could be upgraded to LED, areas that seem
 under-lit, or controls that do not seem to work as intended.
-1. Note them in the recommendations section of the work order.
+1. Note them in the **Recommendations** section of the work order in the app (the Report section
+   lesson shows where), with photos.
 2. Mention them to the customer without pressure: "I noted a few things that may be worth a look.
    Our office will reach out."
 
@@ -90,7 +97,7 @@ A good report answers **who, what, where, when, and what you did**:
 ## Learning From Problems
 
 Every problem you report is a learning opportunity. Ask your supervisor what caused it and how it
-was fixed. This builds the troubleshooting judgment you will need in LT2 and beyond.
+was fixed. This builds the troubleshooting judgment you will need at the next level and beyond.
 
 ## Key Takeaways
 - You will find problems outside your work order; reporting them is part of the job.

@@ -6,7 +6,7 @@ video_suggestion: >
   At a monthly safety meeting, a supervisor runs the PPE and hand-tool inspection: two techs lay
   out their tools, find a screwdriver with cracked handle insulation and a pair of torn gloves,
   and the supervisor signs off the failed tool. Cut to two techs doing the two-person extension
-  cord inspection with the company form, cutting both ends off a failed cord and putting it in the garbage. End at a
+  cord inspection with the company form, cutting both ends off a failed cord and dropping the wire in the copper recycling bin. End at a
   dark LED wall pack: the tech holds up a non-contact tester ("this is not a troubleshooting
   tool"), then measures hot to neutral with the DMM and writes the reading on the work order.
 ---
@@ -60,7 +60,9 @@ Our company rules:
 Our safety manual has a specific list for extension cords:
 
 1. **Inspect before use** - jacket, plug, ground pin, strain relief. A cord that fails gets
-   **both ends cut off and goes in the garbage** so nobody uses it again; tell the shop so it is replaced.
+   **both ends cut off and the wire is recycled** (scrap copper, not the garbage) so nobody uses it
+   again; tell the shop so it is replaced. Cords are never repaired. All other failed equipment
+   is red tagged and removed from service.
 2. **Match the cord to the tool.** The tool's rating must not exceed the cord's. Company rule of
    thumb: a 50-ft 14-gauge, three-wire cord handles about **12 A (1,440 W) sustained**, and a
    100-ft cord about 15% less. Use a heavier cord for bigger loads.
@@ -107,6 +109,6 @@ LED fixture?"** The answer is: **put your meter across the hot and the neutral.*
 - Keep gloves dry and with your tools; use them until they are worn out.
 - Power tools: off and stopped before setting down; unplugged before changing bits; guards on; air under 30 psi.
 - No modifications to company equipment without the manufacturer's written approval.
-- Cords: inspect; cut both ends off failed cords and throw them in the garbage; no daisy chains, never through doorways unless the door is propped and coned.
+- Cords: inspect; cut both ends off failed cords and recycle the wire; no daisy chains, never through doorways unless the door is propped and coned.
 - Step 1 on a dark fixture is your meter across hot and neutral - never a sniffer.
 - Measure the supply voltage before connecting any new fixture.

@@ -63,7 +63,7 @@ For every task, do this before you start. With practice it takes a couple of min
    step? Do you have every control on hand?
 5. **If the answer to step 4 is no, do not start.** Fix it or call your supervisor (Lesson 4).
 
-Now let us walk through five lighting tasks you will see in LT2.
+Now let us walk through five lighting tasks you will help with in your first year and do yourself later.
 
 ## Worked Example 1: Relamping in an Occupied Store
 
@@ -154,7 +154,9 @@ make an emergency fixture dead.
 ## The Pre-Task Brief
 
 On our crews, the method above is said out loud in a short **pre-task brief** before work starts.
-By the end of LT2 you will lead one yourself (skill LT2-S11). A good brief covers:
+At first you listen to your trainer lead it and answer when asked. Later in the program you will lead
+one yourself and be signed off on it (the skill "Lead a pre-task safety and planning brief for an
+assigned task"). A good brief covers:
 
 1. The task and the whole sequence, start to finish.
 2. The hazards, step by step.

@@ -6,64 +6,74 @@ video_suggestion: >
   Follow a technician through the last ten minutes of a troffer replacement job. The tech wipes
   down the new fixtures, washes up and only then replaces the ceiling tiles; takes after photos
   from the same spot as the before photos; uploads them to the customer's portal with the
-  customer-visible setting; finishes the work order with exact part codes and "see return";
-  writes the return sheet; gets the manager's signature with a printed name; completes the
+  customer-visible setting; logs every part as the exact item and ends the summary with "see return";
+  writes the recommendation; gets the manager's signature with a printed name; completes the
   phone check-out; and only then puts the truck in drive. Intercut a short phone call where the
   tech asks for an NTE increase from the site and asks for the approval by email.
 ---
 
 ## Why This Lesson Exists
 
-Lessons 1 to 4 taught professionalism and documentation in general terms. This lesson is
-**our company's version**: the habits our monthly meetings keep coming back to, because each one
-has cost us a payment, a callback or a customer's trust. The common thread: **we need to be a
-cut above our competition.**
+The lessons before this one taught professionalism in general terms. This lesson is **our
+company's version**: the habits our monthly meetings keep coming back to, because each one has
+cost us a payment, a callback or a customer's trust. The common thread: **we need to be a cut
+above our competition.** The work order lessons that follow show exactly how to do each of these
+steps in our work order app.
 
 ## Rule 1: Finish Everything Before You Drive
 
 Our company rule is that **everything about the service gets done while you are on site and
 still clocked in to that job.** Put the truck in drive only when:
 
-- The **work order is complete** - everything except time and pre-pulled parts.
-- **Exact part codes** are written for every part used. "24 V driver" is not a part code.
-- **Photos are uploaded** to the company photo folder for that service order (not some other
-  folder, where nobody will find them) **and** to the customer's work-order portal if they use
-  one. In portals, set notes and photos so **the customer can see them** - internal-only notes
-  never reach the customer, and some customers deny payment when completion photos are missing.
-- The **return sheet** is written.
-- **Signatures** are collected on all paperwork, **with the signer's printed name**. Some
+- The **work order is complete** in the app, every section of the Report, with the exception of
+  anything the office has told you may be finished later (such as pre-pulled parts).
+- **Every part used is logged as the exact item**, with the right quantity and unit. "24 V
+  driver" is not an item; the item that matches every spec on the old part's label is.
+- **Before and after photos are in the visit's photo sections** in the app (not left in your
+  phone's gallery, where nobody will find them) **and** in the customer's work-order portal if
+  they use one. In portals, set notes and photos so **the customer can see them**: internal-only
+  notes never reach the customer, and some customers deny payment when completion photos are
+  missing.
+- **What is still needed** is written up (Rule 2).
+- The **customer signature** is collected **last**, with the signer's **printed name**. Some
   customers question every signature they cannot read.
-- The customer's **check-in/check-out** (phone IVR or app) is done. If their system fails, call
-  the dispatcher or the customer's service desk and **write it in your notes** - customers can
-  charge penalties for missed check-ins.
-- Receipts are submitted, equipment is stored and the van is organized.
+- The customer's **check-in/check-out** (phone line or app) is done. If their system fails, call
+  the dispatcher or the customer's service desk and **write it in the internal notes**: customers
+  can charge penalties for missed check-ins.
+- Receipts are attached, equipment is stored and the van is organized.
 
-## Rule 2: Work Order = Done, Return Sheet = Needed
+## Rule 2: Work Order = Done, Return = Needed
 
-- The **work order** describes **only what you did**. If more work is needed, end with **"see
-  return."**
-- The **return sheet** lists **only what is still needed**: parts with codes and quantities,
-  equipment, number of people, time estimate, access notes and photos.
+- The **visit summary** describes **only what you did** and the result. If more work is needed,
+  end it with **"see return"** or "see recommendation."
+- **What is still needed** goes where the office will act on it: parts with exact specs and
+  quantities, equipment, number of people, a time estimate, access notes and photos. In our app
+  that is the **Recommendations** section and the right **flag** when you finish (Quotes Needed,
+  Parts Needed and so on). If our company also uses a return sheet form in the app, your
+  supervisor will show you; ask your supervisor for our company's setting.
 
-The office turns your return sheet into a quote. The clearer it is, the faster the customer
+The office turns your return information into a quote. The clearer it is, the faster the customer
 gets an answer.
 
-**Record what costs us money.** Write down any equipment you used beyond your standard ladders
-and tools (lifts, large ladders, circuit tracers, generator, torches) and job supplies such as
-rags, caulk, spray paint, wasp spray, parking fees and batteries. Write the type and weight of
-batteries and other spent material you bring back for recycling. If it is not on the work
-order, the customer never sees it.
+**Record what costs us money.** Log any equipment you used beyond your standard ladders and
+tools (lifts, large ladders, circuit tracers, generator, torches) in **Equipment Used** if your
+app shows it, or in the internal notes, and log job supplies such as rags, caulk, spray paint,
+wasp spray and batteries as items. Parking fees and similar receipts go on the timesheet note.
+Write the type and weight of batteries and other spent material you bring back for recycling. If
+it is not on the work order, the customer never sees it.
 
 ## Rule 3: Respect the NTE and Try to Finish the First Trip
 
-- **Know the not-to-exceed (NTE) amount** before you start. **Once an NTE is blown, we can never
-  bill it afterward.**
+- **Know the not-to-exceed (NTE) amount** before you start; it is in the work order's Details.
+  **Once an NTE is blown, we can never bill it afterward.**
 - A **quote** is for work that needs a return trip. An **NTE increase** is what you request **from
   the site** so you can finish now with the parts and equipment you have.
 - **Call before you leave the job.** Customers respond to a tech on site faster than to the
   office calling later.
-- Approved or denied, **get the person's name and ask them to email the approval.** Note it on
-  the work order.
+- Approved or denied, **get the person's name and ask them to email the approval.** Note it in
+  the internal notes.
+- If the increase is not approved, do not do the extra work: stop and use the **NTE Exceeded**
+  flag in the app (the finishing and flags lesson shows how).
 - Before you write a return, ask yourself: could one phone call let me finish today?
 
 > **Example figures only:** If a job has a $400 NTE and you are at $350 with another hour of
@@ -102,9 +112,9 @@ photograph any existing damage and tell the manager - otherwise we will be blame
 
 ## Key Takeaways
 
-- Finish the paperwork, photos, return sheet, signatures and check-out before you drive away.
-- Use exact part codes and put photos where the office and customer can see them.
-- Work order = what you did; return sheet = what is still needed.
+- Finish the work order, photos, return information, signature and check-out before you drive away.
+- Log the exact item for every part and put photos where the office and customer can see them.
+- Visit summary = what you did; Recommendations and flags = what is still needed.
 - Never exceed an NTE; request increases from the site and get the approval by name and email.
 - Lift tiles with clean hands, wipe fixtures, wash up, then replace tiles. Clean fixtures and note it.
 - Photograph existing damage before you start; report problems you find.

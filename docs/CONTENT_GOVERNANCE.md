@@ -15,16 +15,16 @@ Before technicians rely on it:
 - [ ] Your **safety manager** reviews the LOTO, PPE, ladder, MEWP and arc-flash content against your written safety program.
 - [ ] Your own **troubleshooting guides** are added to `curriculum/library/` or uploaded through **Admin → Library**.
 
-Record each review in the commit message or pull request, e.g. `Reviewed LT2-C05 — J. Smith, Master Electrician #12345`.
+Record each review in the commit message or pull request, e.g. `Reviewed LT2-C09 — J. Smith, Master Electrician #12345`.
 
 ## 2. Review cycle
 
 | What | How often | Trigger for an early review |
 |---|---|---|
-| Safety content (LT1-C01, C02, C06, C11, LT3-C06, LT3-C12, LT4-C07, safety guides and toolbox talks) | Every 12 months | New OSHA rule or NFPA 70E edition (every 3 years: 2024, 2027, …), any incident or near-miss |
-| Code content (NEC references, especially LT2-C02, LT4-C06) | When your state adopts a new NEC edition (published every 3 years: 2023, 2026, 2029) | Local amendments |
+| Safety content (LT1-C01 to LT1-C09, LT1-C12, LT2-C02, LT3-C06, LT3-C14, LT3-C17, LT4-C13, LT4-C14, safety guides and toolbox talks) | Every 12 months | New OSHA rule or NFPA 70E edition (every 3 years: 2024, 2027, …), any incident or near-miss |
+| Code content (NEC references, especially LT3-C05, LT5-C03) | When your state adopts a new NEC edition (published every 3 years: 2023, 2026, 2029) | Local amendments |
 | Technology courses (LED/drivers, controls, NLC, emerging tech) | Every 12 months | New product categories, DLC/ENERGY STAR spec changes, manufacturer bulletins |
-| Energy codes (LT4-C02) | Every 12 months | New ASHRAE 90.1 / IECC / Title 24 adoption |
+| Energy codes (LT4-C09) | Every 12 months | New ASHRAE 90.1 / IECC / Title 24 adoption |
 | Troubleshooting library | Per guide (`review_interval_months`, default 12) | Field feedback, repeat callbacks |
 | Question banks | Every 6 months | Item analysis shows questions most people miss, or that everyone gets right |
 
@@ -62,7 +62,7 @@ questions a new ID.
 
 ## 6. Ongoing research with AI assistance
 
-Claude can help keep the content current. For example: *"Review LT3-C01 against current DLC
+Claude can help keep the content current. For example: *"Review LT2-C13 against current DLC
 technical requirements and the latest LED driver practices; propose changes as a pull request."*
 Always have a qualified person review AI-proposed changes before they are published.
 
@@ -89,6 +89,13 @@ content consistent with them.
   1. **Dead fronts and breakers (company stance).** At our company, a technician working under the supervision of an electrician may remove a panel's dead front and replace (swap) a breaker. This is our company's policy; licensees must set their own (other companies may be stricter, and local licensing may require more). Every lesson that states the rule carries the "Company stance; your company decides its own" callout, and the qualified-person rule, PPE and approach boundaries still apply. The other limits stay: one reset attempt, and never main breakers, switchgear, switchboards or medium voltage.
   2. **Live voltage checks.** Wherever a lesson, guide, quiz explanation, skill criterion or video script directs a technician to check or measure live (energized) voltage, it carries the "Qualified persons only" notice: check for live voltage only after your supervisor has deemed you qualified for the task, wearing the required PPE and using a CAT-rated meter verified live-dead-live. Technicians deemed qualified may test for power with a meter on emergency lighting.
   3. **Stop work.** Technicians have full authority to stop a job for safety reasons, with no permission needed. Manager buy-off is needed only when calling a job for efficiency or quality reasons (wrong labor, materials or equipment).
-  4. **Extension cords.** A failed or damaged extension cord gets both ends cut off and goes in the garbage. Cords are never repaired.
+  4. **Extension cords.** A failed or damaged extension cord gets both ends cut off and the wire is recycled (updated December 2, 2026; it was "goes in the garbage"). Cords are never repaired. All other failed equipment is red-tagged and removed from service.
   5. **Capacitors.** A replacement capacitor must match the µF rating; its voltage rating may be equal or higher.
   6. **Always measure voltage with a meter.** Never rely on the panel schedule, a supervisor's word or labels alone to know the voltage.
+- **Owner decisions, December 2, 2026** (details in `docs/discussions/011-dec-2-owner-answers-and-review.md`).
+  1. **Qualified-persons notice** goes on meter readings taken on energized circuits (including clamp-meter and low-voltage readings inside energized equipment), not on absence-of-voltage checks after lockout or non-contact screening.
+  2. **Repair or replace guide** (LT2 course): interior troffers and cans with a failed LED driver are replaced with the fixture on the vehicle unless specialized or decorative; exterior wall packs and poles up to 150 W get a stocked driver if there is one, otherwise the fixture; HID up to 400 W gets an LED ballast-bypass lamp; aging fluorescent gets Type B LED; sign HO lamps always get Type B or an LED retrofit bar; discontinued, costly, delicate or unknown: gather info and photos and the office decides.
+  3. **Critical fixtures.** Never leave a site with a critical fixture out unless a plan has been discussed with the site manager (offer to take parts or a fixture from a less critical location). Repeated across the program.
+  4. **Upgrade conversations.** On all-old-technology sites with no notes in the service software, ask the site manager whether a sales rep may quote an upgrade; if declined, record the date, directions and the manager's name, and flag for sales follow-up in 3 to 6 months.
+  5. **Welding and silica.** Only very minor welding by people the supervisor deems qualified; nothing structural is welded in house. Any silica-dust job needs a JSA approved by the foreman or safety supervisor.
+  6. **Layout.** The team-review layout is applied to the curriculum (413 h). The Foundation course is the first course of LT1.

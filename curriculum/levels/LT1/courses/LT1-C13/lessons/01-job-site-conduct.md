@@ -32,7 +32,7 @@ with poor conduct still loses customers. Professional conduct wins repeat work a
 1. **Park legally.** Never in fire lanes, accessible parking spaces, or loading docks without
    permission.
 2. **Check in** with the site contact, front desk, or security. Follow sign-in, badge, and escort
-   rules. Many sites (schools, hospitals, secure facilities) have strict access requirements.
+   rules (the next lesson, on customer site rules, covers these in detail).
 3. **Confirm the scope**: "I'm here to replace lamps in the second-floor conference rooms and check
    the corridor fixture that's flickering. Is that right?"
 4. **Ask about site rules**: hours when noisy work is allowed, areas that are off-limits, hot work
@@ -48,7 +48,6 @@ with poor conduct still loses customers. Professional conduct wins repeat work a
 | Ask before moving customer property | Move computers, files, or merchandise without asking |
 | Keep conversation professional | Use profanity, make jokes about the site, or discuss politics |
 | Limit personal phone use to breaks | Take personal calls in front of customers |
-| Respect privacy and confidentiality | Read documents, screens, or discuss what you see on site |
 | Follow the customer's safety rules **and** ours | Assume our rules are the only ones that apply |
 
 > **Safety:** Never let customer pressure, schedules, or politeness push you into an unsafe act.
@@ -62,8 +61,7 @@ Lighting work often happens around people: offices, classrooms, stores, and hosp
 - **Barricade** under your ladder and warn people before turning off lights.
 - Schedule disruptive work (shutting off a whole area) with the site contact.
 - In healthcare, follow infection-control rules (for example, ceiling-access permits and dust
-  containment) and patient-privacy rules.
-- In schools, follow background-check and escort requirements.
+  containment).
 - Be patient with interruptions and questions. A friendly "Give me just a moment to get down from
   the ladder" goes a long way.
 
@@ -82,7 +80,8 @@ Lighting work often happens around people: offices, classrooms, stores, and hosp
 1. Clean up completely: wipe fingerprints off lenses, pick up packaging, sweep up dust.
 2. Remove your waste (lamps, ballasts, boxes) unless arrangements were made otherwise.
 3. Walk the area to make sure everything works and nothing was left behind.
-4. Review the work with the site contact (Lesson 3).
+4. Finish the work order in the app before you leave, then review the work with the site contact
+   and collect the signature last (the work order lessons later in this course show how).
 5. Check out per site rules.
 
 ## Key Takeaways

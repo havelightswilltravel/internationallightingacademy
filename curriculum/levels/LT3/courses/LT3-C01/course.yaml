@@ -2,9 +2,129 @@ code: LT3-C01
 title: Job Mindset Refresher (LT3)
 order: 1
 estimated_hours: 0.5
-status: to be written
 description: >-
-  Opens the level: the five Job Mindset habits applied to the work in this level, with a scenario from
-  this level's tasks.
-objectives: []
-lessons: []
+  Opens the level with a short refresher of the five Job Mindset habits from the Foundation course: safety
+  first with the hierarchy of controls, plan the whole job before leaving the shop, think several steps
+  ahead, no idle hands, and never be caught off guard. Each habit is applied to the work that starts at
+  this level: installing fixtures, branch circuits, switches and breakers, and exterior and night work.
+  A worked job (two new fixtures and a wall pack) shows all five habits together.
+objectives:
+- Name the hazards of an installation, circuit or exterior task and choose controls in hierarchy order
+- >-
+  Plan an installation job before leaving the shop, including worst-case tools, equipment, manpower and
+  parts
+- Sequence a job several steps ahead so a helper is never idle
+- Anticipate common surprises such as second circuits and wrong panel directories, and test before touching
+- Apply the critical-fixture rule before leaving a site
+lessons:
+- 01-the-job-mindset-at-this-level.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 7
+  questions:
+  - id: LT3-C01-Q01
+    type: single
+    q: >-
+      You are installing a new fixture on an existing lighting circuit. Which control comes first in the
+      hierarchy of controls for the shock hazard?
+    choices:
+    - Wearing insulated gloves
+    - Having a coworker watch you
+    - Locking out the circuit and verifying absence of voltage live-dead-live
+    - Using a non-contact tester before each splice
+    answer: 2
+    explanation: >-
+      De-energizing removes the hazard (elimination). Administrative controls and PPE come later and never
+      replace lockout and verification.
+  - id: LT3-C01-Q02
+    type: single
+    q: >-
+      You open a junction box for a new fixture after locking out the scheduled breaker and find a second
+      set of conductors you did not expect. What do you do?
+    choices:
+    - Cap the extra conductors and keep working
+    - >-
+      Stop, test every conductor, find and lock out the second circuit, and verify before touching anything
+    - Trust the panel directory, because it said one circuit
+    - Finish quickly with gloves on
+    answer: 1
+    explanation: >-
+      A second circuit is a common surprise in this work. Never caught off guard means you test every
+      conductor and lock out every source before touching.
+  - id: LT3-C01-Q03
+    type: single
+    q: >-
+      The work order is to replace a wall pack. What is the best worst-case planning step before you leave
+      the shop?
+    choices:
+    - Bring only the replacement wall pack listed on the work order
+    - >-
+      Bring a matching back plate and anchors for the wall type, think through a contactor or photocontrol
+      on the circuit, and know who you will call if it is more than a fixture problem
+    - Plan to buy whatever you need at the nearest store
+    - Wait to plan until you see the wall pack
+    answer: 1
+    explanation: >-
+      Plan the whole job, including the worst case: parts, tools and who to call. A second trip is time the
+      customer paid for and did not get.
+  - id: LT3-C01-Q04
+    type: single
+    q: >-
+      You are on the ladder making splices and your helper is standing at the bottom waiting. What does
+      the Job Mindset say?
+    choices:
+    - That is normal; the helper's job is to hold the ladder at all times
+    - The plan has a gap; give the helper the next staged task, such as prepping whips or staging recycling
+    - Send the helper to the truck to rest
+    - Have the helper climb a second ladder beside you to watch
+    answer: 1
+    explanation: >-
+      No idle hands: plan the sequence so both people are productive. (If a task needs the helper to
+      steady a ladder, that is a task, not waiting.)
+  - id: LT3-C01-Q05
+    type: single
+    q: >-
+      You cannot repair the light over a store's main entrance today, and the part will take a week. What
+      must happen before you leave the site?
+    choices:
+    - Nothing; write it on the work order
+    - Leave a note on the door
+    - >-
+      Discuss a plan with the site manager, including offering to take parts or a fixture from a less
+      critical location
+    - Remove the fixture so it does not look broken
+    answer: 2
+    explanation: >-
+      Never leave the site with a critical fixture out unless you have discussed a plan with the site
+      manager.
+  - id: LT3-C01-Q06
+    type: single
+    q: >-
+      During a job a coworker sees your ladder footing is unsafe on a wet floor and tells you to stop.
+      Which statement is correct?
+    choices:
+    - Only a supervisor may stop work
+    - Anyone may stop a job for safety; no permission is needed
+    - The coworker needs the manager's buy-off first
+    - Work may continue until the task is finished
+    answer: 1
+    explanation: >-
+      Stopping for safety needs no permission. Manager buy-off is needed only when a job is called for
+      efficiency or quality reasons.
+  - id: LT3-C01-Q07
+    type: multi
+    q: >-
+      You are planning to install two heavy fixtures in a stockroom with a helper. Which are part of
+      planning the whole job before you leave the shop? (Select all that apply.)
+    choices:
+    - Confirming the ladder or lift for the ceiling height
+    - Deciding whether lifting a fixture into place is a two-person task
+    - Bringing support wire, whips and spare connectors
+    - Deciding the sequence once you arrive and see the room
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Tools, equipment, manpower and parts are planned before you leave. You confirm the plan on site,
+      but you do not start planning there.

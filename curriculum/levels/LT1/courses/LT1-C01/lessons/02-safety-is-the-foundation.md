@@ -1,28 +1,30 @@
 ---
-title: "Safety Is the Foundation: A Detailed Review of Your LT1 Safety Training"
+title: "Safety Is the Foundation: A Tour of the Safety Training Ahead"
 minutes: 50
 video:
 video_suggestion: >
-  A trainer and an LT2 technician walk through one ordinary service day, and at every step the
-  video freezes and a label pops up naming the LT1 safety training in play: the fit-for-duty
+  A trainer and a brand-new technician walk through one ordinary service day, and at every step the
+  video freezes and a label pops up naming the safety training in play: the fit-for-duty
   check at the shop, the vehicle walk-around and load straps, the PPE bag, barricading an aisle
   in an open store, the ladder inspection and setup, the lockout and live-dead-live test, a
   broken lamp cleaned up by the book, a ballast checked for a "No PCBs" label, a water break on a
   hot roof, a used needle found above a restroom ceiling and left alone, and finally a stop-work
-  call when a site contact asks them to skip the lockout. The trainer ends: "None of this is new.
-  What's new is that from now on, you run it yourself."
+  call when a site contact asks them to skip the lockout. The trainer ends: "You'll learn every one
+  of these in detail. Starting today, you watch for them on every task."
 ---
 
-## Why We Review Before We Build
+## Why We Start Here
 
-Every skill in LT2 sits on top of your LT1 safety training. If that base is shaky, everything you
+Every skill in this program sits on top of your safety training. If that base is shaky, everything you
 add on top of it is shaky too. A technician who can install a Type B retrofit perfectly but forgets
 to verify the circuit dead is not a good technician. They are an accident that has not happened yet.
 
-So before we teach any new task, we are going back through all of it. This is not a summary for
-people who were not paying attention in LT1. It is the most important lesson in LT2. Read it
-slowly, and be honest with yourself about each section. At the end there is a checklist. If you
-cannot say "yes, I do this every time" to every line, talk to your trainer before moving on.
+So before we teach any task, this lesson walks you through all of the safety training ahead of you in
+your first months. Each section here gets its own course later (PPE, ladders, lockout, heat and cold,
+recycling, public sites, tools, vehicles, first aid). This lesson is the map; those courses are the
+detail. It may be the most important lesson in the program. Read it slowly. At the end there is a
+checklist. Your goal is to say "yes, I do this every time" to every line by the time you finish your
+first level. Until then, your trainer does many of these steps and you watch, help and learn.
 
 **The rule for this level:** you cannot progress until safety is first and foremost on your mind in
 every task. Only after safety is always in the back of your head do we start training on tasks.
@@ -46,9 +48,9 @@ start.** Everything else follows from that.
 
 ## Hazard Recognition and PPE
 
-You learned to scan every job for hazards before you start: electrical, falls, struck-by, falling
+You will learn to scan every job for hazards before you start: electrical, falls, struck-by, falling
 objects, heat and cold, chemicals, sharp edges, traffic, the public, and biological hazards. You
-also learned that PPE is your **last** line of defense, not your first. Lesson 3 of this course
+will also learn that PPE is your **last** line of defense, not your first. Lesson 3 of this course
 builds that into a method you will use on every task.
 
 Your basic PPE and when it applies:
@@ -68,7 +70,7 @@ Inspect PPE every time. Damaged PPE is replaced, not "made to work."
 
 ## Electrical: Shock and Arc Flash
 
-Electricity is the hazard that defines our trade. Review the key points:
+Electricity is the hazard that defines our trade. The key points:
 
 - **Shock** can stop your heart, cause deep burns, and make you fall from a ladder or lift. A small
   shock on a ladder can cause a fatal fall.
@@ -80,7 +82,7 @@ Electricity is the hazard that defines our trade. Review the key points:
 
 ### Lockout/Tagout: Our Company's Steps
 
-You learned these in LT1, and they do not change in LT2:
+You will learn these in detail in the Lockout/Tagout & Safe Relamping course, and they never change:
 
 1. **Identify** the equipment: which fixtures, circuits and controls.
 2. **Determine availability:** get site management's approval before shutting down any lighting,
@@ -93,6 +95,9 @@ You learned these in LT1, and they do not change in LT2:
    location, **live-dead-live**, with the right meter and gloves.
 7. **Keep your lock and tag on** until your work is finished, then follow the removal sequence.
 
+At this level you verify absence of voltage only under the direct supervision of a qualified person,
+until you are documented as qualified for that task.
+
 If the breaker cannot be locked, **stop and call your supervisor.** A tag alone is never enough for
 your work, and a switch lock is only an extra warning, never the isolation point.
 
@@ -104,12 +109,12 @@ reading means nothing. A non-contact tester is a screening tool, not verificatio
 
 ## Ladders and Fall Protection
 
-Falls are the other big killer in our trade. Review:
+Falls are the other big killer in our trade. The key points:
 
 - **Pick the right ladder:** fiberglass near anything electrical; the right type and duty rating for
   you plus your tools and material; the right height so you never stand on the top step or top cap.
 - **Inspect it** before every use: rails, rungs, feet, locks, spreaders, labels. Damaged ladders get
-  tagged out and reported.
+  red-tagged, removed from service and reported.
 - **Set it up right:** extension ladders at 4:1 (12 ft up, base 3 ft out), extended at least 3 ft
   above a landing used for access, tied off against wind, spurs on soft ground. Stepladders fully
   open with spreaders locked.
@@ -124,6 +129,9 @@ Falls are the other big killer in our trade. Review:
   Know the suspension trauma signs and that rescue must be fast.
 
 ## Aerial Work Platforms
+
+You will not operate a lift in your first level; that training comes later. You will work around them
+as a ground person, so know the rules your crew follows:
 
 - **Trained, familiarized on that model and authorized**, or you do not operate it.
 - **Inspect and function-test** before every use. Red-tagged equipment is never used.
@@ -171,7 +179,8 @@ Falls are the other big killer in our trade. Review:
 ## Tools and Meters
 
 - Use the right tool for the job, in good condition, for its intended use. Inspect cords and
-  plugs; damaged ones get tagged out.
+  plugs. A failed extension cord gets both ends cut off and the wire recycled; it is never repaired.
+  Any other failed tool or equipment is red-tagged and removed from service.
 - Use a meter rated for the voltage and category (CAT III or higher on building circuits), with good
   leads and probe guards. Prove it live-dead-live.
 - Use insulated tools where your training calls for them.
@@ -182,7 +191,7 @@ Falls are the other big killer in our trade. Review:
 - **Secure the load:** ladders tied at both ends, material strapped or blocked so it cannot shift or
   fly forward in a hard stop. Nothing loose in the cab.
 - **Trailers:** hitch latched and pinned, safety chains crossed, lights working, the load balanced,
-  and you have been trained to tow and back the trailer.
+  and nobody tows or backs a trailer until they have been trained to.
 - Drive defensively, no phone, and back with a spotter or after a walk-around (get out and look).
 
 ## First Aid and Incident Reporting
@@ -219,7 +228,7 @@ standard), you get your manager's buy-off **before** calling the job, then regro
 is productive. Either way, you never just walk off, and you never keep going because you feel
 pressure to finish.
 
-> **Safety check:** Pick any routine task you did last week, such as changing a driver in an office
+> **Safety check:** Pick a routine task you have watched or helped with, such as relamping an office
 > troffer. List every hazard you can think of: shock, fall, dropped parts on someone below, sharp
 > sheet metal, an occupant walking under the ladder, a second circuit in the fixture. For each one,
 > name the control you used. If you cannot name a control for a hazard, you just found a gap in your
@@ -243,11 +252,12 @@ Answer each line honestly. "Yes" means **every time, without being reminded.**
 - I report every injury, near miss and damage immediately.
 - I stop work when something is unsafe or I am not trained for it.
 
-If you answered "no" or "usually" to anything, that is what you work on first, before any new task.
-Tell your trainer which lines they were. A good trainer will be glad you said so.
+Some lines will be "not yet" in your first weeks, and that is expected. Mark them, and come back to this
+checklist as you finish each safety course. Anything still "no" or "usually" is what you work on first.
+Tell your trainer which lines they are. A good trainer will be glad you said so.
 
 ## Key Takeaways
-- LT1 safety is the foundation of everything in LT2; you cannot progress until it is automatic.
+- Safety is the foundation of everything in the program; you cannot progress until it is automatic.
 - Treat all wiring as live until you lock it out with your own lock and verify it dead live-dead-live.
 - Choose, inspect and set up ladders and lifts correctly, barricade below and protect the public.
 - Recycle all lamps, treat unlabeled ballasts as PCB, and stop for leaks, asbestos and biological hazards.

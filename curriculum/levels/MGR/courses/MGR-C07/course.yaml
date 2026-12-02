@@ -1,0 +1,131 @@
+code: MGR-C07
+title: "The Operations Manager's Job"
+order: 7
+estimated_hours: 3
+description: >
+  The first course of Part B, Operations Leadership. It defines what an operations manager (OM) owns, from work
+  orders and projects to fleet, inventory, quality and safety, and where that authority ends. It sets the weekly
+  rhythm of meetings with leadership, sales reps and traveling technicians, and reviews the company rules techs
+  will call the OM about: stop work, calling a job, critical fixtures and repair-or-replace decisions. It closes
+  with a simple scorecard for seeing how operations is running.
+objectives:
+  - Describe what an operations manager owns and which decisions belong to sales, HR and leadership.
+  - Keep our minimum meeting rhythm with leadership, sales reps and PHOs, and the daily check-in with traveling techs.
+  - Support every safety stop-work call and give or refuse buy-off on calling a job for efficiency or quality.
+  - Turn a critical-fixture conversation into a plan with parts and a return date.
+  - Answer "the office decides" repair-or-replace questions quickly and record the decision.
+  - Build and read a small operations scorecard that balances speed with quality and safety.
+lessons:
+  - 01-what-an-operations-manager-owns.md
+  - 02-the-weekly-rhythm-and-meetings.md
+  - 03-the-rules-you-enforce-and-the-calls-you-make.md
+  - 04-numbers-that-show-how-operations-is-running.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 9
+  questions:
+    - id: MGR-C07-Q01
+      type: single
+      q: How often, at a minimum, does our company expect the operations manager to meet with leadership?
+      choices:
+        - Monthly
+        - At least weekly
+        - Quarterly
+        - Only when there is a problem
+      answer: 1
+      explanation: OMs meet at least weekly with leadership, with sales reps as needed, and as often as PHOs require.
+      ref: Our company policy
+    - id: MGR-C07-Q02
+      type: single
+      q: A technician calls to say she stopped work because the scissor lift is leaking hydraulic fluid. What is the OM's best response?
+      choices:
+        - Ask why she did not call before stopping
+        - Tell her to finish the last few fixtures carefully, then stop
+        - Thank her, make sure the lift is red-tagged and out of service, and plan the safe way to finish
+        - Tell her to top off the hydraulic fluid and continue
+      answer: 2
+      explanation: Anyone may stop work for safety without permission. Failed equipment is red-tagged; techs check but do not fill hydraulic fluid. The OM backs the call and plans the next step.
+      ref: Our company policy (stop work; failed equipment)
+    - id: MGR-C07-Q03
+      type: single
+      q: A crew lead wants to call a project night because the wrong fixtures were delivered. What does the company rule require?
+      choices:
+        - The lead may leave without telling anyone
+        - The lead gets the manager's buy-off, then the team regroups so the next trip is productive
+        - The crew must install whatever was delivered
+        - Only the customer can decide
+      answer: 1
+      explanation: Calling a job for efficiency or quality (wrong labor, materials or equipment) needs manager buy-off, followed by a regroup so the next trip is productive.
+      ref: Our company policy
+    - id: MGR-C07-Q04
+      type: single
+      q: A tech cannot repair a failed freezer case light and the right part is not on the truck. What must happen before the tech leaves?
+      choices:
+        - Nothing; flag Parts Needed and go
+        - Leave a note on the case
+        - Discuss a plan with the site manager, including offering to take parts or a fixture from a less critical location
+        - Call sales to quote a replacement case
+      answer: 2
+      explanation: Never leave the site with a critical fixture out unless a plan has been discussed with the site manager.
+      ref: Our company policy (critical fixtures)
+    - id: MGR-C07-Q05
+      type: multi
+      q: Which decisions belong to someone other than the OM acting alone? (Select all that apply.)
+      choices:
+        - Changing the price or scope promised to a customer
+        - Rewriting a company policy for one office
+        - Supporting a technician's safety stop-work call
+        - Setting pay for a new hire outside the pay-by-grade process
+      answer: [0, 1, 3]
+      explanation: Pricing and scope belong to sales and leadership, policy to leadership, pay to the HR process. Backing a stop-work call is always the OM's job.
+    - id: MGR-C07-Q06
+      type: single
+      q: A two-person crew is working out of town for a week. What is our company's rule for contact with their supervisor?
+      choices:
+        - They talk with their supervisor every day
+        - They call only if there is a problem
+        - They send a recap at the end of the week
+        - The site manager reports for them
+      answer: 0
+      explanation: Traveling technicians talk with their supervisor every day.
+      ref: Our company policy
+    - id: MGR-C07-Q07
+      type: single
+      q: First-trip completion has dropped for three weeks. What should the OM do first?
+      choices:
+        - Tell techs to try harder
+        - Read the flagged work orders behind the number to find the pattern
+        - Stop tracking the measure
+        - Add a new measure
+      answer: 1
+      explanation: Numbers point to the work orders behind them; the fix is usually specific, such as a part to stock or a dispatch note to add.
+    - id: MGR-C07-Q08
+      type: single
+      q: An office reports zero near misses for six months. What is the best interpretation?
+      choices:
+        - The office is perfectly safe
+        - Near misses do not matter
+        - It may mean people do not feel safe or see value in reporting; ask the crews
+        - Reporting should be stopped
+      answer: 2
+      explanation: Near-miss reporting is a leading indicator. Long silence can signal that reporting is not happening, not that hazards are gone.
+    - id: MGR-C07-Q09
+      type: single
+      q: A large retrofit starts in three weeks and the OM is planning. Which approach best follows the Job Mindset at the manager level?
+      choices:
+        - Wait for the crew to report problems on the first night
+        - Plan people, lifts, material, staging and worst cases now, and confirm them before kickoff
+        - Let sales handle the planning
+        - Plan only the first night
+      answer: 1
+      explanation: Plan the whole job before it starts, think several steps ahead and never get caught off guard. The OM applies this to the whole board.
+    - id: MGR-C07-Q10
+      type: single
+      q: Why should the OM pair a speed measure, such as production vs. bid, with a quality or safety measure?
+      choices:
+        - So the report looks longer
+        - Because speed alone can push people to skip lockout, inspections or paperwork
+        - Because leadership requires two numbers per page
+        - It is not necessary
+      answer: 1
+      explanation: Rewarding speed alone teaches people to cut corners.

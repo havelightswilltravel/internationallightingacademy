@@ -41,9 +41,12 @@ what you will do, and what it means for them.
 
 ## What You Can and Cannot Promise
 
-At LT1, you represent the company but you do not set prices or change scope.
+At this level, you represent the company but you do not set prices or change scope.
 
 - **Do:** explain what you found and what you did, and note recommendations on the work order.
+- **Do:** on a site that is all older lighting with no upgrade notes in the work order history, ask
+  the site manager whether a sales rep may give them a quote for an upgrade (utility incentives can
+  lower the cost a lot). Record the answer as taught in the visit summary and notes lesson.
 - **Do not:** quote prices, promise discounts, or agree to extra work that is not on the work order.
   Say: "That's a great question. I'll make a note and have the office follow up with you today."
 - **Do not** diagnose beyond your training or guess. "I'm not sure; I'll have a senior technician

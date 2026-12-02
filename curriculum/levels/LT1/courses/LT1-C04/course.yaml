@@ -1,9 +1,9 @@
 code: LT1-C04
 title: Ladders & Fall Protection
 order: 4
-estimated_hours: 8
+estimated_hours: 8.5
 description: |
-  Teaches our company's ladder and fall protection program: how to select, inspect, set up, and climb portable ladders safely using the company ladder and extension cord inspection checklist; how to work from a ladder near electrical equipment; and the company's fall protection policies for harnesses, lanyards, anchorage, 100% tie-off, fall clearance, working surfaces, falling-object protection, suspension trauma, and rescue. OSHA and ANSI requirements are cited throughout. Includes an awareness-level introduction to mobile elevating work platforms (MEWPs); operator training is covered in LT2-C02.
+  Teaches our company's ladder and fall protection program: how to select, inspect, carry, set up, position yourself on, and climb portable ladders safely, including each position of the multi-position ladder, using the company ladder and extension cord inspection checklist; how to work from a ladder near electrical equipment; and the company's fall protection policies for harnesses, lanyards, anchorage, 100% tie-off, fall clearance, working surfaces, falling-object protection, suspension trauma, and rescue. OSHA and ANSI requirements are cited throughout. Includes an awareness-level introduction to mobile elevating work platforms (MEWPs); operator training is covered in LT2-C02.
 objectives:
 - >-
   Select a ladder by type, material, height, and duty rating, and apply company rules on metal, painted,
@@ -14,6 +14,12 @@ objectives:
 - >-
   Set up stepladders correctly and extension ladders at a 4:1 angle with proper extension, spikes, and
   securing
+- >-
+  Carry ladders safely, alone or as a two-person carry, and position the ladder and your body so the
+  work is in front of you between the rails
+- >-
+  Set up a multi-position ladder in each label-approved position and confirm every hinge and section
+  is locked before climbing
 - >-
   Climb and work from a ladder using three points of contact, facing the ladder, with the torso between
   the rails
@@ -36,6 +42,7 @@ lessons:
 - 05-our-fall-protection-program.md
 - 06-suspension-trauma-and-rescue.md
 - 07-ladder-and-extension-cord-inspection-checklist.md
+- 08-multi-position-ladder-setup.md
 quiz:
   pass_score: 80
   questions_per_attempt: 10
@@ -510,9 +517,74 @@ quiz:
       Elevated structures are serviced from the ladder or lift, or with a harness on the platform. If
       a ladder will not reach, write it up for the right lift.
     ref: Company fall protection program; OSHA 29 CFR 1910.28
-lessons_to_add:
-- title: Multi-Position (Articulating) Ladder Setup
-  hours: 0.5
-  covers: >-
-    Each mode (A-frame, extension, stairway, scaffold), locking hinges and confirming they are locked,
-    carrying and setup as two-person work, with a hands-on sign-off.
+  - id: LT1-C04-Q34
+    type: single
+    q: >-
+      You are carrying an 8-ft stepladder by yourself through a busy store aisle toward a blind corner.
+      What is the right way to carry it?
+    choices:
+    - Upright like a flagpole so it takes up less floor space
+    - >-
+      Closed, horizontal at its balance point with the front end slightly raised, slowing down and looking
+      before the corner
+    - Open, so you can set it down quickly at the fixture
+    - Over your head with both arms extended
+    answer: 1
+    explanation: >-
+      Carry a stepladder closed and level at its balance point, front end slightly high, and slow down at
+      corners and doorways because the ends swing wide. Long or heavy ladders get a second person.
+    ref: Company ladder training
+  - id: LT1-C04-Q35
+    type: single
+    q: >-
+      You are about to replace a driver in a 2x4 troffer from a stepladder. Where should you set the
+      ladder?
+    choices:
+    - Directly under the lens door so parts fall straight down to you
+    - Side-on to the fixture so you can turn and reach it
+    - >-
+      Climbing side facing the work, just to one side of the opening, so the door swings away from you
+      and the work is in front of your chest between the rails
+    - As far from the fixture as your reach allows, to stay clear of the wiring
+    answer: 2
+    explanation: >-
+      Orient the ladder so you face the ladder and the work at the same time, with everything you need
+      in front of your chest and your belt buckle between the rails. Check your reach from the ground
+      before you climb.
+    ref: Company ladder training; OSHA 29 CFR 1926.1053(b)(20)-(21)
+  - id: LT1-C04-Q36
+    type: single
+    q: >-
+      You have set up a multi-position ladder in its A-frame position. Before you climb, what must you
+      do?
+    choices:
+    - Nothing; the ladder locks itself when it is opened
+    - >-
+      Look at and tug every hinge and telescoping section to prove it is locked, say each one out loud,
+      then do a test step
+    - Have your partner stand on it first
+    - Check only the hinge on the side you will climb
+    answer: 1
+    explanation: >-
+      An unlocked hinge or section can fold without warning. Set, look, tug and say for every lock,
+      then test-step on the first rung before climbing.
+    ref: Manufacturer's instructions; ANSI A14.2
+  - id: LT1-C04-Q37
+    type: multi
+    q: >-
+      You need to service a fixture over a stairwell using the large aluminum multi-position ladder.
+      Which steps belong in your plan? (Select all that apply.)
+    choices:
+    - Use only the stairway position shown on the ladder's label
+    - Get a second person to carry and set up the ladder
+    - Lock out and verify the fixture circuit dead before you work, because the ladder is not electrically rated
+    - Adjust the leg length while standing on the ladder to save time
+    answer:
+    - 0
+    - 1
+    - 2
+    explanation: >-
+      Use only label-approved positions, treat the large model as two-person work, and lock out and verify
+      dead because our aluminum multi-position ladders are not electrically rated. Never adjust a ladder
+      with anyone on it; also control foot traffic at the top and bottom of the stairs.
+    ref: Company ladder policy; manufacturer's instructions

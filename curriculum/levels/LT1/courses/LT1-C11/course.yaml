@@ -293,7 +293,7 @@ quiz:
       (Select all that apply.)
     choices:
     - Cut both ends off the cord
-    - Put the cord in the garbage
+    - Recycle the wire as scrap copper
     - Tell the shop so it is replaced
     - Repair the cut with electrical tape and keep using it
     answer:
@@ -301,9 +301,9 @@ quiz:
     - 1
     - 2
     explanation: >-
-      A failed or damaged cord gets both ends cut off and goes in the garbage, and the shop is notified
-      for a replacement. Taped or repaired cords are not acceptable.
-    ref: OSHA 29 CFR 1910.334(a)
+      A failed or damaged cord gets both ends cut off and the wire is recycled (not the garbage), and
+      the shop is notified for a replacement. Cords are never repaired.
+    ref: OSHA 29 CFR 1910.334(a); our company policy
   - id: LT1-C11-Q21
     type: single
     q: When may compressed air be used to clean off equipment, under the company safety manual?
@@ -317,9 +317,39 @@ quiz:
       The safety manual follows OSHA - compressed air for cleaning must be reduced to less than 30 psi
       with effective chip guarding and PPE.
     ref: OSHA 29 CFR 1910.242(b)
-lessons_to_add:
-- title: 'Wire Strippers and Cutters: Keep Your Body Off Grounded Metal'
-  hours: 0
-  covers: >-
-    Added to the existing hand-tools lesson: no part of your hand or arm touching metal (T-bar, fixture
-    housing) while stripping or cutting, using a real 277 V shock as the example.
+  - id: LT1-C11-Q22
+    type: single
+    q: >-
+      The troffer circuit is locked out and verified dead, and you are about to cut a wire inside the
+      fixture. Your forearm is resting on the metal ceiling grid for support. What should you do?
+    choices:
+    - Go ahead; the circuit is verified dead, so the grid does not matter
+    - Put on a glove and keep your arm on the grid
+    - >-
+      Reposition so no part of your hand or arm touches the grid or housing, pull the wire toward you
+      and cut one conductor at a time
+    - Cut faster so the contact time is shorter
+    answer: 2
+    explanation: >-
+      Fixtures can carry other circuits. If a wire you cut is unexpectedly energized, grounded metal
+      such as the grid or housing completes the path through your body. Keep your body off grounded
+      metal as a second layer of protection after lockout and verification.
+    ref: OSHA 29 CFR 1910.333; NFPA 70E
+  - id: LT1-C11-Q23
+    type: single
+    q: >-
+      A technician cut a wire he believed was dead while his arm rested on the grid; the wire was on another
+      277 V circuit. Which statement is true?
+    choices:
+    - The plastic cutter handles should have protected him
+    - >-
+      Current took a path from the tool through his hand and arm into the grounded grid; lockout and
+      verification at that wire, plus keeping his body off grounded metal, would have prevented it
+    - 277 V is too low to cause a serious injury
+    - Only the non-contact tester could have prevented it
+    answer: 1
+    explanation: >-
+      Ordinary handles are not shock protection, and 277 V can kill, directly or by causing a fall.
+      Verify dead at the exact wire you will cut, live-dead-live, and keep your body out of the
+      current's path.
+    ref: OSHA 29 CFR 1910.333(b); NFPA 70E 120

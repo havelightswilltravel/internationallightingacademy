@@ -19,7 +19,7 @@ Sooner or later you will be on a job and realize: **I have not been trained to d
 It might be a fixture type you have never seen, a lift model you have not been familiarized on, a
 roof with no edge protection, a panel you are not authorized to open, a chemical without an SDS, or
 a customer asking you to "just take a look" at something outside lighting. It might happen with your
-trainer on site, or on a day you are working alone.
+trainer on site, or later in your career on a day you are working on your own.
 
 What you do in the next minute matters more than anything else you do that day.
 
@@ -130,8 +130,8 @@ Include:
   in it.
 
 *Example suggestion:* "Task: replace emergency ballasts in a school hallway. Ran into: fixtures had a
-combination emergency driver and LED driver in one unit with a remote test switch. LT2 lessons only
-cover separate emergency ballasts. Suggest: a short lesson with the wiring diagram and the test
+combination emergency driver and LED driver in one unit with a remote test switch. Our emergency
+lighting lessons only cover separate emergency ballasts. Suggest: a short lesson with the wiring diagram and the test
 procedure for combo units, plus a photo of the label. Photo attached."
 
 Our curriculum is reviewed on a regular cycle, and field suggestions are one of the main inputs. You
@@ -143,7 +143,7 @@ If you started a task and only then realized you were not trained for it, that i
 Report it the same way you report any near miss. Nobody is punished for an honest near-miss report.
 It is how we fix the gap before it hurts someone.
 
-> **Safety check:** Think of the last time you felt unsure on a job. What was the task? What hazard were
+> **Safety check:** Think of the last time you felt unsure on a job, here or anywhere you have worked. What was the task? What hazard were
 > you not sure how to control? Which level of the hierarchy was missing: did you need a way to
 > eliminate the hazard, a better piece of equipment, a procedure you had not learned, or PPE you did
 > not have? Write it down. If it still is not covered in your training, submit it as a suggestion

@@ -53,7 +53,7 @@ reacting.
 
 ### Vehicles and Equipment
 - Forklifts, pallet jacks, floor scrubbers, delivery trucks, cars in a parking lot.
-- Your own lift: the battery level, the travel path, what is overhead.
+- The lift: the battery level, the travel path, what is overhead.
 - Backup alarms, horns, engines starting.
 
 ### The Building
