@@ -1,0 +1,134 @@
+code: MGR-C13
+title: "Fleet, Lifts and Equipment"
+order: 13
+estimated_hours: 3
+description: >
+  How the operations manager keeps vehicles, trailers, lifts and tools safe, available and up to date. Covers our
+  company's approach to fleet replacement (tracking costs over time and rotating regularly, not a formula), the limits on
+  technician vehicle maintenance, trailers and driver rules, the layers of aerial lift inspection with the annual
+  inspection done by a certified outside vendor, lift records and operator authorization, and a simple program for
+  company tools and safety-critical equipment.
+objectives:
+  - Track vehicle costs over time and make replace-or-repair recommendations based on budget, age and equipment needs.
+  - Explain why regular rotation prevents an aging fleet, and the safety and productivity value of newer vehicles and booms.
+  - Enforce the limits on technician vehicle maintenance, pre-trip checks, trailer requirements and driver rules.
+  - Keep every lift and boom on schedule for pre-start, frequent and annual inspections, with records and due dates on the board.
+  - Keep a list of trained, authorized and familiarized operators and schedule accordingly.
+  - Run a company tool and equipment program, including red-tagging and safety-critical equipment.
+lessons:
+  - 01-fleet-replacement-decisions.md
+  - 02-vehicle-maintenance-and-driver-rules.md
+  - 03-lifts-and-booms-inspections-and-records.md
+  - 04-tools-and-equipment-program.md
+quiz:
+  pass_score: 80
+  questions_per_attempt: 9
+  questions:
+    - id: MGR-C13-Q01
+      type: single
+      q: How does our company decide when to replace a vehicle rather than repair it?
+      choices:
+        - A fixed formula based only on mileage
+        - By tracking costs over time and weighing budget, vehicle age and equipment needs
+        - Only when it can no longer be repaired
+        - When the driver asks
+      answer: 1
+      explanation: It is not a formula. Costs are tracked over time and vehicles are replaced depending on budget, age and equipment needs.
+      ref: Our company practice
+    - id: MGR-C13-Q02
+      type: single
+      q: What happens if vehicle costs are not watched and vehicles are not rotated regularly?
+      choices:
+        - Nothing; vehicles last forever with repairs
+        - You wake up to an aging fleet that is very hard to recover from
+        - Insurance goes down
+        - Billable hours rise
+      answer: 1
+      explanation: Steady rotation prevents many vehicles needing replacement at once.
+      ref: Our company practice
+    - id: MGR-C13-Q03
+      type: multi
+      q: Which are benefits our company sees in newer vehicles and booms? (Select all that apply.)
+      choices:
+        - Added safety features
+        - Boom features that make the workflow more efficient
+        - Higher billable hours
+        - No need for inspections
+      answer: [0, 1, 2]
+      explanation: New vehicles add safety features and new booms can improve workflow and raise billable hours. Inspections are still required.
+    - id: MGR-C13-Q04
+      type: single
+      q: A tech notices the truck's transmission fluid is low on the dipstick. What should the tech do?
+      choices:
+        - Fill it from the shop supply
+        - Report it; techs check but do not fill transmission fluid, so it goes to the shop
+        - Ignore it
+        - Add engine oil instead
+      answer: 1
+      explanation: Techs may check and fill engine oil, but only check transmission and hydraulic fluid.
+      ref: Our company policy
+    - id: MGR-C13-Q05
+      type: single
+      q: Who performs the annual safety inspection on our booms?
+      choices:
+        - The operator during the pre-start check
+        - A certified outside vendor
+        - The OM
+        - The rental company, for our owned booms
+      answer: 1
+      explanation: An outside certified equipment repair vendor maintains the booms and does the annual safety inspection.
+      ref: Our company policy
+    - id: MGR-C13-Q06
+      type: single
+      q: Under ANSI A92.22, how far apart may annual inspections of a mobile elevating work platform be?
+      choices:
+        - No more than 13 months
+        - No more than 24 months
+        - Only when it breaks
+        - Every 5 years
+      answer: 0
+      explanation: The annual inspection is done no more than 13 months after the prior one; always check the manufacturer's manual too.
+      ref: ANSI A92.22
+    - id: MGR-C13-Q07
+      type: single
+      q: A boom fails its pre-start function test, and a customer is waiting for the job today. What does the OM do?
+      choices:
+        - Allow use if the tech is careful
+        - Keep it red-tagged and out of service, with the key controlled, and arrange a swap, rental or reschedule
+        - Have the tech repair it on site
+        - Use it for low work only
+      answer: 1
+      explanation: Failed equipment is red-tagged and removed from service until a qualified mechanic repairs it. Schedule pressure never overrides the tag.
+      ref: Our company policy; OSHA 29 CFR 1910.67
+    - id: MGR-C13-Q08
+      type: single
+      q: A crew rents a boom model they have never used. What must happen before use?
+      choices:
+        - Nothing; they are trained on booms
+        - Pre-start inspection, check the rental's annual inspection is current, and familiarize operators on that model
+        - Only check the fuel
+        - The rental driver operates it
+      answer: 1
+      explanation: Rentals get the same inspection, and operators are familiarized on each model (ANSI A92.24).
+      ref: ANSI A92.24
+    - id: MGR-C13-Q09
+      type: single
+      q: Who decides whether a tech passes the company driving test?
+      choices:
+        - The tech
+        - HR
+        - The supervisor, who is present for the test
+        - The insurance company
+      answer: 2
+      explanation: The supervisor is present for the driving test and decides pass or fail.
+      ref: Our company policy
+    - id: MGR-C13-Q10
+      type: single
+      q: A retrofit crew of four is heading out for a project. Which equipment plan follows our standards?
+      choices:
+        - One lockout kit for the crew leader
+        - A meter and a lockout kit for every person, plus inspected ladders, PPE and fall protection for boom work
+        - Meters only for the crew leader
+        - Whatever is left in the cage
+      answer: 1
+      explanation: Lockout kits and meters go to every person; safety-critical equipment gets extra attention.
