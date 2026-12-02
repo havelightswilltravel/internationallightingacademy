@@ -94,7 +94,7 @@ lamps can cause serious burns.
 ## After the Job
 
 - Count lamps removed and installed and record them on the work order.
-- Label and close the recycling container (Lesson 5).
+- Label and close the recycling container (see the Lamp Recycling, Universal Waste and PCB Ballasts course).
 - Leave the area clean: no lamp sleeves, packaging, or dust on desks and floors.
 
 ## Key Takeaways
