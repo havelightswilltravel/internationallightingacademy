@@ -130,3 +130,22 @@ Zac Young:
 
 To keep the year balance after LT1 grew, Aerial Work Platforms and Project Readiness moved to the start of LT2.
 Total: 413 h (LT1 89.5, LT2 81, LT3 77.5, LT4 81, LT5 84).
+
+## December 7 answers
+The program lead's follow-up answers, applied as company rules:
+- **Work orders:** trainees train on all areas of the BuildOps work order. Our work order procedure changes over time,
+  so the trainer or supervisor tells the trainee which areas to focus on for the current procedure.
+- **Timesheets:** we do not sign or submit timesheets or timecards in BuildOps; hours are recorded in a separate time
+  app the trainer shows. Techs still tap Travel, Work, Break and Pause, because those record the visit. Timesheet
+  steps are removed from the checklists, the common-mistakes list and the scoring rubric.
+- **Signatures:** most jobs require a customer signature, some do not. When required, collect it last; when the work
+  order or our procedure says none is needed, finish without one; a required signature that cannot be obtained is
+  explained in the internal notes.
+- **Practice work orders:** the supervisor scores the 7 practice work orders and makes the sign-off decision.
+- **Sales follow-up:** the technician does not flag work orders for sales. The tech leaves a clear note showing the
+  sales opportunity (upgrade quote wanted, or a declined quote with the date, directions for future service and the
+  manager's name); the supervisor flags the work order for sales. Dispatch flags (Parts Needed, Quotes Needed for
+  out-of-scope repairs, NTE Exceeded, return visits) stay as BuildOps teaches them.
+- **First aid:** our trucks do not carry sharps or a tourniquet. For heavy bleeding: firm direct pressure and call 911.
+- **Recycling:** handled differently in each office. The general rules (palletized, covered and stable; cords cut and
+  the wire recycled; universal waste rules) apply everywhere; the office-specific process is learned hands-on with the trainer.

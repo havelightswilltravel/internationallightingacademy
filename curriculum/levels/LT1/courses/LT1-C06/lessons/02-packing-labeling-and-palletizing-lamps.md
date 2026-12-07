@@ -66,7 +66,9 @@ Recycling is part of the job plan, not something you figure out at the end of th
 ## Palletizing in the Shop
 
 > **Our rule:** **All recycling must be palletized, covered and stable.** The recycling vendor handles the
-> rest.
+> rest. Each office handles recycling a little differently (where pallets are kept, how they are covered,
+> separated and banded), so your trainer shows you your office's process hands-on. The steps below are the
+> general practice.
 
 Building a good pallet:
 

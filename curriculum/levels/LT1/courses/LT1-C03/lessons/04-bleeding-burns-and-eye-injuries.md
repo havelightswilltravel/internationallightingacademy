@@ -37,9 +37,9 @@ self-tapping screws, utility knives. Most cuts are minor. A few are not.
 5. Have the person **lie down** and keep them warm. Heavy blood loss can cause shock: pale, cool, clammy
    skin, a fast weak pulse, confusion.
 
-> **Tip:** If your kit has a **tourniquet**, it is for life-threatening bleeding from an arm or leg that
-> direct pressure cannot control, and only for people trained to use one. Ask your supervisor whether
-> tourniquet training is part of your CPR/first-aid certification.
+> **Our rule:** Tourniquets are **not carried on our trucks.** For life-threatening bleeding, **call 911
+> and keep firm, direct pressure** on the wound, adding gauze on top, until EMS takes over. If you are
+> ever unsure whether bleeding is serious, treat it as serious and call.
 
 ### Objects in a Wound
 

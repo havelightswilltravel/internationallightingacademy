@@ -96,8 +96,7 @@ dock, parking lot over a walkway) is still out, you are not ready to tap Finish 
 ## Key Takeaways
 
 - Most jobs require a signature: collect it last, because it is a snapshot of the report.
-- No signature needed per the work order or our procedure: finish without one.
-- Required but cannot be obtained: No Customer Signature, with the reason in the internal notes.
+- No signature needed per the work order or our procedure: finish without one. Required but not obtainable: No Customer Signature, with the reason in the internal notes.
 - Sales opportunities: leave a clear note; your supervisor flags the work order for sales.
 - "Complete?" means this visit's assigned work. Done but more needed: Yes, Finish with note, right flag.
 - Not done: No, the right flag and a note dispatch can act on. NTE Exceeded: stop and flag first.

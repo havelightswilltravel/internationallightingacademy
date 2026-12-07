@@ -9,10 +9,13 @@ description: >-
   practice the broken-lamp cleanup, learn to identify suspect PCB ballasts (no "No PCBs" label, unreadable,
   pre-1979) and DEHP ballasts, and keep every removed magnetic ballast recycled, separated and counted, with
   leaking ballasts treated as a stop-work condition. The course closes with batteries (including lithium),
-  drivers, breakers, failed extension cords and the end-of-day clean-out.
+  drivers, breakers, failed extension cords and the end-of-day clean-out. Recycling is handled differently
+  in each office: this course teaches the general rules, and you learn your office's process hands-on as you
+  work with your trainer.
 objectives:
 - Identify which lamps contain mercury and explain why our company recycles all lamps and never crushes them
 - Pack, label, date, count and secure spent lamps, and build a palletized, covered and stable recycling load
+- Follow the general recycling rules everywhere and learn your office's specific recycling process hands-on with your trainer
 - Clean up a broken mercury lamp following EPA guidance and our procedure, and know when to stop and call
 - Identify non-PCB, suspect PCB and leaking ballasts from labels, age and condition
 - Keep every removed magnetic ballast separate from suspect PCB ballasts, counted on the work order and recycled
@@ -134,12 +137,13 @@ quiz:
     q: You are bringing a day's lamp boxes and ballast containers into the shop. How must they be stored for pickup?
     choices:
     - Stacked on the floor near the door, uncovered, so the vendor can count them
-    - Palletized, covered and stable, with types kept together and labels facing out
+    - Palletized, covered and stable, with types kept together, following your office's process
     - Left on the truck until the vendor arrives
     - Stacked as high as possible to save floor space
     answer: 1
     explanation: >-
-      All recycling must be palletized, covered and stable. The recycling vendor handles the rest.
+      All recycling must be palletized, covered and stable, in every office. The details (where pallets go,
+      how they are covered and separated) vary by office, and you learn them hands-on with your trainer.
     ref: Our company policy
   - id: LT1-C06-Q09
     type: multi

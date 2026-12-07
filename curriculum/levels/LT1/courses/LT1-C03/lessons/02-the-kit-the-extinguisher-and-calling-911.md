@@ -32,11 +32,13 @@ A typical kit of this size holds:
 | Burn dressing or burn gel | Minor burns, after cooling |
 | Eye pads and eyewash (small bottle) | Covering an injured eye; rinsing a speck of dust |
 | Cold pack | Sprains, bruises |
-| Scissors | Cutting tape, dressings or clothing |
 | Breathing barrier | For use by those certified in CPR |
 | Emergency blanket | Keeping someone warm or shaded |
 
 Contents vary by supplier. What matters is that **you know what is in your kit, and it is complete.**
+
+> **Our rule:** Our vehicle kits do **not** carry sharps or a tourniquet. For heavy bleeding, you use
+> firm direct pressure with gauze or a trauma pad and call 911 (Lesson 4).
 
 ### Check It and Restock It
 

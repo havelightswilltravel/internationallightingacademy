@@ -40,7 +40,7 @@ Lithium batteries can short-circuit, overheat and catch fire, even when they see
 
 | Item | Where it goes |
 |---|---|
-| Removed **breakers** | The shop's **breaker recycling bin** |
+| Removed **breakers** | Recycled, never the trash; your trainer shows you where your office collects them (many shops keep a breaker bin) |
 | Failed **extension cords** | **Both ends cut off** and the **wire recycled** (scrap copper). Cords are never repaired. |
 | **Electronic ballasts, LED drivers** | Never the trash; ask your supervisor for our recycling container |
 | **LED lamps and old LED fixtures** | Often recycled as electronic waste; follow company and state rules and ask your supervisor |
@@ -51,7 +51,8 @@ Why cut both ends off a cord? So no one can pick it out of a bin and use it agai
 (ladders, tools, chargers, lifts, PPE) is **red-tagged** and removed from service, not thrown in a recycling bin.
 
 > **Our rule:** Everything above goes back to the shop and onto a **palletized, covered and stable** load, the same
-> as lamps and ballasts. The recycling vendor handles the rest.
+> as lamps and ballasts. The recycling vendor handles the rest. Which bin or pallet each item goes to differs
+> by office; you learn your office's process hands-on with your trainer.
 
 ## End of the Day
 
@@ -67,6 +68,7 @@ Why cut both ends off a cord? So no one can pick it out of a bin and use it agai
 ## Key Takeaways
 - Emergency batteries, packs and drivers never go in the trash; recycle them and record chemistry and weight on the work order.
 - Protect lithium battery terminals; set damaged, swollen or hot lithium batteries aside on a non-combustible surface and call your supervisor.
-- Breakers go in the breaker recycling bin; failed cords get both ends cut off and the wire recycled.
+- Breakers are recycled the way your office collects them; failed cords get both ends cut off and the wire recycled.
+- The general rules apply everywhere; each office's specific process is learned hands-on with your trainer.
 - Other failed equipment is red-tagged and removed from service.
 - When you do not know where something goes, ask your supervisor; never the dumpster.

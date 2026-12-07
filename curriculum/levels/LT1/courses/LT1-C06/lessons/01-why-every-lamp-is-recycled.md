@@ -61,6 +61,9 @@ to guess on the job:
 >   **counted** on the work order.
 > - **All recycling is palletized, covered and stable.** The recycling vendor handles the rest.
 > - **Failed extension cords:** both ends cut off and the wire recycled.
+> - **Each office handles recycling differently.** These general rules (and the universal waste rules
+>   above) apply everywhere. Where the bins and pallets are, how your office separates and covers loads,
+>   and how pickups are arranged are learned **hands-on as you work with your trainer.**
 
 Why "all lamps"? Because you cannot reliably tell a low-mercury lamp from a regular one in a dark ceiling,
 because some states require it anyway, and because one simple rule is easy to follow every time. If you are
@@ -74,7 +77,7 @@ ask your supervisor; do not throw it away.
 | 1 | In the fixture | Remove it whole (the Lockout/Tagout & Safe Relamping course covers how) |
 | 2 | On the job | Put it straight into a lamp box or recycler container, intact |
 | 3 | On the truck | Box closed, labeled and secured so it cannot slide or be crushed |
-| 4 | In the shop | Box counted and stacked on a pallet; pallet covered and stable |
+| 4 | In the shop | Box counted and stacked on a pallet; pallet covered and stable (your trainer shows you your office's setup) |
 | 5 | Pickup | The recycling vendor picks up, handles the shipping paperwork and recycles |
 
 Your job is steps 1 to 4, done right every time. Lessons 2 and 3 cover lamps; Lessons 4 and 5 cover
@@ -85,4 +88,5 @@ ballasts; Lesson 6 covers batteries, cords and everything else.
 - Federal universal waste rules require intact lamps in closed, labeled, dated containers, shipped within a year; many states are stricter.
 - Our company recycles all lamps, never crushes them, and recycles every removed magnetic ballast, counted and kept separate from suspect PCB ballasts.
 - All recycling is palletized, covered and stable; the recycling vendor handles the rest.
+- Each office handles recycling differently; learn your office's process hands-on with your trainer.
 - When you are not sure where something goes, ask your supervisor; never put it in the dumpster.
