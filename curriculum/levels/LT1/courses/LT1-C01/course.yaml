@@ -360,17 +360,19 @@ quiz:
   - id: LT1-C01-Q21
     type: single
     q: >-
-      Midshift, your count shows the crew will run out of connectors about two hours into tomorrow's shift.
-      What should you do?
+      Midshift on a service day, your count shows you will run out of connectors on this job about an
+      hour before you finish. You have two other calls on today's schedule that need no connectors. What
+      should you do?
     choices:
-    - Wait until you run out, then call
-    - Tell your lead and call your supervisor today so material can be sent before it runs out
-    - Use whatever connectors are in the truck without asking
-    - Skip connectors on some fixtures
-    answer: 1
+    - Keep working until you run out, then call the shop for a same-day run
+    - Call your supervisor now and ask for connectors to be brought out right away
+    - Tell your lead, shift to the other calls when you run short, note what is needed, and pick up connectors from the shop or supply house tomorrow
+    - Skip connectors on the last few fixtures so you can finish
+    answer: 2
     explanation: >-
-      Call for material before it runs out. The earlier the call, the less likely the crew is to stand
-      idle.
+      Our rule: a same-day parts run is only for when the crew would be at a standstill with no other
+      work to shift to, or when the parts let you finish the job today, and then you call well ahead.
+      Here you have other work, so shift to it and get the parts tomorrow.
     ref: LT1-C01 Lesson 6
   - id: LT1-C01-Q22
     type: multi

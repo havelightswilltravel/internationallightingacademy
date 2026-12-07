@@ -103,8 +103,8 @@ People waiting on material.
 
 - Kits are on a pallet at the far end of the building. **Fix:** stage fixtures and kits on carts near
   the work before the shift starts.
-- Connectors run out halfway through. **Fix:** count at the start, track as you go, and **call for
-  material before it runs out**, not after.
+- Connectors run out halfway through. **Fix:** count at the start and track as you go, so you know
+  **before** you run out, and follow our rule for parts (below).
 - The recycle box overflows and work stops while someone builds a new one. **Fix:** always have the
   next empty box built and waiting.
 
@@ -116,8 +116,16 @@ People waiting on material.
   site's permission), and stage material.
 - **The ground person pre-assembles kits.** Open cartons, remove packaging, install connectors or
   pre-fit parts that the instructions allow on the ground, and hand up a kit that is ready to go.
-- **Call for material before it runs out.** If the count shows you will be short tomorrow, call your
-  supervisor today. Midshift is better than end of shift; end of shift is far better than tomorrow.
+- **Know before you run short, then decide about parts using our rule.**
+
+> **Our rule: same-day parts runs.** Ask for parts to be brought out the same day only when:
+> - the crew would be at a **standstill**, with no other work it can shift to, or
+> - getting the material out today means the crew **can finish the job today**.
+>
+> In either case, call your supervisor **well ahead** of running out, not when the last one is used.
+> If you have other work you can shift to, **shift to it.** Finish your day, write down what is
+> needed, and pick the parts up from the shop or supply house the next day. A same-day run costs
+> someone else's time and a vehicle; shifting to other work costs nothing.
 - **Think about the end of the shift early.** Start boxing recycle and cleaning up the finished area
   before the last fixture, so the crew is not standing around while one person cleans.
 - **Keep the truck organized.** A five-minute search for a part, done ten times a day, is almost an
@@ -163,7 +171,8 @@ Or, if none of that works, telling the supervisor early so the schedule can be a
 ## Key Takeaways
 - Once a task starts, always think about the next step and the next seven steps: forecasting is key.
 - There should never be an idle body on the job; forecast so every bit of manpower is used.
-- Remove labor, equipment and material bottlenecks: stage ahead, prep the next area while the lift moves, pre-assemble kits, call for material before it runs out.
+- Remove labor, equipment and material bottlenecks: stage ahead, prep the next area while the lift moves, pre-assemble kits, and track counts so you know early when you will run short.
+- Same-day parts only when the crew would be at a standstill or the parts let you finish today; then call well ahead. Otherwise shift to other work and get parts tomorrow.
 - Constantly adjust the forecast when anything changes, and share it with the crew.
 - Every change in the plan is a change in the hazards; re-check them.
 - Forecasting happens in your head while your hands work safely; never rush or skip steps to keep up.

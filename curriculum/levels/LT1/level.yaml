@@ -104,7 +104,9 @@ skills:
   - >-
     Identifies at least one labor, equipment or material bottleneck and removes it or reports it to the
     lead
-  - Tracks material counts and calls for material before it runs out
+  - >-
+    Tracks material counts, knows early when they will run short, and asks for same-day parts only when
+    the crew would be at a standstill or the parts let them finish today (otherwise shifts to other work)
   - Asks specific, well-timed questions, including questions that verify what they think they know
   - >-
     Steps back at least twice during the task to check safety, quality, pace and flow, and corrects course

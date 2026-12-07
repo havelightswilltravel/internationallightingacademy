@@ -143,7 +143,7 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
   let flags = [], reviewed = {}, names = {}, dbState = 'loading';
   const cache = {};
   const lessonIndex = []; // flat order of lessons for prev/next
-  const hashOf = (lid) => { const [c, f] = lid.split('/'); return c + '-L' + f.slice(0, 2); };
+  const hashOf = (lid) => { if (lid.startsWith('QUIZ:')) return lid.slice(5) + '-QUIZ'; const [c, f] = lid.split('/'); return c + '-L' + f.slice(0, 2); };
   const revKey = (lid) => lid.replace('/', '~');
 
   function inl(t) {
@@ -215,14 +215,14 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
     }).join('');
     const mgr = P.levels.find((l) => l.code === 'MGR');
     let html = '<div class="eyebrow">Two years · five levels</div><h2 class="title">Program overview</h2>' +
-      '<p>Every course in order, with its hours. Open a course from the list to read its lessons and quiz. Flag anything that concerns you, and mark each lesson reviewed as you go. Courses marked <span class="pill being">Being written</span> or <span class="pill tobe">To be written</span> are not ready for review yet.</p>' +
+      '<p>Every course in order, with its hours. Open a course from the list to read its lessons. Each course’s quiz (with answers) comes right after its last lesson, or click the number in the Quiz column. Flag anything that concerns you, and mark each lesson reviewed as you go. Courses marked <span class="pill being">Being written</span> or <span class="pill tobe">To be written</span> are not ready for review yet.</p>' +
       '<div class="tbl"><table><thead><tr><th>Level</th><th>Year</th><th class="num">Months</th><th class="num">Courses</th><th class="num">Course hours</th><th class="num">Hours / week</th><th class="num">Field hours</th><th class="num">Hands-on skills</th><th class="num">Lessons reviewed</th></tr></thead><tbody>' + rows +
       '<tr class="total"><td>Total</td><td></td><td class="num">' + T.m + '</td><td class="num">' + T.c + '</td><td class="num">' + hrs(T.h) + '</td><td class="num">' + (T.h / (T.m * 4.33)).toFixed(1) + '</td><td class="num">' + T.o.toLocaleString() + '</td><td class="num">' + T.s + '</td><td class="num">' + T.r + ' / ' + T.l + '</td></tr></tbody></table></div>';
     if (mgr) html += '<p class="hint">Manager Module (staff only, not part of the 2-year track): ' + mgr.courses.length + ' courses, ' + hrs(mgr.courses.reduce((a, c) => a + c.hours, 0)) + ' hours.</p>';
     html += P.levels.map((L) => '<div class="lvl-head"><h3>' + esc(L.code === 'MGR' ? 'Manager Module' : L.code + ' · ' + L.title) + '</h3><span class="hint">' + esc(L.year) + ' · ' + hrs(L.courses.reduce((a, c) => a + c.hours, 0)) + ' h</span></div>' +
       '<div class="tbl"><table><thead><tr><th>Code</th><th>Course</th><th class="num">Hours</th><th class="num">Lessons</th><th class="num">Quiz</th><th>Status</th><th class="num">Reviewed</th></tr></thead><tbody>' +
       L.courses.map((c) => { const p = courseProg(c), f = flags.filter((x) => x.course === c.code && x.status !== 'resolved').length;
-        return '<tr><td class="code">' + c.code + '</td><td><a href="#' + c.code + '">' + esc(c.title) + '</a>' + (f ? ' <span class="pill tobe">' + f + ' open flag' + (f > 1 ? 's' : '') + '</span>' : '') + '</td><td class="num">' + hrs(c.hours) + '</td><td class="num">' + c.lessons.length + '</td><td class="num">' + c.questions + '</td><td>' + statusPill(c.status) + '</td><td class="num">' + (p.of ? p.n + '/' + p.of : '') + '</td></tr>'; }).join('') +
+        return '<tr><td class="code">' + c.code + '</td><td><a href="#' + c.code + '">' + esc(c.title) + '</a>' + (f ? ' <span class="pill tobe">' + f + ' open flag' + (f > 1 ? 's' : '') + '</span>' : '') + '</td><td class="num">' + hrs(c.hours) + '</td><td class="num">' + c.lessons.length + '</td><td class="num">' + (c.questions ? '<a href="#' + c.code + '-QUIZ">' + c.questions + '</a>' : '0') + '</td><td>' + statusPill(c.status) + '</td><td class="num">' + (p.of ? p.n + '/' + p.of : '') + '</td></tr>'; }).join('') +
       '</tbody></table></div>').join('');
     return html;
   }
@@ -262,14 +262,28 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
       const f = openFlags(l.id);
       return '<li><a href="#' + hashOf(l.id) + '"><span class="code">' + String(l.n).padStart(2, '0') + '</span><span>' + esc(l.title) + (f ? ' <span class="pill tobe">' + f + ' flag' + (f > 1 ? 's' : '') + '</span>' : '') + '</span><span class="hint">' + (reviewed[revKey(l.id)] ? '<span class="check">✓</span> ' : '') + (l.minutes || '') + ' min</span></a></li>';
     }).join('') + '</ul>' : '<div class="empty">This course is still being written.</div>');
-    html += '<h3 style="font:700 22px var(--display);margin:24px 0 0">Quiz with answers</h3>' + (c.quiz.length ? '<div class="quiz">' + c.quiz.map((q) => {
+    html += '<h3 style="font:700 22px var(--display);margin:24px 0 0">Quiz</h3>' + (c.quiz.length ? '<ul class="lessons"><li><a href="#' + code + '-QUIZ"><span class="code">Q</span><span>Quiz with answers: ' + c.quiz.length + ' questions' + (c.perAttempt ? ' (' + c.perAttempt + ' per attempt)' : '') + (openFlags(code) ? '' : '') + '</span><span class="hint">Open →</span></a></li></ul>' : '<div class="empty">No quiz yet.</div>');
+    html += '<h3 style="font:700 22px var(--display);margin:24px 0 0">Flags on the whole course</h3>' + flagBlock(code, code, c.title);
+    return html;
+  }
+
+
+  async function quizPage(h) {
+    const code = h.replace(/-QUIZ$/, '');
+    const c = await course(code);
+    const i = lessonIndex.indexOf('QUIZ:' + code), prev = lessonIndex[i - 1], next = lessonIndex[i + 1];
+    const titleOf = (id) => { if (id.startsWith('QUIZ:')) return id.slice(5) + ' · Quiz'; for (const L of P.levels) for (const cc of L.courses) for (const ll of cc.lessons) if (ll.id === id) return cc.code + ' · ' + ll.title; return id; };
+    let html = banner() + '<div class="eyebrow"><a href="#' + code + '">' + code + ' · ' + esc(c.title) + '</a> · Quiz</div><h2 class="title">Quiz with answers</h2>' +
+      '<div class="meta"><span>' + c.quiz.length + ' questions in the bank</span>' + (c.perAttempt ? '<span>' + c.perAttempt + ' drawn at random per attempt</span>' : '') + '<span>80% to pass</span></div>' +
+      '<p class="hint">Correct answers are marked ✓. Use “Flag a concern” under any question that is wrong, unclear or tests the wrong thing.</p>';
+    html += (c.quiz.length ? '<div class="quiz">' + c.quiz.map((q) => {
       const ans = Array.isArray(q.answer) ? q.answer : [q.answer];
       const t = code + ':' + q.id;
       return '<div class="qq"><div class="code">' + esc(q.id) + (q.type === 'multi' ? ' · select all' : '') + '</div><div>' + esc(q.q) + '</div><ol type="A">' +
         q.choices.map((ch, i) => '<li class="' + (ans.includes(i) ? 'right' : '') + '">' + esc(ch) + (ans.includes(i) ? ' ✓' : '') + '</li>').join('') + '</ol>' +
         '<div class="ex">' + esc(q.explanation) + (q.ref ? ' <span class="code">(' + esc(q.ref) + ')</span>' : '') + '</div>' + flagBlock(t, code, q.id) + '</div>';
     }).join('') + '</div>' : '<div class="empty">No quiz yet.</div>');
-    html += '<h3 style="font:700 22px var(--display);margin:24px 0 0">Flags on the whole course</h3>' + flagBlock(code, code, c.title);
+    html += '<div class="nav2">' + (prev ? '<a href="#' + hashOf(prev) + '">← ' + esc(titleOf(prev)) + '</a>' : '<span></span>') + (next ? '<a href="#' + hashOf(next) + '" style="text-align:right">' + esc(titleOf(next)) + ' →</a>' : '') + '</div>';
     return html;
   }
 
@@ -280,7 +294,7 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
     if (!l) return '<div class="empty">Lesson not found.</div>';
     const i = lessonIndex.indexOf(l.id), prev = lessonIndex[i - 1], next = lessonIndex[i + 1];
     const done = !!reviewed[revKey(l.id)];
-    const titleOf = (id) => { for (const L of P.levels) for (const cc of L.courses) for (const ll of cc.lessons) if (ll.id === id) return cc.code + ' · ' + ll.title; return id; };
+    const titleOf = (id) => { if (id.startsWith('QUIZ:')) return id.slice(5) + ' · Quiz (' + (P.levels.flatMap((L) => L.courses).find((cc) => cc.code === id.slice(5)) || {}).questions + ' questions)'; for (const L of P.levels) for (const cc of L.courses) for (const ll of cc.lessons) if (ll.id === id) return cc.code + ' · ' + ll.title; return id; };
     return banner() + '<div class="eyebrow"><a href="#' + c.code + '">' + c.code + ' · ' + esc(c.title) + '</a> · Lesson ' + l.n + ' of ' + c.lessons.length + '</div>' +
       '<h2 class="title">' + esc(l.title) + '</h2><div class="meta"><span>' + (l.minutes || '?') + ' minutes</span>' + (done ? '<span class="pill ok">Reviewed</span>' : '') + '</div>' +
       (l.video ? '<div class="video"><b>Video:</b> ' + esc(l.video) + '</div>' : '') +
@@ -294,7 +308,7 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
   function flagsPage() {
     const list = flags.filter((f) => flagFilter === 'all' || (flagFilter === 'open' ? f.status !== 'resolved' : f.status === 'resolved'))
       .sort((a, b) => (b.at || '').localeCompare(a.at || ''));
-    const link = (f) => f.target.includes('/') ? '#' + hashOf(f.target) : '#' + f.course;
+    const link = (f) => f.target.includes('/') ? '#' + hashOf(f.target) : f.target.includes(':') ? '#' + f.course + '-QUIZ' : '#' + f.course;
     return banner() + '<div class="eyebrow">Everything flagged so far</div><h2 class="title">Flags</h2>' +
       '<div class="filters">' + ['open', 'resolved', 'all'].map((k) => '<button class="tab" data-act="filter" data-k="' + k + '"' + (flagFilter === k ? ' aria-current="page"' : '') + '>' + k[0].toUpperCase() + k.slice(1) + '</button>').join('') + '</div>' +
       (list.length ? '<div class="flags">' + list.map((f) => '<div><div class="hint"><a href="' + link(f) + '">' + esc(f.course) + ' · ' + esc(f.title || '') + '</a></div>' + flagCard(f) + '</div>').join('') + '</div>' :
@@ -313,6 +327,7 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
       if (h === 'overview') v.innerHTML = overview();
       else if (h === 'flags-list') v.innerHTML = flagsPage();
       else if (/-L\d\d$/.test(h)) v.innerHTML = await lessonPage(h);
+      else if (/-QUIZ$/.test(h)) v.innerHTML = await quizPage(h);
       else if (/^(LT\d|MGR)-C\d\d$/.test(h)) v.innerHTML = await coursePage(h);
       else v.innerHTML = overview();
     } catch (e) { v.innerHTML = '<div class="empty">Couldn’t load this page. Check your connection and reload.</div>'; }
@@ -367,7 +382,7 @@ tr.total td { font-weight: 600; border-top: 2px solid var(--ink) }
   function rerender() { clearTimeout(rt); rt = setTimeout(() => { if (!document.querySelector('.flagform')) render(); }, 150); }
 
   fetch('data/program.json').then((r) => r.json()).then((p) => {
-    P = p; P.levels.forEach((L) => L.courses.forEach((c) => c.lessons.forEach((l) => lessonIndex.push(l.id))));
+    P = p; P.levels.forEach((L) => L.courses.forEach((c) => { c.lessons.forEach((l) => lessonIndex.push(l.id)); if (c.questions) lessonIndex.push('QUIZ:' + c.code); }));
     route();
   }).catch(() => { $('#view').innerHTML = '<div class="empty">Couldn’t load the program. Reload the page.</div>'; });
 

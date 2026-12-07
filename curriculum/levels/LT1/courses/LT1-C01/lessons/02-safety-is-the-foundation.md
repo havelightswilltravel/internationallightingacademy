@@ -237,25 +237,39 @@ pressure to finish.
 
 ## The Firm-Grasp Checklist
 
-Answer each line honestly. "Yes" means **every time, without being reminded.**
+This is a self-check you go over **with your trainer**, not a form you fill in alone and forget.
+"Yes" means **every time, without being reminded.**
 
-- I check myself for fitness for duty before every shift.
-- I do a vehicle walk-around and secure the load before I drive.
-- I scan every job for hazards before I start and name the controls.
-- I wear and inspect the PPE the task needs.
-- I barricade my work area in public spaces.
-- I inspect, choose and set up the right ladder, and climb with three points of contact.
-- I do not operate a lift I am not authorized and familiarized on, and I inspect it first.
-- I lock out with my own lock and tag and verify live-dead-live before touching conductors.
-- I check for emergency packs, other circuits and stored energy in fixtures.
-- I handle lamps and ballasts by the recycling and PCB rules.
-- I look before I reach above ceilings and leave biological hazards alone.
-- I report every injury, near miss and damage immediately.
-- I stop work when something is unsafe or I am not trained for it.
+| # | Safety habit | Yes | Usually | Not yet |
+|---|---|---|---|---|
+| 1 | I check myself for fitness for duty before every shift. | | | |
+| 2 | I do a vehicle walk-around and secure the load before I drive. | | | |
+| 3 | I scan every job for hazards before I start and name the controls. | | | |
+| 4 | I wear and inspect the PPE the task needs. | | | |
+| 5 | I barricade my work area in public spaces. | | | |
+| 6 | I inspect, choose and set up the right ladder, and climb with three points of contact. | | | |
+| 7 | I do not operate a lift I am not authorized and familiarized on, and I inspect it first. | | | |
+| 8 | I lock out with my own lock and tag and verify live-dead-live before touching conductors. | | | |
+| 9 | I check for emergency packs, other circuits and stored energy in fixtures. | | | |
+| 10 | I handle lamps and ballasts by the recycling and PCB rules. | | | |
+| 11 | I look before I reach above ceilings and leave biological hazards alone. | | | |
+| 12 | I report every injury, near miss and damage immediately. | | | |
+| 13 | I stop work when something is unsafe or I am not trained for it. | | | |
 
-Some lines will be "not yet" in your first weeks, and that is expected. Mark them, and come back to this
-checklist as you finish each safety course. Anything still "no" or "usually" is what you work on first.
-Tell your trainer which lines they are. A good trainer will be glad you said so.
+### How you use it
+
+1. **Now, at the end of this lesson:** print this page or copy the 13 lines into your notebook, and mark
+   each one Yes, Usually or Not yet. In your first weeks, most will be "Not yet." That is expected:
+   you have not taken those safety courses yet.
+2. **In your first week:** go over it with your trainer. Your trainer adds anything they have seen
+   on the job, then picks the "Not yet" and "Usually" lines you will work on first.
+3. **As you finish each safety course:** mark the lines that course covered again.
+4. **At the end of your first month, and again before your first promotion review:** go through it
+   with your trainer on a real job. Your trainer watches for each habit and initials the lines that
+   are a true "Yes."
+
+Any line that is not "Yes" is a coaching item, not a mark against you. These same habits are rated
+on your hands-on skill sign-offs, so getting them to "Yes" early is also how you get to 3s and 4s.
 
 ## Key Takeaways
 - Safety is the foundation of everything in the program; you cannot progress until it is automatic.
@@ -263,4 +277,4 @@ Tell your trainer which lines they are. A good trainer will be glad you said so.
 - Choose, inspect and set up ladders and lifts correctly, barricade below and protect the public.
 - Recycle all lamps, treat unlabeled ballasts as PCB, and stop for leaks, asbestos and biological hazards.
 - Report injuries, near misses and damage immediately, and use stop-work whenever something is unsafe.
-- Use the firm-grasp checklist and tell your trainer about any line you cannot say "yes" to.
+- Mark the Firm-Grasp Checklist now, go over it with your trainer in week one, and re-check it after each safety course, at one month and before your first promotion review.
