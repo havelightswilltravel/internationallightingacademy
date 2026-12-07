@@ -7,12 +7,13 @@
     <% if (payRate != null) { %> · Pay rate: <strong><%= money(payRate) %>/hr</strong><% } %>
     · Working on: <strong><%= working ? working.code + ' — ' + working.title : 'Program complete' %></strong>
     <% if (pace) { %>· Pace: <span class="pill <%= { ahead: 'ok', ready: 'ok', 'on-track': 'info', behind: 'warn', overdue: 'bad' }[pace.status] || '' %>"><%= pace.label %></span><% } %>
-    · <a href="/transcript/<%= tech.id %>">Transcript</a> · <a href="/team/<%= tech.id %>/matrix">Skills Matrix</a></p>
+    · <a href="/transcript/<%= tech.id %>">Transcript</a> · <a href="/team/<%= tech.id %>/matrix">Skills Matrix</a> · <a href="/team/<%= tech.id %>/review">Annual skills review</a></p>
   <% if (pace && pace.status !== 'unknown') { %>
   <p class="small muted">In <%= working.code %> since <%= fmtDate(pace.startDate.toISOString()) %>: <%= pace.monthsIn %> of a typical <%= pace.months %> months. Expected about <%= pace.expectedPercent %>% complete by now; actual <%= pace.actualPercent %>%. Target finish: <%= fmtDate(pace.dueDate.toISOString()) %>.</p>
   <% } else if (pace) { %><p class="small muted">Pace unavailable: add a hire date on the Users page.</p><% } %>
 </section>
 
+<% var profNames = { 1: 'Seen it', 2: 'Understands it', 3: 'Performs it', 4: 'Can teach it' }; %>
 <% if (viewLevel && lp) { %>
 <section class="card">
   <div class="row-between">
@@ -35,11 +36,11 @@
 <section class="card">
   <h2>Hands-on skills</h2>
   <table class="table">
-    <tr><th>Skill</th><th>Status</th><th>Last assessed</th><th></th></tr>
+    <tr><th>Skill</th><th>Proficiency</th><th>Last assessed</th><th></th></tr>
     <% lp.skills.forEach(function (s) { %>
     <tr>
       <td><strong><%= s.code %></strong> <%= s.title %> <% if (s.critical) { %><span title="Critical safety skill">⚠</span><% } %></td>
-      <td><span class="pill <%= s.status === 'pass' ? 'ok' : s.status === 'fail' ? 'bad' : '' %>"><%= s.status %></span></td>
+      <td><span class="pill <%= s.proficiency === 4 ? 'ok' : s.proficiency === 3 ? 'info' : s.proficiency ? 'warn' : '' %>"><%= s.proficiency ? s.proficiency + ' · ' + profNames[s.proficiency] : 'Not rated' %></span></td>
       <td class="small"><%= s.assessed_at ? fmtDate(s.assessed_at) + ' · ' + s.evaluator_name : '—' %></td>
       <td><a class="btn small" href="/team/<%= tech.id %>/skills/<%= s.code %>"><%= s.status === 'pass' ? 'View / reassess' : 'Assess' %></a></td>
     </tr>

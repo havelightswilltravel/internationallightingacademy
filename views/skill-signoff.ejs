@@ -9,17 +9,23 @@
   <form method="post" action="/team/<%= tech.id %>/skills/<%= skill.code %>" class="signoff">
     <input type="hidden" name="_csrf" value="<%= csrf %>">
     <h2>Performance criteria</h2>
-    <p class="muted small">Observe <strong><%= tech.name %></strong> performing the task. Check each criterion only if it was demonstrated correctly. A pass requires every criterion.</p>
+    <p class="muted small">Observe <strong><%= tech.name %></strong> performing the task. Check each step only if it was demonstrated correctly. A rating of 3 or 4 requires every step.</p>
     <% criteria.forEach(function (c, i) { %>
     <label class="choice"><input type="checkbox" name="met" value="<%= i %>"> <span><%= c %></span></label>
     <% }) %>
     <% if (skill.critical) { %>
     <label class="choice warn"><input type="checkbox" name="safety_deviation" value="1"> <span>A safety deviation was observed (automatic fail for critical skills)</span></label>
     <% } %>
-    <label>Notes / coaching feedback <textarea name="notes" rows="3" placeholder="Required if not passed"></textarea></label>
+    <h2>Current proficiency</h2>
+    <div class="proficiency">
+      <% [4, 3, 2, 1].forEach(function (n) { %>
+      <label class="choice prof-<%= n %>"><input type="radio" name="proficiency" value="<%= n %>" required> <span><strong><%= n %> · <%= scale[n].name %></strong><br><span class="small muted"><%= scale[n].meaning %></span></span></label>
+      <% }) %>
+    </div>
+    <p class="small muted">3 is a pass for promotion. Supervisors look for mostly 4s.</p>
+    <label>Notes / coaching feedback <textarea name="notes" rows="3" placeholder="Required for a 1 or 2: what to practice next"></textarea></label>
     <div class="row">
-      <button class="btn primary" name="result" value="pass">Record PASS</button>
-      <button class="btn" name="result" value="fail">Record NOT YET</button>
+      <button class="btn primary">Record rating</button>
     </div>
     <p class="small muted">By signing off you confirm you personally observed this demonstration. Your name and the date are recorded.</p>
   </form>
@@ -28,7 +34,7 @@
 <section class="card">
   <h2>Assessment history</h2>
   <table class="table">
-    <% history.forEach(function (h) { %><tr><td><%= fmtDate(h.assessed_at) %></td><td><span class="pill <%= h.result === 'pass' ? 'ok' : 'bad' %>"><%= h.result %></span></td><td><%= h.evaluator %></td><td class="small"><%= h.notes %></td></tr><% }) %>
+    <% history.forEach(function (h) { %><tr><td><%= fmtDate(h.assessed_at) %></td><td><span class="pill <%= h.result === 'pass' ? 'ok' : 'bad' %>"><%= h.proficiency ? h.proficiency + ' · ' + scale[h.proficiency].name : h.result %></span></td><td><%= h.evaluator %></td><td class="small"><%= h.notes %></td></tr><% }) %>
   </table>
 </section>
 <% } %>

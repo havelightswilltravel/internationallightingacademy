@@ -152,6 +152,7 @@ CREATE TABLE IF NOT EXISTS skill_signoffs (
   result TEXT NOT NULL,                            -- pass | fail
   criteria_json TEXT NOT NULL DEFAULT '[]',        -- [true,false,...] per criterion
   notes TEXT,
+  proficiency INTEGER,                             -- 1 seen it · 2 understands it · 3 performs it · 4 can teach it
   assessed_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 CREATE INDEX IF NOT EXISTS skill_signoffs_user ON skill_signoffs(user_id, skill_code);
@@ -280,6 +281,21 @@ CREATE TABLE IF NOT EXISTS candidates (
 );
 CREATE INDEX IF NOT EXISTS candidates_org ON candidates(org_id, status);
 
+-- Annual performance review: the skills section, saved with a snapshot of every rating at the time.
+CREATE TABLE IF NOT EXISTS skill_reviews (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id INTEGER NOT NULL REFERENCES users(id),
+  reviewer_id INTEGER NOT NULL REFERENCES users(id),
+  review_year INTEGER NOT NULL,
+  snapshot_json TEXT NOT NULL,
+  strengths TEXT,
+  development TEXT,
+  goals TEXT,
+  comments TEXT,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS skill_reviews_user ON skill_reviews(user_id, review_year);
+
 CREATE TABLE IF NOT EXISTS meta (
   key TEXT PRIMARY KEY,
   value TEXT
@@ -304,6 +320,11 @@ function migrate(d) {
   if (!has('tracks', 'kind')) d.exec("ALTER TABLE tracks ADD COLUMN kind TEXT NOT NULL DEFAULT 'progression'");
   if (!has('tracks', 'audience')) d.exec("ALTER TABLE tracks ADD COLUMN audience TEXT NOT NULL DEFAULT 'technician'");
   if (!has('users', 'disclaimer_version')) d.exec('ALTER TABLE users ADD COLUMN disclaimer_version TEXT');
+  if (!has('skill_signoffs', 'proficiency')) {
+    d.exec('ALTER TABLE skill_signoffs ADD COLUMN proficiency INTEGER');
+    // Sign-offs recorded before the 1-4 scale: a pass met every criterion (3, performs it); a not-yet is 2.
+    d.exec("UPDATE skill_signoffs SET proficiency = CASE result WHEN 'pass' THEN 3 ELSE 2 END WHERE proficiency IS NULL");
+  }
   if (!has('users', 'disclaimer_accepted_at')) d.exec('ALTER TABLE users ADD COLUMN disclaimer_accepted_at TEXT');
 }
 

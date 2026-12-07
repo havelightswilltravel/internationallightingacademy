@@ -205,3 +205,13 @@ pre.answer { white-space: pre-wrap; font: inherit; background: var(--bg); border
 @media print {
   .scorecard textarea, .scorecard input:not([type=checkbox]):not([type=radio]), .scorecard select { border: 0; border-bottom: 1px solid #999; border-radius: 0; }
 }
+
+.proficiency { display: grid; gap: .4rem; margin: .5rem 0; }
+.proficiency .choice { border: 1px solid var(--line); border-radius: var(--radius); padding: .5rem .75rem; }
+.proficiency .choice:has(input:checked) { border-color: var(--accent); background: var(--info-bg); }
+.review-table td.r { text-align: center; width: 2.4rem; }
+.review-table td.r.on { font-weight: 700; background: var(--info-bg); }
+.review-sum { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.sigline { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem; }
+.sigline div { border-top: 1px solid #333; padding-top: .25rem; font-size: .85rem; }
+@media print { .review-table { font-size: .75rem; } .review-table tr { break-inside: avoid; } }

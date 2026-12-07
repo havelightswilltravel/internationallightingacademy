@@ -74,7 +74,7 @@ router.get('/team/:id/skills/:code', staff, (req, res) => {
   if (!skill) return res.status(404).render('error', { title: 'Not found', message: 'Skill not found.' });
   const history = db.all('SELECT s.*, u.name AS evaluator FROM skill_signoffs s JOIN users u ON u.id = s.evaluator_id WHERE s.user_id = ? AND s.skill_code = ? ORDER BY s.assessed_at DESC', tech.id, skill.code);
   res.render('skill-signoff', {
-    title: `Assess: ${skill.title}`, tech, skill, history,
+    title: `Assess: ${skill.title}`, tech, skill, history, scale: progress.PROFICIENCY,
     criteria: JSON.parse(skill.criteria_json), equipment: JSON.parse(skill.equipment_json),
   });
 });
@@ -90,18 +90,57 @@ router.post('/team/:id/skills/:code', staff, (req, res) => {
   const results = criteria.map((_, i) => met.has(i));
   const allMet = results.every(Boolean);
   const safetyDeviation = req.body.safety_deviation === '1';
-  // Pass requires every criterion observed; critical skills also require zero safety deviations.
-  const result = allMet && !(skill.critical && safetyDeviation) && req.body.result === 'pass' ? 'pass' : 'fail';
-  const notes = String(req.body.notes || '').trim();
-  if (result === 'fail' && !notes) {
-    req.flash('error', 'Add notes explaining what the technician needs to work on.');
+  // Proficiency 1-4 (older forms send result=pass|fail: pass means 3, not yet means 2).
+  let chosen = [1, 2, 3, 4].includes(Number(req.body.proficiency)) ? Number(req.body.proficiency) : (req.body.result === 'pass' ? 3 : req.body.result ? 2 : 0);
+  if (!chosen) {
+    req.flash('error', 'Choose a proficiency level.');
     return res.redirect(`/team/${tech.id}/skills/${skill.code}`);
   }
-  db.run('INSERT INTO skill_signoffs (user_id, skill_code, evaluator_id, result, criteria_json, notes) VALUES (?, ?, ?, ?, ?, ?)',
-    tech.id, skill.code, req.user.id, result, JSON.stringify(results), (safetyDeviation ? '[Safety deviation observed] ' : '') + notes);
-  db.audit(req.user, 'skill_assessed', { tech: tech.id, skill: skill.code, result });
-  req.flash(result === 'pass' ? 'success' : 'error', result === 'pass' ? `${skill.title}: PASSED` : `${skill.title}: not yet passed — recorded with notes.`);
+  // A 3 or 4 requires every criterion observed; on a critical skill a safety deviation caps the rating at 2.
+  let capped = '';
+  if (chosen >= progress.PASS_PROFICIENCY && !allMet) { chosen = 2; capped = 'Not every step was checked, so the rating was recorded as 2 (Understands it). '; }
+  if (skill.critical && safetyDeviation && chosen > 2) { chosen = 2; capped = 'A safety deviation on a critical skill caps the rating at 2 (Understands it). '; }
+  const result = chosen >= progress.PASS_PROFICIENCY ? 'pass' : 'fail';
+  const notes = String(req.body.notes || '').trim();
+  if (result === 'fail' && !notes) {
+    req.flash('error', capped + 'Add notes explaining what the technician needs to work on.');
+    return res.redirect(`/team/${tech.id}/skills/${skill.code}`);
+  }
+  db.run('INSERT INTO skill_signoffs (user_id, skill_code, evaluator_id, result, criteria_json, notes, proficiency) VALUES (?, ?, ?, ?, ?, ?, ?)',
+    tech.id, skill.code, req.user.id, result, JSON.stringify(results), (safetyDeviation ? '[Safety deviation observed] ' : '') + notes, chosen);
+  db.audit(req.user, 'skill_assessed', { tech: tech.id, skill: skill.code, result, proficiency: chosen });
+  const name = progress.PROFICIENCY[chosen].name;
+  req.flash(result === 'pass' ? 'success' : 'error', capped + `${skill.title}: ${chosen} (${name})` + (result === 'pass' ? ' — passed.' : ' — not yet passed, recorded with notes.'));
   res.redirect(`/team/${tech.id}?level=${skill.level_code}`);
+});
+
+// ---------- annual performance review: skills section ----------
+router.get('/team/:id/review', staff, (req, res) => {
+  const tech = loadTech(req, res);
+  if (!tech) return;
+  const reviews = db.all(`SELECT r.*, u.name AS reviewer FROM skill_reviews r JOIN users u ON u.id = r.reviewer_id
+    WHERE r.user_id = ? ORDER BY r.created_at DESC`, tech.id);
+  const saved = req.query.saved ? reviews.find((r) => r.id === Number(req.query.saved)) : null;
+  const review = saved ? JSON.parse(saved.snapshot_json) : progress.skillReview(tech);
+  res.render('review', {
+    title: `Annual skills review: ${tech.name}`, tech, review, saved, reviews, scale: progress.PROFICIENCY,
+    working: progress.workingLevel(tech), year: new Date().getFullYear(),
+  });
+});
+
+router.post('/team/:id/review', staff, (req, res) => {
+  const tech = loadTech(req, res);
+  if (!tech) return;
+  if (tech.id === req.user.id) return res.status(403).render('error', { title: 'Not allowed', message: 'You cannot review yourself.' });
+  const year = Number(req.body.year) || new Date().getFullYear();
+  const snapshot = progress.skillReview(tech);
+  snapshot.takenAt = new Date().toISOString();
+  const txt = (k) => String(req.body[k] || '').trim().slice(0, 4000) || null;
+  const r = db.run(`INSERT INTO skill_reviews (user_id, reviewer_id, review_year, snapshot_json, strengths, development, goals, comments)
+    VALUES (?, ?, ?, ?, ?, ?, ?, ?)`, tech.id, req.user.id, year, JSON.stringify(snapshot), txt('strengths'), txt('development'), txt('goals'), txt('comments'));
+  db.audit(req.user, 'skill_review_saved', { tech: tech.id, year });
+  req.flash('success', `${year} skills review saved. Print it for the performance review file.`);
+  res.redirect(`/team/${tech.id}/review?saved=${r.lastInsertRowid}`);
 });
 
 // ---------- OJT hours approvals ----------

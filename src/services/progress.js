@@ -5,6 +5,15 @@ const db = require('../db');
 
 const EXAM_COOLDOWN_HOURS = 24;
 
+// Skill proficiency (from the company's Master Troubleshooting Guide). 3 is a pass; supervisors look for mostly 4s.
+const PROFICIENCY = {
+  1: { name: 'Seen it', short: 'Seen', meaning: 'Has watched it done and knows what it is for, but cannot do it yet.' },
+  2: { name: 'Understands it', short: 'Understands', meaning: 'Can explain the steps and safety controls; does it with step-by-step help from a lead.' },
+  3: { name: 'Performs it', short: 'Performs', meaning: 'Does it alone, safely, meeting every step on the sheet, without help. This is a pass.' },
+  4: { name: 'Can teach it', short: 'Can teach', meaning: 'Does it consistently and can coach and check another technician on it.' },
+};
+const PASS_PROFICIENCY = 3;
+
 // The technician grade ladder (progression tracks only).
 function orderedLevels() {
   return db.all(`SELECT l.*, t.title AS track_title, t.sort AS track_sort FROM levels l JOIN tracks t ON t.code = l.track_code
@@ -65,12 +74,13 @@ function courseProgress(userId, course) {
 }
 
 function latestSignoffs(userId, levelCode) {
-  return db.all(`SELECT s.*, so.result, so.assessed_at, so.notes AS signoff_notes, u.name AS evaluator_name
+  return db.all(`SELECT s.*, so.result, so.proficiency, so.assessed_at, so.notes AS signoff_notes, u.name AS evaluator_name
     FROM skills s
     LEFT JOIN skill_signoffs so ON so.id = (SELECT id FROM skill_signoffs WHERE user_id = ? AND skill_code = s.code ORDER BY assessed_at DESC, id DESC LIMIT 1)
     LEFT JOIN users u ON u.id = so.evaluator_id
     WHERE s.level_code = ? AND s.active = 1 ORDER BY s.sort`, userId, levelCode).map((s) => ({
     ...s, criteria: JSON.parse(s.criteria_json), equipment: JSON.parse(s.equipment_json), status: s.result || 'pending',
+    proficiency: s.proficiency || (s.result === 'pass' ? PASS_PROFICIENCY : s.result ? 2 : 0),
   }));
 }
 
@@ -161,10 +171,32 @@ function pace(user, level, lp, now = Date.now()) {
   };
 }
 
+// Every technician skill from LT1 up to the level they are working on (or all, once complete): the skills
+// section of the annual performance review.
+function skillReview(user, levels = orderedLevels()) {
+  const w = workingLevel(user, levels);
+  const upto = w ? levels.findIndex((l) => l.code === w.code) : levels.length - 1;
+  const groups = levels.slice(0, upto + 1).map((level) => ({ level, skills: latestSignoffs(user.id, level.code) }));
+  const all = groups.flatMap((g) => g.skills);
+  const count = (n) => all.filter((s) => s.proficiency === n).length;
+  const rated = all.filter((s) => s.proficiency > 0).length;
+  const atPass = all.filter((s) => s.proficiency >= PASS_PROFICIENCY).length;
+  const summary = {
+    total: all.length, rated, notRated: all.length - rated, atPass, fours: count(4), threes: count(3), twos: count(2), ones: count(1),
+    average: rated ? Math.round((all.reduce((a, s) => a + s.proficiency, 0) / rated) * 10) / 10 : null,
+    foursShare: atPass ? Math.round((count(4) / atPass) * 100) : 0,
+  };
+  groups.forEach((g) => {
+    g.fours = g.skills.filter((s) => s.proficiency === 4).length;
+    g.passed = g.skills.filter((s) => s.proficiency >= PASS_PROFICIENCY).length;
+  });
+  return { groups, summary };
+}
+
 function payRateFor(orgId, levelCode) {
   if (!orgId) return null;
   const row = db.one('SELECT hourly_rate FROM org_pay_rates WHERE org_id = ? AND level_code = ?', orgId, levelCode || 'NONE');
   return row ? row.hourly_rate : null;
 }
 
-module.exports = { pace, levelStart, orderedLevels, standaloneLevels, canOpenStandalone, workingLevel, levelAccess, levelProgress, courseProgress, latestSignoffs, hoursFor, payRateFor, EXAM_COOLDOWN_HOURS };
+module.exports = { PROFICIENCY, PASS_PROFICIENCY, skillReview, pace, levelStart, orderedLevels, standaloneLevels, canOpenStandalone, workingLevel, levelAccess, levelProgress, courseProgress, latestSignoffs, hoursFor, payRateFor, EXAM_COOLDOWN_HOURS };

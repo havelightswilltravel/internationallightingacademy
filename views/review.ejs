@@ -1,0 +1,75 @@
+<%- include('partials/header') %>
+<p class="crumbs no-print"><a href="/team">Team</a> › <a href="/team/<%= tech.id %>"><%= tech.name %></a> › Annual skills review</p>
+<section class="card">
+  <div class="row-between">
+    <h1>Annual Performance Review: Technical Skills</h1>
+    <button class="btn no-print" onclick="window.print()">Print</button>
+  </div>
+  <p><strong><%= tech.name %></strong><% if (tech.employee_id) { %> · #<%= tech.employee_id %><% } %><% if (tech.org_name) { %> · <%= tech.org_name %><% } %>
+    · Current grade: <strong><%= tech.current_level_code || 'Not yet graded' %></strong> · Working on: <strong><%= working ? working.code : 'Program complete' %></strong>
+    <% if (tech.hire_date) { %> · Hired <%= fmtDate(tech.hire_date) %><% } %></p>
+  <p class="small muted">
+    <% if (saved) { %>Saved review for <%= saved.review_year %> by <%= saved.reviewer %> on <%= fmtDate(saved.created_at) %>. Ratings below are as of that date.
+    <% } else { %>Current ratings as of today. Ratings come from the supervisor's skill sign-offs; to change one, re-assess the skill.<% } %>
+  </p>
+  <p class="small"><strong>Scale:</strong> <% [1, 2, 3, 4].forEach(function (n) { %><%= n %> <%= scale[n].name %><%= n < 4 ? ' · ' : '' %><% }) %>. 3 is a pass; supervisors look for mostly 4s.</p>
+  <div class="review-sum">
+    <span><strong><%= review.summary.fours %></strong> at 4</span>
+    <span><strong><%= review.summary.threes %></strong> at 3</span>
+    <span><strong><%= review.summary.twos + review.summary.ones %></strong> below 3</span>
+    <span><strong><%= review.summary.notRated %></strong> not rated</span>
+    <span>Average <strong><%= review.summary.average == null ? '—' : review.summary.average %></strong></span>
+    <span><strong><%= review.summary.foursShare %>%</strong> of passed skills at 4</span>
+  </div>
+</section>
+
+<% review.groups.forEach(function (g) { %>
+<section class="card">
+  <h2><%= g.level.code %> — <%= g.level.title %> <span class="small muted">(<%= g.passed %>/<%= g.skills.length %> at 3+, <%= g.fours %> at 4)</span></h2>
+  <table class="table review-table">
+    <tr><th>Skill</th><th>1</th><th>2</th><th>3</th><th>4</th><th>Last rated</th></tr>
+    <% g.skills.forEach(function (s) { %>
+    <tr>
+      <td><strong><%= s.code %></strong> <%= s.title %><% if (s.critical) { %> <span title="Critical safety skill">⚠</span><% } %></td>
+      <% [1, 2, 3, 4].forEach(function (n) { %><td class="r <%= s.proficiency === n ? 'on' : '' %>"><%= s.proficiency === n ? '●' : '○' %></td><% }) %>
+      <td class="small"><%= s.assessed_at ? fmtDate(s.assessed_at) + (s.evaluator_name ? ' · ' + s.evaluator_name : '') : 'Not rated' %></td>
+    </tr>
+    <% }) %>
+  </table>
+</section>
+<% }) %>
+
+<section class="card">
+  <h2>Reviewer comments</h2>
+  <% if (saved) { %>
+    <p><strong>Strengths:</strong> <%= saved.strengths || '—' %></p>
+    <p><strong>Skills to develop:</strong> <%= saved.development || '—' %></p>
+    <p><strong>Goals for next year:</strong> <%= saved.goals || '—' %></p>
+    <p><strong>Other comments:</strong> <%= saved.comments || '—' %></p>
+    <p class="no-print"><a href="/team/<%= tech.id %>/review">Back to current ratings</a></p>
+  <% } else { %>
+  <form method="post" action="/team/<%= tech.id %>/review" class="scorecard">
+    <input type="hidden" name="_csrf" value="<%= csrf %>">
+    <label>Review year <input type="number" name="year" value="<%= year %>" min="2020" max="2100"></label>
+    <label>Strengths <textarea name="strengths" rows="2"></textarea></label>
+    <label>Skills to develop (name the skills that are below 3, or 3s that should be 4s) <textarea name="development" rows="2"></textarea></label>
+    <label>Goals for next year <textarea name="goals" rows="2"></textarea></label>
+    <label>Other comments <textarea name="comments" rows="2"></textarea></label>
+    <button class="btn primary no-print">Save this year's review</button>
+  </form>
+  <% } %>
+  <div class="sigline"><div>Technician signature and date</div><div>Supervisor signature and date</div></div>
+</section>
+
+<% if (reviews.length) { %>
+<section class="card no-print">
+  <h2>Saved reviews</h2>
+  <table class="table">
+    <% reviews.forEach(function (r) { var s = JSON.parse(r.snapshot_json).summary; %>
+    <tr><td><a href="/team/<%= tech.id %>/review?saved=<%= r.id %>"><%= r.review_year %></a></td><td><%= fmtDate(r.created_at) %></td><td><%= r.reviewer %></td>
+      <td class="small"><%= s.fours %> at 4 · <%= s.threes %> at 3 · average <%= s.average == null ? '—' : s.average %></td></tr>
+    <% }) %>
+  </table>
+</section>
+<% } %>
+<%- include('partials/footer') %>

@@ -182,6 +182,22 @@ test('full technician journey: lessons, quiz, exam, hours, skills, promotion', a
   assert.equal(db.one('SELECT result FROM skill_signoffs ORDER BY id DESC LIMIT 1').result, 'fail');
   await ev.post(`/team/${techId}/skills/LT1-S01`, { met: ['0', '1'], result: 'pass' });
   assert.equal(db.one('SELECT result FROM skill_signoffs ORDER BY id DESC LIMIT 1').result, 'pass');
+  assert.equal(db.one('SELECT proficiency FROM skill_signoffs ORDER BY id DESC LIMIT 1').proficiency, 3);
+  // Proficiency scale: a 4 needs every step; missing a step caps it at 2 (and notes are then required).
+  await ev.post(`/team/${techId}/skills/LT1-S01`, { met: ['0'], proficiency: '4' });
+  assert.equal(db.one('SELECT proficiency FROM skill_signoffs ORDER BY id DESC LIMIT 1').proficiency, 3);
+  await ev.post(`/team/${techId}/skills/LT1-S01`, { met: ['0'], proficiency: '4', notes: 'Missed the voltage check' });
+  let last = db.one('SELECT proficiency, result FROM skill_signoffs ORDER BY id DESC LIMIT 1');
+  assert.deepEqual([last.proficiency, last.result], [2, 'fail']);
+  await ev.post(`/team/${techId}/skills/LT1-S01`, { met: ['0', '1'], proficiency: '4' });
+  last = db.one('SELECT proficiency, result FROM skill_signoffs ORDER BY id DESC LIMIT 1');
+  assert.deepEqual([last.proficiency, last.result], [4, 'pass']);
+  // Annual review: shows the rating and saves a snapshot.
+  page = await ev.get(`/team/${techId}/review`);
+  assert.match(page.text, /Annual Performance Review/);
+  await ev.post(`/team/${techId}/review`, { year: '2026', strengths: 'Careful and safe' });
+  const rev = db.one('SELECT * FROM skill_reviews WHERE user_id = ?', techId);
+  assert.equal(JSON.parse(rev.snapshot_json).summary.fours, 1);
 
   // Promote.
   await ev.get(`/team/${techId}`);
@@ -266,7 +282,7 @@ test('every page renders for each role', async () => {
   const techId = db.one("SELECT id FROM users WHERE email = 'tech@acme.test'").id;
   const pages = {
     'tech@acme.test': ['/', '/levels', '/levels/LT1', '/levels/LT2', '/courses/LT1-C01', '/hours', '/library', '/library/1', '/transcript', '/account', '/skills-matrix'],
-    'eval@acme.test': ['/', '/team', `/team/${techId}`, `/team/${techId}?level=LT2`, `/team/${techId}/skills/LT2-S01`, '/approvals', `/transcript/${techId}`, '/lessons/LT1-C01/01-intro', '/team-matrix', `/team/${techId}/matrix`, '/hiring', '/managers', '/levels/MGR', '/courses/MGR-C01', '/hiring/kits/technician'],
+    'eval@acme.test': ['/', '/team', `/team/${techId}`, `/team/${techId}?level=LT2`, `/team/${techId}/skills/LT2-S01`, `/team/${techId}/review`, '/approvals', `/transcript/${techId}`, '/lessons/LT1-C01/01-intro', '/team-matrix', `/team/${techId}/matrix`, '/hiring', '/managers', '/levels/MGR', '/courses/MGR-C01', '/hiring/kits/technician'],
     'admin@acme.test': ['/admin/users', '/admin/pay', '/admin/videos', '/admin/videos?level=LT2', '/admin/library', '/admin/library/new', '/admin/reports'],
     'owner@x.test': ['/', '/team', '/platform/orgs', '/platform/orgs/1', '/platform/curriculum', '/admin/users', '/admin/users?org=1', '/admin/videos?org=0', '/admin/library'],
   };

@@ -56,11 +56,11 @@
 
 <section class="card" id="skills">
   <h2>Hands-on skills assessment</h2>
-  <p class="muted">Each skill must be demonstrated on the job or in the shop and signed off by a qualified evaluator. Critical skills (⚠) must be performed with zero safety deviations.</p>
+  <p class="muted">Each skill must be demonstrated on the job or in the shop and signed off by a qualified evaluator. Critical skills (⚠) must be performed with zero safety deviations. Your evaluator rates each skill: 1 Seen it, 2 Understands it, 3 Performs it (a pass), 4 Can teach it. Aim for 4s.</p>
   <% lp.skills.forEach(function (s) { %>
   <details class="skill">
     <summary>
-      <span class="pill <%= s.status === 'pass' ? 'ok' : s.status === 'fail' ? 'bad' : '' %>"><%= s.status === 'pass' ? 'Passed' : s.status === 'fail' ? 'Retry' : 'Pending' %></span>
+      <span class="pill <%= s.proficiency === 4 ? 'ok' : s.proficiency === 3 ? 'info' : s.proficiency ? 'warn' : '' %>"><%= ({ 1: '1 · Seen it', 2: '2 · Understands it', 3: '3 · Performs it', 4: '4 · Can teach it' })[s.proficiency] || 'Not rated' %></span>
       <strong><%= s.code %></strong> <%= s.title %> <% if (s.critical) { %><span title="Critical safety skill">⚠</span><% } %>
       <span class="muted small"><%= s.category %></span>
     </summary>
