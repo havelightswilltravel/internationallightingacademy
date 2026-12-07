@@ -34,9 +34,10 @@ unanswered flag means a customer is waiting and a tech's work is stuck.
 | Other | Anything else, including "need another visit scheduled" | Dispatch / OM | Read the note and route it |
 
 > **Our rule:** On an all-old-technology site with no product notes, techs ask the site manager whether a sales rep may
-> quote an upgrade. If the manager declines, the tech records the date, directions for future service and the
-> manager's name, and flags it for a sales rep to follow up in 3 to 6 months. The office makes sure that follow-up
-> actually lands on a sales rep's calendar.
+> quote an upgrade. If the manager agrees, or declines, the tech leaves a clear note in the work order (for a decline:
+> the date, directions for future service and the manager's name). **Techs do not flag work orders for sales: the
+> supervisor reviews the note and flags the work order for sales**, for a follow-up in 3 to 6 months on a decline.
+> The office makes sure that follow-up actually lands on a sales rep's calendar.
 
 ## Setting a Response Standard
 
@@ -70,6 +71,6 @@ Flags are some of the best data you have.
 ## Key Takeaways
 - The Finish question is about this visit; Yes with a note or No creates a flag for dispatch.
 - Every flag type has an owner and a standard response; route them at least daily.
-- Declined upgrades on old-technology sites are flagged for sales follow-up in 3 to 6 months; make sure it happens.
+- Techs note upgrade opportunities and declines; the supervisor flags them for sales (3 to 6 months on a decline); make sure it happens.
 - Flags are data: repeated flags point to stock, property instructions, NTE practice or fleet problems.
 - Watch for "Yes" with work undone and work done past the NTE without approval.

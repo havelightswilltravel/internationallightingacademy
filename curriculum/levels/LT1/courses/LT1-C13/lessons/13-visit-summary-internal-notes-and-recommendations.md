@@ -9,7 +9,8 @@ video_suggestion: >
   Then the technician uses voice-to-text to add to the summary, taps the AI cleanup icon, then the
   undo arrow to show how it works, and saves. Finish with the technician writing an internal note
   after a site manager declines an upgrade quote: the date, the manager's name, directions for future
-  service, and the sales follow-up.
+  service, and a clear sales-opportunity note that the supervisor later uses to flag the work order
+  for sales.
 ---
 
 ## Two Audiences, Two Places
@@ -78,14 +79,18 @@ product to install (for example, a site with a mix of LED and fluorescent), ask 
 a sales rep may give them a quote for an upgrade (utility incentives can lower the cost a lot).
 
 - **If they agree:** add a **Recommendation** with what you saw (fixture types, counts, photos) and
-  flag it so the office can send a sales rep.
+  write a clear note that the site manager wants an upgrade quote, with their name and the date.
 - **If they decline:** write an internal note with **the date, directions for future service, and the
-  name of the manager who declined**, and **flag it for a sales rep to follow up in 3-6 months.** Ask
-  your supervisor for our company's setting on which flag or note our app uses for sales follow-up.
+  name of the manager who declined**, and say that sales should follow up in 3-6 months.
+
+> **Our rule:** You do **not** flag a work order for sales. Leave a clear note in the work order that
+> shows the sales opportunity; **your supervisor reviews it and flags the work order for sales.** The
+> dispatch flags at Finish (Parts Needed, Quotes Needed for out-of-scope repairs, NTE Exceeded, a
+> return visit) are still yours to use, as the finishing and flags lesson teaches.
 
 > "12/2: Asked site manager (name) about an LED upgrade quote; declined for now. Continue to relamp
-> with F32T8 4100K and replace failed ballasts in kind until further notice. Sales: please follow up
-> in 3-6 months."
+> with F32T8 4100K and replace failed ballasts in kind until further notice. Sales opportunity:
+> follow up in 3-6 months."
 
 **When the office has to decide** (discontinued, decorative, costly or delicate fixtures, HID over
 400 W, a failed driver you have no replacement for): put the label photos and fixture details in a
@@ -107,5 +112,5 @@ the site with a critical fixture out unless you have discussed a plan with the s
 - Internal notes = office only: conditions, access, customer comments, NTE approvals, no-signature reasons.
 - Work outside today's scope goes in Recommendations with photos, not only in the summary.
 - No product note in the history? Ask the site manager and write one for future service.
-- Upgrade declined: note the date, directions and the manager's name, and flag sales follow-up in 3-6 months.
+- Upgrade wanted or declined: leave a clear sales-opportunity note (date, directions, manager's name); your supervisor flags it for sales.
 - Never leave a critical fixture out without a plan agreed with the site manager, and write the plan down.

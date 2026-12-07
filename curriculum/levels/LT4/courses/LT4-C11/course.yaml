@@ -7,16 +7,17 @@ description: >-
   repeat failures, aging fixtures, wasted energy and sign problems, while reporting safety issues
   immediately rather than saving them as leads. Technicians learn to write strong work-order
   recommendations, to apply our company's upgrade rules (ask the site manager whether a sales rep may
-  quote an upgrade on all-old-technology sites, and record and flag declines for follow-up in 3 to 6
-  months), and to ask without pressure after the service work is done. The course closes with handing
-  complete leads to sales and the list of things a technician never promises.
+  quote an upgrade on all-old-technology sites, and record declines for a sales follow-up in 3 to 6
+  months), and to ask without pressure after the service work is done. Technicians leave clear
+  sales-opportunity notes in the work order; the supervisor flags the work order for sales. The course
+  closes with writing complete leads and the list of things a technician never promises.
 objectives:
 - Explain the technician's role in sales as noticing, recording, asking and handing off, not quoting
 - Identify upgrade, repair and controls opportunities on a site and separate them from safety issues that are reported immediately
 - Write a factual work-order recommendation with location, counts, condition, a suggested next step and photos
 - Apply our company's rules for mixed sites, missing product notes and all-old-technology sites
-- Ask the site manager about an upgrade quote at the right time and record every answer, including declines with a 3 to 6 month follow-up flag
-- Send a complete lead to sales and refer every question about prices, rebates, savings, dates, products and warranties to the sales rep
+- Ask the site manager about an upgrade quote at the right time and record every answer, including declines with a 3 to 6 month follow-up note for the supervisor to flag
+- Write a complete lead note in the work order and refer every question about prices, rebates, savings, dates, products and warranties to the sales rep
 lessons:
 - 01-your-role-and-what-to-notice.md
 - 02-recommendations-and-the-upgrade-question.md
@@ -56,20 +57,19 @@ quiz:
   - id: LT4-C11-Q03
     type: multi
     q: >-
-      The site manager declines an upgrade quote. What must you record in the service software? (Select
-      all that apply.)
+      The site manager declines an upgrade quote. What do you do? (Select all that apply.)
     choices:
-    - The date
-    - Directions for future service
-    - The name of the manager who declined
-    - A flag for a sales rep to follow up in 3 to 6 months
+    - Note the date
+    - Note directions for future service
+    - Note the name of the manager who declined
+    - Flag the work order for sales yourself
     answer:
     - 0
     - 1
     - 2
-    - 3
     explanation: >-
-      Our rule: record the date, directions for future service and the manager's name, and flag a sales
+      Our rule: record the date, directions for future service and the manager's name in a clear note.
+      You do not flag it for sales; your supervisor reviews the note and flags the work order for a sales
       follow-up in 3 to 6 months.
     ref: Our company policy
   - id: LT4-C11-Q04

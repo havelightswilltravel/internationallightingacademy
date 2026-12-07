@@ -31,10 +31,10 @@ one of them fails the work order.
 | 9 | Checking an **asset-type header** and selecting every asset | Ruins the service history of every asset of that type | Expand the type; check only the specific asset |
 | 10 | Visit summary **too short**, or with language you would not want a customer to read | Customer cannot tell what they paid for; damages our image | Found, did, result, in professional language |
 | 11 | Putting **internal comments in the customer-facing summary** | Embarrasses our company and the customer contact | Internal notes for anything office-only |
-| 12 | Collecting the **customer signature before the report is complete** | Signed record is missing work | Signature always last |
+| 12 | Collecting the **customer signature before the report is complete** | Signed record is missing work | When a signature is required, it is always last |
 | 13 | Answering **"Yes, completed"** when the visit's work is not done, or not flagging a needed return trip | Customer waits for work nobody scheduled | Answer for this visit; flag what is needed |
 | 14 | Not reviewing the **Visit dropdown** in Inventory Items before Finish | Mistakes flow straight to billing | Expand it and check every line |
-| 15 | Timesheet **saved but not signed and submitted** (when required), or a missed Travel tap with no note | Pay and billing errors | Save, Sign & Submit; note any missed tap |
+| 15 | A **missed Travel or Work tap with no note** explaining it, or the visit clock left running after you leave the site | Wrong times on the bill and the job cost; the office cannot correct them | Explain any missed tap in the internal notes; Finish before you drive away |
 
 ## Our Additions
 
@@ -44,8 +44,8 @@ Our supervisors also see these, and they matter just as much:
   quoted.
 - **No product note for future service** after asking the site manager which product to use, so the
   next tech has to ask again.
-- **An upgrade that was declined with no note** of the date, directions and the manager's name, and
-  no sales follow-up flag.
+- **An upgrade wanted or declined with no clear note** of the date, directions and the manager's
+  name, so your supervisor has nothing to flag for sales.
 - **Leaving with a critical fixture out** and no plan agreed with the site manager.
 - **Working past the NTE** and hoping the office can bill it later. It cannot.
 
@@ -61,8 +61,9 @@ Run this check on every visit before the signature. It takes two minutes.
 6. Nothing is logged twice.
 7. Visit summary: found, did, result. Internal notes: anything office-only.
 8. Recommendations for anything outside scope; product and upgrade notes written where needed.
-9. Timesheet: times make sense, saved, submitted if required.
-10. Then the signature, then Finish with the right answer and flag.
+9. Visit clock: Travel and Work times make sense; any missed tap explained in a note. (Your hours
+   go in our time app; we do not sign or submit BuildOps timesheets.)
+10. Then the signature (when the job requires one), then Finish with the right answer and flag.
 
 > **Safety check:** Mistake 3 is not only a billing mistake. A ballast with the wrong input voltage,
 > a Type B tube in a fixture with a live ballast, or a driver with the wrong output can overheat or
@@ -75,4 +76,4 @@ Run this check on every visit before the signature. It takes two minutes.
 - "No" buttons are statements of fact; use them only when true.
 - Specific assets only; full receipt photos; catch-all with a full description.
 - Summary for the customer, internal notes for the office, Recommendations and flags for what is next.
-- Run the pre-finish check every visit, then signature, then Finish.
+- Run the pre-finish check every visit, then the signature when required, then Finish.

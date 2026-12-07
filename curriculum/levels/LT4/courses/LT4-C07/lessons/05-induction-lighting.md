@@ -91,7 +91,7 @@ fixture, and let the office decide.** Collect:
 The office may choose a matched lamp and generator set, a listed LED retrofit kit, or a new LED fixture.
 Long-life LED is usually the replacement for a failing induction system. On a site that is all old
 technology with no notes in the service software, ask the site manager whether a sales rep may quote an
-upgrade.
+upgrade, and leave a clear note of the answer in the work order; your supervisor flags it for sales.
 
 **Critical fixtures.** If an induction fixture lighting a critical area cannot be fixed today, ask the site
 manager whether they want you to take parts or a whole fixture from a less critical location. Never leave

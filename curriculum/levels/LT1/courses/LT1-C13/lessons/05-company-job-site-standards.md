@@ -58,7 +58,8 @@ gets an answer.
 **Record what costs us money.** Log any equipment you used beyond your standard ladders and
 tools (lifts, large ladders, circuit tracers, generator, torches) in **Equipment Used** if your
 app shows it, or in the internal notes, and log job supplies such as rags, caulk, spray paint,
-wasp spray and batteries as items. Parking fees and similar receipts go on the timesheet note.
+wasp spray and batteries as items. Parking fees and similar receipts go where your trainer shows
+you in our time and expense process (not on a BuildOps timesheet).
 Write the type and weight of batteries and other spent material you bring back for recycling. If
 it is not on the work order, the customer never sees it.
 

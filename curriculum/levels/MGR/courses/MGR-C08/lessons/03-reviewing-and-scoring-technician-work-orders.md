@@ -32,9 +32,8 @@ Use the same checklist for practice and real work orders.
 | **Truck parts in Inventory Items and purchased parts on a Field Order, never both** | **Critical** |
 | Field order (if any): vendor, Ship To, PO type, full receipt photo, line items, Fulfilled status | Critical if used |
 | Visit summary covers found, did and result, written professionally | Standard |
-| Internal notes used for office-only information | Standard |
-| Timesheet hours and pay type correct, saved and submitted | Standard |
-| Customer signature collected last, or no-signature handled and explained | Critical |
+| Internal notes used for office-only information (including sales-opportunity notes; the supervisor, not the tech, flags for sales) | Standard |
+| Signature handled correctly: last when the job requires one; none when not needed; a required signature that cannot be obtained explained in the internal notes | Critical |
 | **Finish answer correct (Yes or No) with the right flag and a clear note to dispatch** | **Critical** |
 
 **Pass** = all critical items correct and no more than 2 standard misses. **Sign-off** = 6 of 7 practice work orders
@@ -57,8 +56,8 @@ Know these well enough to spot them in seconds: late or missing Travel and Work 
 specs; wrong quantity for the unit; "No Inventory Item Used" to skip the section; supply-house parts logged in inventory
 or logged twice; field order without a full receipt photo; catch-all without a description; asset-type header checked;
 summary too short or unprofessional; internal comments in the customer summary; signature before the report is
-complete; "Yes, completed" when the visit's work is not done; no review of the visit dropdown before Finish; timesheet
-not signed and submitted.
+complete; "Yes, completed" when the visit's work is not done; no review of the visit dropdown before Finish; a missed
+Travel or Work tap with no note, or the clock left running after leaving the site.
 
 ## Giving Feedback That Changes Behavior
 

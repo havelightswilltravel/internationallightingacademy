@@ -7,7 +7,7 @@ video_suggestion: >
   answers in three sentences using one fixture as the example and a clearly labeled example rate, then asks
   whether a sales rep may give them a quote. Second take: the manager declines. The tech politely thanks
   her and, in the truck, enters a note in the service-order software with the date, directions for future
-  service, the manager's name and a flag for a sales follow-up.
+  service, the manager's name and a note that sales should follow up, for the supervisor to flag.
 ---
 
 ## Keep It Simple
@@ -51,8 +51,9 @@ You are the eyes on site; sales builds the proposal. Hand off when:
 > **Our rule:** If the site is all old technology and there are no notes in the service-order software,
 > always ask the site manager whether a sales rep may give them a quote for an upgrade (utility incentives
 > can lower the cost a lot). If they decline, record in the software the **date**, **directions for future
-> service** and the **name of the manager who declined**, and **flag it for a sales rep to follow up in 3 to
-> 6 months.**
+> service** and the **name of the manager who declined**, and that sales should follow up in 3 to 6
+> months. You do not flag it for sales: **your supervisor reviews the note and flags the work order for
+> sales.**
 
 Two related rules from our repair-or-replace guide:
 
@@ -81,5 +82,5 @@ and Upsell for Technicians and Basic Utility Incentive Programs courses build on
 - Answer in three parts: what is different, what it means, what happens next.
 - Label any dollar figure as an example; never quote prices, real rates or incentive amounts.
 - Hand off to sales for prices, payback, incentives, guarantees and bigger upgrades.
-- On all-old-technology sites with no notes, ask whether a sales rep may quote; if declined, record date, directions and manager's name and flag a 3 to 6 month follow-up.
+- On all-old-technology sites with no notes, ask whether a sales rep may quote; if declined, record date, directions and manager's name in a clear note; your supervisor flags it for a 3 to 6 month sales follow-up.
 - Honest, simple explanations build the trust that keeps the customer.

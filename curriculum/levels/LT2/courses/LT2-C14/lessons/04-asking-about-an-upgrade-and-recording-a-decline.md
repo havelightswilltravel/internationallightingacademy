@@ -7,8 +7,9 @@ video_suggestion: >
   fluorescent and the service order has no notes. He finds the store manager, asks in two sentences
   whether a sales rep may contact her about an upgrade quote and mentions that utility incentives can
   lower the cost. She declines politely. Back at the van, he opens the service-order software and
-  records the date, the directions for future service and her name, then sets the follow-up flag for
-  a sales rep in 3 to 6 months. The camera shows the finished note.
+  records the date, the directions for future service, her name and a 3-to-6-month sales follow-up
+  request. The camera shows the finished note; a short final shot shows his supervisor reading it at the
+  office and flagging the work order for sales.
 ---
 
 ## When You Ask
@@ -39,8 +40,8 @@ Then listen. Whatever the answer, thank them.
 
 | Their answer | What you do |
 |---|---|
-| **Yes** | Write down their name and the best way to reach them, and flag it for a sales rep the way our company does (ask your supervisor which field or flag to use) |
-| **Not now / no** | Record the decline (below) and flag it for a sales rep to follow up in **3 to 6 months** |
+| **Yes** | Write a clear note in the work order: they want an upgrade quote, with their name, the date and the best way to reach them |
+| **Not now / no** | Record the decline (below), including that sales should follow up in **3 to 6 months** |
 | **"I can't decide; ask the owner or corporate"** | Get the name and contact of the person who decides, if they will share it, and note it for sales |
 
 ## Recording a Decline
@@ -52,11 +53,14 @@ If the manager declines, put a note in the software with:
    "Replace failed T8 lamps with Type B LED tubes, 4000 K, one fixture at a time as they fail."
 3. **The name of the manager who declined.**
 
-Then **flag it for a sales rep to follow up in 3 to 6 months.**
+Add that **sales should follow up in 3 to 6 months.**
+
+> **Our rule:** You do **not** flag the work order for sales. Leave a clear note in the work order that
+> shows the sales opportunity; **your supervisor reviews it and flags the work order for sales.**
 
 *Example note:* "Dec. 2: asked store manager J. Smith about an LED upgrade quote; declined for now.
-Directions: replace failed T8 fixtures with Type B LED tubes, 4000 K, per manager. Flagged for sales
-follow-up in 3-6 months."
+Directions: replace failed T8 fixtures with Type B LED tubes, 4000 K, per manager. Sales opportunity:
+follow up in 3-6 months."
 
 A complete note means the next technician does not ask the same question next week, the sales rep
 knows when to call back, and the office can see who made the decision.
@@ -81,5 +85,5 @@ knows when to call back, and the office can see who made the decision.
 - On an all-old-technology site with no notes, always ask the site manager if a sales rep may quote an upgrade.
 - Mention that utility incentives can lower the cost a lot; never quote prices or savings yourself.
 - If declined, note the date, directions for future service and the manager's name in the software.
-- Flag every decline for a sales rep to follow up in 3 to 6 months.
+- Note every decline for a 3 to 6 month sales follow-up; your supervisor, not you, flags the work order for sales.
 - Read the notes before you ask, so you do not ask the same question twice.

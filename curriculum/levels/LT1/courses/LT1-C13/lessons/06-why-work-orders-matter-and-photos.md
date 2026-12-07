@@ -21,7 +21,12 @@ looks like a poor repair. A missing part means the customer is billed wrong or w
 missing photo can mean the customer refuses to pay.
 
 That is why this course spends most of its hours on work orders, and why you will finish it by
-completing **7 practice work orders on your own**, scored by a supervisor.
+completing **7 practice work orders on your own**, scored by your supervisor.
+
+> **Our rule:** You train on **all areas** of the BuildOps work order, because any of them can come
+> up on a job. Our company's work order procedure changes over time, so your trainer or supervisor
+> tells you which areas to focus on for our current procedure. When a lesson says "ask your
+> supervisor for our company's setting," that is where the current answer comes from.
 
 ## What a Work Order Does
 

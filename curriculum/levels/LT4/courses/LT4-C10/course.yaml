@@ -9,13 +9,13 @@ description: >-
   while understanding that programs vary by utility and year and that only sales and the office quote
   amounts. The course teaches the field information sales needs (counts, wattages, nameplates, burn hours,
   controls and photos), the basic kWh math, and our company rule to ask the site manager whether a sales
-  rep may quote an upgrade and to record and flag declines.
+  rep may quote an upgrade and to record declines in a clear note that the supervisor flags for sales.
 objectives:
 - Explain why utilities offer incentives and how an incentive, energy savings and maintenance savings together affect an upgrade's cost
 - Recognize common incentive program types and their typical requirements without promising any amount or eligibility
 - Collect accurate field survey information, including counts, wattages, nameplates, operating hours, controls and photos
 - Calculate annual kWh from watts and operating hours and explain why burn hours drive savings
-- Apply our company rule to ask about an upgrade quote and record declines with a 3 to 6 month follow-up flag
+- Apply our company rule to ask about an upgrade quote and record declines in a note the supervisor flags for a 3 to 6 month follow-up
 - Install an incentive project as approved, stopping to call the office before any product or quantity change
 lessons:
 - 01-how-utility-incentives-work.md
@@ -135,14 +135,14 @@ quiz:
     choices:
     - Nothing, since they declined
     - >-
-      The date, directions for future service and the manager's name, and a flag for sales to follow up in
-      3 to 6 months
+      The date, directions for future service and the manager's name in a clear note, so your supervisor can
+      flag it for sales to follow up in 3 to 6 months
     - Only the word "declined"
     - A note to never offer again
     answer: 1
     explanation: >-
-      Our rule: record the date, directions and the manager's name, and flag a sales follow-up in 3 to 6
-      months.
+      Our rule: record the date, directions and the manager's name. The technician does not flag for
+      sales; the supervisor reviews the note and flags the work order for a follow-up in 3 to 6 months.
     ref: Our company policy
   - id: LT4-C10-Q09
     type: single

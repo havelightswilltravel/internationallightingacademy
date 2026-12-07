@@ -40,8 +40,10 @@ technician's side, taught in the Professionalism, Customer Service & Work Orders
    description.
 2. **Run the clock**: Travel when leaving, Work on arrival. Parts, photos and time cannot be logged until the visit is active.
 3. **Work the Report top to bottom while doing the job**: assigned tasks, recommendations, forms, assets, before photos,
-   inventory items, equipment used, purchase orders, after photos, visit summary, internal notes, timesheet.
-4. **Customer signature last**, because it captures a snapshot of the report.
+   inventory items, equipment used, purchase orders, after photos, visit summary, internal notes. (Our company does not
+   have techs sign or submit timesheets in BuildOps; hours go in a separate time app.)
+4. **Customer signature last** when the job requires one, because it captures a snapshot of the report. Some jobs
+   need no signature; a required signature that cannot be obtained is explained in the internal notes.
 5. **Finish** with the right answer to "Were you able to complete the work assigned on this visit?" and the right flag.
 
 ## The OM's Side of the Workflow

@@ -72,7 +72,8 @@ as much. Always ask about hours, and note any area that never goes dark.
 3. **Attach photos to the line they belong to.** Label photos with the area.
 4. **Note what you could not see.** "Warehouse high-bays not counted; no lift on site." An honest gap is
    better than a guess.
-5. **Send it to the sales rep or office** the same day, with the site manager's name and phone number.
+5. **Attach it to the work order** the same day, with the site manager's name and phone number, and
+   leave a clear note; your supervisor flags the work order for sales.
 
 > **Think ahead:** Plan the survey into the service call before you leave the shop. Bring the survey
 > form, a tape measure and a charged phone, and plan when you will count: while your helper is staging

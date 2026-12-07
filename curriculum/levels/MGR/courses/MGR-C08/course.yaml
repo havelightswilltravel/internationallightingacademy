@@ -38,7 +38,7 @@ quiz:
       ref: Our company work order training
     - id: MGR-C08-Q02
       type: single
-      q: A work order has all critical items correct but three standard misses (no task notes, short summary, timesheet not submitted). How is it scored?
+      q: A work order has all critical items correct but three standard misses (no task notes, short summary, missed Travel tap with no note). How is it scored?
       choices:
         - Pass
         - Fail, because a pass allows no more than 2 standard misses
@@ -104,11 +104,11 @@ quiz:
       q: A site manager declined an upgrade quote on an all-fluorescent site. What does our rule require?
       choices:
         - Nothing further
-        - Record the date, directions for future service and the manager's name, and flag for sales follow-up in 3 to 6 months
+        - The tech notes the date, directions for future service and the manager's name; the supervisor flags the work order for sales follow-up in 3 to 6 months
         - Ask again on the next visit and every visit after
         - Remove the site from service
       answer: 1
-      explanation: Declined upgrades are recorded and flagged for a sales rep to follow up in 3 to 6 months.
+      explanation: The tech records the decline in a clear note; techs do not flag for sales. The supervisor flags the work order for a sales rep to follow up in 3 to 6 months.
       ref: Our company policy
     - id: MGR-C08-Q09
       type: single
@@ -160,4 +160,4 @@ quiz:
         - Any time
         - Only on projects
       answer: 1
-      explanation: Signature is always last. A signature collected before the report is complete is a critical miss.
+      explanation: When the job requires a signature, it is always last. A signature collected before the report is complete is a critical miss.

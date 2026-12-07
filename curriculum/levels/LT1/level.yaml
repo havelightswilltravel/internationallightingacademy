@@ -285,7 +285,7 @@ skills:
   category: Professional Practice
   critical: true
   description: |
-    Completes 7 practice work orders on their own in our work order app (BuildOps; a licensee using different software swaps in its own steps), each scored by a supervisor with the course scoring checklist. A work order passes when every Critical item is correct and there are no more than 2 Standard misses; sign-off requires 6 of 7 passing, with the parts section correct on every work order and zero critical errors on the passing work orders. Any Critical miss is retrained before the next work order. Real work orders completed on their own may be scored the same way.
+    Completes 7 practice work orders on their own in our work order app (BuildOps; a licensee using different software swaps in its own steps), each scored by the trainee's supervisor with the course scoring checklist. A work order passes when every Critical item is correct and there are no more than 2 Standard misses; sign-off requires 6 of 7 passing, with the parts section correct on every work order and zero critical errors on the passing work orders. Any Critical miss is retrained before the next work order. Real work orders completed on their own may be scored the same way.
   equipment:
   - phone with the work order app installed and logged in
   - training customer, property, assets and 7 dispatched practice jobs set up by the office
@@ -296,8 +296,8 @@ skills:
     Reads the whole visit before rolling (property instructions, past jobs, NTE, visit description, office
     notes) and states the parts, tools, access and hazard controls planned, including the worst case
   - >-
-    Taps Travel and Work at the right times so the timestamps make sense, and completes the timesheet
-    with the correct pay type, saved and submitted per our setting
+    Taps Travel and Work at the right times so the timestamps make sense, and explains any missed tap in
+    the internal notes (hours are recorded in our separate time app, not a BuildOps timesheet)
   - >-
     Completes assigned tasks with a task note on each, completes or correctly declines forms, and selects
     only the specific assets worked on
@@ -313,11 +313,12 @@ skills:
     PO type, full receipt photo, line items, Fulfilled), never both (Critical)
   - >-
     Writes a customer-facing visit summary covering found, did and result, keeps office-only information
-    in internal notes, and records recommendations, product, upgrade-declined and critical-fixture notes
-    where they apply
+    in internal notes, and records recommendations, product, sales-opportunity (upgrade wanted or declined)
+    and critical-fixture notes where they apply, leaving the sales flag to the supervisor
   - >-
-    Collects the customer signature last with the printed name, or handles and explains a missing signature
-    per our policy (Critical)
+    Collects the customer signature last with the printed name when the job requires one, finishes without
+    one when the work order or our procedure says none is needed, and explains a required signature that
+    cannot be obtained in the internal notes (Critical)
   - >-
     Finishes with the correct Yes or No answer for the visit's assigned work, the right flag and a note
     dispatch can act on (Critical)

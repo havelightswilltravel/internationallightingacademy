@@ -1,15 +1,15 @@
 ---
-title: "Running the Clock: Travel, Work, Break, Pause and the Timesheet"
+title: "Running the Visit Clock: Travel, Work, Break and Pause"
 minutes: 20
 video:
 video_suggestion: >
   Screen recording of the BuildOps mobile app across one visit, with the status bar at the top in
   view the whole time. The technician taps Travel in the shop lot (clocking in first when asked),
   taps Work on arrival at the site, shows that Inventory Items is locked before Work and open after,
-  takes a break, and taps Work again to resume. At the end, the timesheet is opened: Original
-  Timestamps expanded, hours entered under the right pay type, a note added for a parking receipt,
-  Save, then Sign & Submit. A short second clip shows how to add a timesheet note after forgetting
-  to tap Travel.
+  takes a break, and taps Work again to resume. At the end, the trainer opens the BuildOps
+  Timesheets section only to point out that our company does not sign or submit there, then shows
+  the separate time app where hours are recorded. A short second clip shows how to write an internal
+  note after forgetting to tap Travel.
 ---
 
 ## The Status Buttons
@@ -21,18 +21,18 @@ status bar at the top of the visit shows your current status and the elapsed tim
 |---|---|
 | **Travel** | When you leave for the site. If the app asks you to clock in first, do that, then tap Travel. |
 | **Work** | When you arrive on site. **You cannot log parts, photos or time until the visit is active (Travel, then Work).** |
-| **Break** | A paid break. The clock keeps running for your pay and for the customer's billing. |
-| **Pause** | An unpaid break. The clock stops for you and the customer. Tap Work to resume. |
+| **Break** | A paid break. The visit clock keeps running, so the time counts on the visit and the customer's bill. |
+| **Pause** | An unpaid break. The visit clock stops. Tap Work to resume. |
 | **Finish** | Only after every Report section is complete and the signature is collected (see the finishing and flags lesson). |
 
 > **Our rule:** Ask your supervisor for our company's setting on when to use **Break** and when to
-> use **Pause**. Until you know, do not guess: the choice affects both your pay and the customer's
-> bill.
+> use **Pause**. Until you know, do not guess: the choice affects the customer's bill and how the
+> visit's time reads.
 
 ## Why Timing Matters
 
-Your status taps become the customer's bill, your paycheck and the job's cost. They also show the
-customer when we arrived and how long we were there. Tap each status **as it happens**:
+Your status taps become the customer's bill and the job's cost. They also show the customer when
+we arrived and how long we were there. Tap each status **as it happens**:
 
 - **Late Travel or Work taps** make your time look short and lock you out of the Report section
   until you catch up.
@@ -45,29 +45,29 @@ look better than they were.
 
 ## Forgot to Tap Travel?
 
-It happens. Do not try to fix it by changing other times. Add a note in your **timesheet**
-explaining what happened ("Forgot to tap Travel; left shop at 7:40 a.m.") so the office can correct
-it.
+It happens. Do not try to fix it by changing other times. Write a short **internal note** on the
+visit explaining what happened ("Forgot to tap Travel; left shop at 7:40 a.m.") so the office can
+correct it. Record your actual hours in our time app as usual.
 
-## The Timesheet
+## Timesheets: In the App, but Not How We Record Hours
 
-The timesheet is part of the Report section. Its status reads **Unsubmitted** until you submit it.
+BuildOps has a **Timesheets** section (in the main menu and in the Report section) where some
+companies enter pay hours and **Sign & Submit** them. You should know it is there, because you will
+see it.
 
-1. Expand **Original Timestamps** and check that your Travel and Work times make sense.
-2. Enter hours under the right **pay type**: RT (regular time), OT (overtime), DT (double time),
-   PTO or SICK. If you are not sure which pay type to use, ask your supervisor.
-3. Use **+ Add note** for a missed Travel tap or for a receipt such as parking.
-4. Tap **Save**.
-5. Tap **Sign & Submit** if our setup requires it. Ask your supervisor for our company's setting on
-   whether the timesheet is signed and submitted at each visit or at another time.
+> **Our rule:** Our company does **not** sign or submit timesheets or timecards in BuildOps. We
+> record your hours in a **separate time app**, and your trainer shows you how to use it. Keep
+> tapping Travel, Work, Break and Pause in BuildOps: those taps record the visit for the customer and
+> the office, even though your pay hours are recorded elsewhere.
 
-> **Tip:** Timesheets need a connection. If you finished the visit in a dead zone, open the app in
-> signal and complete the timesheet before you start driving to the next job.
+Your hours and the visit clock should tell the same story. If they will not match (a missed tap, a
+supply-house run between visits), explain it in the internal notes and tell your supervisor.
+Receipts such as parking go where your trainer shows you in our time and expense process.
 
 ## Key Takeaways
 
 - Travel when you leave, Work when you arrive: nothing can be logged until the visit is active.
 - Break is paid and the clock keeps running; Pause is unpaid and stops it. Ask your supervisor for our policy.
 - Finish only after every Report section and the signature are done.
-- Missed a tap? Add a timesheet note; never adjust other times to hide it.
-- Check Original Timestamps, use the right pay type, Save, then Sign & Submit if required.
+- Missed a tap? Explain it in an internal note; never adjust other times to hide it.
+- We do not sign or submit timesheets in BuildOps: record your hours in our separate time app.

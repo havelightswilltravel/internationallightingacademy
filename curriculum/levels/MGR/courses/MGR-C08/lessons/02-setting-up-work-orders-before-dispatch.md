@@ -26,9 +26,10 @@ company's rule and write it into the setup notes, so every dispatcher and every 
 | Which Report sections are required (forms, photos, assets, purchase orders) | Determines what techs cannot skip |
 | Field order detail: receipt photo only, or full line items | Drives job costing and audit trail |
 | The exact name of the catch-all item in the item list | Techs must find it to log parts not in the list |
-| Break vs. Pause (paid vs. unpaid), and whether timesheets need Sign & Submit at each visit | Payroll accuracy and fairness |
-| No-signature policy: skip, or an X to record the attempt | Customer record when no one can sign |
-| Who reviews and signs off work orders, and how quickly | Coaching only works when it is fast |
+| Break vs. Pause (paid vs. unpaid) on the visit clock. Our company does not use BuildOps timesheets; hours go in a separate time app | Billing accuracy and fairness |
+| Which jobs require a customer signature (most do; some do not), so the work order tells the tech | Customer record; techs explain a required signature they cannot get in the internal notes |
+| How quickly the supervisor reviews and scores work orders (the supervisor scores practice work orders) | Coaching only works when it is fast |
+| Which work order areas the trainer has new techs focus on for our current procedure | The procedure changes over time; techs train on all areas |
 
 A common practice is to make **before photos, after photos, inventory items, purchase orders, assets and the visit
 summary** required on service visits, because those are the sections that drive billing, proof of work and history.

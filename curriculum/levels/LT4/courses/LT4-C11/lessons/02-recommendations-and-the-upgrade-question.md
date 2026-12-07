@@ -7,8 +7,8 @@ video_suggestion: >
   on a tablet and the camera shows a weak version ("lights old, needs LED") replaced with a strong one
   (area, counts, what is wrong, photos, suggested next step). Second, the technician asks a store manager
   whether a sales rep may quote an upgrade, and the manager says yes. Third, a different manager declines;
-  the technician thanks her, records the date, directions for future service and her name, and sets the
-  3-to-6-month follow-up flag.
+  the technician thanks her and records the date, directions for future service, her name and a
+  3-to-6-month sales follow-up note for the supervisor to flag.
 ---
 
 ## Write the Recommendation on the Work Order
@@ -41,9 +41,12 @@ ask the site manager and put a note in the software for future service.
 **All old technology and no notes.** Always ask the site manager **whether a sales rep may give them a
 quote for an upgrade.** Utility incentives can lower the cost a lot.
 
-- **If yes:** send the lead to sales (Lesson 3).
+- **If yes:** write the lead in the work order (Lesson 3).
 - **If declined:** note in the software the **date**, **directions for future service** and the **name of
-  the manager who declined**, and **flag it for a sales rep to follow up in 3 to 6 months.**
+  the manager who declined**, and that sales should follow up in 3 to 6 months.
+
+> **Our rule:** You do **not** flag the work order for sales. Leave a clear note in the work order that
+> shows the sales opportunity; **your supervisor reviews it and flags the work order for sales.**
 
 **Sign HO lamps.** HO fluorescent lamps in signs are always replaced with Type B LED tubes or an LED
 retrofit bar. That is a repair rule, not a sales conversation.
@@ -80,12 +83,13 @@ work.
 
 | Answer | What you record |
 |---|---|
-| **Yes** | Date, manager's name and contact, what to quote (area, counts), photos; lead sent to sales |
-| **Declined** | Date, directions for future service (for example, "relamp like for like with F32T8"), manager's name; follow-up flag for sales in 3 to 6 months |
-| **Not the decision maker** | Date, manager's name, decision maker's name and role if given; lead or follow-up per the office's direction |
+| **Yes** | Date, manager's name and contact, what to quote (area, counts), photos; a clear lead note in the work order |
+| **Declined** | Date, directions for future service (for example, "relamp like for like with F32T8"), manager's name; sales to follow up in 3 to 6 months |
+| **Not the decision maker** | Date, manager's name, decision maker's name and role if given |
 
 If the steps in the software change (our tools are updated from time to time), follow the current
-directions from your supervisor. The rule stays the same: ask, record, flag.
+directions from your supervisor. The rule stays the same: you ask and record; your supervisor flags the
+work order for sales.
 
 ## Critical Fixtures Come First
 
@@ -99,6 +103,6 @@ fix.
 - A strong recommendation states where, what, why it matters, a suggested next step and photos, with no prices.
 - On mixed sites, in most cases replace old technology with new; if no product note exists, ask and add one.
 - On all-old-technology sites with no notes, always ask whether a sales rep may quote an upgrade.
-- Record every answer; for a decline, record the date, directions and the manager's name and flag a 3 to 6 month follow-up.
+- Record every answer; for a decline, record the date, directions and the manager's name; your supervisor flags it for a 3 to 6 month sales follow-up.
 - Ask after reporting your work, without pressure, and accept "no."
 - Critical fixtures come before any upgrade conversation.

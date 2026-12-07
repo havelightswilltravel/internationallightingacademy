@@ -51,6 +51,11 @@ office controls which sections show and which ones are required.
 
 Spend ten minutes tapping through these with your trainer before your first real visit.
 
+> **Our rule:** The menu shows **Timesheets**, but our company does **not** sign or submit
+> timesheets or timecards in BuildOps. We record hours in a separate time app, and your trainer
+> shows you how to use it. You still tap the visit statuses (Travel, Work, Break, Pause) in
+> BuildOps, because they record the visit.
+
 ## Online vs. Offline
 
 The app saves your work on the phone and syncs it when you are back in signal. Some things work
@@ -58,7 +63,7 @@ without a connection; others do not.
 
 | Works offline | Needs a connection |
 |---|---|
-| Tech reports (the Report section) | Timesheets |
+| Tech reports (the Report section) | Timesheets (not used by our company for hours) |
 | Photos | Newly dispatched visits |
 | Assets | Purchase orders and field orders |
 | Item lists | Tasks |
@@ -89,5 +94,6 @@ without a connection; others do not.
 - Every work order is completed in the BuildOps app; there are no paper tickets.
 - Allow Location, Camera, Photos, Microphone and Notifications, or the app will not work properly.
 - Your login comes from the office; you cannot create your own.
-- Reports, photos and item lists work offline; timesheets, field orders and new visits need signal.
+- Reports, photos and item lists work offline; field orders and new visits need signal.
+- We record hours in our separate time app, not in BuildOps Timesheets.
 - Let the app sync before you leave the area, and never delete the app with unsynced work.

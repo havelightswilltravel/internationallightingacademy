@@ -3,22 +3,23 @@ title: Professionalism, Customer Service & Work Orders
 order: 13
 estimated_hours: 8.5
 description: |
-  Prepares lighting technicians to represent our company professionally on customer sites and, above all, to complete every work order correctly, because the work order is how we maintain customers. The first part covers job-site conduct, customer site rules (badging, escorts, security and photos), communicating in plain language, escalating problems and our company's job-site standards. The second part teaches our work order app (BuildOps) section by section: setup and offline mode, reading the work order before you roll, running the clock, the Report section, choosing the right parts and logging them, writing the visit summary, internal notes and recommendations (including our repair-or-replace, upgrade and critical-fixture notes), and finishing with the signature and flags. The course ends with 7 practice work orders completed on your own and scored by a supervisor; sign-off requires 6 of 7 passing with zero critical errors. A licensee that uses different work order software swaps in its own app steps.
+  Prepares lighting technicians to represent our company professionally on customer sites and, above all, to complete every work order correctly, because the work order is how we maintain customers. The first part covers job-site conduct, customer site rules (badging, escorts, security and photos), communicating in plain language, escalating problems and our company's job-site standards. The second part teaches our work order app (BuildOps) section by section: setup and offline mode, reading the work order before you roll, running the visit clock, the Report section, choosing the right parts and logging them, writing the visit summary, internal notes and recommendations (including our repair-or-replace, upgrade and critical-fixture notes), and finishing with the signature and flags. You train on all areas of the BuildOps work order; because our company's work order procedure changes over time, your trainer or supervisor tells you which areas to focus on for our current procedure. We do not sign or submit timesheets in BuildOps (hours go in our separate time app), and technicians leave sales-opportunity notes for the supervisor to flag rather than flagging for sales themselves. The course ends with 7 practice work orders completed on your own and scored by your supervisor; sign-off requires 6 of 7 passing with zero critical errors. A licensee that uses different work order software swaps in its own app steps.
 objectives:
 - Demonstrate professional conduct and follow customer site rules for check-in, badges, escorts, security, confidentiality
   and photos
 - Communicate with customers in plain language, refer pricing to the office and escalate problems at the right level
 - Read a work order before rolling (property instructions, past jobs, NTE, visit description) and plan parts, tools,
   equipment, manpower and hazard controls
-- Run the visit clock and timesheet accurately and complete every Report section in the work order app top to bottom
+- Run the visit clock accurately (hours go in our separate time app) and complete every Report section in the work
+  order app top to bottom
 - Choose the right replacement part by matching every spec on the old part's label and following our repair-or-replace
   guide
 - Log every part correctly as an inventory item or on a field order, with the right item, quantity and unit, and
   never both
-- Write a professional visit summary, internal notes and recommendations, including product, upgrade and critical-fixture
-  notes
-- Collect the signature last, finish with the correct answer and flag, and complete 7 practice work orders to the
-  sign-off standard
+- Write a professional visit summary, internal notes and recommendations, including product, sales-opportunity and
+  critical-fixture notes
+- Collect the signature last when the job requires one, finish with the correct answer and flag, and complete 7
+  practice work orders to the sign-off standard set by your supervisor
 lessons:
 - 01-job-site-conduct.md
 - 02-customer-site-rules-badging-escorts-security-photos.md
@@ -100,11 +101,12 @@ quiz:
     - Estimate a price from memory
     - Promise a discount to win the job
     - Say the company does not do that kind of work
-    - Ask whether a sales rep may give them a quote (utility incentives can lower the cost), then record their answer
-      in the app
+    - Ask whether a sales rep may give them a quote (utility incentives can lower the cost), then leave a clear
+      note of their answer in the work order
     answer: 3
     explanation: Technicians at this level do not quote prices. On all-old-technology sites, our rule is to ask
-      whether a sales rep may quote an upgrade and record the answer for the office.
+      whether a sales rep may quote an upgrade and leave a clear note in the work order; your supervisor flags
+      the work order for sales.
     ref: Our company policy
   - id: LT1-C13-Q06
     type: single
@@ -185,7 +187,7 @@ quiz:
     - Finish the work and let the office ask for more money later
     - Stop, call from the site for an NTE increase, and get the approver's name and an emailed approval before continuing
     - Leave and write a quote
-    - Reduce the hours on your timecard
+    - Shorten the times on the visit clock
     answer: 1
     explanation: A blown NTE can never be billed afterward. Requests made from the site get answered faster, and
       the name and emailed approval protect the company. If it is not approved, stop and flag NTE Exceeded.
@@ -352,20 +354,20 @@ quiz:
       in the summary.
   - id: LT1-C13-Q26
     type: multi
-    q: On an all-fluorescent site with no notes, the site manager declines an upgrade quote. What should you record?
+    q: On an all-fluorescent site with no notes, the site manager declines an upgrade quote. What should you do?
       (Select all that apply.)
     choices:
-    - The date
-    - Directions for future service
-    - The name of the manager who declined
-    - A flag for a sales rep to follow up in 3-6 months
+    - Note the date
+    - Note directions for future service
+    - Note the name of the manager who declined
+    - Flag the work order for sales yourself at Finish
     answer:
     - 0
     - 1
     - 2
-    - 3
-    explanation: 'Our rule: if an upgrade is declined, note the date, directions for future service and the manager''s
-      name, and flag it for sales follow-up in 3-6 months.'
+    explanation: 'Our rule: if an upgrade is declined, leave a clear note with the date, directions for future
+      service and the manager''s name. You do not flag it for sales: your supervisor reviews the note and flags
+      the work order for sales follow-up.'
     ref: Our company policy
   - id: LT1-C13-Q27
     type: single
@@ -383,15 +385,16 @@ quiz:
     ref: Our company policy
   - id: LT1-C13-Q28
     type: single
-    q: Why must the customer signature be the last section you complete?
+    q: On a job that requires a customer signature, why must the signature be the last section you complete?
     choices:
     - The app will not save photos after it
     - The signature captures a snapshot of the report; anything added later is not in the signed record
     - The customer has to leave right after signing
     - It does not matter when it is collected
     answer: 1
-    explanation: The signature is a snapshot. Complete every other section, review the report, then collect the
-      signature.
+    explanation: The signature is a snapshot. When the job requires one, complete every other section, review the
+      report, then collect the signature. If the work order or our procedure says no signature is needed, finish
+      without one; if a required signature cannot be obtained, explain why in the internal notes.
   - id: LT1-C13-Q29
     type: single
     q: You will replace a ballast in a flickering troffer. Which control is highest in the hierarchy of controls
@@ -414,6 +417,6 @@ quiz:
     - Pass, if the supervisor likes the summary
     - It does not count toward sign-off
     answer: 1
-    explanation: Pass = all Critical items correct and no more than 2 Standard misses. Sign-off = 6 of 7 practice
-      work orders pass.
+    explanation: Your supervisor scores each practice work order. Pass = all Critical items correct and no more
+      than 2 Standard misses. Sign-off = 6 of 7 practice work orders pass.
     ref: Our company policy

@@ -8,7 +8,7 @@ video_suggestion: >
   phone, filled in at the moment each step happens. Before photos are taken before any tool comes
   out; the specific pole asset (not the whole asset type) is checked; the lamp is logged as it is
   installed; after photos show the lit head and the new lamp label; the visit summary is written;
-  the timesheet is saved; the signature comes last. Show what the red triangles look like when
+  the signature, when the job requires one, comes last. Show what the red triangles look like when
   Finish is tapped with a required section left open, and the green checks when each is done.
 ---
 
@@ -46,8 +46,8 @@ is not required, complete it whenever it applies.** "Not required" never means "
 | 9 | **After Photos & Videos** | Finished work, all lights on, the new part's label and the area cleaned up. This is your proof of work. |
 | 10 | **Visit Summary** | Customer-facing: what you found, what you did and the result. |
 | 11 | **Additional Notes (internal)** | Office only. Never shown to the customer. |
-| 12 | **Timesheets** | Check Original Timestamps, enter RT/OT/DT hours, add notes or receipts, **Save**, then **Sign & Submit** if required. |
-| 13 | **Customer Signature** | **Always last.** The signature captures a snapshot of the report at that moment. |
+| 12 | **Timesheets** | **Not used for hours at our company.** We do not sign or submit timesheets in BuildOps; we record hours in a separate time app your trainer shows you. |
+| 13 | **Customer Signature** | Most jobs require one. When required, it is **always last**: the signature captures a snapshot of the report at that moment. |
 
 ## Section Notes You Need to Know
 
@@ -106,7 +106,7 @@ notes they never see. The visit summary and notes lesson covers both.
 | Notice other problems | **Recommendations** with photos |
 | Finish the work, clean up, test | **After Photos**, **Assets Worked On**, **Assigned Tasks**, **Forms** |
 | Wrap up | Finish the **Visit Summary** and **Internal Notes**; review the Inventory list |
-| Before you leave | **Timesheet**, then **Customer Signature**, then **Finish** |
+| Before you leave | **Customer Signature** (when the job requires one), then **Finish**; record your hours in our time app |
 
 > **Think ahead:** Before you tap Finish, scroll the whole Report once more from top to bottom as if
 > you were the office. Would you know exactly what was found, what was done, what was used and what
@@ -119,4 +119,4 @@ notes they never see. The visit summary and notes lesson covers both.
 - Tap a "No" button only when it is true.
 - Select the specific asset, never the asset-type header.
 - Before photos before you touch anything; after photos show the finished, lit work and new label.
-- Signature is always the last section.
+- When the job requires a signature, it is always the last section.

@@ -3,18 +3,21 @@ title: "Handing Off Leads and What Not to Promise"
 minutes: 30
 video:
 video_suggestion: >
-  A technician in a service truck sends a lead to a sales rep from the service software, and the screen
-  shows each field being filled in: site, contact, what was seen, counts, photos, urgency and what the
-  customer was told. Then a short scene in a parking lot: the property manager asks, "So how much will it
+  A technician in a service truck writes a lead note in the work order, and the screen shows each item
+  being filled in: site, contact, what was seen, counts, photos, urgency and what the customer was told.
+  A short cut shows the supervisor at the office reading the note and flagging the work order for sales. Then a short scene in a parking lot: the property manager asks, "So how much will it
   cost, and when can you start?" and the technician answers honestly without giving a price, a date or a
   rebate amount, and tells her when the rep will call.
 ---
 
 ## A Lead Sales Can Use
 
-A lead is only useful if the sales rep can act on it without calling you back with ten questions. Send
-it the same day, through the method your office uses (the service software, a lead form or a message to
-the rep; ask your supervisor which one, since tools change).
+A lead is only useful if the sales rep can act on it without calling you back with ten questions. Write
+it as a clear note in the work order the same day.
+
+> **Our rule:** The technician does **not** flag work orders for sales. You leave a clear note in the
+> work order that shows the sales opportunity; **your supervisor reviews it and flags the work order for
+> sales.** If our process for leads changes, your supervisor will show you the current steps.
 
 **Every lead includes:**
 1. **Site** name and address, and the work order number.
@@ -77,12 +80,12 @@ the lights in the waiting room "always flicker."
 2. Share what you noticed: the waiting room fixtures and the count, and that flicker often comes from
    aging lamps and ballasts.
 3. Ask whether a sales rep may quote an upgrade, mentioning that utility incentives can lower the cost.
-4. If yes, send the lead with counts, photos and her contact information, and note that no prices were
-   discussed. If no, record the date, directions for future service and her name, and flag a follow-up
-   in 3 to 6 months.
+4. If yes, write the lead note with counts, photos and her contact information, and note that no prices
+   were discussed. If no, record the date, directions for future service, her name and that sales should
+   follow up in 3 to 6 months. Either way, your supervisor flags the work order for sales.
 
 ## Key Takeaways
-- Send leads the same day with site, contact, what you saw, photos, urgency, what the customer was told and anything unusual.
+- Write leads in the work order the same day with site, contact, what you saw, photos, urgency, what the customer was told and anything unusual; your supervisor flags them for sales.
 - Never promise prices, rebates, savings, dates, products, warranties or discounts; refer those questions to sales.
 - Never invent problems or recommend work that is not needed; honesty is what makes recommendations work.
 - Hazards found while noticing opportunities are reported and controlled immediately.

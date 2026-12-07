@@ -70,7 +70,7 @@ notes. Two fixtures have failed ballasts.
 *Answer:* **Ask the site manager** which product to use today and **put a note in the software.**
 Then **ask if a sales rep may give them a quote for an upgrade**, mentioning that utility incentives
 can lower the cost. If they decline, record the date, directions for future service and the manager's
-name, and **flag it for sales follow-up in 3 to 6 months.**
+name, and that sales should follow up in 3 to 6 months. **Your supervisor flags it for sales.**
 
 **9. The mixed office.** Half of a floor was converted to LED last year; the rest is fluorescent. One
 fluorescent fixture is out.
@@ -105,5 +105,5 @@ unless a plan is agreed.**
 - Work every call in order: diagnose, find the row in the decision table, gather and record, plan for critical fixtures.
 - Fixture swaps for interior troffers and cans; a driver first, then a fixture, for exterior up to 150 W.
 - Corn-cob lamps for HID up to 400 W; info and measured voltage for anything larger.
-- Type B LED tubes for aging fluorescent and always for sign HO lamps; ask, note and flag on all-old sites.
+- Type B LED tubes for aging fluorescent and always for sign HO lamps; ask and note on all-old sites (your supervisor flags for sales).
 - When you do not know, do not guess: the office decides, and critical fixtures always get a plan with the site manager.

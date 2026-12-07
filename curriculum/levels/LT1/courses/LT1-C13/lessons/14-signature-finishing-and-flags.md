@@ -12,11 +12,15 @@ video_suggestion: >
   Close with a red error at Finish and the technician scrolling to the red section to fix it.
 ---
 
-## The Customer Signature: Always Last
+## The Customer Signature: Last, When the Job Requires One
 
-Complete **every other section first.** The signature captures a **snapshot** of the report at that
-moment, so anything you add after the signature is **not** in the signed record the customer
-receives.
+**Most jobs require a customer signature; some do not.** The work order (Visit Description, Notes
+from the Office, Property Instructions) or our company's procedure tells you which. If you are not
+sure, ask your supervisor before you finish.
+
+When a signature is required, complete **every other section first.** The signature captures a
+**snapshot** of the report at that moment, so anything you add after the signature is **not** in
+the signed record the customer receives.
 
 1. Scroll the whole report one last time and fix anything missing.
 2. Walk the site contact through what was done and what was not, and point out any recommendations
@@ -26,10 +30,12 @@ receives.
 4. Tap **Save**.
 5. If required, email the PDF with the **paper-airplane icon**.
 
-**No one available to sign?** (After-hours work, a closed store, a manager who left.) Use **No
-Customer Signature**, and explain why in the **internal notes**. Ask your supervisor for our
-company's setting on the no-signature policy: whether you skip the signature or must record an X
-in the box as an attempt record.
+> **Our rule:**
+> - **Signature required:** collect it **last**, after every other section is complete.
+> - **No signature needed** (the work order or our procedure says so): finish without one.
+> - **Signature required but cannot be obtained** (after-hours work, a closed store, a manager who
+>   left): use **No Customer Signature** and explain why in the **internal notes**, such as "After
+>   hours; store closed; no one on site to sign. Called the site manager at 9:40 p.m., no answer."
 
 ## Finish
 
@@ -51,7 +57,7 @@ If Finish shows a **red error**, scroll the report for the red section, fix it, 
 
 | Flag | Use it when (lighting examples) |
 |---|---|
-| **Quotes Needed** | Work is outside scope and needs pricing, such as full pole retrofits or a sign cabinet rebuild. You will be offered a Recommendation: say Yes and fill it out. |
+| **Quotes Needed** | Repair work is outside scope and needs pricing, such as 5 more burned wall packs or a sign cabinet rebuild. You will be offered a Recommendation: say Yes and fill it out. |
 | **Parts Needed (PO Needed)** | The correct part is not on the truck or at the supply house, for example a specific driver must be ordered. |
 | **Equipment Failure** | The lift or bucket truck is down and you cannot reach the fixtures. |
 | **Unable to access property / Customer not ready** | Locked gate, no escort, area occupied. |
@@ -62,6 +68,11 @@ If Finish shows a **red error**, scroll the report for the red section, fix it, 
 You can also flag **mid-visit** with the **flag icon** at the top right, for example as soon as you
 know a part must be ordered. **One issue per flag.** A green flag icon with a number means it was
 sent. Use voice-to-text for detailed notes.
+
+> **Our rule:** **Sales opportunities are not yours to flag.** When a customer wants an upgrade
+> quote, or an all-fluorescent site manager declines one, leave a clear note in the work order (the
+> date, directions for future service and the manager's name). **Your supervisor reviews the note
+> and flags the work order for sales.** The dispatch flags above are still yours to use.
 
 **Write a note dispatch can act on.** "Need parts" is not enough. "Need 1 LED driver for 2x4
 troffer, 40W, 0-10V dimming, 120-277V input; label photo in Recommendations. Fixture is in Rm 114,
@@ -84,9 +95,10 @@ dock, parking lot over a walkway) is still out, you are not ready to tap Finish 
 
 ## Key Takeaways
 
-- Signature last: it is a snapshot, and anything added later is not in the signed record.
-- The customer types their name, then signs; save and email the PDF if required.
-- No one to sign: follow our no-signature policy and explain it in the internal notes.
+- Most jobs require a signature: collect it last, because it is a snapshot of the report.
+- No signature needed per the work order or our procedure: finish without one.
+- Required but cannot be obtained: No Customer Signature, with the reason in the internal notes.
+- Sales opportunities: leave a clear note; your supervisor flags the work order for sales.
 - "Complete?" means this visit's assigned work. Done but more needed: Yes, Finish with note, right flag.
 - Not done: No, the right flag and a note dispatch can act on. NTE Exceeded: stop and flag first.
 - Never leave a critical fixture out without a plan agreed with the site manager.

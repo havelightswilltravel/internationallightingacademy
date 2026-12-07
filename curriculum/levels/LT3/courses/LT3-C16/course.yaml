@@ -134,11 +134,13 @@ quiz:
     - Nothing; the manager said no
     - Ask again before you leave
     - >-
-      Record the date, directions for future service and the manager's name in the software, and flag it
-      for a sales follow-up in 3 to 6 months
+      Record the date, directions for future service and the manager's name in a clear note in the work
+      order, so your supervisor can flag it for a sales follow-up in 3 to 6 months
     - Upgrade one fixture anyway to show the difference
     answer: 2
-    explanation: That is our upgrade-conversation rule.
+    explanation: >-
+      That is our upgrade-conversation rule. The technician leaves the note; the supervisor flags the work
+      order for sales.
     ref: Our company policy
   - id: LT3-C16-Q10
     type: single
