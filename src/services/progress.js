@@ -119,10 +119,52 @@ function levelProgress(user, level) {
   };
 }
 
+// Pace: compares how far a technician is through their level's requirements with how far they are
+// through the level's typical duration. The clock starts at the last promotion (or the hire date).
+const DAY = 86400e3;
+const MONTH_DAYS = 30.44;
+const PACE_BAND = 0.15; // within 15 points of the expected share counts as on track
+
+function parseDate(s) {
+  if (!s) return null;
+  const t = new Date(String(s).length <= 10 ? s + 'T00:00:00Z' : String(s).replace(' ', 'T') + 'Z').getTime();
+  return Number.isNaN(t) ? null : t;
+}
+
+function levelStart(user) {
+  const last = user.current_level_code
+    ? db.one('SELECT approved_at FROM promotions WHERE user_id = ? AND level_code = ? ORDER BY approved_at DESC LIMIT 1', user.id, user.current_level_code)
+    : null;
+  return parseDate(last && last.approved_at) || parseDate(user.hire_date) || parseDate(user.created_at);
+}
+
+function pace(user, level, lp, now = Date.now()) {
+  const months = level.typical_duration_months;
+  const start = levelStart(user);
+  if (!months || !start || !lp) return { status: 'unknown', label: 'No start date' };
+  const elapsedDays = Math.max(0, (now - start) / DAY);
+  const totalDays = months * MONTH_DAYS;
+  const expected = Math.min(1, elapsedDays / totalDays);
+  const actual = lp.percent / 100;
+  const monthsIn = elapsedDays / MONTH_DAYS;
+  const dueDate = new Date(start + totalDays * DAY);
+  let status;
+  if (lp.readyForPromotion) status = 'ready';
+  else if (elapsedDays > totalDays) status = 'overdue';
+  else if (actual - expected >= PACE_BAND) status = 'ahead';
+  else if (expected - actual >= PACE_BAND) status = 'behind';
+  else status = 'on-track';
+  const labels = { ready: 'Ready', overdue: 'Overdue', ahead: 'Ahead', behind: 'Behind', 'on-track': 'On track' };
+  return {
+    status, label: labels[status], expectedPercent: Math.round(expected * 100), actualPercent: lp.percent,
+    monthsIn: Math.round(monthsIn * 10) / 10, months, startDate: new Date(start), dueDate,
+  };
+}
+
 function payRateFor(orgId, levelCode) {
   if (!orgId) return null;
   const row = db.one('SELECT hourly_rate FROM org_pay_rates WHERE org_id = ? AND level_code = ?', orgId, levelCode || 'NONE');
   return row ? row.hourly_rate : null;
 }
 
-module.exports = { orderedLevels, standaloneLevels, canOpenStandalone, workingLevel, levelAccess, levelProgress, courseProgress, latestSignoffs, hoursFor, payRateFor, EXAM_COOLDOWN_HOURS };
+module.exports = { pace, levelStart, orderedLevels, standaloneLevels, canOpenStandalone, workingLevel, levelAccess, levelProgress, courseProgress, latestSignoffs, hoursFor, payRateFor, EXAM_COOLDOWN_HOURS };

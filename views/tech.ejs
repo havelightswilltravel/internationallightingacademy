@@ -6,7 +6,11 @@
   <p>Current grade: <strong><%= tech.current_level_code || 'Not yet graded' %></strong>
     <% if (payRate != null) { %> · Pay rate: <strong><%= money(payRate) %>/hr</strong><% } %>
     · Working on: <strong><%= working ? working.code + ' — ' + working.title : 'Program complete' %></strong>
+    <% if (pace) { %>· Pace: <span class="pill <%= { ahead: 'ok', ready: 'ok', 'on-track': 'info', behind: 'warn', overdue: 'bad' }[pace.status] || '' %>"><%= pace.label %></span><% } %>
     · <a href="/transcript/<%= tech.id %>">Transcript</a> · <a href="/team/<%= tech.id %>/matrix">Skills Matrix</a></p>
+  <% if (pace && pace.status !== 'unknown') { %>
+  <p class="small muted">In <%= working.code %> since <%= fmtDate(pace.startDate.toISOString()) %>: <%= pace.monthsIn %> of a typical <%= pace.months %> months. Expected about <%= pace.expectedPercent %>% complete by now; actual <%= pace.actualPercent %>%. Target finish: <%= fmtDate(pace.dueDate.toISOString()) %>.</p>
+  <% } else if (pace) { %><p class="small muted">Pace unavailable: add a hire date on the Users page.</p><% } %>
 </section>
 
 <% if (viewLevel && lp) { %>

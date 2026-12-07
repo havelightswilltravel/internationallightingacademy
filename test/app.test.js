@@ -437,3 +437,18 @@ test('disclaimer must be acknowledged before using the program, and again when i
   // Public copy is readable without signing in.
   assert.match((await client().get('/disclaimer')).text, /Completing a course is not a license/);
 });
+
+test('pace: on track, behind, ahead, overdue, ready', () => {
+  const progress = require('../src/services/progress');
+  const level = { typical_duration_months: 5 };
+  const start = Date.parse('2026-01-01T00:00:00Z');
+  const user = { id: -1, current_level_code: null, hire_date: '2026-01-01' };
+  const at = (days) => start + days * 86400e3;
+  const lp = (percent, ready = false) => ({ percent, readyForPromotion: ready });
+  assert.equal(progress.pace(user, level, lp(50), at(76)).status, 'on-track');
+  assert.equal(progress.pace(user, level, lp(10), at(76)).status, 'behind');
+  assert.equal(progress.pace(user, level, lp(80), at(76)).status, 'ahead');
+  assert.equal(progress.pace(user, level, lp(90), at(200)).status, 'overdue');
+  assert.equal(progress.pace(user, level, lp(100, true), at(200)).status, 'ready');
+  assert.equal(progress.pace({ id: -1 }, level, lp(0)).status, 'unknown');
+});

@@ -36,9 +36,14 @@ router.get('/team', staff, (req, res) => {
   const techs = db.all(`SELECT u.*, o.name AS org_name FROM users u LEFT JOIN organizations o ON o.id = u.org_id
     WHERE u.role = 'technician' AND u.active = 1 ${filter} ORDER BY u.name`).map((t) => {
     const w = progress.workingLevel(t, levels);
-    return { ...t, working: w, lp: w ? progress.levelProgress(t, w) : null };
+    const lp = w ? progress.levelProgress(t, w) : null;
+    return { ...t, working: w, lp, pace: lp ? progress.pace(t, w, lp) : null };
   });
-  res.render('team', { title: 'My team', techs });
+  const order = { overdue: 0, behind: 1, unknown: 2, 'on-track': 3, ahead: 4, ready: 5 };
+  if (req.query.sort === 'pace') techs.sort((a, b) => (order[a.pace ? a.pace.status : 'unknown'] ?? 9) - (order[b.pace ? b.pace.status : 'unknown'] ?? 9));
+  const counts = {};
+  techs.forEach((t) => { if (t.pace) counts[t.pace.status] = (counts[t.pace.status] || 0) + 1; });
+  res.render('team', { title: 'My team', techs, counts, sort: req.query.sort || '' });
 });
 
 // ---------- technician record ----------
@@ -50,7 +55,9 @@ router.get('/team/:id', staff, (req, res) => {
   const allLevels = [...levels, ...progress.standaloneLevels()];
   const viewCode = req.query.level || (working && working.code) || tech.current_level_code;
   const viewLevel = allLevels.find((l) => l.code === viewCode) || working;
+  const workingLp = working ? progress.levelProgress(tech, working) : null;
   res.render('tech', {
+    pace: workingLp ? progress.pace(tech, working, workingLp) : null,
     title: tech.name, tech, levels, allLevels, working, viewLevel,
     lp: viewLevel ? progress.levelProgress(tech, viewLevel) : null,
     promotions: db.all('SELECT p.*, l.title AS level_title, u.name AS approver FROM promotions p JOIN levels l ON l.code = p.level_code JOIN users u ON u.id = p.approved_by WHERE p.user_id = ? ORDER BY p.approved_at', tech.id),

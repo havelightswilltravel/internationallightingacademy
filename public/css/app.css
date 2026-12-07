@@ -68,6 +68,9 @@ button.link { background: none; border: 0; color: var(--accent); cursor: pointer
 .flash.error { background: var(--bad-bg); color: var(--bad); }
 .pill { display: inline-block; font-size: .75rem; font-weight: 700; padding: .1rem .5rem; border-radius: 99px; background: var(--line); color: var(--muted); text-transform: capitalize; }
 .pill.ok { background: var(--ok-bg); color: var(--ok); }
+.pill.info { background: var(--info-bg); color: var(--accent); }
+.pill.warn { background: #fff4e0; color: #9a5b00; }
+.pace-summary .pill { margin-right: .25rem; }
 .pill.bad { background: var(--bad-bg); color: var(--bad); }
 
 .table { width: 100%; border-collapse: collapse; }
