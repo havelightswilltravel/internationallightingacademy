@@ -149,3 +149,5 @@ The program lead's follow-up answers, applied as company rules:
 - **First aid:** our trucks do not carry sharps or a tourniquet. For heavy bleeding: firm direct pressure and call 911.
 - **Recycling:** handled differently in each office. The general rules (palletized, covered and stable; cords cut and
   the wire recycled; universal waste rules) apply everywhere; the office-specific process is learned hands-on with the trainer.
+- Technicians flag **Quotes Needed** themselves when a repair is beyond the visit. Sales and upgrade opportunities are a note; the supervisor flags those for sales.
+- **Project production:** the supervisor tracks daily production directly in BuildOps, or from a production dashboard built for that project. The project's complexity decides whether a dashboard is needed. Hours go in the separate time app on projects too.

@@ -37,7 +37,7 @@ Each section of the specifics sheet maps to something from the PHO.
 | Special fixture instructions (emergency, switching, guards) | Survey, contract |
 | Recycling and disposal | Who recycles; our rules |
 | Production expectation | The bid's labor assumption |
-| Reporting | Daily recap and morning call-in requirements |
+| Reporting | Daily recap and morning call-in requirements; production tracked in BuildOps or a project production dashboard (complex projects) |
 
 If you cannot fill in a section, you have an open PHO item. Get the answer before kickoff.
 
@@ -57,7 +57,7 @@ A short meeting with the crew before the first shift. A common practice:
 
 1. Walk through the specifics sheet and the survey.
 2. Name the hazards and the controls, including any JSA.
-3. Confirm the production expectation and what to do if the crew falls behind.
+3. Confirm the production expectation, how it is tracked (BuildOps, or a production dashboard for a complex project), and what to do if the crew falls behind.
 4. Confirm the first night's plan: start area, staging, who meets the site contact.
 5. Confirm the sample install and who approves it.
 6. Confirm the daily recap and morning call-in, and for out-of-town crews, the daily supervisor call.

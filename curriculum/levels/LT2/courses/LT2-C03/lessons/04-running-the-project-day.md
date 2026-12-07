@@ -65,6 +65,14 @@ travel, cleanup and paperwork, so the hands-on pace has to be higher than the bi
 8-hour shift, so the bid assumes about 3 x 8 x 4 = 96 kits per shift. Tonight the crew installed 70.
 That is about 27% behind. If that repeats for four shifts, the crew falls more than a full shift behind.
 
+**How production is tracked.** Your supervisor follows daily production on the project either
+directly in BuildOps or, on a more complex project, from a production dashboard set up for that
+project. The project specifics sheet or the kickoff tells you which one, and what you enter each
+shift (counts, locations, problems) so the numbers your supervisor sees are right.
+
+> **Our rule:** Enter your counts the way this project's tracking asks, every shift. If production
+> is not entered, your supervisor cannot see it, and a crew that looks behind gets the wrong help.
+
 When you are behind, our company's instruction has always been the same: **take a step back and ask
 why.** Then either change the strategy or write down the reasons (obstructions, material not staged,
 waiting on shutdowns, fixtures over partitions that need extra time) on a separate note and give it
@@ -116,6 +124,8 @@ anyone's permission (LT1-C01 Lesson 2).
 - Stack recycle material in the agreed area, or bring it back to the shop if the sheet says so.
 - Clean up thoroughly: covers off, debris vacuumed, equipment stored out of the way.
 - Confirm every circuit you worked is back on and the lights work.
+- Enter the shift's production in BuildOps or the project's production dashboard, whichever this
+  project uses.
 - Send the daily recap by the method and time on your sheet: what was done, what remains, counts,
   problems, and how the shift went.
 

@@ -50,7 +50,7 @@ packet; take the rest to your supervisor.
 | Special instructions | Emergency fixtures, switching patterns, guards over food, required manufacturer, sample install required? |
 | Shutdowns | Who approves circuit outages? Are panels accessible and labeled? Which circuits feed life-safety or emergency lighting? |
 | Recycling and trash | Who recycles: us or the customer? Which boxes and labels? Where do spent materials and pallets go? Is there a forklift, or do we hand-carry? What goes in the site dumpster? |
-| Reporting | Who gets the daily recap, by what method, by what time? Is there a morning call-in? What photos are required? |
+| Reporting | Who gets the daily recap, by what method, by what time? Is there a morning call-in? Is production tracked in BuildOps or a project dashboard, and what do we enter each shift? What photos are required? |
 | Travel | Hotel, per diem, driving limits and driver logs if the job is out of town |
 
 ## Step 3: Load Out

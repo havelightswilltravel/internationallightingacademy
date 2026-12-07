@@ -43,7 +43,7 @@ Build the load in layers: the **core kit** for every project, then what the **si
 items for each **job type**. The core kit is 6 ft and 8 ft ladders, wire nuts and lever-nut
 connectors / in-line disconnects, rags, drop cloths, a vacuum (or the site's, if allowed), a cart,
 trash cans with wheels, garbage bags, tape gun and tape, recycle containers, a marker, shrink wrap,
-cones and caution tape, and a tablet with the recaps and timecards loaded. Cleaner and spray bottles
+cones and caution tape, and a tablet or phone with BuildOps, the recap and (on complex projects) the production dashboard. Cleaner and spray bottles
 come only when cleaning is in scope. Plus your own drill, bits, meter and lockout kit, **for every
 person**.
 

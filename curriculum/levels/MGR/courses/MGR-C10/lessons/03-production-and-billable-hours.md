@@ -47,7 +47,9 @@ saves, not only the repair costs it avoids. (The Fleet, Lifts and Equipment cour
 ## Production on Projects
 
 On projects, the bid assumed a production rate. The crew should know it (it is on the specifics sheet) and report
-against it on the daily recap. When a crew falls behind:
+against it on the daily recap. Track daily production directly in BuildOps, or, when the project is complex
+enough to need it, build a production dashboard for that project. Decide which at kickoff and tell the crew
+what to enter each shift. When a crew falls behind:
 
 1. **Step back and ask why.** Lifts, staging, survey errors, a slow area, a new crew member?
 2. **Change the strategy**: sequence, staging, crew mix, equipment.

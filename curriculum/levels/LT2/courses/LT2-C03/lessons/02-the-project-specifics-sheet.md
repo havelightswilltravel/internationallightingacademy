@@ -102,8 +102,9 @@ the reasons.
 **Why it matters:** the bid already assumed a pace. Falling behind quietly is how jobs lose money.
 
 ## 13. Reporting
-**What it says:** who gets the daily recap, how and when; morning call-ins; time cards; travel
-paperwork; photos. **Why it matters:** the office cannot fix what it does not hear about.
+**What it says:** who gets the daily recap, how and when; morning call-ins; how production is
+tracked on this project; travel paperwork; photos. Hours go in our separate time app, as on every job.
+**Why it matters:** the office cannot fix what it does not hear about.
 
 ## 14. Be the Professional
 **What it says:** *"Our company is the lighting professional on the job."* Write up anything that
