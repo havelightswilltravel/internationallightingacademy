@@ -1,83 +1,76 @@
 {
-  "vid": "LT1-C01-L06",
-  "title": "Our Company's Safety Rules, Enforcement & Incident Handling",
-  "course": "LT1-C01",
-  "presenter": "Danny Smith",
-  "source": "lesson",
-  "target_seconds": 214,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Danny Smith",
-      "background": "Shop wall with the posted Ten Commandments of Safety. Danny standing beside it with a new hire. Medium shot.",
-      "on_screen": "Our Safety Rules, Enforcement & Incident Handling",
-      "says": "This lesson is how our company runs safety day to day. Every rule here traces back to an injury, a near miss or a damaged truck somewhere in our history. Knowing them is part of planning every job, because the rule you remember is the one that keeps you from getting caught off guard.",
-      "seconds": 22
-    },
-    {
-      "scene": 2,
-      "speaker": "Danny Smith",
-      "background": "Slow pan across the posted list; Danny voice-over.",
-      "on_screen": "Learn it first - No horseplay - Inspect before use - Report hazards and injuries immediately",
-      "says": "Our safety manual boils it down to ten rules. A few to burn in. Learn the safe way to do your job before you start. No horseplay. Use equipment only the way you were trained and for what it's meant for. Inspect tools and equipment before you start. Tell your supervisor about unsafe conditions immediately, and report any injury immediately.",
-      "seconds": 24
-    },
-    {
-      "scene": 3,
-      "speaker": "Danny Smith",
-      "background": "Danny walking the shop: SDS binder, a charged extinguisher with a current tag, a red approved safety can on a shelf.",
-      "on_screen": "No SDS, no use",
-      "says": "Everyday rules. Come fit for duty, rested and dressed for the work. Come ready for any environment. A walk-in freezer job can last all day, even in July. Chemicals: no SDS, no use, and label every secondary container. Extinguishers stay charged and reachable. Flammable liquids over one gallon go in approved safety cans. No unvented heaters in enclosed spaces, and no propane stored inside buildings.",
-      "seconds": 26
-    },
-    {
-      "scene": 4,
-      "speaker": "Danny Smith",
-      "background": "Close-up on Danny in the shop.",
-      "on_screen": "We work inside the fixture",
-      "says": "Stay in your scope. Lighting technicians work inside the lighting fixture. The branch circuit, the panel, building wiring, all of that needs supervisor or management approval and the right qualification. Don't run a forklift unless you're trained and authorized. And if you see equipment you don't recognize, like something with a radiation label, don't touch it or work next to it until the site contact says it's safe.",
-      "seconds": 27
-    },
-    {
-      "scene": 5,
-      "speaker": "Danny Smith",
-      "background": "Two techs carry a large multi-position ladder together through the shop door, calling signals. Danny voice-over.",
-      "on_screen": "Over 50 lb or repetitive? Get help. Team lift the big ladders.",
-      "says": "Material handling. Size up the load first. Over 50 pounds, or lifting over and over? Get help or use a cart, dolly or hoist you're trained on. Team lifts are required for the large multi-position ladder and extension ladders over 30 feet. Agree on the route and signals first. That applies to everyone, managers included. Lift with your legs, and don't twist. Step.",
-      "seconds": 25
-    },
-    {
-      "scene": 6,
-      "speaker": "Danny Smith",
-      "background": "Danny at a desk with a printed enforcement table.",
-      "on_screen": "1st: written warning | 2nd in a year: suspension | 3rd in a year: termination",
-      "says": "Enforcement covers rules you've been trained on. First violation, a written warning and refresher training if needed. A second, same or similar, within a year, suspension. A third within a year, termination. Willful neglect or creating a life-threatening condition can mean immediate termination. This isn't about honest mistakes. Discipline targets unsafe acts, never reports. If anyone tells you not to report, tell the safety committee or management.",
-      "seconds": 27
-    },
-    {
-      "scene": 7,
-      "speaker": "Danny Smith",
-      "background": "Inside a service van: Danny opens the paperwork tin and pulls out a blank incident investigation form.",
-      "on_screen": "Blank incident form lives in the paperwork tin",
-      "says": "Now, when someone's hurt. Emergency, like a serious injury, a shock with symptoms, a fall from height or heat stroke: call 911 or go to the nearest ER, then notify your supervisor. Non-emergency: tell your supervisor first, then go to the company's designated occupational clinic. Anything beyond first aid needs the incident investigation form the same day. A blank one lives right here in your paperwork tin.",
-      "seconds": 27
-    },
-    {
-      "scene": 8,
-      "speaker": "Danny Smith",
-      "background": "Role play: a tech with a cut hand wrapped in gauze calls the supervisor from the van, drives to a generic clinic exterior, then fills out the form at the shop that afternoon. Danny voice-over.",
-      "on_screen": "Supervisor first - clinic - form the same day",
-      "says": "Watch how it should go. He cut his hand on a fixture edge. He calls his supervisor first. He goes to the designated clinic. That afternoon, he fills out the form while it's fresh, with photos he took when it was safe. That's it. No guessing, no waiting until next week.",
-      "seconds": 20
-    },
-    {
-      "scene": 9,
-      "speaker": "Danny Smith",
-      "background": "Danny back at the posted rules, medium shot.",
-      "on_screen": "Now read the lesson and take the quiz",
-      "says": "Our safety committee meets monthly and digs into root causes, so the fix protects the next person. Got an idea or a concern? Bring it to your rep or the monthly meeting. Now read the lesson and take the quiz.",
-      "seconds": 16
-    }
-  ],
-  "production_notes": "Props: posted Ten Commandments of Safety, SDS binder, charged extinguisher with a current inspection tag, approved safety can, van paperwork tin with a blank incident investigation form. Role-play injury is makeup only. Use a generic clinic exterior with no real clinic name. The enforcement table on screen must match the lesson exactly."
+ "vid": "LT1-C01-L06",
+ "title": "Think Seven Steps Ahead: Forecasting and No Idle Hands",
+ "course": "LT1-C01",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 216,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Warehouse aisle at night under old high-bay fixtures; scissor lift parked behind a barricade, crew of three in the background. Medium shot of Matthew.",
+   "on_screen": "Think Seven Steps Ahead",
+   "says": "Once a job starts, it doesn't sit still. People, the lift and material are all moving. Safety comes first on every step: lockout and verification on the right circuit, a barricade under the lift, and your attention on the hazard in front of you. But while your hands do this step safely, your head should already be working on the next step, and the next seven.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Split screen, Crew A: lift comes down after every fixture, ground person standing with hands in pockets, unopened cartons, a tech walking out to the truck. On-screen counters for fixtures done and idle minutes. Presenter voice-over.",
+   "on_screen": "Crew A: no forecast",
+   "says": "Watch this crew. The lift comes down after every fixture. The ground person is waiting. Nobody has opened the next carton. A tech walks to the truck for connectors, then does it again. And an hour before the end of the shift, they run out of kits, because nobody counted. Nobody here is lazy. Nobody forecast what they should be doing next.",
+   "seconds": 25
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Split screen, Crew B: ground person pre-assembling kits on a cart, next three fixtures staged under the next positions, barricade moved ahead of the lift. Counters running. Presenter voice-over.",
+   "on_screen": "Crew B: thinking ahead",
+   "says": "Same crew, same lift, same night. Now the ground person pre-assembles kits on a cart, stages the next three fixtures under the next positions and moves the barricade ahead of the lift while it travels. At midshift the count shows they'll run short tomorrow, so they call the supervisor today. That's forecasting, and it's what separates techs who run jobs from techs who wait to be told.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of a ground tech's clipboard with a numbered list; troffer row behind.",
+   "on_screen": "Next 7 steps (ground tech, troffer row): 1 Hand up kit 5 | 2 Stage kit 6 | 3 Set ladder at 6 | 4 Confirm 6-10 on locked-out circuit | 5 Box old lamps | 6 Count kits | 7 Ask about next shutdown",
+   "says": "A ground tech's list on a troffer row: hand up the kit for fixture five. Open and stage six. Move and set the ladder for six. Check that six through ten are on the circuit that's locked out. Box the old lamps before the box fills. Count the kits left. Ask the lead if the next row needs a new shutdown. The skill is keeping that list running all day.",
+   "seconds": 28
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew walking the aisle past a staged cart, ladder and recycle box.",
+   "on_screen": "Bottlenecks: labor | equipment | material",
+   "says": "There should never be an idle body on the job. If you're about to be idle, say so and find the next task. Keep a backlog ready: breaking down cartons, boxing recycle, labeling, pre-assembling kits. Then remove bottlenecks. Labor: have the next kit ready before the lift comes down. Equipment: check lift and meter batteries at the start. Material: stage kits near the work and call for more before it runs out.",
+   "seconds": 29
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Crew huddle beside the lift; a delivery truck has blocked the planned aisle.",
+   "on_screen": "Plan changed? Re-forecast. Re-check hazards.",
+   "says": "Your forecast is only as good as your last update. A fixture doesn't match the survey, a delivery blocks the aisle, someone has to leave early. Re-forecast right away and tell the crew. And remember, when the plan changes, the hazards change too. A new aisle means a new travel path, new overhead obstructions, a new barricade, maybe a new circuit to lock out and verify. Re-run the hazard check.",
+   "seconds": 28
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at a whiteboard with simple numbers written up.",
+   "on_screen": "Example figures only: 60 fixtures, 5 hours = 12/hr needed; crew pace about 10/hr",
+   "says": "Forecasting is partly math. These are made-up teaching numbers: sixty fixtures left, about five hours. That's twelve an hour, and the crew does about ten. They won't finish unless something changes. Raise options with the lead: a second ladder, splitting gutting from installing, staging all the kits now. Or tell the supervisor early. What you never do is close the gap by skipping lockout, verification or quality checks.",
+   "seconds": 27
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Medium shot of Matthew near a ladder set up under a fixture.",
+   "on_screen": "Forecast with your head. Work safely with your hands.",
+   "says": "No idle hands never means rushing, skipping steps or doing two things at once on a ladder. If thinking ahead is pulling your attention off a hazard, stop thinking ahead until you're off the ladder. At every break, take thirty seconds and write down your next seven steps. Compare them with your trainer's. Where they differ, ask why. Now read the lesson and take the quiz.",
+   "seconds": 26
+  }
+ ],
+ "production_notes": "Split-screen comparison of two crews on the same high-bay retrofit shift with on-screen counters (fixtures done, idle minutes); performers: a three-person crew plus a scissor lift operated by an authorized operator. Whiteboard figures are labeled 'example figures only' as in the lesson. Close line from the lesson's video suggestion is used in scene 3. Lesson file path is LT2-C13/06 (course code differs from vid LT2-C01).",
+ "old_vid": "LT2-C01-L06"
 }

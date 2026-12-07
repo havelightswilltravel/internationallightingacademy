@@ -1,75 +1,76 @@
 {
-  "vid": "LT2-C05-L03",
-  "title": "HID Socket Voltage, Ballast Kit Diagnosis and Pole Fuses",
-  "course": "LT2-C05",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 220,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Training pole in a lot at dusk, hand hole cover off; bench HID fixture behind a shield nearby; qualified tech in arc-rated PPE with a CAT III meter. Medium shot of Matthew.",
-      "on_screen": "Job Mindset: hazards = 200-480 V OCV, kV ignitor pulses, stored charge, traffic | qualified person, PPE | lock out | discharge",
-      "says": "HID diagnosis. The hazards: open-circuit voltage of 200 to 480 volts at an empty socket, kilovolt ignitor pulses, a charged capacitor, and traffic around the pole. Only a qualified person takes energized readings, in the required PPE. Lock out, verify, discharge. Before you leave the shop, bring the lamp, capacitor, ignitor, fuses and a complete ballast kit for the ANSI code. Plan for a fuse that blows again.",
-      "seconds": 27
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Graphic of the company HID sequence over bench footage.",
-      "on_screen": "1 Socket voltage (OCV) | 2 Good OCV: change lamp | 3 No OCV: line voltage | 4 No line: fuses | 5-9 Capacitor, ballast, socket, ignitor | 10 Fresh lamp",
-      "says": "Our company's HID sequence is built around one fast measurement: socket voltage, or open-circuit voltage, OCV. That's what the ballast puts across the socket with no lamp drawing current. Proper OCV, change the lamp. No proper OCV, test line voltage at the fixture. No line voltage, test the fuses, including the pole base. Then the capacitor, ballast, socket, and ignitor last.",
-      "seconds": 24
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Qualified tech, arc-rated PPE, measures OCV at a probe-start MH socket with the lamp removed; reading compared to the ballast label and the company chart.",
-      "on_screen": "Typical 400 W probe-start MH (M59): about 285-340 V | the ballast label governs | Qualified persons only",
-      "says": "Here a qualified tech, in PPE, with a CAT III meter rated above the expected voltage and insulated probes, reads OCV at a probe-start metal halide socket, lamp removed. Compare it to the ballast label. Our chart gives typical figures, like about 285 to 340 volts for a 400 watt probe-start. But the ballast label and the manufacturer's data govern. Near the label value? Replace the lamp. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
-      "seconds": 36
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Pulse-start fixture: tech locks out, verifies live-dead-live, disconnects the ignitor pulse lead per the manufacturer.",
-      "on_screen": "Pulse-start MH and HPS: lock out, verify, disconnect ignitor, then read OCV | reconnect locked out",
-      "says": "Pulse-start metal halide and HPS are different. The ignitor fires kilovolt pulses into an empty socket. So lock out, verify absence of voltage live-dead-live, disconnect the ignitor's pulse lead per the manufacturer, then restore power to read OCV. Reconnect the ignitor afterward with the circuit locked out again. Reading low? Suspect the capacitor, a wrong tap, low line voltage or the ballast.",
-      "seconds": 25
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Bench: capacitor discharged through a resistor tool, 0 V verified, one lead removed, meter on capacitance reading against the label.",
-      "on_screen": "Capacitor: de-energized capacitance test | within tolerance (often +/-6%) = good | replace: same uF, voltage equal or higher",
-      "says": "Test the capacitor de-energized. Lock out and verify. Discharge it through a resistor tool and verify zero volts. Look for bulging, leaking or burnt terminals. Remove at least one lead, set the meter to microfarads and read. Within the marked tolerance, commonly plus or minus six percent, it's good. Outside it, or open or shorted, replace it with the same microfarad rating and an equal or higher voltage rating.",
-      "seconds": 28
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Ballast windings checked for continuity with the diagram; close-up of a heat-darkened mogul socket.",
-      "on_screen": "Open winding or burnt coil = replace the ballast kit | pulse-rated socket where there's an ignitor",
-      "says": "With power locked out and the capacitor discharged, check each ballast winding for continuity against the diagram. Open winding, scorched coil, or a strong burnt-varnish smell means replace the ballast kit. Confirm the supply's on the right tap: 277 on the 480 tap gives low OCV and no start. Check the mogul socket's center contact springs back, and use a pulse-rated socket where there's an ignitor.",
-      "seconds": 26
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Pole hand hole: tech locks out at the contactor, verifies dead at the hand hole conductors, opens a fuse holder and tests the fuse out of the holder; meter shows open.",
-      "on_screen": "Pole fuses: lock out, verify, test fuse out of holder | same type, voltage and amps | blows again = fault, write it up",
-      "says": "No line voltage at a pole fixture? A photocell keeps it dark in daylight, so cover it first. Then lock out at the panel or contactor and verify dead at the hand hole before opening the fuse holders. Test each fuse out of its holder. This one's blown. Replace it only with the same type, voltage and amp rating. If it blows again, that's a fault. Don't upsize it; write it up.",
-      "seconds": 29
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Bench: new ballast kit installed, fresh lamp going in, power restored and the lamp strikes; tech photographs labels.",
-      "on_screen": "New ballast kit = fresh lamp | photograph labels and nameplate",
-      "says": "After any ballast kit replacement, install a fresh lamp. The old lamp may have caused the failure or been damaged by it. When you order, record the lamp ANSI code, ballast type, voltage and tap, capacitor rating, ignitor, socket, fuse and photocell voltage. A photo of the ballast label and nameplate saves a return trip. Now read the lesson and take the quiz.",
-      "seconds": 25
-    }
-  ],
-  "production_notes": "Training pole and bench fixture per the lesson's video suggestion. All energized OCV readings by a qualified tech in arc-rated PPE with a CAT III/IV meter rated above the expected voltage. Show ignitor disconnection under lockout before the pulse-start OCV check. OCV chart values are typical; on-screen text must say the ballast label governs. Lesson file path is LT2-C04/05 (course code differs from vid LT2-C05)."
+ "vid": "LT2-C05-L03",
+ "title": "HID & LED Light Sources",
+ "course": "LT2-C05",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 180,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Parking lot at dusk beside a pole with an HID fixture and a nearby LED area light. Medium shot.",
+   "on_screen": "HID & LED Light Sources",
+   "says": "If you don't understand how a light source behaves, you'll troubleshoot a light that isn't broken, or handle a hot lamp that can hurt you. This lesson covers the two families you'll see most on commercial sites: HID and LED. Watch the pole behind me.",
+   "seconds": 18
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "HID pole light strikes dim and slowly warms up; nearby LED fixture snaps on at full output. Time-lapse counter on screen.",
+   "on_screen": "HID: minutes to warm up | LED: instant on",
+   "says": "That HID light just struck, and it'll take several minutes to reach full brightness. The LED next to it came on instantly at full output. HID lamps make light with an arc inside a small high-pressure arc tube, inside an outer bulb. They need a matched ballast, often an ignitor and capacitor, and they contain mercury.",
+   "seconds": 22
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Bench: MV, MH and HPS lamps lined up, close-ups of each arc tube and marking.",
+   "on_screen": "MV: bluish, oldest | MH: white, about 10 min to full | HPS: orange-gold, about 2000-2100 K",
+   "says": "Three types you'll identify by shape, arc tube and markings. Mercury vapor is bluish-white, the oldest and least efficient; manufacture and import of MV ballasts was prohibited in the U.S. starting in 2008, but you'll still find them. Metal halide is white and takes about ten minutes to full brightness. High-pressure sodium is orange-gold and very efficient. Each lamp needs a ballast designed for that type and wattage.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "HID fixture switched off and back on; lamp stays dark, timer runs.",
+   "on_screen": "Restrike: HPS about 1-2 min | MH 10-20 min | wait before you troubleshoot",
+   "says": "Restrike delay. After a power interruption, a hot HID lamp can't restart until it cools. HPS: about a minute or two. Metal halide: ten to twenty minutes. Customers call that a failed light, and you wait before you troubleshoot. End-of-life signs: an HPS lamp cycling on and off, or a metal halide shifting color, dimming or starting slowly.",
+   "seconds": 23
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Enclosed high-bay with an intact lens; close-up of lamp markings.",
+   "on_screen": "MH rupture: open-rated lamps only in open fixtures | others: enclosed fixtures with an intact lens",
+   "says": "Metal halide arc tubes can rupture at end of life; if the outer bulb breaks, hot glass can fall and start fires. Lamps rated for open fixtures are designed to contain a rupture. Others go only in enclosed fixtures with an intact lens. If an MH or MV outer bulb breaks while the lamp runs, it can emit UV that burns skin and eyes. Turn it off and replace it immediately.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Bench: LED fixture opened to show the board, driver and heat sink.",
+   "on_screen": "LED parts: chips | driver (AC to DC) | heat sink | optics | heat is the main enemy",
+   "says": "HID fixtures run very hot, so let them cool, and remember the capacitor can store a charge after power is removed. Now LED. LEDs are semiconductors that make light from DC current. The driver converts AC line voltage to regulated DC. The heat sink pulls heat away, because heat is the main enemy of LED life. LEDs are efficient, long-lived, instant on, and contain no mercury.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Table with a screw-in LED lamp, a TLED, a retrofit kit, an integrated fixture and a corn-cob HID replacement lamp.",
+   "on_screen": "Never install a TLED or LED retrofit lamp without your supervisor's direction",
+   "says": "You'll see LED in many forms: screw-in lamps, tubular LEDs, retrofit kits, integrated fixtures and corn-cob HID replacement lamps. Some tubes and HID replacements require rewiring to bypass the ballast, which changes the fixture and must follow the product instructions and labeling. Installing the wrong type can create shock and fire hazards. Never install a TLED or LED retrofit lamp without your supervisor's direction.",
+   "seconds": 26
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at the bench, medium shot.",
+   "on_screen": "",
+   "says": "Know the source, respect the heat and the restrike, and match every lamp to its ballast. Now read the lesson and take the quiz.",
+   "seconds": 10
+  }
+ ],
+ "production_notes": "Dusk shoot at a pole or warehouse with an HID fixture and an LED fixture near each other. Bench MV/MH/HPS lamps unpowered. Do not show a broken-outer-bulb lamp operating. Lesson file path is LT1-C05/03 (course code differs from vid LT2-C02).",
+ "old_vid": "LT2-C02-L03"
 }

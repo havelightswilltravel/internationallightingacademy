@@ -1,83 +1,76 @@
 {
-  "vid": "LT2-C09-L04",
-  "title": "Warranty, Returns & Avoiding Wrong-Part Callbacks",
-  "course": "LT2-C09",
-  "presenter": "Danny Smith",
-  "source": "lesson",
-  "target_seconds": 201,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Danny Smith",
-      "background": "Office ceiling, open LED troffer; ladder set, lock and tag visible at the panel. Danny at ladder base, medium shot.",
-      "on_screen": "Job Mindset: Pulling a Failed Part for Warranty",
-      "says": "You're about to pull a failed driver for a warranty claim. Safety first: lock out and verify absence of voltage before you remove anything. Plan ahead too: bring a tag, a marker, a bag and your phone for photos, because the part you remove is evidence. Lose the information now, and the company can't claim the warranty later.",
-      "seconds": 23
-    },
-    {
-      "scene": 2,
-      "speaker": "Danny Smith",
-      "background": "Senior tech photographs the failed driver's label and date code, then wide shot of fixture; presenter voice-over. Lower third: Danny Smith, Operations Manager.",
-      "on_screen": "Claim needs: part #, date code, install date, failure, the part",
-      "says": "Here's a driver that failed two years after we installed it. LED fixtures, drivers and kits often carry multi-year warranties; the exact terms are on the warranty statement or spec sheet. A claim usually needs the part and catalog numbers, the date code or serial number, the install date or proof of purchase, a description of the failure, sometimes photos, and the failed part itself.",
-      "seconds": 26
-    },
-    {
-      "scene": 3,
-      "speaker": "Danny Smith",
-      "background": "Office desk: an old work order on a tablet showing the install date; office staff member on the phone.",
-      "on_screen": "No install date = maybe no claim",
-      "says": "This is why documentation matters. If you can't show when a part was installed, we may not be able to claim it. Some companies have techs write the install date on new drivers with a permanent marker. Follow your company's practice. And know what voids a warranty: the wrong voltage, location rating or dimmer, an incompatible part, or physical damage or modification.",
-      "seconds": 25
-    },
-    {
-      "scene": 4,
-      "speaker": "Danny Smith",
-      "background": "Shop bench: senior tech fills out a tag and ties it to the failed driver, then writes the RMA number on tag and box and places it in a labeled return bin.",
-      "on_screen": "1 Keep it  2 Tag it  3 Give the office the info  4 RMA # on tag + box  5 Return bin  6 Ship it",
-      "says": "Defective parts need a Return Material Authorization, an RMA, before they ship. Don't throw the part away; keep it intact. Tag it with the job, work order number, location, date installed, date failed and the symptom. Give the office the details so they can request the RMA. Write the RMA number on the tag and the box, put it in the return bin, not loose in the van, and ship as instructed.",
-      "seconds": 29
-    },
-    {
-      "scene": 5,
-      "speaker": "Danny Smith",
-      "background": "Shop parts shelf: an unopened 2-lamp ballast box with a receipt.",
-      "on_screen": "Wrong part? Return it promptly, undamaged, with the receipt.",
-      "says": "The other kind of return is the unused or wrong part. Ordered a 2-lamp ballast and needed a 3-lamp? Return it promptly in the original undamaged box with the receipt. Restocking fees may apply, and opened or special-order items may not be returnable.",
-      "seconds": 17
-    },
-    {
-      "scene": 6,
-      "speaker": "Danny Smith",
-      "background": "Red callout over a broken fluorescent lamp and a leaking ballast.",
-      "on_screen": "Never pack broken lamps or PCB ballasts with returns",
-      "says": "Safety on returns. Don't pack broken lamps with returns; mercury lamps are universal waste. Damaged ballasts that are leaking or may contain PCBs are not returned. They're handled the way you learned in LT1.",
-      "seconds": 14
-    },
-    {
-      "scene": 7,
-      "speaker": "Danny Smith",
-      "background": "Tablet close-up: work order fields filled in: Location, Removed, Installed, Source, Warranty, Photos.",
-      "on_screen": "Write the full code. \"24 V driver\" is not a part code.",
-      "says": "Every part in or out goes on the work order: the location, what you removed, what you installed and how you set it, the source, the warranty status, and your photos. Our rule: write the full code. 24 volt driver is a description, not a part code. Copy the complete catalog or stock code. And put photos in the service-order photo folder, not just a text message.",
-      "seconds": 27
-    },
-    {
-      "scene": 8,
-      "speaker": "Danny Smith",
-      "background": "Senior tech at the truck tailgate fills out a parts order checklist on a tablet before leaving the site.",
-      "on_screen": "Wrong-part checklist: on site AND at the counter",
-      "says": "Most wrong-part callbacks come from the same few mistakes. So before you leave the site, and again at the counter, run the checklist. Did I read the whole label? Clear photos? Measure where in doubt? Count right? Do lamp and ballast match? Is it allowed by the fixture label? Did I confirm the cross on the spec sheet, open the box at the counter, and write it all down?",
-      "seconds": 28
-    },
-    {
-      "scene": 9,
-      "speaker": "Danny Smith",
-      "background": "Danny to camera at the truck.",
-      "on_screen": "A 5-minute call is cheaper than a second truck roll",
-      "says": "If you're unsure about any of it, call your supervisor before you order. A five-minute call is cheaper than a second truck roll. Now read the lesson and take the quiz.",
-      "seconds": 12
-    }
-  ],
-  "production_notes": "Office-and-field segments per the lesson's video suggestion. Show LOTO and verify before the driver is removed. Use a sanitized work order and a generic RMA tag; no real manufacturer names or customer names. Return bin should be clearly labeled."
+ "vid": "LT2-C09-L04",
+ "title": "Type C TLEDs, Retrofit Kits and HID Replacement Lamps",
+ "course": "LT2-C09",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 181,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Office troffer in a lay-in grid with a retrofit kit box, a Type C driver and tubes, and a mogul LED HID replacement lamp on a cart; lockout kit and meter. Medium shot.",
+   "on_screen": "Job Mindset: hazards = line voltage at driver input, sharp housing edges, heavy lamps at height | lock out | verify fit first",
+   "says": "Type C, retrofit kits, and LED HID lamps. The hazards: line voltage at the driver input, sharp housing edges, and heavy lamps overhead. Lock out and verify for the whole job. Before you leave the shop, verify the kit fits the housing, the driver and tubes are a matched set, and the HID lamp fits the fixture and the voltage. Flag emergency ballasts early.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew close-up.",
+   "on_screen": "Scope varies by state and city: confirm with your supervisor",
+   "says": "Scope varies by state and city. In some areas a lighting technician may install Type C systems and retrofit kits under our company's license. In others, it must be done by or under a licensed electrician, and some jobs need a permit and inspection. Confirm with your supervisor that it's allowed there and that you're authorized. When in doubt, stop and ask.",
+   "seconds": 25
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Senior tech installs a troffer retrofit kit into a 2x4 housing following the kit instructions: measuring the housing, removing the old parts, mounting the driver and LED strips; presenter voice-over.",
+   "on_screen": "Retrofit kit: verify fit | lock out | remove | install | wire, ground | label | verify",
+   "says": "First, a troffer retrofit kit. Measure the housing and confirm it's on the kit's list of compatible fixtures, and check for rust or damage. Lock out and verify. Remove the parts the instructions say to remove. If the kit calls for drilling, use only its locations and methods, with the supplied grommets. Install the driver and LED assemblies, wire with listed connectors, and ground the housing.",
+   "seconds": 26
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of a kit label being applied; Matthew voice-over.",
+   "on_screen": "Don't modify beyond what the kit instructions allow",
+   "says": "Apply the labels where specified, restore power, verify and document. And here's the mistake to avoid: drilling or modifying a fixture beyond what the kit instructions allow takes the installation outside its evaluation. Don't improvise.",
+   "seconds": 14
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Type C conversion: driver mounted in the ballast location, input wired, output wired to sockets with polarity marked.",
+   "on_screen": "Type C: matched driver + tubes | input = line voltage | output polarity +/- | dimming leads per instructions",
+   "says": "Type C. A separate LED driver replaces the ballast and powers the tubes with low-voltage output, so there's no line voltage at the sockets. Mount the driver where the ballast was. Wire line, neutral and ground to its input, and the output to the sockets exactly per the diagram. Output can be polarity-sensitive. Connect or cap the dimming leads per instructions. Never mix tubes and drivers from different makers.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Bench: a heavy mogul-base LED corn-cob lamp next to an HID fixture with its lens; ignitor shown being removed per instructions.",
+   "on_screen": "LED HID lamps: weight and size | enclosed rating and orientation | remove ignitor | voltage rating | bypass = line voltage at socket, label it",
+   "says": "LED HID replacement lamps are ballast-compatible or ballast-bypass. Check weight and size; some are heavy and long. Check heat: is it rated for enclosed fixtures and this orientation? An ignitor left connected can damage the LED, so remove or bypass it per the instructions. After bypass, the mogul socket carries line voltage, often 277 or 480 volts, so check the lamp's rating and apply the labels.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Finished troffer lit; checklist graphic.",
+   "on_screen": "After any retrofit: lit, no flicker | normal control | emergency addressed | labels | grounded, covers on | documented",
+   "says": "After any retrofit, verify: everything lights without flicker or buzzing, it works from its normal switch, sensor or dimmer, any emergency function is addressed per the plan, not just disconnected, every label is on and readable, the housing's grounded, covers and lenses are on, and the work order lists the location, model and conversion type.",
+   "seconds": 22
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew beside the finished troffer, medium shot.",
+   "on_screen": "",
+   "says": "Your lead or the project scope usually picks the product. Your job is to install it exactly per its instructions, flag problems, and document what you installed. Now read the lesson and take the quiz.",
+   "seconds": 14
+  }
+ ],
+ "production_notes": "Three segments per the lesson's video suggestion: troffer retrofit kit, Type C remote-driver conversion, mogul LED HID replacement lamp. Senior tech performs; presenter voice-over. Lockout shown before each. 'Scope varies by state and city' note spoken in scene 2 and must stay. Mask brands. Lesson file path is LT2-C05/04 (course code differs from vid LT2-C06).",
+ "old_vid": "LT2-C06-L04"
 }

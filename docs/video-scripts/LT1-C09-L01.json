@@ -1,83 +1,84 @@
 {
-  "vid": "LT1-C09-L01",
-  "title": "Hand & Power Tools for Lighting Work",
-  "course": "LT1-C09",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 200,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Open tool bag and an open truck bin on a workbench, tools laid out in rows. Matthew behind the bench, medium shot.",
-      "on_screen": "Job Mindset: your tools",
-      "says": "Job Mindset for tools. The hazards are a slipping driver, a knife cut, a nicked wire that overheats later, a battery fire, and a tool dropped from height. Your top control is a locked-out circuit and inspected tools. Before you leave, check your kit is complete and in good shape, with spare blades, bits and a charged battery. A missing tool on site is how shortcuts start.",
-      "seconds": 27
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew picks up each tool as he names it.",
-      "on_screen": "Screwdrivers - Nut drivers - Strippers - Pliers - Cutters - Knife - Tape - Light - Testers - Drill - LOTO kit",
-      "says": "The company issues your kit. You keep it clean, complete and safe. Screwdrivers and a multi-bit driver for covers and terminals. Nut drivers for ballast nuts. Wire strippers with AWG markings. Lineman's and needle-nose pliers. Diagonal cutters. A retractable utility knife. Tape measure, flashlight, your non-contact tester, your meter, a cordless drill, and your locks, tags and lockout devices.",
-      "seconds": 24
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up: senior tech reads \"12 AWG THHN\" on a wire, places it in the 12 notch and strips it; repeats with 18 AWG fixture wire. Comparison shot of a nicked conductor. Matthew voice-over.",
-      "on_screen": "Match the notch to the wire size",
-      "says": "Wire strippers. Read the wire size on the insulation. This one's 12 AWG. Put it in the matching notch. Too small a notch nicks the copper, and that weak spot can break or overheat. Strip to the length the connector or device specifies, often about a half to five-eighths of an inch for twist-on connectors. Then inspect: no nicks, no stray strands, a clean cut.",
-      "seconds": 26
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up: tech makes a twist-on connector splice and tug-tests each wire, then pushes stripped wires fully into a push-in connector using the strip gauge, and tug-tests. Matthew voice-over.",
-      "on_screen": "Strip to the marked length. Tug-test every wire.",
-      "says": "Now a twist-on splice. Strip to length, twist the connector on until it's snug, and tug-test each wire. Then a push-in connector. Check the strip gauge on the connector, push each wire in all the way, and tug-test. No bare copper showing outside the connector.",
-      "seconds": 18
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew holding a screwdriver and a utility knife, close-up.",
-      "on_screen": "Never strip wire with a knife",
-      "says": "Use the correct screwdriver tip. A worn or wrong-size tip slips and strips screws. Push while you turn. Never use a screwdriver as a pry bar. With a utility knife, cut away from your body, retract the blade every time, and replace dull blades. And never strip wire with a knife. It damages the conductor and causes hand injuries.",
-      "seconds": 24
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew holds an ordinary plastic-handled screwdriver next to a 1,000 V insulated screwdriver with the double-triangle mark.",
-      "on_screen": "Plastic handles are NOT shock protection",
-      "says": "Important. Insulated tools rated 1,000 volts, with the double-triangle symbol, are for qualified people doing energized work. The plastic handle on an ordinary tool is for comfort, not shock protection. As an LT1, you never rely on a tool handle to protect you. The circuit is always locked out and verified dead.",
-      "seconds": 21
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Tech inspects hand tools for cracked handles and worn tips, then a cordless drill, battery and charger for cracks and swelling; removes the battery before changing a bit. Matthew voice-over.",
-      "on_screen": "Damaged lithium battery? Out of service, away from flammables.",
-      "says": "Inspect before use. Cracked or loose handles, worn tips or jaws, loose rivets. Damaged tools get tagged and turned in. For your cordless drill, check the battery and charger for cracks, swelling or damage. A damaged lithium-ion battery can catch fire, so pull it from service and keep it away from flammables. Safety glasses on, clamp the workpiece, and take the battery off before changing bits.",
-      "seconds": 26
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Tech on a ladder with a tool pouch, a lanyard on his driver, cones below. Matthew voice-over.",
-      "on_screen": "Tool lanyards over people. Nothing left on the ladder or grid.",
-      "says": "Before you drill into a wall or ceiling, check for hidden wiring, pipes and sprinklers. Corded tools need an intact ground pin or double insulation, and GFCI protection for temporary power. At height, use a pouch sized for your tools, tool lanyards when you're above people, and never leave tools on top of a ladder or on the ceiling grid.",
-      "seconds": 24
-    },
-    {
-      "scene": 9,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew at the bench, close-up.",
-      "on_screen": "Now read the lesson and take the quiz",
-      "says": "Know every tool, use it only for its job, inspect it, and lock out every time. Now read the lesson and take the quiz.",
-      "seconds": 10
-    }
-  ],
-  "production_notes": "Senior tech performs the stripping, splicing and inspection demos on de-energized wire at the bench; Matthew narrates. Use 18 AWG and 12 AWG THHN samples, twist-on and push-in connectors (brands not visible), a nicked-wire sample, a 1,000 V insulated screwdriver for comparison. Do not show a swollen battery being charged."
+ "vid": "LT1-C09-L01",
+ "title": "The Lockout/Tagout Procedure",
+ "course": "LT1-C09",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 203,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Electrical room in a commercial building: lighting panel with the door closed, panel schedule taped inside. Danny in front, medium shot, lock and tag on his belt.",
+   "on_screen": "Job Mindset: lockout/tagout",
+   "says": "Job Mindset for lockout. The hazard is a circuit you think is dead that isn't: the wrong breaker, a second feed, or someone switching it back on. Elimination is the top control, and lockout is how we do it. Plan before you leave: your lock and tags, the right breaker lockout for that panel, a tested meter, your PPE, and work lights for when the lights go out.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny holding up a personal lock with its single key and a tag.",
+   "on_screen": "Your lock. Your key. Your tag.",
+   "says": "Lockout/tagout is the single most important procedure in this program. Most electrical injuries to maintenance workers happen because a circuit was assumed dead, someone turned it back on, or the wrong breaker was opened. You get your own personal lock with one key, and you keep it. Your tag shows your name, company, date, the reason, and how to reach you.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a wall switch, an occupancy sensor and a relay panel, each with a red X graphic.",
+   "on_screen": "A switch is NOT an energy-isolating device",
+   "says": "Get this one locked in. A wall switch, occupancy sensor, relay or lighting control panel is not an energy-isolating device. They're controls. They may switch just one wire, someone or a time clock can turn them back on, and they can leave wires in the fixture live. You always lock out at the breaker or disconnect.",
+   "seconds": 22
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Senior tech reads the panel schedule, checks fixture labels, then talks with the site contact (actor). Danny voice-over.",
+   "on_screen": "1. Prepare  2. Notify",
+   "says": "Here's the sequence, uncut. One: prepare. Identify the fixtures and every circuit that feeds them. Use the panel schedule, but schedules are often wrong. Look for emergency battery packs, generator circuits and stored energy. Two: notify. Tell the site contact what's going off, why, and for how long. Lights going out without warning cause falls and alarm.",
+   "seconds": 23
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Tech turns the fixtures off at the wall switch. In the electrical room, a qualified person opens the breaker standing to the side, left hand, face turned away; the tech stands beside. Danny voice-over.",
+   "on_screen": "3. Shut down  4. Isolate",
+   "says": "Three: shut down. Turn the fixtures off at the normal control first. That takes the load off the breaker. Four: isolate. Open the breaker. Stand to the side, use your left hand if practical, and look away as it's operated. At LT1, a qualified person does this, or directly supervises you doing it.",
+   "seconds": 21
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up: clamp-on breaker lockout installed on the breaker, the tech tries to push the handle (it won't move), then hangs his personal lock and a filled-in tag.",
+   "on_screen": "5. Lock and tag  6. Release stored energy",
+   "says": "Five: lock and tag. Install the breaker lockout so the handle can't go to on. Try it. It won't move. Then your personal lock and your filled-in tag. More than one person working? Use a hasp. Six: release stored energy. Wait for capacitors to discharge as the labels direct, and isolate emergency battery packs if they affect the work, per the manufacturer.",
+   "seconds": 25
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Tech flips the wall switch on (lights stay off), back to off. On the ladder at the fixture, he tests his meter on a known live source, tests every conductor in the fixture, then tests the known source again. Danny voice-over.",
+   "on_screen": "7. Verify: TRY the switch. TEST live-dead-live.",
+   "says": "Seven: verify. Try it: flip the wall switch and make sure nothing comes on. Then switch it back off. Test it: at the fixture, live-dead-live. Prove your meter on a known live source, test every conductor, then prove the meter again. Only now is it an electrically safe work condition.",
+   "seconds": 20
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny back at the panel, close-up.",
+   "on_screen": "Restore: tools out - people clear - notify - your lock only",
+   "says": "Restoring power. Tools and materials out, fixture fully reassembled. Everyone clear and accounted for. Tell the site contact power's coming back. Each person removes only their own lock. Then the breaker's closed by a qualified person or under supervision, and you test the fixtures. Never remove someone else's lock, and never ask someone to remove yours.",
+   "seconds": 22
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny at the panel, medium shot.",
+   "on_screen": "Skipping \"try\" = a mislabeled breaker goes unnoticed",
+   "says": "The mistakes we see: trusting the panel schedule, using the switch as isolation, skipping the try step, skipping live-dead-live, forgetting the battery pack, lending your key. Every one of those has hurt someone. Follow our written procedure for your site. Now read the lesson and take the quiz.",
+   "seconds": 19
+  }
+ ],
+ "production_notes": "Film as one continuous, uncut LOTO where possible, with a qualified person present and operating the breaker while the tech stands to the side; the panel dead front stays on. Meter test on the fixture is performed only after lockout, with the PPE required by the electrical safety program (hot gloves with protectors per company rule). Site contact is an actor. Generic panel schedule. Reference: company-specific LOTO rules are in lessons 6 and 7 of the source course.",
+ "old_vid": "LT1-C07-L01"
 }

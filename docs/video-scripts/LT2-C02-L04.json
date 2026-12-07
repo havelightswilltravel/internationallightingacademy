@@ -1,75 +1,76 @@
 {
-  "vid": "LT2-C02-L04",
-  "title": "Lamp Bases, Ballasts, Drivers & Fixture Types",
-  "course": "LT2-C02",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 185,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Shop parts wall: a board with lamp bases mounted and labeled. Medium shot of Matthew beside it.",
-      "on_screen": "Lamp Bases, Ballasts, Drivers & Fixture Types",
-      "says": "Before you order a part or open a fixture, you need to know what you're looking at. Get the base, the ballast or the rating wrong, and you've got a return trip or a fire hazard. Let's start with the parts wall.",
-      "seconds": 17
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Close-ups along the board: E12, E26, E39 screw bases.",
-      "on_screen": "E number = diameter in mm | E12 candelabra | E26 medium | E39 mogul",
-      "says": "Matching the base is the first step in ordering the right lamp. On screw bases, the E number is the diameter in millimeters. E12 is candelabra, for decorative lamps and some exit signs. E26 is medium, the standard for A-lamps, PARs and many LED lamps. E39 is mogul, for HID lamps and large LED HID replacements.",
-      "seconds": 22
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Close-ups along the board: G13, G5, Fa8, R17d, G24q, GU24, GU10, GU5.3.",
-      "on_screen": "G13: T8/T12 | G5: T5 | Fa8: 8-ft slimline | R17d: 8-ft HO | GU24 | GU10 | GU5.3: 12 V MR16",
-      "says": "Pin bases. G13 is medium bi-pin for T8, T12 and many TLEDs. G5 is miniature bi-pin for T5. Fa8 is the single pin on eight-foot slimlines, and R17d is the recessed double contact on eight-foot high output. G24q is a four-pin CFL base. GU24 is a twist-lock that keeps screw-in incandescents out. GU10 is line-voltage twist-lock, and GU5.3 is for 12 volt MR16s.",
-      "seconds": 25
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Opened 2x4 troffer with the ballast channel cover off, camera on the ballast.",
-      "on_screen": "Ballast: 1 high voltage to start | 2 limits current | 3 conditions power",
-      "says": "Now inside the fixtures. Fluorescent and HID lamps have negative resistance: once the arc starts, they'd draw more and more current until they destroyed themselves. The ballast provides a high voltage to start the arc, limits the current once it's running, and often conditions the power. In this troffer, it sits in the channel under this cover.",
-      "seconds": 23
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Opened high-bay showing ballast, ignitor and capacitor; opened wall pack and recessed downlight showing an LED driver.",
-      "on_screen": "LED driver: AC to regulated DC | Transformer: steps voltage down",
-      "says": "In this high-bay, the HID ballast works with an ignitor and capacitor. In the wall pack and the downlight, you'll find an LED driver, which converts AC to the regulated DC the LEDs need. Low-voltage halogen and some LED tape use a transformer to step voltage down, for example 120 volts to 12.",
-      "seconds": 21
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up of a ballast label, finger tracing each line; phone photographing it.",
-      "on_screen": "Label: input voltage | lamp type and quantity | input current and watts | wiring diagram | listing mark | PCBs?",
-      "says": "Read every label. Input voltage, like 120, 277, or 120 to 277 universal. Lamp type and quantity, like two F32T8. Input current and watts. The wiring diagram with wire colors. Start method, listing mark, and on older ballasts, whether it contains PCBs. A replacement must match the lamps, the number of lamps and the supply voltage. Photograph the old label and wiring before you remove it.",
-      "seconds": 26
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Quick montage: troffer, strip, wraparound, can, high-bay, vapor-tight, wall pack, shoebox, flood, track, exit sign.",
-      "on_screen": "Troffer | strip | wraparound | downlight | high-bay | vapor-tight | wall pack | area/pole | flood | track | exit",
-      "says": "The complete unit is called a luminaire. You'll see troffers in office grid ceilings, strips in back rooms, wraparounds in stairwells, recessed downlights in lobbies, high-bays in warehouses, vapor-tights in car washes and garages, wall packs on exteriors, shoebox area lights on poles, floods on signs, track in retail, and exit and emergency units on egress paths.",
-      "seconds": 23
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Close-ups: listing mark, damp versus wet label, IC-rated label inside a can, maximum lamp wattage label.",
-      "on_screen": "Never exceed the max lamp wattage | IC vs non-IC | damp is not wet",
-      "says": "Ratings. A listing mark means it was tested to the safety standard. A damp-rated fixture isn't suitable where water can hit it directly; wet locations need wet-rated. IC-rated cans may contact insulation; non-IC need clearance. Never install a lamp above the label wattage, a lamp type the fixture isn't designed for, or a fixture where it isn't rated. Overheating is a fire hazard. Now read the lesson and take the quiz.",
-      "seconds": 28
-    }
-  ],
-  "production_notes": "Parts-wall tour per the lesson's video suggestion. Fixtures opened on the bench are de-energized and unplugged. Read each label aloud on camera; mask brand names. Lesson file path is LT1-C05/04 (course code differs from vid LT2-C02)."
+ "vid": "LT2-C02-L04",
+ "title": "Power-Line Clearances, Ground Conditions & Rescue Planning",
+ "course": "LT2-C02",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 214,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Parking lot with light poles; overhead distribution lines visible along the street behind. A boom lift parked, stowed. Danny facing camera, lines in frame over his shoulder.",
+   "on_screen": "Job Mindset: Look Up Before You Set Up",
+   "says": "On a parking-lot pole job, the hazard that kills is right up there: the power lines. Then the ground under the tires, and nobody able to get you down. So plan it before you leave the shop. Look at the site photos, know if lines are near, line up a dedicated spotter, bring cones, flagging and pads, and know who on the ground can run the emergency lowering.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny points up at the lines; graphic of an arc jumping an air gap and ground-potential rings around a lift.",
+   "on_screen": "Assume every overhead line is energized",
+   "says": "Power lines are the number one killer of lift operators. Voltage arcs across air, so you don't have to touch a line to be electrocuted. And if the lift gets energized, everyone touching it or standing near it is at risk too. Assume every overhead line is energized until the utility confirms otherwise. The covering on those wires won't protect you. Service drops count too.",
+   "seconds": 27
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny standing at the base of the pole, gesturing toward the line; graphic shows a 10-foot radius around the conductors.",
+   "on_screen": "Up to 50 kV: at least 10 ft\nOver 50 kV: 10 ft + 4 in per 10 kV over 50\nDon't know the voltage? Call the utility.",
+   "says": "You're not a qualified line worker. So OSHA says you, the lift and anything conductive you're holding stay at least ten feet away from lines up to 50 kV. Above that, add four inches for every 10 kV. Most street distribution lines fall in the ten-foot range, but transmission lines need much more. If you don't know the voltage, don't guess. Call the utility and stay well beyond ten feet.",
+   "seconds": 28
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Senior tech sets up flagging and cones marking a boundary; a dedicated spotter stands watching the boom; presenter voice-over.",
+   "on_screen": "Boundary | Dedicated spotter | Measure from the closest point the machine could reach",
+   "says": "Here's how we set up. Identify every line near the work and the travel route. If the job can't keep clearance, call the utility before the job. Set a visible boundary with flagging and cones. Put a dedicated spotter on it, whose only job is watching clearance. Measure from the closest point the boom could swing or drift, not where you plan to stop. Lines sag and sway too.",
+   "seconds": 28
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny next to the lift, demonstrating a small shuffle step with feet together.",
+   "on_screen": "Contact? Operator stays on. Ground crew: stay 35 ft away, call 911 and the utility. Shuffle, feet together.",
+   "says": "If contact happens: the operator stays on the platform if possible, tries to move away from the line with the controls, and warns everyone off. Ground people stay away, at least 35 feet if you can. Don't touch the lift or anyone touching it. Call 911 and the utility. If you must move away, shuffle with small steps, feet together.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Senior tech checks the ground under the tires and outriggers: soft soil edge, a valve box cover, hot asphalt; places manufacturer-approved pads; presenter voice-over.",
+   "on_screen": "Slope | Soft ground | Curbs and drop-offs | Covers and vaults | Hot asphalt",
+   "says": "Second segment: the ground. Tip-overs happen when the ground fails or the slope's too steep. Check the slope against the decal. Avoid soft soil and mud, or use manufacturer-approved pads. Stay back from curbs and drop-offs. Don't drive over covers that aren't rated for the load. Hot asphalt can sink outriggers. And re-check when rain or wind changes things.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Rescue drill: tech on the elevated platform simulates being incapacitated; the ground person uses the ground controls, then the emergency lowering, to bring the platform down; presenter voice-over.",
+   "on_screen": "Rescue plan: trained ground person | ground controls | emergency lowering | how to call for help",
+   "says": "Every lift job needs a rescue plan. Who on the ground can run the ground controls and emergency lowering for this machine? How do you call for help, with the address and gate codes? A worker hanging in a harness can lose consciousness within minutes as blood pools in the legs, so rescue must be fast. Practice the plan before the job, especially on a new machine.",
+   "seconds": 27
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny at the ground control station, medium close-up.",
+   "on_screen": "\"Watching\" from across the site is not a rescue plan",
+   "says": "The ground person's job is critical. They stay at the machine, keep the area clear, know the controls and emergency lowering, and know how to call for help. Watching from another part of the site is not a rescue plan. And for weather, stay under the wind rating and lower at the first sign of thunderstorms. Now read the lesson and take the quiz.",
+   "seconds": 26
+  }
+ ],
+ "production_notes": "Film at a parking lot with overhead distribution lines along the street; keep the boom well beyond 10 ft from any line at all times, measured by a supervisor before filming. Rescue drill: tech on the platform is tied off; the ground person is trained on that machine's ground controls and emergency lowering. The contact scenario (scene 5) is explained only, never staged near lines. Props: flagging, cones, outrigger pads, tape measure or rangefinder. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/04-power-line-clearances-ground-conditions-and-rescue.md.",
+ "old_vid": "LT1-C13-L04"
 }

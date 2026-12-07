@@ -1,83 +1,84 @@
 {
-  "vid": "LT1-C01-L03",
-  "title": "PPE Selection, Inspection & Care",
-  "course": "LT1-C01",
-  "presenter": "Danny Smith",
-  "source": "lesson",
-  "target_seconds": 208,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Danny Smith",
-      "background": "Shop workbench, morning. Danny beside a tub of PPE: hard hats, glasses, gloves, boots, hi-vis vest. Medium shot.",
-      "on_screen": "Job Mindset: PPE check",
-      "says": "Job Mindset first. PPE is the last line of defense, so lock out and plan out the hazard before you count on gear. Then check your PPE at the shop, not on the ladder. Pack a spare pair of dry gloves, more if it's rain, snow or heat. If something fails inspection on site and you have no spare, you're stuck. Don't get caught off guard.",
-      "seconds": 26
-    },
-    {
-      "scene": 2,
-      "speaker": "Danny Smith",
-      "background": "Overhead shot of the bench with each item laid out and labeled.",
-      "on_screen": "Hard hat: Class E | Glasses: Z87 | Boots: ASTM F2413, EH | Vest: ANSI 107",
-      "says": "Here's the standard kit for a lighting call. A Class E hard hat. Safety glasses marked Z87. Cut-resistant work gloves, kept dry. Safety boots, often with an EH rating. A hi-vis vest for warehouses and parking lots. Hearing protection around loud equipment. PPE only works if it's the right type, in good shape, and worn right.",
-      "seconds": 22
-    },
-    {
-      "scene": 3,
-      "speaker": "Danny Smith",
-      "background": "Senior tech at the bench inspecting a hard hat: shell, gentle brim flex, suspension, date stamp. Close-ups. Danny voice-over.",
-      "on_screen": "Class E = tested to 20,000 V. Never Class C or vented for electrical work.",
-      "says": "Hard hat first. We use Class E, tested to 20,000 volts. Never a Class C or a vented hat for electrical work. Check the shell for cracks, dents and a chalky, faded surface. That's UV damage. Flex the brim gently. Brittle means it's done. Check the suspension straps and clips. Find the date stamp and follow the maker's replacement interval. No drilling, no paint, no solvent stickers.",
-      "seconds": 27
-    },
-    {
-      "scene": 4,
-      "speaker": "Danny Smith",
-      "background": "Close-ups: glasses held to the light, gloves turned inside out, boot soles flexed. Danny voice-over.",
-      "on_screen": "Glasses - Gloves - Boots",
-      "says": "Glasses: look for the Z87 mark. Replace them if they're scratched enough to affect your vision, cracked, or missing side shields. Clean with lens cleaner, not your shirt. Gloves: holes, cuts, worn fingertips, soaked-in oil. Remember, regular work gloves give you no electrical protection. Boots: worn-through or separated soles, punctures, exposed steel. Wet conditions and worn soles reduce an EH rating.",
-      "seconds": 24
-    },
-    {
-      "scene": 5,
-      "speaker": "Danny Smith",
-      "background": "Danny at the bench holding a soaked glove next to a dry spare pair.",
-      "on_screen": "Wet gloves are an accident waiting to happen",
-      "says": "Now, dry gloves, every time. Your skin is your main resistance to current. Water and sweat take that away, so the same voltage pushes far more current through you. Wet gloves are an accident waiting to happen. Change them the moment they get wet. Wet hands, wet gloves or standing in water is a stop-work condition for electrical work. And dry gloves never make a live circuit safe. Lock out and verify first.",
-      "seconds": 29
-    },
-    {
-      "scene": 6,
-      "speaker": "Danny Smith",
-      "background": "Side-by-side on the bench: cracked hard hat, chalky UV-damaged shell, scratched glasses, torn glove, each with a red tag.",
-      "on_screen": "Damaged PPE: tag it, tell your supervisor, replace it",
-      "says": "Here's what out of service looks like. Cracked shell. Chalky shell. Scratched-up glasses. Torn glove. Damaged PPE comes out of service immediately. Tag it, tell your supervisor, and get a replacement. Don't make do.",
-      "seconds": 14
-    },
-    {
-      "scene": 7,
-      "speaker": "Danny Smith",
-      "background": "Senior tech puts on each item: hard hat brim forward, glasses snug, removes ring and metal watch, cotton long-sleeve shirt. Danny voice-over.",
-      "on_screen": "No synthetics. No jewelry.",
-      "says": "Wear it right. Hard hat brim forward unless it's marked for reverse wear, with the suspension snug enough to stay on when you bend. Glasses snug to your face. Long pants and sleeves in cotton, wool or arc-rated material. Polyester and nylon can melt onto your skin in a flash. And take off rings, metal watchbands, bracelets and necklaces. They conduct current.",
-      "seconds": 25
-    },
-    {
-      "scene": 8,
-      "speaker": "Danny Smith",
-      "background": "A qualified technician holds a rubber insulating glove in its bag beside leather protectors; shows the air-test motion without performing work. Danny voice-over.",
-      "on_screen": "Rubber gloves: trained and authorized workers only",
-      "says": "Rubber insulating gloves, hot gloves, are for work that can't be done dead, and only for technicians the company has trained and authorized. They're air-tested before every use. As an LT1, you'll learn to verify absence of voltage only after training, with the required PPE, under direct supervision of a qualified person. You never do energized repair work. Our exact hot-glove rule is in Lesson 5.",
-      "seconds": 26
-    },
-    {
-      "scene": 9,
-      "speaker": "Danny Smith",
-      "background": "Danny closing the PPE tub, medium shot.",
-      "on_screen": "Store out of sun and heat. Replace, don't repair.",
-      "says": "Take care of it. Keep PPE out of the sun and off the dashboard. Glasses in a case. Hot gloves in their bag, cuffs down, never folded. Replace, don't repair. Now read the lesson and take the quiz.",
-      "seconds": 15
-    }
-  ],
-  "production_notes": "Senior tech performs the inspections on camera; Danny narrates. Props: Class E hard hats (one good, one cracked, one chalky/faded), Z87 glasses (good and badly scratched), cut-resistant gloves (dry, soaked, torn), EH boots, hi-vis vest, red tags. Rubber glove segment shows only, does not perform the air test as a training step; performer must be a trained, authorized technician. No energized equipment in the shot."
+ "vid": "LT1-C01-L03",
+ "title": "Hazards and the Hierarchy of Controls for Every Task",
+ "course": "LT1-C01",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 241,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Training room whiteboard with an upside-down pyramid drawn: Elimination at the wide top, then Substitution, Engineering, Administrative, PPE at the narrow bottom. Matthew beside it, medium shot.",
+   "on_screen": "Two questions before every task:\n1. What can hurt someone here?\n2. What are we doing about it, strongest fix first?",
+   "says": "Before you touch anything, on any task, answer two questions. What can hurt someone here? And what are we doing about each one, starting with the strongest fix? This pyramid is how safety professionals everywhere answer the second question. It's called the hierarchy of controls, and from now on every task lesson in this program will ask you to use it.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew points down the pyramid level by level.",
+   "on_screen": "1 Elimination | 2 Substitution | 3 Engineering | 4 Administrative | 5 PPE",
+   "says": "Start at the top. Elimination removes the hazard: lock out so there's no voltage, or do the work from the floor. Substitution swaps in something safer: a scissor lift instead of a tall extension ladder. Engineering isolates people: barricades, guardrails, lockout devices. Administrative changes how we work: procedures, spotters, the pre-task brief. PPE is last.",
+   "seconds": 26
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of Matthew holding rubber insulating gloves, then a lock and a barricade cone.",
+   "on_screen": "\"Be careful\" is not a control.",
+   "says": "Why is PPE last? It only works if it's the right kind, in good condition, worn correctly, every second. A barricade works even when you forget about it. Removing the voltage works even if your glove has a pinhole. And real tasks use several layers at once. The order just tells you where to start looking. One more thing: be careful is not a control.",
+   "seconds": 26
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Field segment 1: relamp in an open store; the trainee names hazards aloud, the trainer asks the five questions. Freeze and fill the pyramid on screen.",
+   "on_screen": "Relamp, open store: Can it be done when the store is closed?",
+   "says": "Segment one. Relamping six troffers over an open store aisle. The trainee names the hazards: shoppers under the ladder, shock, a fall, broken glass. The trainer asks: can we get rid of it? Do it before opening or after close, and the biggest public hazard is gone. Can't? Barricade both ends of the aisle, lock out, platform ladder if it fits, gloves and glasses.",
+   "seconds": 27
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Field segment 2: a parking-lot pole at night; trainee as ground person in a hi-vis vest beside cones and a lift. Pyramid fills in.",
+   "on_screen": "Pole light at night: the ground person IS a control",
+   "says": "Segment two. A pole light in a dark parking lot. Can we do it in daylight or close that part of the lot? Then cones and a barricaded zone, the truck parked to shield the work with beacons on, work lights. Lock out the lot lighting circuit and check for time clocks and capacitors. Ten feet from lines up to 50 kV. And the ground person isn't just watching. You're a control.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Field segment 3: high-bay retrofit from a scissor lift in a warehouse with forklifts in the background. Pyramid fills in.",
+   "on_screen": "High-bay from a scissor: close or reroute forklift traffic first",
+   "says": "Segment three. High-bays at 28 feet from a scissor, forklifts nearby. Can the site close or reroute traffic in your bay, or schedule you when forklifts aren't running? Pre-use inspection, authorized operator only. Barricade, walk the travel path, spotter. Lock out every circuit in the zone and verify at each fixture. Lower heavy fixtures with the lift, two people, hard hats below.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Field segment 4: emergency ballast change in an office hallway troffer; close-up of the battery connector being disconnected.",
+   "on_screen": "Breaker off does NOT make an emergency fixture dead",
+   "says": "Segment four. An emergency ballast change. The hazard most people miss is the stored energy in the battery. The breaker off does not make an emergency fixture dead. Lock out the breaker feeding both the switched and unswitched legs, disconnect the battery connector before touching wiring, and verify every conductor, including the output leads. Tell the site the emergency function is out until you finish.",
+   "seconds": 28
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Field segment 5: a hot attic above an office; walk board across joists, a fan and a work light, a partner at the scuttle hole.",
+   "on_screen": "Attic: can it be done from below?",
+   "says": "Segment five. A fixture reached from a hot attic. Can it be done from below, through the ceiling opening, or early before the attic heats up? A walk board across the joists. Look before you reach, and stop for suspected vermiculite or droppings. Fan, work light, short work periods, water, and a partner who knows you're up there. Then lock out and verify, same as always.",
+   "seconds": 27
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Back at the whiteboard; Matthew writes three columns: Step | Hazard | Control.",
+   "on_screen": "Step | Hazard | Control\nMissing a control? Don't start.",
+   "says": "The common mistake is jumping straight to 'I'll wear gloves.' Go back up the list. For tomorrow's first task, write three columns: step, hazard, control. Fill them in before you leave the shop and show your trainer. If a control is missing, the plan isn't done, so don't start. Re-run it when anything changes. Now read the lesson and take the quiz.",
+   "seconds": 26
+  }
+ ],
+ "production_notes": "Whiteboard with an upside-down pyramid (Elimination wide at top, PPE narrow at bottom); five short field segments, each paused to fill in the pyramid on screen while the trainer asks 'Can we get rid of it? Can we swap it? Can we guard it? What's the rule? What do we wear?'. Lift work by authorized operators only; pole segment keeps lifts well clear of overhead lines; attic segment on a safe set. Lesson file: curriculum/levels/LT2/courses/LT2-C13/lessons/03-hazards-and-the-hierarchy-of-controls.md.",
+ "old_vid": "LT2-C01-L03"
 }

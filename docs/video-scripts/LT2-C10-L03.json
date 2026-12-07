@@ -1,83 +1,76 @@
 {
-  "vid": "LT2-C10-L03",
-  "title": "Matching & Replacing an LED Driver",
-  "course": "LT2-C10",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 235,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Office ceiling with a dark 2x4 LED troffer; ladder set, cones at the base. Matthew at the ladder, medium shot.",
-      "on_screen": "Job Mindset: Replacing an LED Driver",
-      "says": "Driver swap today. Hazards: line voltage, an emergency battery that can light the LEDs with the breaker off, a hot housing, and the ladder. Controls: lock out, verify dead live-dead-live, unplug that battery. Plan before you leave the shop: the driver data, a programmable replacement and a backup, your meter, PPE, and a plan if it turns out not to be the driver.",
-      "seconds": 25
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Same troffer. On-screen callout box.",
-      "on_screen": "Scope varies by state and city",
-      "says": "First, scope varies by state and city. In some places a lighting tech can replace drivers under the company's license; in others it takes a licensed electrician or their supervision, and some jobs need a permit and inspection. Confirm with your supervisor that it's allowed there and you're authorized. When in doubt, stop and ask.",
-      "seconds": 22
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Qualified senior tech in PPE measures at the driver input and output leads; presenter voice-over. Insert: meter display.",
-      "on_screen": "Step 1: Prove it's the driver | Qualified persons only",
-      "says": "Step one, prove the driver's the problem. One fixture, or the whole zone? A whole zone points to the circuit or controls. If your employer authorizes energized readings, with the PPE from its NFPA 70E program, check input at the driver. No voltage means upstream. Input good and zero output? Driver. Output in range but LEDs dark? Often an open board. And a shorted 0-10 volt pair can hold it at minimum. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
-      "seconds": 38
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Senior tech photographs the old driver label, the wiring and the LED board label; presenter voice-over.",
-      "on_screen": "Step 2: Photograph label + wiring. Record everything.",
-      "says": "Step two, collect the data. Photograph the driver label and the wiring before you disconnect anything. Record type, output current, voltage range, max power, channels, input voltage, dimming type, form factor and mounting, the LED module's current and forward voltage, and the listing. Check the luminaire label too. The fixture maker's replacement part is the safest choice.",
-      "seconds": 23
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Truck tailgate: senior tech holds the old driver label next to a programmable replacement from truck stock.",
-      "on_screen": "Step 3: Current ✓ Vf inside window ✓ Power ✓ Dimming ✓ Input ✓ Fit & listing ✓",
-      "says": "Step three, check the match. All of these must be true. Output current equals the module's rating, or it can be programmed to it. The module's forward voltage sits inside the window, ideally not at the edge. Power is at least current times Vf. Dimming matches the control. Input covers the circuit; a 120-277 driver won't survive 347 or 480. And it fits, mounts to metal, and suits the location.",
-      "seconds": 28
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up: lock on the panel, live-dead-live at the fixture, then the tech unplugs the emergency battery connector.",
-      "on_screen": "Emergency drivers can energize LEDs with the breaker off",
-      "says": "Step four, install. Lock out and verify dead live-dead-live. Remove the old driver, and watch for an emergency driver or sensor. Emergency drivers have batteries and can energize the LEDs even with the breaker off, so unplug the battery connector before you work on the output side. Replacing a driver with a non-original part can affect the listing, so ask your supervisor when in doubt.",
-      "seconds": 26
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Senior tech sets output current on the new driver with a phone app, writes it on the driver, mounts it with original screws, lands leads; presenter voice-over.",
-      "on_screen": "Set current → Mount to metal → L/N/G → LED +/- → Violet to +, Gray to -",
-      "says": "If it's programmable, set the output current before connecting LEDs or energizing. Mount it to the housing with the original screws. Don't leave it hanging on its leads. Connect line, neutral and ground, then LED plus and minus with correct polarity, then violet to plus and gray to minus. Cap unused leads individually. Route Class 2 and dimming leads away from line voltage, and dress wiring off sharp edges.",
-      "seconds": 28
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Power restored: troffer at full output beside its neighbors; tech runs a wall dimmer from high to low and back. Then tablet work order.",
-      "on_screen": "Step 5: Full output, matches neighbors, dims smoothly. Document.",
-      "says": "Step five, verify and document. Restore power. Full output, matching its neighbors in brightness and color? Run the dimmer high to low and back, and watch for flicker or drop-out at the bottom. Test any sensor or emergency driver too. On the work order, record old and new part numbers, settings like output current and DIP positions, and test results. Attach photos.",
-      "seconds": 25
-    },
-    {
-      "scene": 9,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew to camera beside the finished troffer. On-screen list of common mistakes.",
-      "on_screen": "Factory default left | wrong input voltage | reversed polarity | swapped dim leads | not on metal | battery ignored",
-      "says": "The mistakes we see most: a programmable driver left at factory default, a 120-277 driver on a 347 or 480 circuit, reversed polarity, swapped dimming leads, a driver not fastened to metal, and an ignored emergency battery. Now read the lesson and take the quiz, then show your evaluator.",
-      "seconds": 20
-    }
-  ],
-  "production_notes": "Field footage per the lesson's video suggestion. Energized diagnostic readings only by a qualified tech in employer-required PPE; show LOTO and live-dead-live clearly before any wiring work. Show the emergency battery connector being unplugged if the training troffer has one. Lesson has no explicit sign-off section; keep 'show your evaluator' only if the course has a driver-replacement sign-off, otherwise cut it."
+ "vid": "LT2-C10-L03",
+ "title": "Neutral vs Equipment Grounding Conductor",
+ "course": "LT2-C10",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 195,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "De-energized service panel with the cover off; a downstream subpanel beside it. Medium shot.",
+   "on_screen": "Neutral vs Equipment Grounding Conductor",
+   "says": "New technicians often say neutral and ground like they're the same thing. They're not. Mix them up and you create shock hazards, nuisance problems and code violations. Knowing the difference is also how you avoid getting shocked by a neutral you thought was dead.",
+   "seconds": 18
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Graphic comparing the two conductors over close-ups of white and green wires.",
+   "on_screen": "Neutral: white or gray, carries load current | EGC: green or bare, carries current only during a fault",
+   "says": "The neutral, the NEC's grounded conductor, is white or gray. It carries normal current; it's the return path for the load. On a single fixture circuit, it carries the same current as the hot. The equipment grounding conductor, the EGC, is green, green with yellow, or bare. It carries current only during a fault, so the breaker trips fast and metal parts stay near ground.",
+   "seconds": 26
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at a junction box with several circuits inside.",
+   "on_screen": "Treat every neutral as energized | de-energize ALL circuits in the box | verify every conductor, including the neutral",
+   "says": "Here's the danger. A neutral can be carrying current at any time. Open a neutral splice while energized, even with your fixture's breaker off, and you can put yourself in series with the load. Shared neutrals are a common cause of injuries in lighting work. De-energize all circuits in the box, lock out, and verify absence of voltage on every conductor, including the neutral, before opening splices.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Shop demo board: a simulated fault from hot to a fixture housing; breaker trips. Lower third: Licensed electrician.",
+   "on_screen": "Hot touches housing -> current returns on EGC -> breaker trips -> housing de-energized",
+   "says": "Watch the demo board. A hot conductor touches the fixture housing. Current flows into the housing, back through the EGC, a low-impedance path, and the fault current trips the breaker fast. The housing's de-energized before anyone touches it. Without a good EGC, that housing sits at 120 or 277 volts, waiting for a person. And earth alone can't trip a breaker; soil has too much resistance.",
+   "seconds": 26
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Licensed electrician points to the main bonding jumper at the service, then the isolated neutral bar and separate ground bar in the subpanel.",
+   "on_screen": "Neutral and ground bonded only at the service or a separately derived system",
+   "says": "At the service disconnect, the main bonding jumper ties neutral and ground together. A transformer that creates a new system has its own bonding jumper. Downstream, in subpanels, boxes and fixtures, they stay separate. Look at this subpanel: an isolated neutral bar on insulators, and a separate ground bar bonded to the enclosure. Bond them downstream, and normal current flows on raceways and steel.",
+   "seconds": 26
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of a fixture whip: neutral to the driver's white lead, green wire to the housing grounding screw.",
+   "on_screen": "Never use the EGC as a neutral | never land neutral on the housing | green wire in every whip",
+   "says": "Field practices. Never use the EGC as a neutral. Some cheater repairs land the driver's neutral on the green wire. The light works, and the housing and conduit carry normal current. That's a code violation and a shock hazard. Never connect neutral to the housing. Keep each circuit's neutral with its own hots. And our company standard is to pull a green wire in every fixture whip.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Qualified tech in PPE takes readings at a loaded circuit; table on screen.",
+   "on_screen": "Normal: N-G 1-3 V | Hot-Ground about 0 V while Hot-Neutral is normal = missing EGC, report immediately | Qualified persons only",
+   "says": "When troubleshooting a loaded circuit, with PPE for energized testing, check neutral to ground. One to three volts is normal. High readings suggest a loose, overloaded or shared neutral. Hot to ground near zero while hot to neutral is normal means a missing or open EGC. Report it immediately. Near zero neutral to ground far from the panel under heavy load can mean an illegal downstream bond. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
+   "seconds": 36
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew beside the subpanel, medium shot.",
+   "on_screen": "",
+   "says": "The neutral carries load, the ground carries faults, and they meet only at the service. Now read the lesson and take the quiz.",
+   "seconds": 9
+  }
+ ],
+ "production_notes": "Per the lesson's video suggestion: a licensed electrician points out the main bonding jumper, neutral bar and separate ground bar on de-energized panels, then demonstrates a simulated fault on a shop demo board. Lower-third the electrician as 'Licensed electrician' (no name). Energized readings only by a qualified person in PPE. Lesson file path is LT2-C01/03 (course code differs from vid LT2-C07).",
+ "old_vid": "LT2-C07-L03"
 }

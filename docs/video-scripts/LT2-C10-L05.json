@@ -1,75 +1,76 @@
 {
-  "vid": "LT2-C10-L05",
-  "title": "Company Field Notes: Programmable Drivers, Repair-or-Replace and Write-Ups",
-  "course": "LT2-C10",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 199,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Shop training bench: a failed constant-current driver, a wide-range programmable driver, and a phone. Matthew at the bench, medium shot.",
-      "on_screen": "Job Mindset: Programmable Driver Swap",
-      "says": "Before you program and install a driver, plan the whole job. Hazards: line voltage and an overdriven board that overheats. Controls: lock out and verify dead before you program or wire, and never set more current than the board's rating. Think ahead: bring the label data, the app on a charged phone, a marker, and the fixture information the office needs if a new fixture is the better buy.",
-      "seconds": 28
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Same bench, Matthew to camera. On-screen two arrows: driver prices up, fixture prices down.",
-      "on_screen": "Drivers: harder to match. New fixtures: cheaper, 5+ yr warranty.",
-      "says": "Our monthly meetings keep coming back to this. Replacement drivers keep getting more expensive and harder to find, and whole product lines disappear. Meanwhile new LED fixtures, especially wall packs, keep getting cheaper, with warranties of five years or more. A replacement driver usually has a short warranty or none. Real prices come from the office, never from a training video.",
-      "seconds": 24
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up: senior tech reads the failed driver's label; output current circled. Presenter voice-over.",
-      "on_screen": "1 Find original mA and voltage range",
-      "says": "Our company stocks wide-range programmable constant-current drivers, set from a phone app, usually through NFC. One stocked part replaces many. Step one: find the original output current and voltage range from the label or fixture data. The new driver's voltage window has to cover the LED board's forward voltage.",
-      "seconds": 20
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up: phone held against the unpowered programmable driver; app screen shows the matching mA. Tech writes the current on the driver label with a marker.",
-      "on_screen": "2 Program UNPOWERED  3 Mark it on the driver + work order",
-      "says": "Step two: program the output current with the driver unpowered, before you install it. On most NFC drivers, the new setting is stored right away but doesn't show or take effect until it's powered up. Step three: mark the programmed current on the driver label and write it on the work order, so the next tech knows the setting.",
-      "seconds": 24
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Senior tech installs the driver in a locked-out fixture, then restores power and reads the setting back in the app; presenter voice-over.",
-      "on_screen": "4 Install locked out → power up → verify",
-      "says": "Step four: install it locked out and verified dead, restore power, and verify the light output and stability. And remember the safety rule: never program more current than the LED board is rated for. Overdriving shortens LED life and can overheat the fixture.",
-      "seconds": 17
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Exterior building wall with a row of wall packs. Senior tech photographs a fixture label, then steps back for a full-elevation photo; presenter voice-over.",
-      "on_screen": "Write-up: label photo | full elevation | count matching fixtures",
-      "says": "Now the write-up, because it decides which option the customer gets. The office can only offer a new fixture if you give them what they need to price both. For the driver: a full label photo, the complete part code, and the output connector. For the fixture: a label photo, a full-elevation photo of the fixture and what's around it, and a count of matching fixtures and their condition.",
-      "seconds": 28
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up on one wall pack with a test switch and indicator light; tech writes on the return sheet.",
-      "on_screen": "Look for test switches, indicator lights, battery labels",
-      "says": "Check for emergency battery units. On one of our jobs, a quote for new wall packs had to be redone because most of the standard wall packs turned out to be emergency units. Emergency units need emergency-rated replacements. For pole fixtures, add the measured primary voltage, the location on the property, the pole shape, and whether a photocell is needed.",
-      "seconds": 24
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew back at the bench, to camera.",
-      "on_screen": "Diagnose before you replace | Qualified persons only",
-      "says": "All of this assumes the driver is actually the problem. Measure hot to neutral first. Full-brightness strobing usually means the driver; flicker on a single-board fixture points to the board or fixture. Never leave a fixture strobing. When it's a close call, use the Repair or Replace decision card with your supervisor. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live. Now read the lesson and take the quiz.",
-      "seconds": 34
-    }
-  ],
-  "production_notes": "Bench and exterior-wall segments per the lesson's video suggestion. Do not show prices, brand names or app branding; blur the app logo. Programming shown on an unpowered driver; installation shown with LOTO in place. The 'Repair or Replace?' card is referenced in the lesson as a draft-policy tool in the Troubleshooting Library; confirm it exists before release."
+ "vid": "LT2-C10-L05",
+ "title": "Coils, Capacitors and Transformers in Lighting Equipment",
+ "course": "LT2-C10",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 195,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Training bench with a de-energized HID ballast kit, a contactor, a neon transformer, a 12 V landscape transformer and an LED sign power supply, covers off. Medium shot.",
+   "on_screen": "Coils, Capacitors and Transformers",
+   "says": "Almost every system in our Master Troubleshooting Guide has at least one coil, capacitor or transformer. Understanding what each one does explains the readings you'll take, and the hazards you'll face, including a charge that's still there after the power's off. Everything on this bench is de-energized.",
+   "seconds": 19
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-ups: the HID core and coil, then the contactor coil.",
+   "on_screen": "Coil: limits AC current | ohms de-energized: low | OL = open winding | burnt varnish smell = failing",
+   "says": "A coil is wire wound around an iron core. On AC, its changing magnetic field opposes changes in current, which limits current without much heat. You'll find coils in magnetic ballasts, contactors and relays. De-energized on ohms, a coil reads low, a few ohms to a few hundred. OL means a broken winding. A loud new buzz or a burnt varnish smell is a strong sign of failure.",
+   "seconds": 27
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of the HID capacitor; trainer discharges it through a resistor tool, verifies 0 V, removes one lead and reads uF.",
+   "on_screen": "Capacitor: discharge, verify 0 V | test on uF range, one lead off | compare to label tolerance (often +/-6%)",
+   "says": "A capacitor stores charge, and it can hold a dangerous charge after power is removed. Bleed resistors fail. Always discharge through a resistor or insulated tool and verify zero volts before handling. Then test it de-energized on the microfarad range with one lead disconnected, and compare to the label tolerance. Bulged, split or leaking means replace.",
+   "seconds": 22
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew holding the capacitor, close-up.",
+   "on_screen": "Same uF, equal or higher voltage | never a different uF on an HID ballast",
+   "says": "Replace with the same microfarads and an equal or higher voltage rating. Never substitute a different microfarad value on an HID ballast; it changes lamp wattage. Coils make current lag, capacitors make it lead, and designers pair them to improve power factor. When an HID capacitor fails open, the lamp may not start or may run dim.",
+   "seconds": 23
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Bench: a step-down transformer behind a clear guard; qualified trainer in PPE measures primary and then secondary; readings on screen.",
+   "on_screen": "More secondary turns = step up | fewer = step down | 10:1 down = about 10x current",
+   "says": "A transformer has a primary on the supply and a secondary on the load, sharing a core. More turns on the secondary steps voltage up, like a neon transformer. Fewer steps it down, like a 12 volt landscape transformer. Power in roughly equals power out, so stepping down ten to one raises available current about ten times. A small loose 12 volt connection can carry a lot of current and overheat.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "LED sign power supply on the bench: meter reads zero output with no load; load connected, output appears.",
+   "on_screen": "Electronic supplies may read 0 V with no load | check secondary connections, test with load",
+   "says": "Open-circuit voltage. With no load, a magnetic ballast or transformer secondary usually reads higher than under load. But many electronic supplies, like this LED sign supply, have a protective cut-out and show no output with no load, or a poor secondary connection. Watch: zero. Connect the load, and there it is. Before you condemn one, check the secondary connections and test with the load connected.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Graphic of troubleshooting logic over the bench.",
+   "on_screen": "1 Primary | 2 Secondary (with load for electronic) | 3 Primary good, no secondary: connections, fuses, transformer | 4 Both good: wiring and loads | Qualified persons only",
+   "says": "Troubleshoot in order. Measure primary voltage; none means upstream. Measure secondary under the right conditions. Primary good, secondary missing: check secondary connections and fuses, then the transformer. Both good: the problem's in the wiring or loads beyond. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
+   "seconds": 24
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Neon transformer close-up with a warning graphic; Matthew beside it.",
+   "on_screen": "Neon secondaries exceed ordinary meter ratings: never probe with a DMM",
+   "says": "Primary measurements on 120 to 480 volts and anything on a neon secondary are energized work: qualified persons only, PPE per our NFPA 70E program, and a meter rated for the voltage. Neon secondary voltages exceed ordinary meter ratings, so never probe them with a DMM. Lock out, verify, and discharge capacitors before you touch windings or terminals. Now read the lesson and take the quiz.",
+   "seconds": 26
+  }
+ ],
+ "production_notes": "Bench session per the lesson's video suggestion. All equipment opened de-energized. Step-down transformer measured only behind a guard by a qualified trainer in PPE. No meter on a neon secondary at any time. Capacitor rule (owner decision, November 2026): same uF, equal or higher voltage; LT2-C04 lessons 3 and 5 now agree. Lesson file path is LT2-C01/05 (course code differs from vid LT2-C07).",
+ "old_vid": "LT2-C07-L05"
 }

@@ -1,91 +1,84 @@
 {
-  "vid": "LT2-C13-L03",
-  "title": "Half-Splitting and Fault Isolation",
-  "course": "LT2-C13",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 223,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Open-ceiling training area with a row of 12 daisy-chained fixtures and junction boxes; ladders staged. Matthew at floor level, medium shot.",
-      "on_screen": "Job Mindset: Finding a Fault on a Long Circuit",
-      "says": "A breaker that trips the instant you reset it means a short or ground fault, and resetting it again can cause an arc flash. So the top control here is to work it dead: leave it off, lock it out, verify. Plan ahead: meter with fresh batteries, new connectors to remake every splice you open, labels, a ladder for each box, and a way to track which splices you separated.",
-      "seconds": 28
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Animated graphic: a line of 16 points being cut in half four times. Table on screen.",
-      "on_screen": "8 points → 3 tests | 16 → 4 | 32 → 5",
-      "says": "Half-splitting means dividing the system in half, testing which half has the problem, and repeating on that half. Each test eliminates half the possibilities. Test eight points one by one and you might need eight tests. Half-split and the worst case is three. Sixteen points, four tests. On a long circuit, that saves hours and a lot of ladder moves.",
-      "seconds": 24
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Training row: fixtures 1-4 lit, 5-12 dark. Senior tech points to the box at fixture 4; presenter voice-over.",
-      "on_screen": "Pattern first: fault is between last working and first dead",
-      "says": "Sometimes the pattern does the work for you. Fixtures 1 through 4 work, 5 through 12 are out. The break is between the last working fixture and the first dead one. Check the splice at fixture 4's box, the whip toward fixture 5, then fixture 5's splice. Look for a loose connector, a backstabbed conductor that pulled out, or a burned splice. Measure energized with PPE, then lock out and repair.",
-      "seconds": 28
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Same row, all dark. Senior tech locks out the training panel breaker, verifies dead at the first box; presenter voice-over.",
-      "on_screen": "Breaker trips instantly? 1 Leave off, lock out, verify",
-      "says": "Now the same circuit trips instantly. Step one: leave the breaker off, lock it out, and verify absence of voltage at the first box. Step two: disconnect loads where practical, like driver leads at a few fixtures, because a driver input can show resistance hot to neutral that's normal.",
-      "seconds": 20
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Senior tech opens splices at the middle box near fixture 6, labels them, measures each half on ohms; on-screen test counter shows 1.",
-      "on_screen": "Split at the middle. Ohms: H-G and H-N. Near 0 Ω = faulted half.",
-      "says": "Step three: split at the middle. Open the splices at the box near fixture 6, labeling as you go. Step four: test each half with your meter's ohms function, hot to ground and hot to neutral. A reading near zero ohms, or a beep, hot to ground means the fault is in that half.",
-      "seconds": 22
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Qualified lead demonstrates an insulation resistance tester on the isolated wiring with drivers disconnected; on-screen caution.",
-      "on_screen": "Insulation tester: qualified lead only. Never with drivers connected.",
-      "says": "For faults a meter can't find, a qualified lead may use an insulation resistance tester. Never use one on circuits with connected drivers or electronics unless the manufacturer allows it.",
-      "seconds": 12
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Senior tech splits again at fixture 9, tests, then finds a pinched whip; on-screen test counter climbs to 3.",
-      "on_screen": "Split again → find it in 2-3 splits",
-      "says": "Step five: split the faulted half again, say at fixture 9, and test. Within two or three splits, you're down to one or two fixtures or whips. Inspect for a pinched whip, a screw through a conductor, a damaged lead, or water. Here it is: a pinched whip, found in three tests.",
-      "seconds": 21
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Senior tech remakes splices with new connectors, removes lock, restores power; all 12 fixtures light and the breaker holds.",
-      "on_screen": "Never use the breaker as a test instrument",
-      "says": "Repair, remake every splice with new connectors, and verify: the breaker holds and every fixture works. Every step of this was done de-energized, locked out and verified. Never use the breaker as a test instrument by resetting it onto a short to see if it's fixed. Each reset can cause an arc flash and damages the breaker.",
-      "seconds": 23
-    },
-    {
-      "scene": 9,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up inside an LED troffer: qualified tech in PPE measures at the driver input splice, then at the LED module connector per instructions.",
-      "on_screen": "Driver: input side vs output side",
-      "says": "Half-splitting works inside a fixture too. Correct supply at the troffer but no light? With PPE, measure at the driver input. Then measure DC output at the LED module connector, per the manufacturer's instructions. No output means the driver or its input connection. Output present means the board, connector or wiring. One measurement split the fixture in half.",
-      "seconds": 23
-    },
-    {
-      "scene": 10,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew to camera at the training row.",
-      "on_screen": "One change at a time | Track every splice | Verify your meter | Don't ignore the neutral",
-      "says": "Good isolation habits: change one thing at a time, track and remake every splice you open, verify your meter on a known source, don't ignore the neutral, and expect more than one problem. If the fault disappears when you open a box, remake every splice in it. Now read the lesson and take the quiz.",
-      "seconds": 22
-    }
-  ],
-  "production_notes": "Open-ceiling training row of 12 daisy-chained fixtures per the lesson's video suggestion; on-screen counter shows the number of tests. Example 2 is entirely de-energized, locked out and verified; insulation tester demo by a qualified lead with drivers disconnected. Energized measurements (Example 1 and inside-fixture) by a qualified tech in PPE."
+ "vid": "LT2-C13-L03",
+ "title": "Matching & Replacing an LED Driver",
+ "course": "LT2-C13",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 235,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Office ceiling with a dark 2x4 LED troffer; ladder set, cones at the base. Matthew at the ladder, medium shot.",
+   "on_screen": "Job Mindset: Replacing an LED Driver",
+   "says": "Driver swap today. Hazards: line voltage, an emergency battery that can light the LEDs with the breaker off, a hot housing, and the ladder. Controls: lock out, verify dead live-dead-live, unplug that battery. Plan before you leave the shop: the driver data, a programmable replacement and a backup, your meter, PPE, and a plan if it turns out not to be the driver.",
+   "seconds": 25
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Same troffer. On-screen callout box.",
+   "on_screen": "Scope varies by state and city",
+   "says": "First, scope varies by state and city. In some places a lighting tech can replace drivers under the company's license; in others it takes a licensed electrician or their supervision, and some jobs need a permit and inspection. Confirm with your supervisor that it's allowed there and you're authorized. When in doubt, stop and ask.",
+   "seconds": 22
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Qualified senior tech in PPE measures at the driver input and output leads; presenter voice-over. Insert: meter display.",
+   "on_screen": "Step 1: Prove it's the driver | Qualified persons only",
+   "says": "Step one, prove the driver's the problem. One fixture, or the whole zone? A whole zone points to the circuit or controls. If your employer authorizes energized readings, with the PPE from its NFPA 70E program, check input at the driver. No voltage means upstream. Input good and zero output? Driver. Output in range but LEDs dark? Often an open board. And a shorted 0-10 volt pair can hold it at minimum. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
+   "seconds": 38
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Senior tech photographs the old driver label, the wiring and the LED board label; presenter voice-over.",
+   "on_screen": "Step 2: Photograph label + wiring. Record everything.",
+   "says": "Step two, collect the data. Photograph the driver label and the wiring before you disconnect anything. Record type, output current, voltage range, max power, channels, input voltage, dimming type, form factor and mounting, the LED module's current and forward voltage, and the listing. Check the luminaire label too. The fixture maker's replacement part is the safest choice.",
+   "seconds": 23
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Truck tailgate: senior tech holds the old driver label next to a programmable replacement from truck stock.",
+   "on_screen": "Step 3: Current ✓ Vf inside window ✓ Power ✓ Dimming ✓ Input ✓ Fit & listing ✓",
+   "says": "Step three, check the match. All of these must be true. Output current equals the module's rating, or it can be programmed to it. The module's forward voltage sits inside the window, ideally not at the edge. Power is at least current times Vf. Dimming matches the control. Input covers the circuit; a 120-277 driver won't survive 347 or 480. And it fits, mounts to metal, and suits the location.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: lock on the panel, live-dead-live at the fixture, then the tech unplugs the emergency battery connector.",
+   "on_screen": "Emergency drivers can energize LEDs with the breaker off",
+   "says": "Step four, install. Lock out and verify dead live-dead-live. Remove the old driver, and watch for an emergency driver or sensor. Emergency drivers have batteries and can energize the LEDs even with the breaker off, so unplug the battery connector before you work on the output side. Replacing a driver with a non-original part can affect the listing, so ask your supervisor when in doubt.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Senior tech sets output current on the new driver with a phone app, writes it on the driver, mounts it with original screws, lands leads; presenter voice-over.",
+   "on_screen": "Set current → Mount to metal → L/N/G → LED +/- → Violet to +, Gray to -",
+   "says": "If it's programmable, set the output current before connecting LEDs or energizing. Mount it to the housing with the original screws. Don't leave it hanging on its leads. Connect line, neutral and ground, then LED plus and minus with correct polarity, then violet to plus and gray to minus. Cap unused leads individually. Route Class 2 and dimming leads away from line voltage, and dress wiring off sharp edges.",
+   "seconds": 28
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Power restored: troffer at full output beside its neighbors; tech runs a wall dimmer from high to low and back. Then tablet work order.",
+   "on_screen": "Step 5: Full output, matches neighbors, dims smoothly. Document.",
+   "says": "Step five, verify and document. Restore power. Full output, matching its neighbors in brightness and color? Run the dimmer high to low and back, and watch for flicker or drop-out at the bottom. Test any sensor or emergency driver too. On the work order, record old and new part numbers, settings like output current and DIP positions, and test results. Attach photos.",
+   "seconds": 25
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew to camera beside the finished troffer. On-screen list of common mistakes.",
+   "on_screen": "Factory default left | wrong input voltage | reversed polarity | swapped dim leads | not on metal | battery ignored",
+   "says": "The mistakes we see most: a programmable driver left at factory default, a 120-277 driver on a 347 or 480 circuit, reversed polarity, swapped dimming leads, a driver not fastened to metal, and an ignored emergency battery. Now read the lesson and take the quiz, then show your evaluator.",
+   "seconds": 20
+  }
+ ],
+ "production_notes": "Field footage per the lesson's video suggestion. Energized diagnostic readings only by a qualified tech in employer-required PPE; show LOTO and live-dead-live clearly before any wiring work. Show the emergency battery connector being unplugged if the training troffer has one. Lesson has no explicit sign-off section; keep 'show your evaluator' only if the course has a driver-replacement sign-off, otherwise cut it.",
+ "old_vid": "LT2-C10-L03"
 }

@@ -1,67 +1,84 @@
 {
-  "vid": "LT1-C14-L03",
-  "title": "Before Kickoff - The Questions to Ask Without Being Reminded",
-  "course": "LT1-C14",
-  "presenter": "Chris Munford",
-  "source": "lesson",
-  "target_seconds": 172,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Chris Munford",
-      "background": "Shop loading area, afternoon. A project vehicle with rear doors open; a printed checklist on a clipboard. Chris beside the vehicle, medium shot.",
-      "on_screen": "Job Mindset: The Day Before Kickoff",
-      "says": "From the customer's side, a project starts the moment your crew walks in, ready or not. The day before is where you prevent the worst cases: a shortage, a damaged fixture found at the top of a lift, a crew standing around with one drill. So load from a checklist, think through the first night step by step, and get your questions answered now.",
-      "seconds": 25
-    },
-    {
-      "scene": 2,
-      "speaker": "Chris Munford",
-      "background": "Chris holding the specifics sheet, survey and service order.",
-      "on_screen": "The goal: nobody has to remind you",
-      "says": "I'm Chris. Our managers used to spend a lot of time reminding crews of the same things before every project. The point of this lesson is to make those reminders unnecessary. Read the packet like an owner. Does the survey match the material list? Does anything look odd? And what does done look like?",
-      "seconds": 22
-    },
-    {
-      "scene": 3,
-      "speaker": "Chris Munford",
-      "background": "Graphic of the pre-kickoff question categories over footage of a tech making notes at the shop counter.",
-      "on_screen": "People | Schedule | Access | Site conditions | Lifts | Material | Tools | Special instructions | Shutdowns | Recycling | Reporting | Travel",
-      "says": "Work through the pre-kickoff questions yourself. Who's the crew leader, the site contact after hours, the backup? Start and stop times, blackout times? Which door, keys, badges, alarm codes? Ceiling types, food areas, and ask for the asbestos survey if ceilings get disturbed. Who approves circuit outages, and which circuits feed emergency lighting? Bring your supervisor only what you can't answer.",
-      "seconds": 28
-    },
-    {
-      "scene": 4,
-      "speaker": "Chris Munford",
-      "background": "The tech loads the vehicle, checking items off: drills and chargers for every crew member, spare sockets and connectors, recycle boxes, tape, plastic sheeting, carts.",
-      "on_screen": "Drill, bits, meter and lockout kit for EVERY person",
-      "says": "Load out the day before if you can. Every person on the crew gets their own drill, bits, meter and lockout kit, plus chargers. Spare sockets, connectors, disconnects and approved hardware. Plastic sheeting, cleaner, clean rags and gloves. Empty recycle boxes, tape, carts, cords and task lights for night work. And secure the load. Long fixtures shift when you stop.",
-      "seconds": 27
-    },
-    {
-      "scene": 5,
-      "speaker": "Chris Munford",
-      "background": "At the shop, the tech opens a crushed fixture carton, photographs a cracked lens on his phone, then calls the supervisor.",
-      "on_screen": "Damaged carton? Open it at the shop. Photograph. Report.",
-      "says": "Check new material before it leaves the shop. Watch him open this crushed carton, find a cracked lens, photograph it and call his supervisor right away. A damaged fixture discovered at the top of a lift is a wasted lift trip and an empty socket, and a customer wondering why one fixture is missing.",
-      "seconds": 21
-    },
-    {
-      "scene": 6,
-      "speaker": "Chris Munford",
-      "background": "On site: the crew leader does a sample install on one fixture while the customer watches; the customer nods and approves.",
-      "on_screen": "Sample install = the standard every fixture must match",
-      "says": "At the site, the crew leader does a sample install, often with the customer watching. That one fixture becomes the standard: mounting, wire dressing, labeling, cleanliness, lens and trim fit. Use it to check how long one fixture really takes against the production expectation, whether the brackets fit, and where the wires go. Then get the customer's approval before the crew starts.",
-      "seconds": 27
-    },
-    {
-      "scene": 7,
-      "speaker": "Chris Munford",
-      "background": "Chris back at the vehicle, medium close-up.",
-      "on_screen": "\"Contact your supervisor if any part of these procedures does not make sense.\"",
-      "says": "Before the first shift, raise anything that doesn't add up: counts that don't match, kits that don't fit, instructions you don't understand. Our sheets always end the same way: contact your supervisor if any part of this doesn't make sense. That's not a formality. Now read the lesson and take the quiz.",
-      "seconds": 22
-    }
-  ],
-  "production_notes": "Afternoon load-out at the shop with a printed checklist (based on the library guide 'Project Kickoff Checklist'); damaged carton with a cracked lens as a prop; sample install on site with a customer actor (no customer branding). Also check trailer hitch, chains, lights and lift tie-downs if a trailer appears. Lesson file: curriculum/levels/LT2/courses/LT2-C12/lessons/03-before-kickoff-questions-and-prep.md."
+ "vid": "LT1-C14-L03",
+ "title": "Voltage, Current & Resistance",
+ "course": "LT1-C14",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 179,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Training room with a bench holding a clear water-tank-and-hose demonstration and a battery, switch and lamp training board. Matthew standing between them, medium shot.",
+   "on_screen": "Voltage, Current & Resistance",
+   "says": "You don't need to be an engineer to change a ballast. But you do need to understand what electricity is doing. It helps you read labels, choose the right parts, understand your meter, and recognize when something's wrong before it hurts you. Let's start with the circuit.",
+   "seconds": 19
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of the training board: battery, switch, lamp and wires. Matthew points to each as it's named.",
+   "on_screen": "Source | Conductors | Load | Control | Protection",
+   "says": "A circuit is a complete path for current, from a source, through a load, and back to the source. The source gives the push. Conductors carry the current. The load, like a lamp or driver, uses the energy. A control, like a switch, opens or closes the path. And protection, a breaker or fuse, opens it on an overload or fault.",
+   "seconds": 25
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew raises the water tank higher; the hose stream gets stronger. Split screen with the battery circuit.",
+   "on_screen": "Voltage = pressure (volts, V or E)",
+   "says": "Voltage is electrical pressure, the push between two points. Think of the height of this tank. Higher tank, more pressure. It's measured in volts, and always between two points, like hot to neutral. Here's the key: voltage can be there even when nothing flows. A switched-off fixture still has voltage on its supply side.",
+   "seconds": 24
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Water flowing out of the hose into a bucket; then Matthew closes the switch on the training board and the lamp lights.",
+   "on_screen": "Current = flow (amps, I)",
+   "says": "Current is the flow, like gallons per minute out of this hose. It's measured in amps. Current only flows when there's a complete circuit. Close the switch, the lamp lights. And remember this: current is what heats wires, trips breakers and injures people.",
+   "seconds": 19
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew swaps a wide nozzle for a narrow one; the flow drops. Insert of wire spools labeled 12 AWG and 14 AWG.",
+   "on_screen": "Resistance = opposition (ohms, R)\nSmaller AWG number = larger wire",
+   "says": "Resistance is opposition to flow, measured in ohms. Narrow the nozzle and less water comes out. More resistance, less current at the same voltage. Longer wire adds resistance. Bigger wire lowers it, and watch out, a smaller AWG number means a larger wire. Twelve gauge is bigger than fourteen.",
+   "seconds": 22
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Training board. Matthew reads volts across the lit lamp with a DMM; then opens the switch, removes the battery, and measures the lamp's resistance in ohms mode.",
+   "on_screen": "Measure resistance only on de-energized components",
+   "says": "Now the meter. Across the lit lamp, I read voltage. To measure the lamp's resistance, I remove the power first. Resistance is measured only on de-energized components. That's a meter rule and a safety rule.",
+   "seconds": 16
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew holds a pair of work gloves next to a spray bottle of water; graphic of a body with a current path.",
+   "on_screen": "Safety: Wet or sweaty skin = lower resistance = more current",
+   "says": "Conductors let current flow: copper, aluminum, steel, water with minerals in it, and the human body. No insulator is perfect. And your body's resistance drops sharply when your skin is wet, sweaty or broken. Lower resistance means more current through you at the same voltage. That's why wet locations raise your shock risk.",
+   "seconds": 23
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of a browned lamp socket and a melted wire connector held in Matthew's hand (removed parts).",
+   "on_screen": "Browned socket = resistance heating. Report it.",
+   "says": "Here's where this shows up in the field. A loose or corroded connection adds resistance at one small spot. Current through that spot makes heat. Over time it discolors, the insulation melts, and it can start a fire. When you see a browned socket like this, report it. Don't just replace the lamp and walk away.",
+   "seconds": 23
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at the bench, medium shot.",
+   "on_screen": "Volts = pressure | Amps = flow | Ohms = opposition",
+   "says": "Pressure, flow, opposition. Volts, amps, ohms. Now read the lesson and take the quiz.",
+   "seconds": 8
+  }
+ ],
+ "production_notes": "Props: clear water tank on an adjustable stand, hose with interchangeable nozzles, bucket, battery-switch-lamp training board (low-voltage DC), DMM, 12 AWG and 14 AWG wire spools, a browned lamp socket and melted connector removed from service. Theory lesson, so no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C04/lessons/01-voltage-current-resistance.md.",
+ "old_vid": "LT1-C12-L01"
 }

@@ -1,83 +1,76 @@
 {
-  "vid": "LT2-C05-L01",
-  "title": "HID Lamps, Ballasts, Ignitors and Capacitors",
-  "course": "LT2-C05",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 204,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Training bench with an opened, de-energized 400 W pulse-start metal halide high-bay ballast kit; a test fixture behind a clear shield. Medium shot.",
-      "on_screen": "HID Lamps, Ballasts, Ignitors and Capacitors",
-      "says": "Before you can service an HID fixture safely, you need to know what's inside it, because two of these parts can hurt you even with the power off, or destroy your meter with it on. This is a de-energized 400 watt pulse-start metal halide ballast kit. Let's go through it.",
-      "seconds": 20
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Graphic table over bench footage of lamps.",
-      "on_screen": "Probe-start MH: probe, no ignitor | Pulse-start MH: ignitor | CMH | HPS: ignitor | MV: legacy",
-      "says": "The family. Probe-start metal halide uses a starting electrode and no ignitor. Pulse-start metal halide uses an ignitor and restrikes faster. Ceramic metal halide gives good color for retail. High-pressure sodium uses an ignitor and lasts long. Mercury vapor is legacy only. All of them contain mercury and are managed as universal waste.",
-      "seconds": 21
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Close on the core-and-coil ballast label, then the lamp's ANSI code.",
-      "on_screen": "Match the lamp's ANSI code, not just wattage | 400 W probe-start and pulse-start are not interchangeable",
-      "says": "This is the core-and-coil ballast. It gives starting voltage and limits lamp current. The most common type for metal halide is constant-wattage autotransformer, or CWA, which holds lamp watts fairly steady over about plus or minus ten percent line voltage. Match the ballast to the lamp's ANSI code, like M codes for metal halide and S codes for HPS. A 400 watt probe-start and pulse-start lamp use different ballasts.",
-      "seconds": 28
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Close-up of multi-tap leads labeled 120, 208, 240, 277, 480 and common; each unused lead capped individually.",
-      "on_screen": "Connect common + the ONE tap matching measured voltage | cap each unused tap individually | never twist taps together",
-      "says": "These are the multi-tap leads: quad-tap or five-tap, with a common and one lead per voltage. Connect the common and only the tap that matches the measured supply voltage. Insulate every unused tap individually. Never twist them together; they're at different voltages. Put 277 on the 120 tap and you burn out the ballast and lamp.",
-      "seconds": 22
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Capacitor close-up with its label; then discharge tool across terminals and a meter reading 0 V.",
-      "on_screen": "Capacitor: microfarads + AC voltage | discharge, then verify 0 V",
-      "says": "The capacitor regulates lamp current and improves power factor. It's rated in microfarads and AC volts; a replacement must match the microfarads specified, with a voltage rating equal or higher. Failure signs: bulging, leaking, burnt terminals. And it stores charge. After lockout and verification, discharge it, best through a discharge resistor tool, then verify zero volts with your meter. Never assume a bleed resistor did its job.",
-      "seconds": 27
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Ignitor module close-up showing its three leads.",
-      "on_screen": "Ignitor pulses: a few kV | never meter an energized HID socket with the ignitor connected",
-      "says": "The ignitor sends short high-voltage pulses, typically a few kilovolts, to start pulse-start and HPS lamps. It has distance limits to the lamp, and some are non-cycling. Here's the rule: ignitor pulses can destroy a multimeter and injure you. Never measure at an HID socket with the ignitor connected and the circuit energized. Use the maker's test procedure or test by substitution.",
-      "seconds": 25
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Test fixture behind the shield strikes and warms up; on-screen timer. Trainer switches off and on; lamp stays dark while the restrike timer runs.",
-      "on_screen": "Warm-up and hot restrike: probe-start MH about 10-20 min | pulse-start MH about 2-8 min | HPS about 1 min",
-      "says": "Watch the warm-up: a few minutes to near full output. Now off, and back on. Nothing. A hot HID lamp can't restrike until arc tube pressure drops. Probe-start metal halide is about ten to twenty minutes; pulse-start, about two to eight; HPS, about a minute. Explaining restrike saves unnecessary service calls. It's also why HID is a poor match for occupancy sensors.",
-      "seconds": 25
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Gym ceiling with an open HID fixture; graphic of a cracked outer bulb with UV warning.",
-      "on_screen": "Broken outer bulb on a lit lamp: keep people out, turn it off, don't look at it | T = self-extinguishing | R = needs a lens | O = open-rated",
-      "says": "Last, the outer bulb. On MV and MH lamps it blocks most UV. If it breaks, some lamps keep running and give off UV that burns eyes and skin. Keep people out from under it, turn it off, don't look at it. Lock out, cool at least ten minutes, and remove it with cut-resistant gloves and glasses. Replace it with the same ANSI code and T, R, open or enclosed rating.",
-      "seconds": 28
-    },
-    {
-      "scene": 9,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew at the bench, medium shot.",
-      "on_screen": "",
-      "says": "Know the parts, discharge the capacitor, and respect the ignitor. Now read the lesson and take the quiz.",
-      "seconds": 8
-    }
-  ],
-  "production_notes": "Bench session per the lesson's video suggestion. Ballast kit de-energized for identification. Test fixture energized only behind a shield; show on-screen timers for warm-up and restrike. Do not film an operating lamp with a broken outer bulb; use a graphic. Lesson file path is LT2-C04/03 (course code differs from vid LT2-C05)."
+ "vid": "LT2-C05-L01",
+ "title": "Lighting Terms: Lumens, Watts, Efficacy, CCT & CRI",
+ "course": "LT2-C05",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 195,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Dark training room, a row of lamps on a bench, unlit. Matthew stands beside them, medium shot.",
+   "on_screen": "Lighting Terms: Lumens, Watts, Efficacy, CCT & CRI",
+   "says": "Customers, supervisors and product labels use a handful of lighting terms all day long. Know them, and you can read a lamp box, match a replacement right the first time, and answer customer questions with confidence. Get them wrong, and you get mismatched lamps, unhappy customers and return trips. Let's go through them.",
+   "seconds": 21
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: an old 60 W incandescent next to a small LED lamp; both switched on.",
+   "on_screen": "Watts = power used | Lumens = light produced | 60 W incandescent = about 800 lm = 8-10 W LED",
+   "says": "First: watts are not brightness. Watts measure the power a lamp uses. Lumens measure the total visible light it puts out. A 60 watt incandescent makes about 800 lumens, and an LED can do that with eight to ten watts. So when you replace a lamp with a different technology, match the lumens and the other properties, not the watts.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Graphic of efficacy ranges over bench footage of lamp types.",
+   "on_screen": "Efficacy = lumens / watts | Incandescent 10-17 lm/W | Fluorescent T8/T5 80-100 | LED 80-180+",
+   "says": "Efficacy is lumens divided by watts. It tells you how efficiently a source turns electricity into light. Incandescent is about ten to seventeen lumens per watt. Linear fluorescent with an electronic ballast, about eighty to a hundred. LED, eighty to a hundred eighty and up. For energy savings, system efficacy, lamp plus ballast or fixture losses, is what matters.",
+   "seconds": 24
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Open troffer with a dusty reflector and yellowed lens; tech wiping it.",
+   "on_screen": "Fixture efficiency: 5,000 lm x 80% = about 4,000 lm",
+   "says": "No fixture puts out all the light its lamps make. The reflector, housing, lens and louvers absorb some of it. Two lamps making 5,000 lumens in an 80 percent efficient fixture deliver about 4,000 lumens to the room. Dirt, yellowed lenses and bugs lower that further, which is one reason our company cleans fixtures while they're open.",
+   "seconds": 23
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Lamps light up one at a time over a fruit bowl, paint chips and a skin-tone card: 2700 K, 3000 K, 4000 K, 5000 K, then an HPS lamp.",
+   "on_screen": "CCT in kelvin: lower K looks warmer | 2700 K warm | 4000 K cool white | 5000 K daylight | HPS about 2000-2100 K",
+   "says": "Color temperature, or CCT, is measured in kelvin, and lower kelvin looks warmer. Watch the fruit bowl. 2700 K is warm, like incandescent. 3000 K, soft white. 4000 K, cool white. 5000 K, crisp daylight. And high-pressure sodium is orange-gold, around 2000 to 2100 K. Field rule: never mix CCTs in the same space or fixture unless the customer asks. Read the CCT on the existing lamp before you order.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Same fruit bowl and skin-tone card under a high-CRI lamp, then under the HPS lamp.",
+   "on_screen": "CRI is a score, not a percentage | 80+ offices | 90+ color-critical | HPS about 20-25",
+   "says": "Color rendering index, or CRI, measures how accurately a source shows the colors of objects, on a scale up to 100. It's a score, not a percentage. Most offices use 80 and up. Color-critical spaces like retail and healthcare exam rooms want 90 plus. HPS scores about twenty to twenty-five. Look at that skin-tone card. CRI and CCT are separate: a 4000 K lamp can be 70 or 95.",
+   "seconds": 28
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Row of aging LED fixtures in a warehouse, one new fixture noticeably brighter.",
+   "on_screen": "Rated life = half of a test batch failed | LED L70 = output down to 70%",
+   "says": "Lamp life. Rated life for traditional lamps is when half of a test batch has failed. LEDs rarely burn out; they slowly dim. Their life is often given as L70, the hours until output drops to 70 percent. Dim, aging LEDs are a service opportunity: note type, location and count on the work order and mention it. Don't promise a price or a fix on the spot.",
+   "seconds": 27
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew holds up a lamp box, camera pushes in on the Lighting Facts style label.",
+   "on_screen": "Read the label: lumens | watts | CCT | CRI | base | voltage | rated life | compatibility | dimmable | Hg",
+   "says": "Here's where it all comes together: the box. Lumens, watts, CCT, CRI, rated life. You'll also see the base type, voltage, ballast compatibility for tubes, dimmability, and the Hg symbol or recycling notes. Read it every time you match a replacement. Now read the lesson and take the quiz.",
+   "seconds": 20
+  }
+ ],
+ "production_notes": "Dark training room demo per the lesson's video suggestion: same fruit bowl, paint chips and skin-tone card under 2700 K, 3000 K, 4000 K, 5000 K and HPS. HPS lamp needs a proper ballasted fixture behind a guard; allow warm-up time. Use a generic, unbranded lamp box for the label close-up. Lesson file path is LT1-C05/01 (course code differs from vid LT2-C02).",
+ "old_vid": "LT2-C02-L01"
 }

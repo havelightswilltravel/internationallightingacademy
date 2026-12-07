@@ -1,91 +1,76 @@
 {
-  "vid": "LT1-C01-L07",
-  "title": "Company Vehicles & Driving Safety",
-  "course": "LT1-C01",
-  "presenter": "Danny Smith",
-  "source": "lesson",
-  "target_seconds": 240,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Danny Smith",
-      "background": "Shop yard at dawn. Danny beside a bucket truck with a lift trailer hooked up. Medium shot.",
-      "on_screen": "Job Mindset: before you drive",
-      "says": "Counting the hours, driving is the riskiest thing you'll do all day. A loaded bucket truck can weigh around 17,000 pounds, often with a lift behind it. So plan the trip before you roll: inspection done, defects reported, navigation set, route checked for weather, and a plan for a breakdown. Think ahead about where the bucket swings and where you'll park. Never be in a hurry.",
-      "seconds": 26
-    },
-    {
-      "scene": 2,
-      "speaker": "Danny Smith",
-      "background": "Tech walking around the truck with a phone open to the DVIR in the company app. Quick cuts: horn, windshield, mirrors, dash, tires, lights, triangles, extinguisher gauge. Danny voice-over.",
-      "on_screen": "DVIR: every vehicle, every trailer, every shift",
-      "says": "Every vehicle and every trailer gets a pre-trip inspection, a DVIR, every shift, in the company app. About five minutes. Horn. Windshield, no cracks in your view. Mirrors. No warning lights on the dash. Brakes and steering. All the lights. Seat belts. Three reflective triangles. Extinguisher mounted, charged and current. Tires and wheels. Load secured. Defects go to your supervisor before the vehicle's used.",
-      "seconds": 26
-    },
-    {
-      "scene": 3,
-      "speaker": "Danny Smith",
-      "background": "Close-ups at the hitch: coupler latched with pin in, safety chains crossed, breakaway cable clipped on separately, then the brake controller in the cab being set. Danny voice-over.",
-      "on_screen": "Pins in holes - Chains crossed - Breakaway attached - Controller gain set",
-      "says": "Towing. Coupler latched and pinned. Pins in holes, every pin, every time. Safety chains crossed under the coupler. Breakaway cable attached separately, battery charged. Lights working. And no brake controller, no heavy braked trailer. Set the gain every time you hook up, per the company setup guide. No homemade trailer repairs. Report all trailer damage.",
-      "seconds": 22
-    },
-    {
-      "scene": 4,
-      "speaker": "Danny Smith",
-      "background": "Danny at the cab door, close-up.",
-      "on_screen": "DOT thresholds vary by state. We follow federal standards everywhere.",
-      "says": "A word on DOT rules. Federal rules generally kick in over 10,000 pounds across state lines, and in-state thresholds vary by state. A heavy trailer can push you over. Our policy is to follow the federal standards everywhere. And act on warning signs. A battery light at start-up can mean a broken belt. Shut it off and call it in.",
-      "seconds": 24
-    },
-    {
-      "scene": 5,
-      "speaker": "Danny Smith",
-      "background": "Inside the cab on the road: phone on its mount, silenced. Dash-cam view of a 3-second gap behind a car, then a slow pass beside a lane of stopped traffic. Danny voice-over.",
-      "on_screen": "Hands-free still distracts. 3-second gap minimum.",
-      "says": "On the road, flip the switch into professional, defensive mode. Phones distract your eyes, your hands and your mind, and hands-free still distracts your mind. Let it go to voicemail or pull over. Keep at least a 3-second gap, more in a heavy truck or bad weather. Slow way down passing a lane of stopped traffic. Someone may step out.",
-      "seconds": 24
-    },
-    {
-      "scene": 6,
-      "speaker": "Danny Smith",
-      "background": "Parking lot. A spotter in a hi-vis vest guides the bucket truck back; camera shows the front-mounted bucket swinging close to a light pole as the wheel turns. Danny voice-over.",
-      "on_screen": "The bucket hangs off the front. Watch your swing.",
-      "says": "Bucket and lift trucks. The bucket and step platform hang off the front. They grab things when you turn the wheel and when you back up. Watch your swing, and use an observer to back whenever you can. Stow the jib before you drive. Park with the brake set every time, chock trucks over 15,000 pounds, and cone off the area at the job.",
-      "seconds": 26
-    },
-    {
-      "scene": 7,
-      "speaker": "Danny Smith",
-      "background": "Roadside shoulder (closed lot staged as a shoulder). Danny in a hi-vis vest places reflective triangles while facing traffic.",
-      "on_screen": "Off the road - flashers - triangles within 10 min - stay clear - call supervisor",
-      "says": "Breakdown. Get as far off the road as you safely can. Flashers on. Triangles out within 10 minutes, vest on, walking facing traffic. Then stay clear of traffic, usually away from the truck, behind a barrier if there is one. Call your supervisor. No roadside repairs unless our mechanic or your supervisor approves them. And never work under a truck held up by a jack.",
-      "seconds": 26
-    },
-    {
-      "scene": 8,
-      "speaker": "Danny Smith",
-      "background": "Danny beside the truck with an accident investigation form from the paperwork tin.",
-      "on_screen": "Accident: 911 if hurt - supervisor - police - photos - form. Never admit fault.",
-      "says": "If there's an accident: injuries, call 911 first, then your supervisor. Another vehicle or person involved, call the police and report it to our insurance, no matter how minor. Take photos of everything, get witness names, and fill out the accident form. Never admit fault or argue at the scene. Just answer the police honestly.",
-      "seconds": 22
-    },
-    {
-      "scene": 9,
-      "speaker": "Danny Smith",
-      "background": "Cab interior in winter: fuel gauge at half on a diesel, winter kit bag on the seat.",
-      "on_screen": "Diesel: keep at least half a tank in winter",
-      "says": "Winter. Triple your following distance. Bridges and shady spots freeze first. We'd rather you not take snowy canyon roads, so check the weather and talk to your supervisor first. Keep a diesel at least half full so the fuel doesn't gel. Stranded? Stay with the vehicle, run the engine about 10 minutes an hour, with the exhaust clear of snow and a downwind window cracked.",
-      "seconds": 26
-    },
-    {
-      "scene": 10,
-      "speaker": "Danny Smith",
-      "background": "Danny at the truck, close-up.",
-      "on_screen": "Now read the lesson and take the quiz",
-      "says": "A vehicle is a tool like any other. A defect, a brake controller that won't set, a road beyond what the truck can handle: stop and call your supervisor. You have stop-work authority behind the wheel too. Now read the lesson and take the quiz.",
-      "seconds": 18
-    }
-  ],
-  "production_notes": "Tech performs the DVIR and hitch checks; Danny narrates. Driving footage on closed roads or in a private lot with a professional driver; phone on a mount, never handled while driving. Backing scene uses a spotter and keeps the bucket clear of the pole. Breakdown triangles filmed in a closed lot, not a live road. Show a generic app screen, no vendor branding."
+ "vid": "LT1-C01-L07",
+ "title": "Questions Are Your Second Foundation",
+ "course": "LT1-C01",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 205,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Shop floor next to a loaded service truck, morning. Medium shot.",
+   "on_screen": "Questions Are Your Second Foundation",
+   "says": "Safety is the foundation of a technician. Questions are your second foundation. Almost every skill you'll build here starts with a question: why is it done this way, what happens next, what could go wrong, what does the customer want? Here's the rule our company wants you to live by: if you're not asking questions, you're not evolving.",
+   "seconds": 23
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Office ceiling retrofit; a trainer with a clipboard follows a new tech who is quietly installing a connector the wrong way. Presenter voice-over.",
+   "on_screen": "Tally: 2 questions",
+   "says": "Watch this trainer keep a tally of every question the new tech asks. Early in the morning, there's almost nothing on the clipboard. And here's the result: a connector installed the wrong way, and a redo. Your trainer can't see inside your head. When they hear no questions, they have to guess, and guessing is how a new tech does a step wrong for months before anyone notices.",
+   "seconds": 27
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Same site later; the tech asks short questions at the ladder base while the trainer adds marks. Presenter voice-over.",
+   "on_screen": "Same circuit as the last row? | Which way does this bracket face? | Next step is the barricade, right?",
+   "says": "After a coaching talk, the tally climbs. Is this the same circuit as the last row? Which way does this kit's bracket face? I think the next step is the barricade, right? Each question takes a few seconds and catches something. Some of those he thinks he already knows. Ask anyway. I think isn't I know. Half the time you're right, and half the time you just caught a mistake.",
+   "seconds": 28
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at a work table with a notebook.",
+   "on_screen": "Good questions: specific | show your thinking | right moment | repeat back | write down",
+   "says": "Question everything you don't have full working knowledge of, meaning you could do it right, explain why, and handle it if something goes wrong. And ask good questions. Be specific. Show your thinking: I think we lock out fourteen and sixteen because the schedule shows two circuits, is that right? Repeat the answer back in your own words. Then write it down, so you only have to ask once.",
+   "seconds": 28
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of a tech on a ladder with both hands full while another tech waits at the base.",
+   "on_screen": "Safety questions: ask immediately",
+   "says": "Timing matters. Safety questions are always the right time. If you think something is unsafe, ask right now, even if it interrupts. For everything else, pick your moment. Don't distract someone who's verifying a circuit, moving a lift or up a ladder with both hands full. Wait for the step to finish. Save non-urgent questions and batch them at a natural break.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew in front of a simple graphic of who to ask.",
+   "on_screen": "Trainer: the task | Supervisor: scope, training gaps, material | Site contact: the site | Instructions: the product",
+   "says": "Know who to ask. Your trainer or crew lead for the task and the next step. Your supervisor for scope changes, training gaps and material shortages. The site contact for access, hours and panels. The instructions for how the product is wired. And if two people give you different answers on a safety question, don't pick the easier one. Ask your supervisor and follow the stricter answer until you hear back.",
+   "seconds": 28
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Troffer row; trainer points down the next row, tech pauses with meter in hand.",
+   "on_screen": "Same circuit as this row, or another lockout?",
+   "says": "Here's a real one. Your trainer says go ahead and do the next row, and you're not sure it's on the same circuit. The hazard is shock from a fixture you think is dead. The best control, locking out and verifying the right circuit, depends on a question you haven't asked yet. So ask: same circuit, or do we need another lockout? Then verify anyway.",
+   "seconds": 26
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Trainer turns the clipboard to camera, full of tally marks.",
+   "on_screen": "41 questions, 0 redos",
+   "says": "Forty-one questions, zero redos. That's a good morning. If you feel awkward asking, know this: on our crews, the techs who don't ask are the ones who worry supervisors. Keep a running question list during the day and work through it at breaks. Now read the lesson and take the quiz.",
+   "seconds": 20
+  }
+ ],
+ "production_notes": "Performers: trainer with clipboard and a new technician on a troffer retrofit. Show the tally clearly in scenes 2, 3 and 8. Questions on screen are taken from the lesson's video suggestion. Lesson file path is LT2-C13/07 (course code differs from vid LT2-C01).",
+ "old_vid": "LT2-C01-L07"
 }

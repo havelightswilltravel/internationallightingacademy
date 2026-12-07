@@ -1,83 +1,84 @@
 {
-  "vid": "LT2-C13-L02",
-  "title": "From Symptom to Cause",
-  "course": "LT2-C13",
-  "presenter": "Matthew Berrett",
-  "source": "lesson",
-  "target_seconds": 238,
-  "scenes": [
-    {
-      "scene": 1,
-      "speaker": "Matthew Berrett",
-      "background": "Training room whiteboard with a drawn chain: Panel → Circuit → Control → Fixture. Senior tech beside it; Matthew narrates. Medium shot.",
-      "on_screen": "From Symptom to Cause",
-      "says": "Every lighting system is a chain. Power flows from the source, the panel and breaker, through the circuit, through the control, like a switch, sensor, relay or photocell, into the fixture. A failure at any link breaks everything downstream. So the pattern of what works and what doesn't tells you which link failed, before you ever open a ceiling.",
-      "seconds": 24
-    },
-    {
-      "scene": 2,
-      "speaker": "Matthew Berrett",
-      "background": "Whiteboard: senior tech builds the pattern table.",
-      "on_screen": "One out → fixture | Adjacent out → splice/J-box | One control → control | One circuit → breaker/homerun | Many circuits → escalate",
-      "says": "One fixture out while others on the same circuit and control work? Look at that fixture. Several adjacent fixtures out? A splice or junction box between the working and dead ones. Everything on one switch or sensor? The control. Everything on a circuit across several controls? The breaker, homerun, or a splice near the panel. Many circuits out? Upstream. Escalate. Out only at certain times? Clocks, photocells, sensors, schedules, or heat.",
-      "seconds": 28
-    },
-    {
-      "scene": 3,
-      "speaker": "Matthew Berrett",
-      "background": "Whiteboard tree for 'one fixture dark'; cut to field clip of a burnt socket, inspected locked out.",
-      "on_screen": "One fixture dark | Qualified persons only",
-      "says": "One fixture dark. Try a known-good lamp. Check the socket and splices with power locked out; here's a burnt socket. Check for voltage at the fixture input. Supply good, lamps and sockets good? Then substitute the ballast or driver. And our company rule: Step 1 on an LED fixture is always the meter, hot to neutral. No voltage means upstream. Don't order a driver. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
-      "seconds": 35
-    },
-    {
-      "scene": 4,
-      "speaker": "Matthew Berrett",
-      "background": "Whiteboard tree for 'whole circuit dark'; cut to field clip of a tripped breaker in a closed panel.",
-      "on_screen": "Trips immediately? Don't keep resetting.",
-      "says": "Whole circuit dark: check the panel. If the breaker's tripped, find out why. Trips immediately on reset? A short or ground fault, so don't keep resetting. A breaker that trips is doing its job, and resetting onto a fault can cause an arc flash. Leave it off, lock it out, and find the fault on the de-energized circuit. Tripping after running a while suggests overload, a loose connection, or a failing breaker.",
-      "seconds": 29
-    },
-    {
-      "scene": 5,
-      "speaker": "Matthew Berrett",
-      "background": "Whiteboard tree for 'flickering'; cut to field clip of a loose neutral splice found in a junction box, locked out.",
-      "on_screen": "Several flicker together? Loose neutral. URGENT.",
-      "says": "Flickering. On fluorescent, the lamp at end of life is most common. Flicker that changes when you tap the fixture or move the whip? A loose connection. Flicker with big equipment starting? Voltage fluctuation; use MIN/MAX on your meter. Several fixtures flickering together? Suspect a loose or shared neutral, and treat it as urgent. Also check for dimmer incompatibility and TLED-ballast compatibility.",
-      "seconds": 25
-    },
-    {
-      "scene": 6,
-      "speaker": "Matthew Berrett",
-      "background": "Senior tech in PPE with a tested meter at a switch and a fixture input; on-screen numbered test points.",
-      "on_screen": "Fault = between last good point and first bad point | Qualified persons only",
-      "says": "Use voltage readings to find the link, with PPE and a tested meter. Breaker load terminal, which is qualified or supervised panel work. Switch line side. Switch load side with the switch on. Fixture input. The fault is between the last point with voltage and the first without. And measure hot to neutral and hot to ground. An open neutral can show full voltage to ground and nothing to neutral.",
-      "seconds": 28
-    },
-    {
-      "scene": 7,
-      "speaker": "Matthew Berrett",
-      "background": "Close-ups: an LED fixture strobing at full brightness; a single-board fixture flickering in one section; several fixtures flashing together. Cut to field clip of a failed occupancy sensor.",
-      "on_screen": "Full-brightness strobe → driver | One board → board/fixture | Many together → upstream",
-      "says": "Read the LED symptom. Strobing on and off at full brightness is usually a failing driver. Flicker on a single-board fixture, or one section, points to the board or fixture. Several flashing together points upstream: a loose connection, a failing sensor, photocell or relay, or a dimming mismatch. Watch for redundant controls too, like a factory photocell left connected on a fixture already run by a time clock.",
-      "seconds": 27
-    },
-    {
-      "scene": 8,
-      "speaker": "Matthew Berrett",
-      "background": "Tech locks out a strobing fixture, disconnects it and applies a label; then writes notes.",
-      "on_screen": "Never leave a fixture strobing",
-      "says": "Never leave a fixture strobing. If you can't fix it this trip, lock it out, disconnect it safely, label it, and write up the return. If the customer can't show you which fixtures are flashing, ask them to identify them and call in a new ticket. Energized troubleshooting is allowed only when needed to find the failed part, by a qualified person in PPE. Lock out before opening the driver channel.",
-      "seconds": 28
-    },
-    {
-      "scene": 9,
-      "speaker": "Matthew Berrett",
-      "background": "Matthew to camera at the whiteboard.",
-      "on_screen": "",
-      "says": "Make good notes: which fixtures, what it looked like, how long you watched, readings, and what you replaced or disconnected, so the next tech doesn't start from zero. Now read the lesson and take the quiz.",
-      "seconds": 14
-    }
-  ],
-  "production_notes": "Whiteboard segment plus short field clips per the lesson's video suggestion (burnt socket, tripped breaker, loose neutral splice, failed occupancy sensor). Show inspection of sockets and splices only with power locked out. Panel clip shows a closed panel with the dead front on. The lesson's cross-references to LT3-C02/C03/C05 for dimming, sensors and photocells look out of date with the current course numbering; the script does not name those courses."
+ "vid": "LT2-C13-L02",
+ "title": "Constant-Current vs Constant-Voltage Drivers",
+ "course": "LT2-C13",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 210,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Training bench with two drivers side by side: a constant-current driver and a 24 V constant-voltage tape-light driver. Matthew behind the bench, medium shot.",
+   "on_screen": "Constant-Current vs Constant-Voltage Drivers",
+   "says": "Pick the wrong kind of driver and you can burn up LED boards in a second. Every LED driver turns AC into regulated DC. The difference is what it regulates. One holds current. The other holds voltage. Know which is which before you touch the wiring, and that wiring work always starts with lockout and verifying the driver input is dead.",
+   "seconds": 24
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of the constant-current driver label, paused on screen with fields highlighted.",
+   "on_screen": "CC: 700 mA | 25-54 VDC | 38 W max",
+   "says": "This is a constant-current driver. It pushes a set current, and its voltage floats to whatever the LED string needs, as long as it stays inside the range. Read the label. 700 milliamps is what the LEDs get. 25 to 54 volts is the forward-voltage window it can support. 38 watts max is the current times the top voltage.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Animated graphic: three LED boards (36 V @ 700 mA, 60 V @ 700 mA, 350 mA) each tested against the 25-54 V window.",
+   "on_screen": "36 V ✓   60 V ✗ won't light   350 mA board ✗ overdriven",
+   "says": "So, a board that needs 700 milliamps at 36 volts? Works: 36 is inside the window. A board that needs 60 volts? The driver can't reach it, and it won't light properly, or at all. A board that needs 350 milliamps? This driver overdrives it. Very bright for a while, then it fails early.",
+   "seconds": 22
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: a programmable driver with DIP switches, then a phone held against an NFC driver.",
+   "on_screen": "Set programmable drivers BEFORE energizing",
+   "says": "Many modern CC drivers are programmable, using DIP switches, a resistor plug, a jumper or an NFC tool on your phone. Great for carrying fewer parts. But you must set them correctly before you energize, because the factory default may not match your module. And on a CC output, boards normally go in series. Put two in parallel and one can be overdriven. Follow the wiring diagram exactly.",
+   "seconds": 27
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of the 24 V constant-voltage driver label and a reel of LED tape marked W/ft.",
+   "on_screen": "CV: 24 VDC | 96 W max  |  Load ≤ about 80%",
+   "says": "Now the constant-voltage driver. It holds 12 or 24 volts, sometimes 48, and each load draws what it needs. Tape and modules built for CV have their own current control. Size it with headroom: about 80 percent load unless the manufacturer says otherwise. Sixty feet of tape at 1.5 watts a foot is 90 watts. Divide by 0.8, about 113. So pick 120 watts or larger.",
+   "seconds": 26
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Lit tape run on a bench showing the far end visibly dimmer; then 12 V and 24 V tape reels side by side.",
+   "on_screen": "24 V tape on 12 V = dim  |  12 V tape on 24 V = destroyed",
+   "says": "Watch voltage drop on long low-voltage runs. The far end of a long 12 volt run gets visibly dimmer. Feed it from the middle or both ends, use 24 volts, or use larger wire, per the manufacturer's maximum run length. And match the voltage exactly. 24 volt tape on a 12 volt driver is dim or dark. 12 volt tape on a 24 volt driver is destroyed.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of a Class 2 marking on a driver label; inside a fixture, a barrier separating Class 2 leads from line voltage.",
+   "on_screen": "Low voltage ≠ no hazard",
+   "says": "Most drivers have a Class 2 output: limited voltage and power. That wiring has relaxed rules, but it can't share a raceway, cable or compartment with line voltage unless there's a barrier or the NEC otherwise permits it. Some high-power drivers aren't Class 2; the label tells you. Low voltage doesn't mean no hazard. The input side is always line voltage. Lock out and verify before touching any leads.",
+   "seconds": 28
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up of driver leads fanned out; each color labeled on screen.",
+   "on_screen": "Line: black/brown | Neutral: white/blue | Ground: green | LED+: red | LED-: blue/black | Dim+: violet | Dim-: gray",
+   "says": "Lead colors vary by manufacturer, so always confirm on the label. But here's what you'll usually see. Black or brown line, white or blue neutral, green ground. Red for LED plus, blue or black for LED minus. Violet for 0-10 volt dimming plus, and gray, sometimes pink, for dimming minus.",
+   "seconds": 20
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Back at the bench, Matthew to camera.",
+   "on_screen": "CC holds current. CV holds voltage.",
+   "says": "CC holds current and lets voltage float. CV holds voltage and lets current vary. Match the right one to the load. Now read the lesson and take the quiz.",
+   "seconds": 12
+  }
+ ],
+ "production_notes": "All meter demonstrations on the bench are de-energized wiring changes only, per the lesson's video suggestion; any powered tape demo uses a manufacturer-supplied low-voltage bench setup with the driver input enclosed. Pause on label close-ups long enough to read. Verify the sizing example on screen: 60 ft x 1.5 W/ft = 90 W; 90 / 0.8 ≈ 113 W; choose 120 W or larger.",
+ "old_vid": "LT2-C10-L02"
 }
