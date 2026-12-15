@@ -28,8 +28,8 @@
    "speaker": "Dillon Jackson",
    "background": "Dillon and Chris compare the paper pattern with the approved drawing, then snap a level line and mark the centerline on the wall.",
    "on_screen": "Check the pattern against the drawing | mark a level line and the centerline",
-   "says": "Most letter sets come with a full-size paper pattern showing every letter, its mounting holes and its wire hole. First, check the pattern against the approved drawing: the text, the letter height, the overall length. Then mark a level line and the centerline on the wall from your measurements.",
-   "seconds": 20
+   "says": "Most letter sets come with a full-size paper pattern showing every letter, its mounting holes and its wire hole. First, check the pattern against the approved drawing: the text, the letter height, the overall length. Then mark a level line and the centerline on the wall from your measurements. A sign that's an inch off center on a storefront is something the customer sees every single day.",
+   "seconds": 27
   },
   {
    "scene": 4,
@@ -50,13 +50,21 @@
   {
    "scene": 6,
    "speaker": "Dillon Jackson",
+   "background": "Dillon at the wall with the rotary hammer and extractor, Chris holding a light at the mark.",
+   "on_screen": "Before you drill: check each mark against the drawing, the structure behind, and the hazards",
+   "says": "Before the first hole, stop and check. Every mark matches the pattern, the pattern matches the drawing, and the mounting holes land on solid structure. Think about what's behind the fascia: a steel beam, conduit, a sprinkler line. Name the hazards of drilling here, the lift or ladder, silica dust, the people walking below, and confirm the JSA is approved and the barricade is up. Then drill.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
    "background": "Direct mount: drilling with the shroud and extractor; letters hung on studs; leads fed through sleeves; sealant applied; cut to the back side showing the power supply.",
    "on_screen": "Direct mount: studs into solid structure | sleeved and sealed wire penetrations | power supplies accessible",
    "says": "Direct mount first. Each letter mounts on its own studs or clips, into solid structure as Lesson 2 describes. The masonry holes are drilled with dust control under our approved JSA. The wire from each letter passes through the wall to power supplies behind it. Every wire penetration gets a sleeve or bushing so the wire isn't cut, and it's sealed against water.",
    "seconds": 25
   },
   {
-   "scene": 7,
+   "scene": 8,
    "speaker": "Dillon Jackson",
    "background": "Behind the wall: Dillon points to the power supply and the low-voltage wiring, supported and protected.",
    "on_screen": "Class 2 secondary wiring: type and size the listing calls for, supported and protected",
@@ -64,7 +72,7 @@
    "seconds": 23
   },
   {
-   "scene": 8,
+   "scene": 9,
    "speaker": "Dillon Jackson",
    "background": "Raceway mount: Dillon and Chris position a short raceway section with letters attached, level it, shim, and anchor it.",
    "on_screen": "Raceway mount: few penetrations, anchored level per drawings, shimmed, not bent",
@@ -72,15 +80,15 @@
    "seconds": 32
   },
   {
-   "scene": 9,
+   "scene": 10,
    "speaker": "Dillon Jackson",
    "background": "Dillon opens the raceway access cover to show the power supply, factory wiring and the sign disconnect mounted on the raceway end.",
    "on_screen": "Keep the access cover reachable. Power feed through a sealed fitting. Disconnect often at the raceway.",
-   "says": "Here's the access cover. Inside are the power supply and the factory wiring. Keep this cover reachable and unblocked, because the power supplies have to stay accessible for service. The power feed enters at the location on the drawing, through a sealed fitting. And the sign disconnect is often mounted right here on the raceway. That's Lesson 4.",
-   "seconds": 23
+   "says": "Here's the access cover. Inside are the power supply and the factory wiring. Keep this cover reachable and unblocked, because the power supplies have to stay accessible for service. The power feed enters at the location on the drawing, through a sealed fitting. And the sign disconnect is often mounted right here on the raceway. That's Lesson 4. Before you close the cover, make sure nothing you installed blocks it.",
+   "seconds": 28
   },
   {
-   "scene": 10,
+   "scene": 11,
    "speaker": "Dillon Jackson",
    "background": "Quick montage of mistakes on a prop wall: a letter installed upside down with weep holes on top, an unsealed penetration, a crooked pattern, a blocked power supply.",
    "on_screen": "Common mistakes: weep holes on top or plugged | not level or centered | bent raceway | unsealed holes | hidden power supply | extra holes",
@@ -88,7 +96,7 @@
    "seconds": 30
   },
   {
-   "scene": 11,
+   "scene": 12,
    "speaker": "Dillon Jackson",
    "background": "Dillon at the wall, Chris staging the next letter.",
    "on_screen": "Think ahead: where is your helper at each step? What if a wire hole lands on a steel beam?",

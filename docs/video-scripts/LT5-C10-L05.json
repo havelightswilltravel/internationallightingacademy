@@ -44,16 +44,16 @@
    "speaker": "Danny Smith",
    "background": "Pre-lift talk at the truck: Danny with the crew around him.",
    "on_screen": "Pre-lift talk: rated rigging inspected | spreader bar | tag line | one signal person | anyone may call stop | never under the load",
-   "says": "Here's the pick. Two rated slings and a spreader bar on this raceway, inspected this morning. The tag on each sling governs. Edge protection on the corners. I'm the only signal person. Tag line on this end to control swing. Anyone can call stop. Nobody, ever, under the load. And if the gusts pick up, we stop.",
-   "seconds": 23
+   "says": "Here's the pick. Two rated slings and a spreader bar on this raceway, inspected this morning. The tag on each sling governs. Edge protection on the corners. I'm the only signal person. Tag line on this end to control swing. Anyone can call stop. Nobody, ever, under the load. And if the gusts pick up, we stop. Lift points are where the sign maker put them. Questions before we pick?",
+   "seconds": 28
   },
   {
    "scene": 6,
    "speaker": "Dillon Jackson",
    "background": "Boom truck lifts the 16 ft raceway with two slings and a spreader bar; a tech controls the tag line; techs on the boom lift, harnessed to the platform anchor, guide it with flat palms onto the brackets.",
    "on_screen": "Bring it in slowly | flat palms, never fingers between section and wall | fasten while the load is still held",
-   "says": "Watch the set. The boom truck brings the section in slowly. The tag line controls the swing. The techs on the lift, tied off to the platform anchor, guide it with flat palms, never fingers between the section and the wall. They install and snug all the fasteners while the boom truck still holds the load, and only then release it. Follow the wind limits of the lift and the boom truck, and stop when gusts make control hard.",
-   "seconds": 32
+   "says": "Watch the set. The boom truck brings the section in slowly. The tag line controls the swing. The techs on the lift, tied off to the platform anchor, guide it with flat palms, never fingers between the section and the wall. They install and snug all the fasteners while the boom truck still holds the load, and only then release it. The signal person is the only one giving signals to the operator, but anyone who sees a problem calls stop. Follow the wind limits of the lift and the boom truck, and stop when gusts make control hard.",
+   "seconds": 40
   },
   {
    "scene": 7,
@@ -68,8 +68,8 @@
    "speaker": "Dillon Jackson",
    "background": "Dillon looking up at a parapet cap and roof edge.",
    "on_screen": "Never penetrate a roof membrane or parapet cap without the drawings and the owner's approval",
-   "says": "And never penetrate a roof membrane or a parapet cap unless the drawings call for it and the building owner has approved it. Many roofs are under warranty and must be flashed by the owner's roofer.",
-   "seconds": 14
+   "says": "And never penetrate a roof membrane or a parapet cap unless the drawings call for it and the building owner has approved it. Many roofs are under warranty and must be flashed by the owner's roofer. If the plan seems to need a roof penetration nobody approved, stop and call the office.",
+   "seconds": 21
   },
   {
    "scene": 9,
@@ -84,19 +84,27 @@
    "speaker": "Dillon Jackson",
    "background": "Dillon across the street at night, photographing the lit sign.",
    "on_screen": "Night check from across the street: dark spots, light leaks, glare",
-   "says": "If you can, check it at night from across the street. Look for dark spots, light leaks and glare. And label the disconnect and power supply locations as required.",
-   "seconds": 12
+   "says": "If you can, check it at night from across the street. Look for dark spots, light leaks and glare. Is the sign throwing glare into drivers' eyes or onto the neighbors? Note anything you see in the work order. And label the disconnect and power supply locations as required. The next tech who services this sign should be able to find the lockout point without asking anyone.",
+   "seconds": 27
   },
   {
    "scene": 11,
    "speaker": "Dillon Jackson",
    "background": "Photo grid: before, anchors and brackets, sealed penetrations, disconnect and labels, after day and night.",
    "on_screen": "Photos: before | anchors and brackets before they're covered | sealed penetrations | disconnect and labels | after, day and night",
-   "says": "Photos protect the customer and our company, and they're often required by the permit, the landlord or the office. Before photos of the wall and the old sign. Anchors and brackets before the section covers them. Sealed penetrations. The disconnect and its labels. And after photos, day and night, from the street.",
-   "seconds": 21
+   "says": "Photos protect the customer and our company, and they're often required by the permit, the landlord or the office. Before photos of the wall and the old sign. Anchors and brackets before the section covers them. Sealed penetrations. The disconnect and its labels. And after photos, day and night, from the street. Take them as you go, because once the section is up, nobody can photograph the anchors behind it. Attach every photo to the work order before you leave.",
+   "seconds": 32
   },
   {
    "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Danny and Dillon at the truck, a whiteboard of the day's order behind them.",
+   "on_screen": "Order of the day: barricade > lift inspection > pre-lift talk > lift > anchor > wire > seal > power-up > test > photos > cleanup",
+   "says": "Here's the order of the whole day, and every step depends on the one before it. Barricade, lift inspection, pre-lift talk, raceway lift, anchoring, wiring, sealing, power-up, test, photos and cleanup. Mark each step where someone could stand idle, and decide now what they'll do instead: staging the next section, sealing, keeping the sidewalk clear, or taking the before-and-during photos. A crew that knows the next step doesn't wait around, and doesn't rush.",
+   "seconds": 29
+  },
+  {
+   "scene": 13,
    "speaker": "Dillon Jackson",
    "background": "Dillon walking the store manager to the disconnect; then sweeping drilling dust with a HEPA vacuum; then typing on the tablet.",
    "on_screen": "Close out: inspection | customer walk-through | cleanup and recycling | complete work order",
@@ -104,12 +112,12 @@
    "seconds": 28
   },
   {
-   "scene": 13,
+   "scene": 14,
    "speaker": "Dillon Jackson",
    "background": "Dillon facing camera, entrance lights in the background.",
    "on_screen": "Never leave the site with a critical fixture out unless you have discussed a plan with the site manager.",
-   "says": "One more thing. If removing the old sign or working on the wall left any building lighting out, like entrance lights or security wall packs, the critical-fixture rule applies. Never leave the site with a critical fixture out unless you've discussed a plan with the site manager. Before install day, write the order of the whole day, and mark where anyone might stand idle and what they'll do instead. Now read the lesson and take the quiz.",
-   "seconds": 31
+   "says": "One more thing. If removing the old sign or working on the wall left any building lighting out, like entrance lights or security wall packs, the critical-fixture rule applies. Never leave the site with a critical fixture out unless you've discussed a plan with the site manager. Lift it with rated gear, seal every hole, test it, photograph it and close it out. Now read the lesson and take the quiz.",
+   "seconds": 28
   }
  ]
 }

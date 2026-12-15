@@ -82,14 +82,15 @@ Parts sourcing in detail is taught in the Parts Knowledge & Sourcing course.
 
 ## Disposal
 
-- **Incandescent and halogen lamps** do not contain mercury and in most areas may be disposed
-  of as regular solid waste. Follow company policy and any stricter local or customer rules.
+- **Incandescent and halogen lamps** do not contain mercury, but **at our company all lamps are
+  recycled.** Put them in the lamp recycling container with the others. Follow any stricter
+  local or customer rules.
 - **Broken glass** is a cut hazard. Wrap broken lamps or place them in a rigid container
-  before putting them in the trash. Never leave broken quartz in a customer's wastebasket
-  unwrapped.
+  before it goes to the recycling container. Never leave broken quartz in a customer's
+  wastebasket.
 - **Do not mix lamp types.** Fluorescent, CFL and HID lamps contain mercury and go to
-  universal waste (the Lamp Recycling, Universal Waste and PCB Ballasts course). Keep incandescent and halogen lamps out of the universal waste
-  boxes and keep mercury lamps out of the trash.
+  universal waste (the Lamp Recycling, Universal Waste and PCB Ballasts course). Keep incandescent and halogen lamps in their own
+  recycling container, separate from the mercury lamp boxes.
 - **LED lamps and electronic retrofit parts** may be recycled as electronics where programs
   exist; follow company policy.
 

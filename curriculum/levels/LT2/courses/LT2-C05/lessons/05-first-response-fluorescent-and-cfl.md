@@ -44,8 +44,9 @@ most calls before anyone opens a ballast channel.
    your supervisor has deemed you qualified, that reading is taken by a qualified technician; you can
    assist and record it.
 4. **Power present and all lamps out:** the ballast (or on some CFL and HID fixtures, the
-   igniter) is the likely cause. Write it up for ballast replacement, or do it supervised if
-   you are signed off on LT2-S02.
+   igniter) is the likely cause. Under our repair or replace guide, an aging fluorescent fixture
+   with a failed ballast gets **Type B LED** tubes rather than a new ballast; write it up, or do
+   the Type B conversion supervised once you have completed LED Retrofit Fundamentals.
 5. **Power present and some lamps working:** check the **sockets and wiring** for the dark
    lamps. A cracked socket or a pin not seated is common, especially after a careless relamp.
 6. **No power:** check for a **switch** — wall switch, occupancy sensor, or a switch on the

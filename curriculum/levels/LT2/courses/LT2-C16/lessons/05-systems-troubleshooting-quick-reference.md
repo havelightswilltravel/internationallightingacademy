@@ -44,7 +44,7 @@ card follows the seven-step method from Lesson 1 in compressed form:
 |---|---|
 | First checks | Blackened lamp ends → change lamps; what else is out |
 | Isolate | Power at ballast input; all lamps out vs some; switch, then first junction box |
-| Common fix | Lamps; ballast (or CFL starter/igniter) if all out with power; sockets/wiring if some out; T5 ballast power reset after relamp |
+| Common fix | Lamps; Type B LED conversion (our repair or replace guide) rather than a new ballast if all out with power (CFL: starter/igniter); sockets/wiring if some out; T5 ballast power reset after relamp |
 | Escalate when | No power traced back past the first junction box; PCB-era ballast leaking; repeated failures (heat, voltage) |
 | In depth | The Fluorescent Systems course, lesson "Troubleshooting Fluorescent Systems"; the Light Sources & Fixture Basics course, lesson "First Response — Dark Fluorescent & CFL Fixtures" |
 

@@ -57,10 +57,10 @@
   {
    "scene": 7,
    "speaker": "Dillon Jackson",
-   "background": "Shop: tech sorts removed lamps into labeled containers; broken lamp wrapped before going in the trash.",
+   "background": "Shop: tech sorts removed lamps into labeled recycling containers; broken lamp wrapped first.",
    "on_screen": "Incandescent/halogen: usually regular waste | fluorescent, CFL, HID: universal waste | never mix",
-   "says": "Disposal. Incandescent and halogen lamps don't contain mercury, and in most areas they go in regular trash; follow company policy and any stricter local or customer rules. Wrap broken glass or use a rigid container. Never leave broken quartz unwrapped in a customer's wastebasket. Fluorescent, CFL and HID lamps go to universal waste. Don't mix them. LED parts may be recycled as electronics.",
-   "seconds": 25
+   "says": "Disposal. Incandescent and halogen lamps don't contain mercury, but at our company all lamps are recycled. They go in their own recycling container. Wrap broken glass or use a rigid container first. Never leave broken quartz in a customer's wastebasket. Fluorescent, CFL and HID lamps go to universal waste. Don't mix them. LED parts may be recycled as electronics.",
+   "seconds": 24
   },
   {
    "scene": 8,
