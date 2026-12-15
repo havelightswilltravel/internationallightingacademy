@@ -4,57 +4,41 @@
  "course": "LT2-C14",
  "presenter": "Danny Smith",
  "source": "outline",
- "target_seconds": 148,
+ "target_seconds": 62,
  "scenes": [
   {
    "scene": 1,
    "speaker": "Danny Smith",
-   "background": "Shop bench with three items side by side: a failed LED driver, an MH400 ballast with lamp, and a new LED wall pack. Danny standing behind them, medium shot. Lower third: Danny Smith, Operations Manager.",
+   "background": "Shop bench with a failed 2x4 LED troffer, an LED wall pack, a metal halide high-bay, a corn cob lamp and a box of Type B tubes. Danny standing behind them, medium shot. Lower third: Danny Smith, Operations Manager.",
    "on_screen": "Repair or Replace: Our Decision Guide",
-   "says": "Every week you'll stand in front of a failed fixture and face one question: fix it, or replace it? This course is how our company answers that, so every tech gives the customer the same good options. It builds on what you already know about milliamps, voltage and matching parts. And it's written so companies using this program can adapt it to their own way of doing business.",
-   "seconds": 27
+   "says": "Every week you'll face one question at a failed fixture: fix it, replace it, or let the office decide? This course gives you our company's rules, so every tech makes the same call.",
+   "seconds": 13
   },
   {
    "scene": 2,
    "speaker": "Danny Smith",
-   "background": "Close-up on the failed LED driver and a programmable replacement; then a new fixture box.",
-   "on_screen": "Failed LED driver: driver or new fixture?",
-   "says": "First, the failed LED driver. Sometimes the answer is a matched or programmable driver; sometimes a new fixture with a better warranty is the better value. You'll learn what we look at, and what you need in your write-up so the office can price both options. Label photos, complete part codes, a whole-fixture photo, and a count of matching fixtures nearby. If several are the same age, more failures are coming.",
-   "seconds": 28
+   "background": "Danny points to each item as it is named; on-screen decision graphic builds.",
+   "on_screen": "Interior troffer or can: fixture from your vehicle | Exterior up to 150 W: stocked driver, else fixture | HID up to 400 W: corn cob lamp | Aging fluorescent: Type B | Sign HO: Type B or LED bar",
+   "says": "A failed driver in a troffer or can gets the fixture on your vehicle. Wall packs and poles up to 150 watts get a stocked driver first. A failed HID ballast up to 400 watts gets a corn cob lamp; larger, the office decides. Aging fluorescent goes to Type B LED tubes, and sign HO lamps to Type B or an LED retrofit bar.",
+   "seconds": 26
   },
   {
    "scene": 3,
    "speaker": "Danny Smith",
-   "background": "High-bay aisle with an older metal halide fixture; inserts of an MH400 lamp and ballast, an LED corn-cob lamp, and a new LED high-bay.",
-   "on_screen": "MH400: corn-cob lamp | ballast + lamp | new fixture",
-   "says": "Then the old 400 watt metal halide. You've got three paths: an LED corn-cob lamp, a new ballast and lamp, or a new fixture. Each one has safety, cost and warranty trade-offs, and we'll walk through when our company picks each. You'll also learn why a lamp-only fix isn't always the safe or lasting answer, and what to check on the fixture before you recommend one.",
-   "seconds": 26
+   "background": "Tech photographing a fixture label, then talking with a site manager.",
+   "on_screen": "Discontinued, costly, delicate? Gather info, the office decides | Upgrade opportunity: leave a clear note",
+   "says": "You'll also learn when to gather photos and info instead of guessing, and how to ask about an upgrade quote and leave a clear note your supervisor flags for sales.",
+   "seconds": 12
   },
   {
    "scene": 4,
    "speaker": "Danny Smith",
-   "background": "Office ceiling with aging fluorescent troffers; then a shelf with a discontinued-part note.",
-   "on_screen": "Aging fluorescent | Discontinued parts",
-   "says": "We'll cover aging fluorescent systems, and what to do when the part you need has been discontinued. That happens more every year. When the exact part is gone, you'll learn how to decide between a cross, a retrofit and a new fixture, and when to call your supervisor before promising the customer anything.",
-   "seconds": 21
-  },
-  {
-   "scene": 5,
-   "speaker": "Danny Smith",
-   "background": "Open service-truck side door with a few boxed standard fixtures secured on a shelf.",
-   "on_screen": "Standard fixtures on the truck",
-   "says": "And we'll cover the standard fixtures we carry on the truck, so a lot of these swaps can be done on the first visit. The customer always makes the final call, guided by the office. Your job is to give them the facts and clear options, in plain language, without pressure. A customer who understands why you recommended something trusts the next recommendation too.",
-   "seconds": 26
-  },
-  {
-   "scene": 6,
-   "speaker": "Danny Smith",
-   "background": "Danny to camera at the bench.",
-   "on_screen": "Your safety rules don't change",
-   "says": "Whatever you choose, the safety rules don't change: lock out, verify dead, and if the job is outside your scope or authorization, stop and ask. Good decisions start with a good diagnosis, so prove what failed before you recommend anything. Now work through the course lessons and take the quizzes.",
-   "seconds": 20
+   "background": "Danny close-up at the bench.",
+   "on_screen": "Critical fixture out? Agree a plan with the site manager before you leave",
+   "says": "The rule that matters most: never leave a site with a critical fixture out unless you've discussed a plan with the site manager. Start with lesson 1.",
+   "seconds": 11
   }
  ],
- "production_notes": "SOURCE: outline only; the course is not written yet. Check every statement against the lessons when they are written, especially which option the company prefers in each situation (licensees may adapt the guide). Keep the script general; do not show prices. Use generic, unbranded parts.",
+ "production_notes": "Short course intro built from the current LT2-C14 lessons. Danny Smith on camera at a shop bench with a failed LED troffer, an LED wall pack, a 400 W metal halide fixture, an LED corn cob lamp, Type B LED tubes and a sign HO lamp. Generic, unbranded parts. No prices on screen. Licensees set their own rules.",
  "old_vid": "LT2-C11-OVERVIEW"
 }

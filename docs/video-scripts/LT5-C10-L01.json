@@ -1,0 +1,115 @@
+{
+ "vid": "LT5-C10-L01",
+ "title": "Sign Permits, Drawings and the Site Survey",
+ "course": "LT5-C10",
+ "presenter": "Dillon Jackson",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Location: a strip-center storefront (all tenant signage, logos and addresses covered or blurred) and the service truck. Dillon Jackson presents as the master technician; Danny Smith appears as the crew lead. Props: an approved sign drawing (generic, made-up sign), a mock posted permit with no real city name or number, tape measure, camera or phone. The fascia used for the mismatch is a foam-backed exterior finish; the drawing says brick. Overhead lines shown from the ground only. No lifts are used in this segment.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Dillon Jackson",
+   "background": "Strip-center storefront, morning. Dillon medium shot by the truck.",
+   "on_screen": "Sign Permits, Drawings and the Site Survey",
+   "says": "A sign is a structure hung over people. It's also an electrical system, part of the building's weatherproofing, and in most cities a permitted, inspected installation. Most sign install problems start before anyone climbs a lift: the wrong anchors for the wall, a permit that doesn't match the sign, or no circuit where the drawing says there is one. So installation starts at a desk, and with a site survey a week before install day.",
+   "seconds": 30
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Text card over the storefront.",
+   "on_screen": "Scope varies by state and city. Follow the stricter of company policy and local rules.",
+   "says": "First, scope. Many states and cities require a sign contractor license, an electrical sign specialty license or a licensed electrician for sign installation and wiring, and most require permits and inspections. You follow the stricter of company policy and local rules. Before any sign job, confirm with your supervisor what our company is licensed and permitted to do in that location, and which parts must be done by a licensed electrician or a sign contractor.",
+   "seconds": 30
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "At the truck tailgate, Danny and Dillon review the drawing and the permit.",
+   "on_screen": "Permit | Approved drawing | Structural details | Landlord criteria | Pattern | Listing and instructions",
+   "says": "Here's the permit, and it matches this address and this sign. The approved drawing is the latest revision, signed off by the customer and the city. It shows letter height, location, mounting method and power location. Structural details are on sheet two. The center's sign criteria are approved, and the fabricator sent the full-size paper pattern for the letters. Every one of these gets checked against the others. If the permit says one sign and the drawing shows another, we don't guess which is right.",
+   "seconds": 34
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up of a listing label on a sign component.",
+   "on_screen": "NEC Article 600: signs are listed and installed as their listing requires",
+   "says": "Don't forget the manufacturer's instructions and the listing. The NEC, in Article 600, requires signs to be listed and installed as their listing requires. A sign modified in the field, or installed in a way its instructions don't allow, can fail inspection.",
+   "seconds": 17
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon facing camera.",
+   "on_screen": "Anything doesn't match? Stop and call the office before installing.",
+   "says": "If anything doesn't match, a different sign, a different wall, a different location, stop and call the office before installing. A sign installed against the permit may have to come down. That's expensive for everyone and it hurts the customer's trust. The office can sort out a mismatch with the city, the landlord or the fabricator. You can't fix it with a drill.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon and Danny measuring the fascia with a tape; Danny checks the centerline against the drawing.",
+   "on_screen": "1. Location and measurements: fascia height and width, height above grade, centerline, edges, neighboring signs",
+   "says": "Now the survey. Bring the drawing, a tape and a camera. Location and measurements first: fascia height and width, height above grade, the centerline, distance from the edges and the neighboring signs. Then compare every number with the drawing. If the letters on the drawing won't fit the fascia you just measured, you want to know that now.",
+   "seconds": 23
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon taps the fascia; it sounds hollow; close-up of foam at an edge opening.",
+   "on_screen": "2. Wall type: brick, block, concrete, metal panel, wood frame, or foam-backed finish (EIFS)",
+   "says": "Next, wall type. Brick, block, poured concrete, metal panel, wood frame, or foam-backed exterior finish, often called EIFS. Tap it, look at the edges and openings, and ask the building owner for drawings. Listen to that. It's hollow, and that's foam at the edge. Lesson two covers why this matters so much.",
+   "seconds": 21
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Inside the tenant space looking up at the back of the fascia; then the electrical penetration and a junction box on the wall.",
+   "on_screen": "3. What is behind the wall | 4. Power: circuit, entry point, sign disconnect location",
+   "says": "Then what's behind the wall: a tenant ceiling, a parapet with roof behind it, a sprinkler line, insulation. Can you reach the back side for through-bolts and power supplies? And power: where the circuit comes from, where it enters the sign, where the sign disconnect will go, and whether the electrician has already run it. Here's the penetration and the circuit the electrician ran.",
+   "seconds": 26
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon looks up at overhead lines near the parking lot, then down at sidewalk foot traffic and the entrance.",
+   "on_screen": "Overhead lines: lifts at least 10 ft up to 50 kV (higher: power company shields first) | cranes and boom trucks at least 20 ft unless voltage is confirmed",
+   "says": "Look up and look down. Access: lift type and size, ground conditions, canopies and trees. Overhead lines: our rule for lifts is at least ten feet from lines up to 50 kV, and higher voltages must be shielded by the power company first. A crane or boom truck needs at least twenty feet unless the voltage is confirmed, under OSHA 1926.1408. Then the public: store hours, entrances, foot traffic, parking. If you'll park in the street, the required traffic control must be in place.",
+   "seconds": 34
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon photographing the old sign, walls, power location, access and lines.",
+   "on_screen": "Existing sign or lights? Photograph everything and attach it to the work order.",
+   "says": "Check the existing sign or lights. What must be removed, recycled or reused, and does removing it leave any lighting out? Photograph every wall, the power location, the access and the overhead lines, and attach them all to the work order.",
+   "seconds": 16
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon on the phone at the truck, the drawing in hand showing brick.",
+   "on_screen": "Drawing says brick. Wall is foam-backed finish. Stop and call.",
+   "says": "And here's our mismatch. The drawing shows a brick wall, but this fascia is foam-backed finish. The anchors on that drawing won't work here. So I'm calling the office now, a week before install day, not on install day with a lift in the parking lot and a crew waiting. That's what the survey is for.",
+   "seconds": 22
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Whiteboard plan at the shop: people, lifts, rigging, anchors, sealants, worst cases.",
+   "on_screen": "Plan the whole job and its worst cases. Structural welding never in house: certified welder vendor or the fabricator.",
+   "says": "From the survey, plan the people, lifts, rigging, anchors, sealants, tools and parts, and the worst cases: the wall isn't what the drawing says, an anchor won't hold, the circuit isn't there, the inspector can't come, the weather turns. Know who you call for each. And if a sign needs steel fabricated or welded on site, it goes to our certified welder vendor or the sign fabricator, never in house, and it's in the plan before install day.",
+   "seconds": 31
+  },
+  {
+   "scene": 13,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon facing camera at the storefront.",
+   "on_screen": "Think ahead: name the hazards of the whole job and three worst cases",
+   "says": "Before your next sign job, list the hazards of the whole job: the lift on a sidewalk with shoppers, overhead lines, drilling masonry and silica, heavy sections in wind, live circuits and falls. Pick your controls in hierarchy order. Then list three worst cases and what you'll arrange now, like a second type of anchor, a call to the electrician, or a backup day. Now read the lesson and take the quiz.",
+   "seconds": 29
+  }
+ ]
+}

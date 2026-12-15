@@ -3,58 +3,42 @@
  "title": "Large Tools: Rotary Hammer, Wire Tugger and Minor Welding (course intro)",
  "course": "LT4-C14",
  "presenter": "Dillon Jackson",
- "source": "outline",
- "target_seconds": 129,
+ "source": "lesson",
+ "target_seconds": 65,
+ "production_notes": "Short course intro rewritten from the current LT4-C14 lessons. Speaker is Dillon Jackson, lead technician. Props: rotary hammer with dust shroud and HEPA extractor, capstan wire tugger, a small non-structural bracket for the welding segment, welding screen, fire extinguisher, boom truck and pole. Show all PPE correctly worn. Do not show welding on a pole base, anchor, arm or any load-bearing part. Tools on hand vary by office.",
  "scenes": [
   {
    "scene": 1,
    "speaker": "Dillon Jackson",
-   "background": "Shop floor with a large SDS-max rotary hammer, a wire tugger on a stand, and a MIG welder cart lined up; senior tech in front. Medium shot.",
-   "on_screen": "Large Tools: Rotary Hammer, Wire Tugger & Basic MIG Welding",
-   "says": "This course is about the big tools: a rotary hammer for large holes in concrete, a wire tugger for long pulls, and basic MIG welding for brackets and bases. They get real work done fast. They also hurt people fast if you don't respect them. So every one of these starts with the Job Mindset: hazards first, then plan.",
-   "seconds": 24
+   "background": "Shop floor with a rotary hammer and dust extractor, a wire tugger, a welding screen and a boom truck behind. Dillon standing, medium shot. Lower third: Dillon Jackson, Lead Technician.",
+   "on_screen": "Large Tools: Rotary Hammer, Wire Tugger and Minor Welding",
+   "says": "This course covers the large tools you start using at this level: a rotary hammer for concrete, a wire tugger for long pulls, minor welding with hot-work rules, and rigging to stand a pole with a two-person crew and a boom truck. The tools on hand vary by office, and you're expected to invest in your own as the need comes up.",
+   "seconds": 25
   },
   {
    "scene": 2,
    "speaker": "Dillon Jackson",
-   "background": "Dillon at a whiteboard in the shop listing a plan: tools, extension cords, vacuum, bits, PPE, permits, second person.",
-   "on_screen": "Plan it before you leave: tools, power, PPE, permits, people",
-   "says": "These tools change how you plan. A big rotary hammer needs the right bits, power and dust collection on the truck. A tugger needs an anchor point, rope rated for the pull and a second person. Welding needs the permit, a fire watch and an extinguisher on site. Think about the worst case, like hitting rebar or a pull that binds, before you're there.",
-   "seconds": 26
+   "background": "Rotary hammer drilling with a shroud and HEPA extractor; then a supervisor signing a JSA on a clipboard.",
+   "on_screen": "Silica dust job = JSA approved by the foreman or safety supervisor",
+   "says": "These tools get work done fast and hurt people fast. Drilling concrete makes silica dust, so every silica-dust job needs a JSA approved by the foreman or safety supervisor before you start.",
+   "seconds": 13
   },
   {
    "scene": 3,
    "speaker": "Dillon Jackson",
-   "background": "Dillon drills a core-style hole in a concrete pad with a dust shroud and vacuum attached; respirator, glasses, hearing protection.",
-   "on_screen": "Rotary hammer: control silica dust",
-   "says": "Rotary hammer first. Drilling concrete makes silica dust, and that dust damages your lungs. You'll learn how to control it, starting with tools and methods that capture the dust at the bit, before you reach for a respirator. You'll also cover bit selection, handling the torque, and finding what's buried in that slab before you drill.",
-   "seconds": 22
+   "background": "Close-up: a welding screen and extinguisher by a small bracket on a bench; then a pole base with a red X graphic and the words 'certified welder'.",
+   "on_screen": "Very minor welding only, by people the supervisor deems qualified. Nothing structural is ever welded in house.",
+   "says": "The safety point that matters most is our welding rule. Only very minor welding, and only by people your supervisor deems qualified. Not qualified? You don't weld. Nothing structural is ever welded in house. That goes to a certified welder.",
+   "seconds": 16
   },
   {
    "scene": 4,
    "speaker": "Dillon Jackson",
-   "background": "Wire tugger anchored at a pull point; rope and cable on a reel; second tech feeding at the other end with a radio.",
-   "on_screen": "Wire tugger: setup, anchoring, communication",
-   "says": "Wire tugger. You'll set it up and anchor it, rig the pull, and run it with a partner feeding the other end. Communication matters here. When a pull goes wrong, the rope and the tugger store a lot of energy, so you'll learn where to stand and when to stop.",
-   "seconds": 20
-  },
-  {
-   "scene": 5,
-   "speaker": "Dillon Jackson",
-   "background": "Welding bay with curtain; tech in welding hood and jacket tacks a bracket; fire extinguisher and a second person standing fire watch.",
-   "on_screen": "MIG welding: hot-work permit • fire watch • PPE",
-   "says": "Basic MIG welding for brackets and bases. Welding is hot work. That means a hot-work permit where required, a fire watch, clearing combustibles, and the right PPE for your eyes, skin and lungs. You'll learn minor welding only: when a weld is structural or beyond your skill, it goes to someone qualified.",
-   "seconds": 21
-  },
-  {
-   "scene": 6,
-   "speaker": "Dillon Jackson",
-   "background": "Dillon at a truck's tool compartment, pointing to well-kept tools.",
-   "on_screen": "Invest in the tools your work needs",
-   "says": "One more thing. Invest in the tools your work needs, and take care of them. The right tool, in good shape, is safer and faster than the wrong one you borrowed. Now work through the course lessons and take the quizzes.",
-   "seconds": 16
+   "background": "Dillon to camera beside the boom truck.",
+   "on_screen": "Start with lesson 1",
+   "says": "Name the hazards and pick your controls, in hierarchy order, before every large-tool task. Hitting rebar or a pull that binds shouldn't surprise you. Start with lesson 1.",
+   "seconds": 11
   }
  ],
- "production_notes": "Course overview (course not written yet; source: outline). Keep general; the script must be checked against the lessons when they are written, especially silica dust control methods, hot-work permit and fire watch requirements, and tugger setup details. Speaker is Dillon Jackson, lead technician. Props: large rotary hammer with dust shroud and HEPA vacuum, wire tugger, MIG welder, welding curtain, fire extinguisher. Show all PPE correctly worn.",
  "old_vid": "LT4-C12-OVERVIEW"
 }

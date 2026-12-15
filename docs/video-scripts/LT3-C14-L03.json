@@ -1,0 +1,115 @@
+{
+ "vid": "LT3-C14-L03",
+ "title": "Night Work: Lighting, Visibility, Hi-Vis and Fatigue",
+ "course": "LT3-C14",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Matthew Berrett presents. Dillon Jackson and a second technician (unnamed) are the night crew. Location: a dark private parking lot (owner permission, no business names or logos visible). The 'wrong way' sequence is staged with the lot closed to traffic and the crew stationary on the ground: no climbing or lift work is filmed without the correct setup; label it on screen as the wrong way. The 'right way' uses a balloon or tower light aimed down, Class 3 hi-vis, cones with retroreflective collars, beacons. Generator placed outside and away from doors and intakes. Lockout at the lighting breaker (not the photocontrol) and the after-lockout absence-of-voltage check; the energized-reading scene shows a qualified technician only, with the 'Qualified persons only' line on screen. Fatigue scene at a simulated 3 am; the supervisor call is shown from the tech's side of the phone. Lesson file: curriculum/levels/LT3/courses/LT3-C14/lessons/03-night-work-lighting-visibility-hi-vis-and-fatigue.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Dark parking lot at night, a row of dead pole lights. Matthew in Class 3 hi-vis, lit by a work light. Medium shot.",
+   "on_screen": "Night Work: Lighting, Visibility, Hi-Vis and Fatigue",
+   "says": "Night work is part of lighting work. Many repairs only show up after dark, when you can see which lights are out. Stores and offices want work done when nobody's around. And exterior surveys happen at night so you can see the light on the ground. But night changes the hazards.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Graphic list over a wide shot of the dark lot.",
+   "on_screen": "You see less | Drivers see you less | Glare | You're tired | Help is farther | Exterior circuits are on",
+   "says": "You see less, so you trip, miss hazards and make wiring mistakes. Drivers see you less, and more of them are tired or impaired. Headlights and your own work lights cause glare. You're tired. Fewer people are around, so help is farther away. And exterior lights on photocontrols and time clocks are energized at night.",
+   "seconds": 22
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "The wrong way, labeled on screen: no work lights, a dark jacket, cones without collars, a floodlight aimed at the drive lane.",
+   "on_screen": "THE WRONG WAY",
+   "says": "Here's a crew pulling in at ten p.m. to fix a row of dead poles, done the wrong way. No work lights. A plain dark jacket. Cones with no reflective collars. And a work light blasting straight into a driver's eyes. Count the ways somebody gets hurt. The tech can't see his work, the driver can't see the tech, and the one light they brought is blinding the person most likely to hit them.",
+   "seconds": 30
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "The right way: a balloon light aimed down at the pole base, Class 3 hi-vis, retroreflective cones, beacons on, lift lights on.",
+   "on_screen": "THE RIGHT WAY\nLight the work, not the drivers",
+   "says": "Now the right way. Light the work, not the drivers. Aim work lights down at the task. Balloon and tower lights with diffusers spread light with less glare. Light the whole zone: the work, the walking path, and the ground where you set tools and parts. OSHA sets minimums, like five foot-candles for general construction areas, and wiring takes more: a headlamp plus an area light. Carry spare batteries.",
+   "seconds": 28
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: generator set outside, away from a building door; a GFCI on a cord; a red-tagged work light and a cut cord in the scrap bin.",
+   "on_screen": "Generator outside, away from doors and intakes\nCords: inspected, GFCI, out of walkways",
+   "says": "Power it safely. Generators go outside, away from doors and air intakes, because of carbon monoxide. Cords are inspected, GFCI-protected and out of walkways. A failed cord gets both ends cut off and the wire recycled. Any other failed light or generator gets red-tagged.",
+   "seconds": 18
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on vests: a Class 2, a Class 3 with sleeves, and a dirty, torn vest. Headlights sweep across the stripes.",
+   "on_screen": "Class 1: not for parking-lot night work\nClass 2: usual minimum near traffic\nClass 3: most visible, often required at night",
+   "says": "Being seen. Hi-vis meets ANSI ISEA 107. Class one is not enough for parking-lot night work. Class two is the usual minimum near traffic. Class three adds sleeves or pants and is often recommended or required at night. Fluorescent color works in daylight and dusk. Retroreflective stripes work at night, when headlights hit them. Keep it closed, clean and on the outside of your jacket. Dirty, faded or torn? Replace it.",
+   "seconds": 28
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew walks out to the lot entrance and looks back at the zone from a driver's view.",
+   "on_screen": "Step outside the zone and look at it from where a driver comes in",
+   "says": "Make the zone visible. Use cones with retroreflective collars, the truck's beacons, and the lift's lights. Place cones farther ahead than in daylight. Then step outside the zone and look at it from where a driver comes in. Can you see the cones, the truck and the crew from a distance?",
+   "seconds": 20
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Dillon locks out the lighting breaker at the building panel; the photocontrol on the pole is circled on screen. Then a qualified technician takes a reading at a guarded setup.",
+   "on_screen": "Photocontrols and contactors are controls, not disconnects. Lock out at the breaker.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Those dead poles are on a photocontrol, and at night that circuit is live. A photocontrol or contactor is a control, not a disconnect. Lock out at the breaker and verify before you open a fixture or a hand hole. If you troubleshoot with the lights on, those voltage readings follow the qualified-persons rule. And no pole or aerial work in lightning, high wind or ice. Check the forecast and watch the sky.",
+   "seconds": 29
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "3 am. Dillon rubs his eyes and tells his partner he's nodding off. The crew sits in the truck with water, then agrees to finish the last pole the next night.",
+   "on_screen": "Alertness is lowest from about 2 to 6 am",
+   "says": "Now fatigue, which is a hazard just like a missing guard. It slows your reaction time and your judgment, and you're the last one to notice. Your alertness is lowest from about two to six in the morning. At three a.m. our tech admits he's nodding off. Heavy eyelids, yawning, rereading the same label. The crew takes a break and decides to finish the last pole the next night. That's the right call. Too tired to work safely is a stop-work issue, and it needs no permission.",
+   "seconds": 35
+  },
+  {
+   "scene": 10,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew on camera.",
+   "on_screen": "Sleep before. Hardest tasks first. Breaks and water. Watch each other. Follow work-hour and driving limits.",
+   "says": "Plan rest before a night shift. Sleep during the day and treat it as part of the job. Put the hardest, highest-risk tasks early, not at four a.m. Take breaks and drink water. Caffeine helps for a while, but it doesn't replace sleep. Watch each other, and if your partner's fading, say so. Ask your supervisor for our rules on shift length and driving after a night shift.",
+   "seconds": 27
+  },
+  {
+   "scene": 11,
+   "speaker": "Matthew Berrett",
+   "background": "Dillon in the locked truck at the end of the shift, calling his supervisor before driving to the hotel.",
+   "on_screen": "The drive home is one of the most dangerous parts of the job. Traveling techs talk with their supervisor every day.",
+   "says": "After a night shift, the drive home or to the hotel is one of the most dangerous parts of the job. If you're too tired to drive safely, tell your supervisor. Traveling techs talk with their supervisor every day. And for security, park with good sight lines, keep the truck locked, and don't work alone at night unless your supervisor planned for it. If someone makes you uneasy, get in the truck and call. Equipment can be replaced.",
+   "seconds": 31
+  },
+  {
+   "scene": 12,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew holding a work order at the truck at night.",
+   "on_screen": "Safety check: 3 dead poles, grocery lot, 9 pm to 2 am. Hazards and controls, in order.",
+   "says": "Try one. Three dead pole lights in a grocery lot from nine p.m. to two a.m. Struck-by first. Elimination: block off that section of the lot with the manager's help. Engineering: the truck as a buffer, cones with reflective collars, beacons. Administrative: a spotter. PPE: Class three hi-vis. Then poor visibility: area and task lights aimed down. Shock: lock out at the breaker, not the photocontrol. Weather: check the forecast. Fatigue: rest before, hardest pole first, breaks, and an honest check before driving.",
+   "seconds": 33
+  },
+  {
+   "scene": 13,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew back under a working pole light, close-up.",
+   "on_screen": "A pole can't be fixed tonight and it's critical? Plan it with the site manager before you leave.",
+   "says": "And if a critical pole can't be fixed tonight, don't leave without a plan agreed with the site manager. Now read the lesson and take the quiz.",
+   "seconds": 11
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "vid": "LT2-C15-L04",
+ "title": "Keeping the Vehicle Organized",
+ "course": "LT2-C15",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 200,
+ "production_notes": "Before-and-after footage of the same van. Before: loose lamps on the floor, mixed driver bin, all sockets in one bag, wire coil on boxed fixtures (stage loose items with the vehicle parked; never drive it in that state). After: labeled bins by category, sockets bagged by code, lamps sleeved in a secured rack, heavy items low and strapped. Dillon Jackson does the sort and the timed socket search. No brand names visible. Lesson file: curriculum/levels/LT2/courses/LT2-C15/lessons/04-keeping-stock-organized.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Parked van with the side door open, cargo in disarray. Medium shot.",
+   "on_screen": "Keeping the Vehicle Organized",
+   "says": "A part you can't find is a part you don't have. An organized vehicle saves time on every call, keeps parts from breaking and makes restocking fast. A disorganized one hides parts, breaks lamps, and turns restocking and inventory into a long day.",
+   "seconds": 17
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Timed test, before: Dillon searches the messy van for a non-shunted socket; on-screen timer runs.",
+   "on_screen": "Find a non-shunted socket: before",
+   "says": "Okay, one non-shunted socket. All the sockets are in one bag, and the bag's under a coil of wire somewhere. This is taking way too long. I've got a customer waiting, and the next tech will have the same problem tomorrow.",
+   "seconds": 16
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny pulls out loose lamps, a mixed driver bin and an unlabeled socket bag.",
+   "on_screen": "Labeled bins by category | One part type per bin or bag | Label the bin, not the shelf",
+   "says": "So let's fix it. Labeled bins by category: lamps, ballasts, drivers, sockets, emergency, miscellaneous. Put the label on the bin, not the shelf, so it travels with the bin. One part type per bin or bag. Bag sockets by type and write the code on the bag.",
+   "seconds": 19
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon sorts parts into bins, rotates older boxes to the front, lays boxed fixtures flat and secures them.",
+   "on_screen": "Same place on every vehicle | Oldest stock in front | Fixtures boxed, flat and secured",
+   "says": "Same place every time, on every van in our office where we can. The next tech should find a driver where I would. Oldest stock goes in front so it's used first, boxes stay dry, and fixtures stay in their boxes, flat and secured so they don't get crushed.",
+   "seconds": 20
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Close-up: latching bins, shelf lips, cargo straps, lamp rack.",
+   "on_screen": "Loose items become projectiles: shelves with lips or doors | latching bins | straps | cargo bars",
+   "says": "Now securing the load. Anything loose in a vehicle becomes a projectile in a hard stop. Use shelving with lips or doors, bins that latch, straps and cargo bars. Lamps go in racks or tubes, in sleeves. Heavy items go low and strapped, and open the doors slowly in case something shifted. Know the payload, and don't carry extra material.",
+   "seconds": 24
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny to camera beside the organized shelving.",
+   "on_screen": "Hierarchy: engineering controls first (shelves, latches, racks, straps), then procedures",
+   "says": "Notice that most of those controls are engineering controls: shelves, latches, racks and straps. They work even on the day you forget. That's why we start there, and use procedures like heavy items low and opening doors slowly as the next layer. PPE can't stop a box flying off a shelf.",
+   "seconds": 20
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny opens both van doors wide; broken-lamp kit visible.",
+   "on_screen": "Lamp broke in a closed van? Open up and ventilate first. Follow the broken-lamp procedure. Recycle it.",
+   "says": "If a fluorescent or HID lamp breaks inside a closed van, open the doors and ventilate before you clean up. Then follow our company's broken-lamp procedure. Broken lamps go to recycling, never the trash.",
+   "seconds": 14
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Timed test, after: Dillon goes straight to the socket bin and pulls the labeled non-shunted bag; timer stops.",
+   "on_screen": "Find a non-shunted socket: after",
+   "says": "Same test. Socket bin, non-shunted bag, labeled with the code. Done in seconds.",
+   "seconds": 5
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "End of day: Danny watching Dillon unload trash and job materials and put tools back in bins.",
+   "on_screen": "End of day: trash, job materials, tools and equipment come off unless it is a multi-day job. Standard stock stays.",
+   "says": "At the end of the day, follow the clean-out rule. Trash, job materials, tools and equipment come off the vehicle unless it's a multi-day job. The standard stock on your list stays. Anything not on the list doesn't ride around. Removed lamps and old parts go to recycling, not back on the shelves. Take two minutes to put things back in their bins. If the next technician has to search, they'll also restock wrong.",
+   "seconds": 30
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny with a clipboard, counting a bin.",
+   "on_screen": "Inventory day: report damaged, outdated or off-list parts",
+   "says": "Your office may count vehicle stock on a schedule. An organized van is counted in minutes, a messy one in hours. During a count, report parts that are damaged, outdated or not on the list, so they're returned or written off, not counted as good stock. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ]
+}

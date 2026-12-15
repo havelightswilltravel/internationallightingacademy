@@ -1,0 +1,44 @@
+{
+ "vid": "LT3-C01-INTRO",
+ "title": "Job Mindset Refresher (LT3) (course intro)",
+ "course": "LT3-C01",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 76,
+ "production_notes": "Short course intro written from the current LT3-C01 lesson. Shop and stockroom locations, no customer logos. Scene 3 is staged on a de-energized training box: the second breaker is locked out and every conductor tested live-dead-live on camera (absence-of-voltage check, no qualified-persons notice needed).",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Shop floor in front of service trucks and a lift truck, morning. Matthew standing, medium shot. Lower third: Matthew Berrett, Program Lead.",
+   "on_screen": "Job Mindset Refresher (LT3)",
+   "says": "Welcome to LT3. From here you start installing fixtures, not just repairing them. You'll work on branch circuits, switches, outlets and breakers, read drawings, and do more exterior and night work. Bigger work means bigger consequences, so we start the level with a short refresher of the five Job Mindset habits.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Tech at a truck tailgate checking a written job list against parts, a ladder and cones; a helper stages a cart.",
+   "on_screen": "Safety first | Plan the whole job | Think ahead | No idle hands | Never caught off guard",
+   "says": "Safety first, with controls in hierarchy order. Plan the whole job before you leave the shop, worst case included. Think several steps ahead. Keep every hand busy, because at this level you'll often set the sequence for a helper. And never be caught off guard. The lesson walks one job through all five: two new stockroom fixtures and a wall pack.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Tech on a ladder opens a junction box, pauses, steps down, locks out a second breaker and tests each conductor live-dead-live.",
+   "on_screen": "Second circuit in the box? Test every conductor. Lock out both.",
+   "says": "The safety point that matters most: never trust a label or a single breaker. Lock out and verify absence of voltage, live-dead-live, before you touch conductors. A box can hold a second circuit, and a panel directory can be wrong. Test every conductor, and lock out every circuit you find.",
+   "seconds": 20
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew to camera at the trucks, medium close-up.",
+   "on_screen": "Start with lesson 1",
+   "says": "And never leave a site with a critical fixture out unless you've discussed a plan with the site manager. Safe, planned, ahead. Start with lesson 1, then take the quiz.",
+   "seconds": 12
+  }
+ ],
+ "old_vid": "LT3-C01-OVERVIEW"
+}

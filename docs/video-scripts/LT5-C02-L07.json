@@ -1,0 +1,91 @@
+{
+ "vid": "LT5-C02-L07",
+ "title": "Distribution Types and BUG Ratings",
+ "course": "LT5-C02",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Location: a parking lot at dusk bordering a row of houses (no house numbers or addresses visible). Danny Smith presents; Dillon Jackson appears as the master technician explaining the spec sheet. A trainee appears unnamed. Animated overlays draw distribution patterns and B, U, G zones. Spec sheet on the tablet is a generic mock-up with no manufacturer name. Any lift work shown is with barricades and the pole circuit locked out; no tilting adjustments are made on camera while energized.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Parking lot at dusk, houses behind a fence. Danny medium shot between two poles.",
+   "on_screen": "Distribution Types and BUG Ratings",
+   "says": "Outdoor fixtures do two jobs. Put light where people need it, and keep it out of where it does harm: a neighbor's bedroom window, a driver's eyes, the night sky. Two things on the spec sheet tell you how a fixture does that. The IES distribution type describes the shape of the pattern on the ground. The BUG rating describes how much light goes behind, up and toward glare angles. The wrong optic is a common reason a better LED retrofit leads to complaints.",
+   "seconds": 34
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Animated overlays on the lot draw Type I through Type VS patterns around a pole.",
+   "on_screen": "Type I narrow | II wider, to the street side | III wider, forward | IV strong forward, little behind | V round | VS square",
+   "says": "The IES types describe how wide the light spreads, in multiples of the mounting height. Type one is a narrow oval for walkways with the pole in the middle. Type two is a bit wider, mostly to the street side. Type three is wider and pushed forward, for roadways and lot rows. Type four has a strong forward throw with little light behind, for perimeter poles and wall mounts aimed in. Type five is round, and type V S is square, for poles in the middle of a lot.",
+   "seconds": 36
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny at a spec sheet.",
+   "on_screen": "The type is the shape, not the brightness.",
+   "says": "The type is a classification of the shape, not the brightness. Makers also have their own optics, like forward throw or automotive front row. Those aren't IES types, so read the photometry. The type is usually a code in the catalog number, like T3, T4 or T5W, but the format varies, so check the ordering guide.",
+   "seconds": 22
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Overlay: the old Type V fixture on the property-line pole throwing light into a back yard; the new Type IV on the next pole with little light behind.",
+   "on_screen": "Wrong optic on the property line = light in the back yard",
+   "says": "Look at these two poles. The old one on the property line has a Type five optic. Round. It throws light right into that back yard. The new one on the next pole is a Type four with low backlight. Same lot, very different result for the neighbors.",
+   "seconds": 19
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Overlay of three zones around a fixture: B behind, U above horizontal, G at high angles.",
+   "on_screen": "B = Backlight | U = Uplight | G = Glare | rated 0 (least) up to 5",
+   "says": "The BUG rating comes from IES TM-15. It rates three zones from zero, the least light, up to five. B is backlight, toward the house side, which means light trespass. U is uplight, above horizontal, which means sky glow and wasted light. G is glare, light at high angles near horizontal, which bothers drivers, pedestrians and neighbors.",
+   "seconds": 23
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon with a trainee at a tablet showing a spec-sheet photometry table; he points to a BUG rating row.",
+   "on_screen": "B2-U0-G2 = moderate backlight, no uplight, moderate glare. Read the row for your exact lumen package.",
+   "says": "Here's how it shows up: B2, U0, G2. Moderate backlight, no uplight, moderate glare. But the rating depends on the lumen package. The same optic can be B1 at low output and B3 at high output. So read the row for the exact catalog number you're ordering. House-side shields and backlight control options lower the B rating.",
+   "seconds": 23
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Animated overlay: the fixture tilts up on its arm and light spills above horizontal.",
+   "on_screen": "Tilt the fixture up and the published rating no longer applies.",
+   "says": "And the rating assumes it's mounted the way it was tested, usually level. Tilt it up on the arm and you send light above horizontal and toward glare angles. Uplight and glare go up, and the published rating no longer applies. U0 means no light above horizontal.",
+   "seconds": 19
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny by the fence line.",
+   "on_screen": "Many local ordinances limit BUG by lighting zone",
+   "says": "Many cities and counties limit BUG ratings by lighting zone. A quiet residential area allows less than a busy commercial street, following the Model Lighting Ordinance approach from IES and the International Dark-Sky Association. You don't need your local rules by heart, but you do need to notice when a replacement could break them.",
+   "seconds": 22
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Checklist graphic over the lot.",
+   "on_screen": "Record what's there | match the fixture's job | check the BUG at the ordered lumens | orient and mount level | check at night | design changes: office, sales or designer decide",
+   "says": "For a replacement: record the catalog number and distribution code, mounting height, pole spacing, where the pole sits and which way the optic faces. Match the fixture's job, not just its wattage. Check the replacement's BUG at the lumen package being ordered. Asymmetric optics must face the right way; look for the street-side arrow. Mount level unless the design says otherwise, and check the result at night. If the design is changing, the office, sales or a lighting designer decides.",
+   "seconds": 32
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny facing camera, poles lit behind him.",
+   "on_screen": "Think ahead: a customer wants the property-line poles \"brighter\"",
+   "says": "Say a customer wants these property-line poles brighter. Higher output raises the B and G ratings, and an ordinance may limit backlight. Gather catalog numbers, mounting height, distance to the houses and night photos; the office decides the optic. Plan the work too: a lift in traffic, lockout of the pole circuit, and a photocell that could turn it back on. Now read the lesson and take the quiz.",
+   "seconds": 28
+  }
+ ]
+}

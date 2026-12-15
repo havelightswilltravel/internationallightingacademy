@@ -1,0 +1,123 @@
+{
+ "vid": "LT2-C15-L03",
+ "title": "Parts Identification in the Field",
+ "course": "LT2-C15",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Shop workbench segment per the lesson's video suggestion. Danny Smith is the trainer; Dillon Jackson plays the technician reading each label aloud. Props: a failed part next to three look-alike replacements for each set (fluorescent lamp, ballast, LED driver, two tombstone sockets, two photocells), a 120 V and a multi-volt photocell, bagged and labeled sockets, a meter for the continuity test on a LOOSE, UNWIRED socket only. The voltage-measurement mention in scene 9 shows a qualified technician in required PPE with a CAT-rated meter; keep the qualified-persons line on screen. Lamps in sleeves; a suspect magnetic ballast handled with gloves and set apart. Cover or blur brand names on labels; generic codes such as F32T8 are fine. Lesson file: curriculum/levels/LT2/courses/LT2-C15/lessons/03-parts-identification-in-the-field.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Shop workbench with sets of look-alike parts laid out in rows. Medium shot.",
+   "on_screen": "Parts Identification in the Field",
+   "says": "Two parts can look almost the same and still be different. A ballast for the wrong number of lamps. A driver with the wrong output current. A 120 volt photocell on a 277 volt circuit. Each one looks fine on the shelf, and fails, or causes damage, on the job. One wrong spec is the wrong part. So this lesson is about what you check on each type of part before you take it off the vehicle.",
+   "seconds": 31
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny; three steps on screen.",
+   "on_screen": "1 Read and photograph the old label\n2 Match EVERY spec, not the brand or shape\n3 Not sure? Don't guess. Check the attachments and past jobs, then call your supervisor.",
+   "says": "The method is always the same. Read the old part's label and photograph it before you remove anything. Match every spec, not just the brand or the shape. And if anything doesn't match, or you're not sure, don't guess. Check the service-order attachments and past jobs, then call your supervisor. The Parts Knowledge course goes deeper. This is the field version.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds a failed fluorescent lamp beside three look-alikes and reads the label aloud.",
+   "on_screen": "Lamps: type | wattage | base | voltage | color temperature | length",
+   "says": "This is a four-foot fluorescent, T8, 32 watts, medium bi-pin base, 4100 Kelvin. For lamps I match the type, the wattage, the base, the voltage, the color temperature for the area, and the length for tubes. This one's a T12. This one's 5000 Kelvin. This one matches. If I'm not sure about color temperature, I look at the fixtures around it, because one blue-white lamp in a warm room gets a callback.",
+   "seconds": 29
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny holds up three LED tubes with their labels.",
+   "on_screen": "LED tubes: Type A (on the ballast) | Type B (ballast bypass) | Type C (remote driver)\nSingle- or double-ended | length | CCT",
+   "says": "LED tubes add one more question. Type A runs on the existing ballast. Type B bypasses the ballast and runs on line voltage. Type C uses a remote driver. Then single-ended or double-ended, the length and the color temperature. Put the wrong type in a fixture and it won't work, or worse.",
+   "seconds": 21
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Close-up: HID lamp, corn-cob lamp and a ballast on the bench.",
+   "on_screen": "HID: wattage | MH or sodium | pulse- or probe-start | burning position | bulb shape\nCorn cob: base | wattage class | size and weight | CCT\nBallast: lamp type and count | input voltage | start type | case size",
+   "says": "HID lamps: wattage, metal halide or sodium, pulse-start or probe-start, burning position, and bulb shape and size. Corn-cob lamps: the base, the wattage class, and a body size and weight that fit the fixture. Ballasts: the lamp type and number of lamps, the input voltage, 120 to 277 or 347 to 480, the start type and the case size.",
+   "seconds": 24
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon reads a failed LED driver label beside three replacements.",
+   "on_screen": "LED drivers: constant current or constant voltage | output mA or V | output voltage range | wattage | input voltage | dimming | size",
+   "says": "This driver is constant current, 700 milliamps, with its output voltage range, wattage, input voltage, 0 to 10 volt dimming, and a case size. This one looks the same but it's constant voltage. This one is 1050 milliamps. Only this one matches every spec. If the old label is missing or unreadable, I don't guess. I photograph what I can, check the fixture data, and call my supervisor.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Close-up: two tombstone sockets side by side.",
+   "on_screen": "Shunted: contacts connected inside (instant start)\nNon-shunted: separate terminals (rapid and programmed start, powered end of single-ended Type B)",
+   "says": "Sockets look alike, and they're not interchangeable. In a shunted socket, the two contacts are connected inside. Instant-start ballasts use those. In a non-shunted socket, each contact has its own terminal. Rapid-start and programmed-start ballasts, and the powered end of single-ended Type B tubes, need non-shunted.",
+   "seconds": 18
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon sets his meter to continuity and tests a loose, unwired socket; meter beeps across the contacts.",
+   "on_screen": "Not sure? Test a LOOSE socket for continuity. Installed socket: only locked out and verified dead.",
+   "says": "If I'm not sure, I test a loose socket with my meter on continuity. A beep across the two contacts means it's shunted. On an installed socket, I only test with the circuit locked out and verified dead. We bag each socket type separately and label the bag with its code, so I find the right one in seconds.",
+   "seconds": 24
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Close-up: a 120 V photocell beside a multi-volt photocell; then a qualified technician in PPE measuring supply voltage at a fixture.",
+   "on_screen": "Input voltage is the most expensive mistake. Always measure.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Photocells: the voltage, the twist-lock or button style and the load rating. And that's the big one. Input voltage is the most expensive mistake. A 120 to 277 volt driver or fixture on a 480 volt circuit fails the moment it's energized. Always measure. Never trust a label or a panel schedule alone.",
+   "seconds": 21
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a boxed lay-in fixture and an emergency battery pack.",
+   "on_screen": "Emergency units: lamp or LED type | output | battery | input voltage | test switch\nFixtures: model | wattage | CCT | mounting | voltage | emergency rating",
+   "says": "Emergency units: the lamp or LED type, the output, the battery, the input voltage and the test switch. Fixtures: the model or cut sheet, wattage, color temperature, the mounting, like lay-in, can size, arm or slip-fitter, the voltage, and whether it needs to be emergency-rated.",
+   "seconds": 18
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon unboxes a new driver that will not light; he writes a defective tag with date, job and problem.",
+   "on_screen": "Defective NEW part: don't toss it, don't restock it. Tag it, record it, tell your supervisor.",
+   "says": "Sometimes the new part is the problem. A driver that never lights, a lamp broken in the box. I don't throw it away, and I don't put it back in stock. I tag it defective with the date, the job and what was wrong, put it on the stock sheet, and tell my supervisor so it can go back under warranty and be replaced on the van. Ask your supervisor for our company's return procedure.",
+   "seconds": 30
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Danny wearing gloves, setting an old magnetic ballast apart from others; lamps in sleeves; a dolly with heavy boxes.",
+   "on_screen": "Broken lamps: sleeves, cleanup procedure, gloves | Suspect PCB ballasts: separate and counted | Heavy boxes: cart, get help | Sheet metal: cut-resistant gloves",
+   "says": "Handling parts has hazards too. Keep lamps in sleeves or boxes, follow the broken-lamp cleanup procedure, and wear gloves. Check old magnetic ballasts for a No PCBs label. Treat unlabeled older ones as suspect, keep them separate and count them. Use a cart for heavy boxes, and cut-resistant gloves for sheet metal. Then ask yourself: was there a step where you could have eliminated a hazard instead of relying on gloves?",
+   "seconds": 28
+  },
+  {
+   "scene": 13,
+   "speaker": "Dillon Jackson",
+   "background": "Parking lot at a pole with a failed photocell; a qualified technician in PPE measures the supply at the pole while Dillon holds the old cell with a worn label.",
+   "on_screen": "Example: worn label, schedule says 120 V, measured 277 V. Pick the cell for the MEASURED voltage.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Here's a real kind of call. The old photocell's label is worn off, and the panel schedule says 120 volts. A qualified tech measures 277. If I'd trusted the schedule, a new 120 volt cell would fail the moment it was energized. So I pick a 208 to 277 or multi-volt cell, with the right twist-lock style and load rating.",
+   "seconds": 24
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Dillon photographs each old label on the bench; Danny to camera.",
+   "on_screen": "Read it, photograph it, match every spec",
+   "says": "Read the label, photograph it, and match every spec. When you're not sure, don't guess. Now read the lesson and take the quiz.",
+   "seconds": 9
+  }
+ ]
+}
