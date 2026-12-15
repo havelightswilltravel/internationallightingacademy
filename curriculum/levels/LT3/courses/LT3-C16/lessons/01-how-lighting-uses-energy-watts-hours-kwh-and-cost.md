@@ -58,8 +58,9 @@ Where to find input watts:
 
 - **The LED fixture or driver label** and the spec sheet.
 - **The ballast label**, which often lists input watts for each lamp combination.
-- **A clamp meter reading** of current, multiplied by the voltage, gives an estimate; this is an energized
-  reading.
+- **A clamp meter reading** of current, multiplied by the voltage, gives volt-amps (VA), an upper
+  estimate: real watts are a little lower because of the driver's power factor. Prefer the label input
+  watts. This is an energized reading, only for persons your supervisor has deemed qualified.
 
 > **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified
 > for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.

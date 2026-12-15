@@ -12,8 +12,8 @@
    "speaker": "Danny Smith",
    "background": "Split screen at dusk: an old metal halide pole on the left, the same pole with an LED head on the right. Danny in the foreground.",
    "on_screen": "Old Versus New: Working Out the Energy Savings",
-   "says": "Energy savings come from the difference in watts between the old fixture and the new one, over the hours they run. Same formula as last lesson, with one extra step. Work it per fixture, then multiply by the number of fixtures.",
-   "seconds": 16
+   "says": "Energy savings come from the difference in watts between the old fixture and the new one, over the hours they run. Same formula as last lesson, with one extra step. Work it per fixture, then multiply by the number of fixtures. Let's do two real examples, a stockroom and a parking lot, and see which one saves more and why.",
+   "seconds": 24
   },
   {
    "scene": 2,
@@ -44,27 +44,35 @@
    "speaker": "Danny Smith",
    "background": "Danny on camera beside the split-screen pole.",
    "on_screen": "Biggest savings: old, high-wattage fixtures running the most hours",
-   "says": "Notice the pole saves about four times more per fixture: more watts saved and long hours. The biggest savings are usually where old, high-wattage fixtures run the most: parking lots, twenty-four seven areas, high bays.",
-   "seconds": 14
+   "says": "Notice the pole saves about four times more per fixture: more watts saved and long hours. The biggest savings are usually where old, high-wattage fixtures run the most: parking lots, twenty-four seven areas, high bays. So when you're on a site like that, those are the fixtures to count and photograph first.",
+   "seconds": 21
   },
   {
    "scene": 6,
    "speaker": "Danny Smith",
-   "background": "Graphic of mistakes, each with a red X and the fix.",
-   "on_screen": "Lamp watts | 8,760 for everything | counting dead fixtures | ignoring controls | wrong divisor | real rates from memory",
-   "says": "Watch for the common mistakes. Using lamp watts for the old fixture leaves out the ballast. Using eighty-seven sixty hours for everything overstates savings, so ask. A dead fixture uses nothing today, so count only working ones and say so. Note dimming and controls. Divide by a thousand, not a hundred or ten thousand. And never state a real rate from memory.",
+   "background": "Dillon points to the 'per fixture' line and the 'x 100' line on the whiteboard.",
+   "on_screen": "Per fixture first. Then multiply by the count.",
+   "says": "Why per fixture first? Because one fixture is easy to check and easy to explain. If the per-fixture number looks wrong, you catch it before it gets multiplied by a hundred. And when you talk to a manager, one fixture is the number they can picture. The total is just that number times the count, by area, with any dead fixtures left out.",
    "seconds": 25
   },
   {
    "scene": 7,
    "speaker": "Danny Smith",
-   "background": "Dillon on a service call at an old-technology site: photographing a label, asking the manager about hours, counting fixtures by area on a notepad.",
-   "on_screen": "Gather the facts: types, counts by area, input watts with label photos, hours and controls, mounting height, failure history",
-   "says": "Your most useful contribution is often the facts, more than the math. Fixture type, count and location by area. Input watts from the labels, with photos. Operating hours and how the lights are controlled. Mounting height and anything unusual, like high ceilings or damp locations. And which fixtures fail most, from the service history.",
-   "seconds": 22
+   "background": "Graphic of mistakes, each with a red X and the fix.",
+   "on_screen": "Lamp watts | 8,760 for everything | counting dead fixtures | ignoring controls | wrong divisor | real rates from memory",
+   "says": "Watch for the common mistakes. Using lamp watts for the old fixture leaves out the ballast. Using eighty-seven sixty hours for everything overstates savings, so ask. A dead fixture uses nothing today, so count only working ones and say so. Note dimming and controls. Divide by a thousand, not a hundred or ten thousand, or you're off by a factor of ten. And never state a real rate from memory. It may be wrong, and it isn't ours to quote. Use an example rate, and say it's an example.",
+   "seconds": 36
   },
   {
    "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Dillon on a service call at an old-technology site: photographing a label, asking the manager about hours, counting fixtures by area on a notepad.",
+   "on_screen": "Gather the facts: types, counts by area, input watts with label photos, hours and controls, mounting height, failure history",
+   "says": "Your most useful contribution is often the facts, more than the math. Fixture type, count and location by area. Input watts from the labels, with photos. Operating hours and how the lights are controlled. Mounting height and anything unusual, like high ceilings or damp locations. And which fixtures fail most, from the service history. That last one matters, because the next lesson shows that repairs are part of the savings too.",
+   "seconds": 28
+  },
+  {
+   "scene": 9,
    "speaker": "Danny Smith",
    "background": "Dillon in the truck entering the facts in the service-order software on a tablet.",
    "on_screen": "Record it in the service-order software for sales",

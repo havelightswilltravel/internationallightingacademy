@@ -20,8 +20,8 @@
    "speaker": "Danny Smith",
    "background": "Close-up on Danny.",
    "on_screen": "This course: simple math, maintenance savings, how to explain them. You don't quote prices.",
-   "says": "This course teaches the simple math, the maintenance side of savings, and how to explain both. It doesn't make you an estimator, and you don't quote prices. That's the sales team's job.",
-   "seconds": 13
+   "says": "This course teaches the simple math, the maintenance side of savings, and how to explain both. It doesn't make you an estimator, and you don't quote prices. That's the sales team's job. Your job is honest, simple numbers and good field facts.",
+   "seconds": 17
   },
   {
    "scene": 3,
@@ -50,13 +50,21 @@
   {
    "scene": 6,
    "speaker": "Danny Smith",
-   "background": "Insert: a clamp meter on a conductor at a guarded training setup, shown as narration only.",
-   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified.",
-   "says": "You can also estimate it from a clamp meter reading of current, times the voltage. But that's a reading on an energized circuit, so it's only for persons your supervisor has deemed qualified, in the required PPE.",
-   "seconds": 15
+   "background": "Side-by-side shots: an LED troffer label and an LED area light label, input watts circled.",
+   "on_screen": "2x4 LED troffer: as labeled, often about 30 to 50 W\nLED area light replacing 400 W metal halide: as labeled, often about 100 to 200 W",
+   "says": "On the new side, LED fixtures are labeled with their input watts. A two-by-four LED troffer often draws about thirty to fifty watts. An LED area light that replaces a four-hundred-watt metal halide often draws about a hundred to two hundred. Always read the actual label or spec sheet. Those ranges are just to help you spot a number that looks wrong. Snap a photo of each label type while you're there.",
+   "seconds": 29
   },
   {
    "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Insert: a clamp meter on a conductor at a guarded training setup, shown as narration only.",
+   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "You can also estimate it from a clamp meter reading of current, times the voltage. That gives volt-amps, a little higher than true watts, so the label is better. And it's a reading on an energized circuit, so it's only for persons your supervisor has deemed qualified, in the required PPE.",
+   "seconds": 20
+  },
+  {
+   "scene": 8,
    "speaker": "Danny Smith",
    "background": "Dillon at the front of the store asking the manager (back to camera) when the lights come on and go off; he notes a time clock.",
    "on_screen": "Ask about real hours. Look for time clocks, sensors and photocontrols.",
@@ -64,7 +72,7 @@
    "seconds": 21
   },
   {
-   "scene": 8,
+   "scene": 9,
    "speaker": "Danny Smith",
    "background": "Table on screen over a shot of Danny.",
    "on_screen": "24/7: 8,760\n14 h x 365: 5,110\n11 h x 5 days x 52: 2,860\nDusk to dawn: about 4,000 to 4,400",
@@ -72,15 +80,15 @@
    "seconds": 23
   },
   {
-   "scene": 9,
+   "scene": 10,
    "speaker": "Danny Smith",
    "background": "At the truck, Dillon works the numbers on a notepad and phone calculator; each line appears on screen.",
    "on_screen": "Example figures only: made-up rates and costs for teaching, not our company's prices or any utility's actual rate.\n12 x 365 = 4,380 h\n112 x 4,380 / 1,000 = 490.56 kWh\n490.56 x $0.12 (example rate) = about $58.87 a year",
-   "says": "Now a worked example, with example figures only. One stockroom troffer drawing a hundred twelve watts, on twelve hours a day, every day. Twelve times three sixty-five is forty-three eighty hours. A hundred twelve times forty-three eighty, divided by a thousand, is about four hundred ninety kilowatt-hours a year. At an example rate of twelve cents, that's about fifty-nine dollars a year to run that one fixture.",
-   "seconds": 27
+   "says": "Now a worked example, with example figures only. One stockroom troffer drawing a hundred twelve watts, on twelve hours a day, every day. Twelve times three sixty-five is forty-three eighty hours. A hundred twelve times forty-three eighty, divided by a thousand, is four hundred ninety point five six kilowatt-hours a year. Then cost: four ninety point five six times an example rate of twelve cents is about fifty-eight dollars and eighty-seven cents a year to run that one fixture. Three steps: hours, energy, cost. Write each one down so you can check it.",
+   "seconds": 37
   },
   {
-   "scene": 10,
+   "scene": 11,
    "speaker": "Danny Smith",
    "background": "Danny on camera with a sample utility bill (generic, no utility name).",
    "on_screen": "Real bills add demand charges, time-of-use rates, taxes and fees. Your number is an honest estimate.",
