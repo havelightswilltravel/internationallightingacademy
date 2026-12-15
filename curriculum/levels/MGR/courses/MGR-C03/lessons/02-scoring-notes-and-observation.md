@@ -47,7 +47,7 @@ accountable."*
 - **"2":** "I don't really make mistakes; I'm pretty careful." *(Avoids the question.)*
 - **"5":** "I ordered the wrong parts once and told my boss. We fixed it." *(Owns it, little detail.)*
 - **"8":** "I misread a work order and installed 3000K lamps where the customer wanted 4000K across
-  a whole floor. I told my lead that afternoon, came back on my own time to swap them, and started
+  a whole floor. I told my lead that afternoon, we scheduled a return visit to swap them, and started
   photographing the order before I pull parts. Haven't repeated it." *(Clear ownership, action,
   and a process change.)*
 

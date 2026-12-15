@@ -105,6 +105,8 @@ checklist (preventive).
 > arc-flash label. Where possible, install loggers with the circuit de-energized under LOTO, close
 > covers, then re-energize. Keep failed parts – but discharge and handle them safely.
 
+> **Company stance; your company decides its own.** At our company, a technician working under the supervision of an electrician may remove a panel's dead front and replace a breaker. Other companies may set a stricter rule, and local licensing may require more; follow your company's written policy. Opening a panel is energized-work exposure: the qualified-person rule, PPE and approach boundaries still apply.
+
 > **Qualified persons only:** Check for live voltage only after your supervisor has deemed you qualified for this task, wearing the required PPE and using a CAT-rated meter verified live-dead-live.
 
 ## Key Takeaways

@@ -1,0 +1,99 @@
+{
+ "vid": "LT5-C10-L04",
+ "title": "Sign Power and the Sign Disconnect",
+ "course": "LT5-C10",
+ "presenter": "Dillon Jackson",
+ "source": "lesson",
+ "target_seconds": 280,
+ "production_notes": "Location: a finished raceway sign on a storefront (generic letters, no brand), with the store's back office for the time clock and photocell. Dillon Jackson presents. Props: sign disconnect on the raceway end with lock and tag, time clock, photocell, sealed conduit fitting, labeled power supplies behind an open access cover (sign locked out and verified before the cover is opened). Scene 9 meter insert is filmed with Dillon in the required PPE using a CAT-rated meter. Scene 10 uses a second storefront whose only switch is in a back office, plus a mock work-order screen with made-up data.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Dillon Jackson",
+   "background": "Storefront with a finished raceway sign. Dillon medium shot.",
+   "on_screen": "Sign Power and the Sign Disconnect",
+   "says": "Sign power has two sides. The branch circuit from the building's panel to the sign, and the sign's own wiring from its disconnect to the power supplies and modules. In many places the branch circuit, and sometimes the whole sign connection, has to be done by a licensed electrician.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Text card over the storefront.",
+   "on_screen": "Scope varies by state and city. Follow the stricter of company policy and local rules. Confirm with your supervisor.",
+   "says": "Local law may reserve sign branch circuits, sign connections or the whole installation for licensed electricians or sign contractors, with a permit and inspection. You follow the stricter of company policy and local rules, and you confirm with your supervisor what our company may do at that location. At this level you need to know what correct sign power looks like, so you can plan with the electrician, check it before energizing, and recognize a problem.",
+   "seconds": 30
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Animated trace of the power path over the building: panel, time clock and photocell inside, conduit through the wall, sealed fitting, disconnect on the raceway, power supplies.",
+   "on_screen": "Panel > time clock / photocell > conduit > sealed fitting > sign disconnect > Class 2 power supplies",
+   "says": "Here's the path. The circuit starts at the building panel. Inside the store are the time clock and photocell. The conduit comes through the wall, into the raceway through a sealed fitting. Here's the sign disconnect on the raceway end, and behind the access cover, the Class 2 power supplies.",
+   "seconds": 20
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Graphic list over the sign.",
+   "on_screen": "NEC Article 600: listed, installed per listing | sized branch circuit | grounding and bonding | accessible power supplies | clearance over vehicles",
+   "says": "NEC Article 600 covers signs. The NEC course and your city's code edition give the exact rules, but the general ideas are these. The sign is listed and installed per its listing. It's on a branch circuit sized for it, and Article 600 limits sign circuit ratings. Metal parts are grounded and bonded. Power supplies are accessible for service, and their location may need to be marked. And signs where vehicles pass under need enough height or protection.",
+   "seconds": 31
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up of the disconnect switch on the raceway; Dillon opens it.",
+   "on_screen": "Each sign needs a disconnect that opens all ungrounded (hot) conductors",
+   "says": "Article 600 requires a disconnecting means for each sign, one that opens all the ungrounded, or hot, conductors supplying it.",
+   "seconds": 8
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon walks from the sign toward the store, with a 50 ft distance graphic; then locks the disconnect open and hangs his tag.",
+   "on_screen": "Within sight (visible and not more than 50 ft) OR lockable in the open position",
+   "says": "In general, the disconnect must be within sight of the sign. In the NEC, that means visible and no more than fifty feet away. Where it isn't within sight, it must be capable of being locked in the open position. The details and exceptions depend on the code edition your city has adopted. This disconnect is the lockout point for every future service call on this sign.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Inside the store: close-ups of the time clock and photocell.",
+   "on_screen": "A time clock, photocell, relay or control switch is NOT a disconnect.",
+   "says": "These are not disconnects. A time clock, photocell, relay or control switch controls the sign. It doesn't isolate it. A sign that's off because the timer says so can come on any minute.",
+   "seconds": 13
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the sign with a checklist graphic.",
+   "on_screen": "Before first power: wiring complete and covered | disconnect locked open | grounding and bonding | controls set | area clear, lock removed by our steps",
+   "says": "At install, confirm the disconnect location with the electrician and the drawing before the sign goes up. Before first power, all connections are made and covers are on, with Class 2 wiring supported. The disconnect stays open and locked with your own lock and tag while you finish. Grounding and bonding connected. Time clock or photocell set to the customer's hours. Then clear the area, remove your lock by our removal steps, close the disconnect and test.",
+   "seconds": 31
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Insert: Dillon in PPE measuring line voltage at the disconnect with a CAT-rated meter.",
+   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified. PPE and a CAT-rated meter verified live-dead-live.",
+   "says": "If you need to measure line voltage at the disconnect or a power supply for troubleshooting, that's a reading on a live circuit. Only after your supervisor has deemed you qualified, in the required PPE, with a CAT-rated meter verified live-dead-live. And always measure with a meter. Never rely on the drawing, a label or someone's word for the voltage.",
+   "seconds": 24
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Second storefront: the only switch is in a back office, 80 feet from the sign, no lock provision. Dillon writes it up on a tablet.",
+   "on_screen": "No lockable disconnect? Write it up and call your supervisor before working on the sign.",
+   "says": "Here's a problem. On this existing sign, the only switch is inside a back office, about eighty feet away, and it can't be locked. Anyone could turn the sign on while you, or a future tech, is working in it. So write it up, tell the store manager, and call your supervisor before working on the sign. The same goes at install: if the electrician's circuit ends in an unlockable switch out of sight, call before you energize, and ask your supervisor which parts of the install can go ahead while it's answered.",
+   "seconds": 37
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon facing camera at the finished sign.",
+   "on_screen": "The disconnect is the lockout point.",
+   "says": "Know the power path, find the disconnect, and lock it. Now read the lesson and take the quiz.",
+   "seconds": 7
+  }
+ ]
+}

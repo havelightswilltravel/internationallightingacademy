@@ -1,0 +1,107 @@
+{
+ "vid": "MGR-C15-L03",
+ "title": "Quality, Callbacks and Root Cause",
+ "course": "MGR-C15",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 320,
+ "production_notes": "Staff-only Manager Module video. Locations: OM's office with a screen showing a work order and photos (generic property code, no customer name), then a whiteboard. On camera: Kyle McClelland (presenter), Danny Smith (operations manager) and Dillon Jackson as the original technician. Props: work order printout, fixture photos, a driver label photo, whiteboard listing five whys. Do not show driver or dimmer brand names. No real costs.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Office, a screen with a work order behind Kyle. Medium shot.",
+   "on_screen": "Quality, Callbacks and Root Cause",
+   "says": "Quality means doing what we promised, the way our standards say, so the customer doesn't have to think about it again. That includes the work, the paperwork, and how the site is left. When we miss, we get a callback. In this video, Danny and the original tech work through a real-world kind of callback and find the cause in the process, not in a person.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic: four stages from PHO to OM review.",
+   "on_screen": "Quality is built in: at the PHO and dispatch, by the technician, by the crew leader's QC, by the OM's reviews",
+   "says": "Quality is built in, not inspected in. It's built at the PHO and dispatch, with the right product, the right information and the right equipment. By the technician, following playbooks, matching parts exactly and working the work order as they go. By the crew leader, with a QC check of everyone's work at least once per shift on projects. And by you, through work order reviews, recap reviews and field visits.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle beside a simple callback log on screen.",
+   "on_screen": "A callback is a return visit for the same problem. Track every one and review it.",
+   "says": "A callback is a return visit for the same problem. Every callback costs a truck roll and some of the customer's trust. Track them. A common practice is to count any return for the same issue within a set period. And review every single one. Callbacks are some of the best information you get about where your process is weak. If the number is going up, something changed in your process, and you need to find it.",
+   "seconds": 31
+  },
+  {
+   "scene": 4,
+   "speaker": "Kyle McClelland",
+   "background": "Danny Smith on the phone at his desk, taking notes; presenter voice-over.",
+   "on_screen": "The call: three fixtures replaced last month are flickering",
+   "says": "Here's the call. A customer reports that three fixtures our tech replaced last month are flickering. First, Danny gets the facts before he promises anything. He listens, then pulls the work order and the photos. He schedules a visit to fix the customer's problem quickly. Then he sits down with the tech who did the work. He doesn't argue with the customer, and he doesn't blame the tech. He doesn't have the facts yet.",
+   "seconds": 30
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny and Dillon at the screen looking at the work order photos and a driver label photo.",
+   "on_screen": "Review the work order and photos together",
+   "says": "Let's look at the work order together. You replaced the drivers in three fixtures, and the photos are good. Here's the label on the new driver. Do you remember what controlled these lights?",
+   "seconds": 13
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon looking at the photos.",
+   "on_screen": "The original tech's account",
+   "says": "They were on a wall dimmer by the door. I didn't think about it at the time. I used the drivers on the truck, and they fit and lit up fine. There wasn't anything on the work order or in the property notes about dimming.",
+   "seconds": 18
+  },
+  {
+   "scene": 7,
+   "speaker": "Kyle McClelland",
+   "background": "Whiteboard: Danny writes the five whys in a column as Kyle speaks.",
+   "on_screen": "Why? New drivers not compatible with the existing dimmers\nWhy? Tech used the driver on the truck\nWhy? Nobody had noted the dimming controls at this site\nWhy? The survey form did not ask",
+   "says": "Now they ask why, until they reach something they can fix in the process. The fixtures flicker. Why? The new drivers aren't compatible with the existing dimmers. Why were those drivers installed? The tech used the driver on the truck. Why that driver? Nobody had noted the dimming controls at this site. Why not? The survey form didn't ask. Five is a rule of thumb. Stop when you reach a step in the process you can change.",
+   "seconds": 31
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of the whiteboard's bottom line: FIX.",
+   "on_screen": "Fix: add dimming controls to the survey and the property notes, and check compatibility before ordering",
+   "says": "There's the fix. Add dimming controls to the survey and to the property notes, and check compatibility before ordering. This is a product issue too, so sales and purchasing need to know. Danny sends them the details, and they change the driver they order for dimmed sites. And the three fixtures get compatible drivers on the return visit.",
+   "seconds": 23
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Danny typing a note in the property record; Dillon nodding.",
+   "on_screen": "Root cause is about the process, not blame",
+   "says": "Notice what didn't happen. Nobody stopped at the tech made a mistake. If you stop there, the same thing will happen to the next tech, at the next site with a dimmer. Root cause is about the process, not blame. The tech in this story is the one who helped find the fix. When people know a callback review is about the process, they tell you what really happened.",
+   "seconds": 28
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic table of common causes.",
+   "on_screen": "Wrong part  |  Misdiagnosis  |  Incomplete work  |  Product issue  |  Workmanship",
+   "says": "Most callbacks come from a few causes. Wrong part, like the wrong driver current or ballast type. Misdiagnosis, like replacing a lamp when the photocell failed. Incomplete work, fixing one fixture while others nearby are failing. Product issues, like this dimming problem. And workmanship: a loose connection or poor support. Each one points to a fix: training, label checks, dispatch notes, a whole-area check, or crew leader QC.",
+   "seconds": 27
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Danny on the phone with the customer, calm and brief.",
+   "on_screen": "Complaints: respond quickly, get the facts, fix the customer's problem first, then the root cause, and tell them what changed",
+   "says": "When a customer complains, respond quickly, listen, and get the facts before you promise anything. Fix the customer's problem first, then the root cause. And tell the customer what you changed. Here, Danny tells them that their dimmed areas are now noted, so it won't happen again. That builds trust. Never promise a cause on the first call. Promise to find out, and call back when you said you would.",
+   "seconds": 28
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Back at the screen. Medium shot.",
+   "on_screen": "Think ahead: do your last three callbacks share a cause?\nRead the lesson, then take the quiz",
+   "says": "Pick your last three callbacks. Do they share a cause? If so, what single change would prevent all three? Maybe it's a stock item, a training update, a dispatch note or a survey field. Now read the lesson and take the quiz.",
+   "seconds": 17
+  }
+ ]
+}

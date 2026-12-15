@@ -78,8 +78,9 @@ How to present it in an interview:
 1. Show the ladder in the app on a tablet or printout.
 2. Point to where this candidate would start.
 3. Explain what it takes to reach the next grade and what that means for pay.
-4. Connect it to the candidate's stated goals ("You said you want to be an electrician in five
-   years; here's how that path works here.").
+4. Connect it to the candidate's stated goals ("You said you want to keep growing in the trade; here's how
+   the lighting technician levels work here. If you want an electrical license later, that is a
+   separate path, and we can talk about it.").
 
 This speaks directly to "Motivated to make money and grow" and "Long term" on our qualities list.
 Candidates with those qualities will light up; candidates who shrug are telling you something too.

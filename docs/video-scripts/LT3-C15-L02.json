@@ -1,0 +1,91 @@
+{
+ "vid": "LT3-C15-L02",
+ "title": "Customer-Controlled Lockout",
+ "course": "LT3-C15",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Matthew Berrett presents. A customer electrician (unnamed extra, plant uniform without logos) operates the plant's lighting panel and applies the plant's red locks; Dillon Jackson plays our crew lead; two technicians (unnamed) add personal locks. Location: a plant lighting panel with doors closed (breakers operated through the panel door only), a group lockbox, and a high-bay fixture reached by lift. The only meter use shown is the live-dead-live absence-of-voltage check after lockout. Lift operated by a trained operator with fall protection as the lift requires. End-of-shift removal filmed in reverse order. Lesson file: curriculum/levels/LT3/courses/LT3-C15/lessons/02-customer-controlled-lockout.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Plant lighting panel area, Matthew beside a group lockbox. Medium shot.",
+   "on_screen": "Customer-Controlled Lockout",
+   "says": "At most industrial sites, the customer controls lockout. They know their processes. A lighting circuit can share a panel with production equipment, and a wrong breaker can stop a line, ruin product, or hurt someone. OSHA requires the site and outside contractors to share their lockout procedures, and contractors follow the site's program as well as their own.",
+   "seconds": 23
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "The customer electrician opens the high-bay breakers, applies a red plant lock and tag to each, and places the keys in the group lockbox. Matthew voice-over.",
+   "on_screen": "1. The customer locks first",
+   "says": "On our example project, it worked in this order. First, the customer. Their authorized person identifies the circuits, opens the breakers, and puts the plant's lock and tag on each one. Then the keys go into a group lockbox.",
+   "seconds": 16
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Dillon adds our company's lock to the lockbox; then each technician adds a personal lock and tag.",
+   "on_screen": "2. Then the contractor's lock\n3. Then every worker's personal lock and tag",
+   "says": "Second, the contractor. Our crew lead puts our company's lock on the lockbox, showing our company has work under way. Third, each of us. Every worker puts a personal lock and tag on the lockbox before starting work. A customer lock or a company lock never replaces your personal lock.",
+   "seconds": 20
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: a technician puts his own key in his pocket.",
+   "on_screen": "Nobody else's lock protects you",
+   "says": "Here's why. The customer's lock protects the customer's people. Our company's lock protects our job. Your own lock, with your key in your pocket, is the only thing that keeps that circuit off while your hands are in it.",
+   "seconds": 16
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "With everyone clear, a technician tries the lighting control; lights stay off; he returns it to off. Then Dillon and a technician in the lift verify absence of voltage live-dead-live at the first fixture.",
+   "on_screen": "Try the control. Verify live-dead-live, every conductor, with your own meter. Check for other sources.",
+   "says": "The customer locking out doesn't mean the circuit is dead at your fixture. So verify it yourself. With everyone clear, try the control to confirm the lights don't come on, then put it back to off. At the fixture, verify absence of voltage live-dead-live, every conductor, with your own meter. And check for other sources: emergency battery packs, a second circuit in the fixture, or lighting fed from a different panel than the drawing shows.",
+   "seconds": 30
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew on camera near the closed customer panel.",
+   "on_screen": "Find voltage? Stop and tell the crew lead. Never hunt for the right breaker in a customer's panel.",
+   "says": "If you find voltage, stop and tell your crew lead. The customer re-checks its isolation. Don't try to find the right breaker yourself in a customer's panel. That panel may feed production equipment, and opening the wrong breaker can stop a line or hurt someone on the floor. Their authorized person finds it, locks it, and then you verify again.",
+   "seconds": 24
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "A new aisle being locked out by the customer while the crew finishes the current one; then a shift-change shot with oncoming locks going on before outgoing locks come off.",
+   "on_screen": "New area: customer locks it, your lock goes on first\nShift change: oncoming locks on before outgoing locks off",
+   "says": "When things change. A new area or circuit? The customer locks it out before you move on, and your lock goes on before you start. At shift change, follow the site's rule for transferring locks. The oncoming crew places their locks before the outgoing crew removes theirs, so there's never a moment with no protection.",
+   "seconds": 22
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew.",
+   "on_screen": "Forgotten lock: formal procedure only. Removing someone else's lock without it means severe discipline and probable dismissal.",
+   "says": "A forgotten lock? Only the site's and our company's formal procedure can remove another person's lock. Removing someone else's lock without that procedure is not permitted, and under our company policy it means severe discipline and probable dismissal. And if the customer needs the power back for production, the crew stops, everyone clears the fixtures, the locks come off in order, and the customer restores power. Nobody just lets them turn it on.",
+   "seconds": 29
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "End of shift: technicians remove their own locks, then Dillon removes the company lock, then the customer removes the plant locks and restores power.",
+   "on_screen": "Removal in reverse: each worker, then contractor, then customer",
+   "says": "At the end of the shift, it runs in reverse. Each of us removes our own lock when our part is done. The contractor lock comes off when all our work is complete. Then the customer removes its lock and restores power.",
+   "seconds": 17
+  },
+  {
+   "scene": 10,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at the lockbox, close-up.",
+   "on_screen": "Before shift one: lockout contact each shift, lockbox location, locks and tags for everyone plus spares, lead time for new areas",
+   "says": "Before your first shift, find out who the customer's lockout contact is on each shift, where the lockbox is, how many locks and tags the crew needs, one each plus spares, and how long the customer needs to lock out a new area. Ask for the next area before you finish this one, so the crew is never idle. Now read the lesson and take the quiz.",
+   "seconds": 27
+  }
+ ]
+}

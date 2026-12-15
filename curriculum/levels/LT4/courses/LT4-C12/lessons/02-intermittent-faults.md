@@ -64,6 +64,8 @@ A **thermal imager** shows heat from high-resistance connections and overloaded 
 > through installed infrared windows. Never reach into or touch anything in an energized panel while
 > scanning.
 
+> **Company stance; your company decides its own.** At our company, a technician working under the supervision of an electrician may remove a panel's dead front and replace a breaker. Other companies may set a stricter rule, and local licensing may require more; follow your company's written policy. Opening a panel is energized-work exposure: the qualified-person rule, PPE and approach boundaries still apply.
+
 ## Tool 3: Controls Event Logs
 
 NLC systems and many sensors keep **event logs**: who or what turned lights on/off, when, and from

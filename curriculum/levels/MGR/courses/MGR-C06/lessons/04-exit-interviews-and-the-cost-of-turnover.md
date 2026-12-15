@@ -79,7 +79,7 @@ more. Build your own estimate with a simple worksheet.
 
 Example: a team of 20 technicians with 30% annual turnover loses 6 people a year. At about $19,000
 each, that's roughly $114,000 a year — often more than the cost of a full-time technician. Cutting
-turnover to 15% saves more than half of it.
+turnover to 15% cuts it in half.
 
 > **Tip:** Track turnover two ways: **overall** and **first-year**. First-year turnover is the best
 > measure of how well you're hiring and onboarding. Track it by source (the Sourcing & Screening course) too.

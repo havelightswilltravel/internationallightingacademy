@@ -71,7 +71,8 @@ The Basic Job-Site Photography course covers how to take good photos. For a writ
 ## Writing It Up
 
 Put the information where our company's service-order software asks for it, attach the photos to the
-work order, and write a short, factual note. A strong write-up:
+work order, and write a short, factual note. When the repair is beyond today's visit, flag the work
+order **Quotes Needed** when you finish. A strong write-up:
 
 > *"North wall, 3rd wall pack from the east corner, 14 ft high. Decorative cylinder fixture, label
 > photo attached (model and date code readable). Driver label photo attached. Driver has 277 V input

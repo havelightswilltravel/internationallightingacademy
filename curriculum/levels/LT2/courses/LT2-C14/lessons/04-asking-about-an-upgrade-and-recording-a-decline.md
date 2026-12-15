@@ -57,6 +57,8 @@ Add that **sales should follow up in 3 to 6 months.**
 
 > **Our rule:** You do **not** flag the work order for sales. Leave a clear note in the work order that
 > shows the sales opportunity; **your supervisor reviews it and flags the work order for sales.**
+> That is different from a repair that is beyond today's visit: for that, you flag **Quotes Needed**
+> yourself, as you learned in the BuildOps course.
 
 *Example note:* "Dec. 2: asked store manager J. Smith about an LED upgrade quote; declined for now.
 Directions: replace failed T8 fixtures with Type B LED tubes, 4000 K, per manager. Sales opportunity:
