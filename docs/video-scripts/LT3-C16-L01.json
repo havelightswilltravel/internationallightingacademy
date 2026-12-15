@@ -1,0 +1,91 @@
+{
+ "vid": "LT3-C16-L01",
+ "title": "How Lighting Uses Energy: Watts, Hours, kWh and Cost",
+ "course": "LT3-C16",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 280,
+ "production_notes": "Danny Smith presents; Dillon Jackson plays the technician reading labels and asking about hours; the store manager is an unnamed extra. Location: a store stockroom with old 4-lamp T8 troffers (no store name or branding visible) and the service truck. Props: a fixture label and ballast label readable on camera (input watts visible), an LED spec sheet with generic branding, notepad and phone calculator. Keep the 'Example figures only' banner on screen during every scene that shows a dollar figure or rate. Labels are read with the fixture de-energized or from the ballast label photographed during a locked-out repair; the clamp-meter mention is narration only and carries the 'Qualified persons only' line. Lesson file: curriculum/levels/LT3/courses/LT3-C16/lessons/01-how-lighting-uses-energy-watts-hours-kwh-and-cost.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Store stockroom under a row of old fluorescent troffers. Medium shot of Danny.",
+   "on_screen": "How Lighting Uses Energy: Watts, Hours, kWh and Cost",
+   "says": "Customers rarely call us because they want to save energy. They call because lights are out. But while you're there, you're the one standing under their lights, and you're the one they ask: would the new ones save us money? A tech who can answer in plain numbers earns trust, and helps the customer decide on an upgrade that our sales team can quote properly.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny.",
+   "on_screen": "This course: simple math, maintenance savings, how to explain them. You don't quote prices.",
+   "says": "This course teaches the simple math, the maintenance side of savings, and how to explain both. It doesn't make you an estimator, and you don't quote prices. That's the sales team's job.",
+   "seconds": 13
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Graphic: a speedometer labeled watts, a road labeled kilowatt-hours.",
+   "on_screen": "Watt: power right now\nKilowatt: 1,000 watts\nKilowatt-hour: 1,000 watts for one hour. This is what the utility bills.",
+   "says": "Three terms. A watt is the rate a fixture uses power right now. A kilowatt is a thousand watts, so ten hundred-watt fixtures make one kilowatt. A kilowatt-hour is energy: a thousand watts used for one hour. That's what the utility bills. Think of watts as speed, and kilowatt-hours as distance. The bill is for the distance.",
+   "seconds": 23
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Whiteboard with two formulas written large.",
+   "on_screen": "kWh per year = watts x annual hours / 1,000\nCost per year = kWh x rate",
+   "says": "Here's all the math in this course. Kilowatt-hours per year equals watts, times annual operating hours, divided by one thousand. Cost per year equals kilowatt-hours times the rate in dollars per kilowatt-hour. Everything else is getting the right numbers to put in.",
+   "seconds": 17
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Dillon holds a ballast label up to the camera and points at the input watts; then an LED spec sheet with input watts circled.",
+   "on_screen": "Use input (system) watts, not lamp watts\n4-lamp T8 troffer: 128 lamp W, about 108 to 115 input W",
+   "says": "Watch our tech. He's not reading the tube. He's reading the input watts, also called system watts: what the whole fixture draws, including the ballast or driver. A four-lamp T8 troffer has a hundred twenty-eight lamp watts, but draws about a hundred eight to a hundred fifteen. A four-hundred-watt metal halide draws about four fifty to four sixty with its ballast. You'll find input watts on the LED label, the spec sheet, and the ballast label.",
+   "seconds": 30
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Insert: a clamp meter on a conductor at a guarded training setup, shown as narration only.",
+   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "You can also estimate it from a clamp meter reading of current, times the voltage. But that's a reading on an energized circuit, so it's only for persons your supervisor has deemed qualified, in the required PPE.",
+   "seconds": 15
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Dillon at the front of the store asking the manager (back to camera) when the lights come on and go off; he notes a time clock.",
+   "on_screen": "Ask about real hours. Look for time clocks, sensors and photocontrols.",
+   "says": "Next, the hours. Annual operating hours are how many hours a year the lights are actually on. So ask the site manager when they come on and go off, and look for time clocks, sensors and photocontrols. Back rooms and stairwells are often on all the time, even when the store is closed.",
+   "seconds": 21
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Table on screen over a shot of Danny.",
+   "on_screen": "24/7: 8,760\n14 h x 365: 5,110\n11 h x 5 days x 52: 2,860\nDusk to dawn: about 4,000 to 4,400",
+   "says": "On twenty-four seven is twenty-four times three sixty-five: eight thousand seven hundred sixty hours. A store open fourteen hours every day: five thousand one hundred ten. An office eleven hours a day, five days a week: two thousand eight hundred sixty. A parking lot, dusk to dawn, about four thousand to forty-four hundred, depending on location and season.",
+   "seconds": 23
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "At the truck, Dillon works the numbers on a notepad and phone calculator; each line appears on screen.",
+   "on_screen": "Example figures only: made-up rates and costs for teaching, not our company's prices or any utility's actual rate.\n12 x 365 = 4,380 h\n112 x 4,380 / 1,000 = 490.56 kWh\n490.56 x $0.12 (example rate) = about $58.87 a year",
+   "says": "Now a worked example, with example figures only. One stockroom troffer drawing a hundred twelve watts, on twelve hours a day, every day. Twelve times three sixty-five is forty-three eighty hours. A hundred twelve times forty-three eighty, divided by a thousand, is about four hundred ninety kilowatt-hours a year. At an example rate of twelve cents, that's about fifty-nine dollars a year to run that one fixture.",
+   "seconds": 27
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera with a sample utility bill (generic, no utility name).",
+   "on_screen": "Real bills add demand charges, time-of-use rates, taxes and fees. Your number is an honest estimate.",
+   "says": "Real bills are more complicated. Demand charges, time-of-use rates, taxes and fees. Controls change the hours, and less heat from LED can change cooling costs. So your number is a good, honest estimate for a conversation. Real numbers come from the customer's bill and our sales team. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ]
+}

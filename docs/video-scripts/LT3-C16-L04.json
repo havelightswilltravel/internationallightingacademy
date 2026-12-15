@@ -1,0 +1,67 @@
+{
+ "vid": "LT3-C16-L04",
+ "title": "Explaining Savings Simply and Handing Off to Sales",
+ "course": "LT3-C16",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 160,
+ "production_notes": "Danny Smith presents; Dillon Jackson plays the technician; the site manager is an unnamed extra (no store name or branding). Location: a store back office and the service truck. Two takes of the manager conversation: one where she agrees to a sales contact, one where she declines. The service-order software screen is a mock-up with made-up names and dates (show the manager's name field filled with a placeholder such as 'Manager name'). Keep the 'Example figures only' banner on screen whenever a dollar figure or rate is said. The tech does not flag the work order for sales on screen; the note is left for the supervisor to flag. Lesson file: curriculum/levels/LT3/courses/LT3-C16/lessons/04-explaining-savings-simply-and-handing-off-to-sales.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Store back office. Medium shot of Danny.",
+   "on_screen": "Explaining Savings Simply and Handing Off to Sales",
+   "says": "Site managers are busy. They want a short, honest answer, not a lecture on kilowatt-hours. A good answer has three parts: what's different, what it means, and what happens next.",
+   "seconds": 12
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "The manager asks Dillon, 'Would LED save us anything?' Dillon answers; on-screen text tracks the three parts.",
+   "on_screen": "Example figures only: made-up rates and costs for teaching, not our company's prices or any utility's actual rate.\n1. What's different  2. What it means  3. What happens next",
+   "says": "Watch our tech. These old fixtures use about a hundred twelve watts each. The LED ones use about forty. Your lights run about twelve hours a day, so each fixture would use roughly two-thirds less electricity. At an example rate of twelve cents, that's around thirty-eight dollars a year per fixture, and your real rate may be different. I can't give you a price, but our sales rep can work out the real savings and any incentives. May I have them contact you?",
+   "seconds": 33
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera.",
+   "on_screen": "One fixture as the example. Their words. Mention maintenance. Be honest. Don't criticize. Listen.",
+   "says": "Use one fixture as the example, then mention the count. Use their words, like the lights over aisle four. Mention maintenance, not just energy. Be honest about what you don't know. Don't criticize past choices or another contractor. And listen. We're closing next year is useful for sales.",
+   "seconds": 19
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Graphic: customer questions on the left, the tech's response on the right.",
+   "on_screen": "Price, quote, payback, incentives, bigger upgrade, guarantee? Ask permission for a sales rep to contact them.",
+   "says": "You're the eyes on site. Sales builds the proposal. So hand off when the customer asks for a price, a quote or a payback period, asks about incentives, wants more than your work order, or wants a guarantee. Don't expand the work order on the spot.",
+   "seconds": 18
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Second take: the manager declines politely. Dillon thanks her.",
+   "on_screen": "Our rule: all old technology and no notes? Always ask if a sales rep may quote an upgrade.",
+   "says": "Our rule: if the site is all old technology and there are no notes in the service-order software, always ask the site manager if a sales rep may quote an upgrade. Utility incentives can lower the cost a lot. In this take, she says no. Our tech thanks her. No pressure.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "In the truck, Dillon types a note in the service-order software: date, directions for future service, the manager's name, sales follow-up in 3 to 6 months.",
+   "on_screen": "Declined? Note the date, directions for future service, the manager's name, and sales follow-up in 3 to 6 months. Your supervisor flags it for sales.",
+   "says": "Then he records it in the software: the date, directions for future service, the name of the manager who declined, and that sales should follow up in three to six months. You don't flag it for sales. Your supervisor reviews the note and flags the work order.",
+   "seconds": 19
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera, close-up.",
+   "on_screen": "Never: quote prices, real rates or incentive amounts; promise savings; pressure a no; leave a critical fixture out for \"the upgrade\"",
+   "says": "What you never do: quote a price, a real rate or an incentive amount. Promise savings, payback or no maintenance. Pressure a manager who said no. Or leave a critical fixture out because the upgrade will fix it. Discuss a plan with the site manager first. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "vid": "LT3-C16-L03",
+ "title": "Maintenance Savings: Longer Life and Fewer Service Calls",
+ "course": "LT3-C16",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 200,
+ "production_notes": "Danny Smith presents; Dillon Jackson plays the technician; the site manager is an unnamed extra. Location: a parking lot with several dark or pink-glowing metal halide poles (no business names), and a back office with generic invoices (no customer or company names, example amounts only). Keep the 'Example figures only' banner on screen in every scene with a dollar figure. The safety-check scene shows a pole repair set up correctly: lift with fall protection as the lift requires, cones and barricaded drop zone, hi-vis. Lesson file: curriculum/levels/LT3/courses/LT3-C16/lessons/03-maintenance-savings.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Parking lot at dusk, a pink-glowing metal halide pole behind Danny. Medium shot.",
+   "on_screen": "Maintenance Savings: Longer Life and Fewer Service Calls",
+   "says": "Every time an old fixture fails, someone pays for a service call: the trip, the lift, the labor, the parts. LED fixtures last much longer than the lamps and ballasts they replace, so the customer pays for far fewer calls. For parking lots and high ceilings, maintenance savings can matter as much as energy.",
+   "seconds": 22
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Table on screen over the pole.",
+   "on_screen": "Metal halide lamp: about 10,000 to 20,000 h\nT8 lamp: about 24,000 to 36,000 h\nLED fixture (L70): about 50,000 to 100,000 h or more",
+   "says": "Compare rated life. A metal halide lamp, about ten to twenty thousand hours. At forty-two hundred hours a year, that's a lamp every two to five years, plus ballasts and igniters. A T8 lamp, about twenty-four to thirty-six thousand. An LED fixture, about fifty to a hundred thousand hours or more.",
+   "seconds": 20
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Close-up on an LED head spec sheet with L70 circled.",
+   "on_screen": "L70 = hours until light output drops to 70%",
+   "says": "LED life is usually stated as L seventy: the hours until light output drops to seventy percent of where it started. LEDs can still fail early, often the driver, but far less often than the old lamps and ballasts. And old systems lose light before they fail. A dim, pink or cycling metal halide in a parking lot is a safety problem, not just a maintenance cost.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Back office: the manager pulls up last year's service invoices; Dillon explains each line item, figures appear on screen.",
+   "on_screen": "Example figures only: made-up rates and costs for teaching, not our company's prices or any utility's actual rate.\nTrip: $95 | Labor 1.5 h at $90 example rate: $135 | Lift: $100 | Lamp: $45 | Ballast: $120\nExample total: $495",
+   "says": "Here's what a service call really costs, with example figures only. Our tech walks the manager through it. A trip charge, say ninety-five dollars. Labor, an hour and a half at an example rate of ninety, a hundred thirty-five. The lift, a hundred. The lamp, forty-five. A ballast, a hundred twenty. That's an example total of four hundred ninety-five dollars for one pole repair.",
+   "seconds": 26
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Dillon multiplies on a notepad; the manager nods.",
+   "on_screen": "Example figures only: made-up rates and costs for teaching, not our company's prices or any utility's actual rate.\n20 poles, 6 repairs a year x $495 = about $2,970 a year",
+   "says": "Now say a site with twenty old poles averages six repairs a year. Six times four ninety-five is about twenty-nine seventy a year in maintenance, as an example. After an LED upgrade, the site might expect very few repair calls in the early years. Add that to the energy savings, and the manager says it: so the energy is only half of it.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Quick cuts: lamp recycling boxes, a lift in an aisle, a dark entrance, a cluttered lamp shelf.",
+   "on_screen": "Fewer lamps to recycle | Less disruption | Fewer emergency calls | Simpler stock",
+   "says": "Other savings to mention. Fewer lamps to recycle, since old lamps contain mercury and must all be recycled. Less disruption, with fewer lifts in the lot or aisles. Fewer emergency calls for critical areas that can't wait. And simpler stock, with fewer lamp and ballast types.",
+   "seconds": 18
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera.",
+   "on_screen": "We don't recommend group relamping. Aging systems: retrofit or fixture replacement.\nNever promise \"no maintenance.\"",
+   "says": "Our company doesn't recommend group relamping, replacing all the lamps at once on a schedule. That's been replaced by LED retrofits and fixture replacement, which is what we recommend for aging systems. And be honest. Never promise no maintenance. Drivers fail, surges happen, sensors wear out, fixtures need cleaning. Say far fewer service calls, not never again.",
+   "seconds": 23
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "A pole repair set up correctly: lift, cones, barricaded drop zone, hi-vis. Danny voice-over.",
+   "on_screen": "Fewer calls = fewer exposures: traffic, height, the lift",
+   "says": "One more thing. Every call on an old pole means a lift in a parking lot, traffic exposure and work at height. So fewer calls also mean fewer exposures for our crews and the customer's people. Now read the lesson and take the quiz.",
+   "seconds": 18
+  }
+ ]
+}

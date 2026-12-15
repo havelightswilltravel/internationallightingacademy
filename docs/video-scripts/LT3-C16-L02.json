@@ -1,0 +1,75 @@
+{
+ "vid": "LT3-C16-L02",
+ "title": "Old Versus New: Working Out the Energy Savings",
+ "course": "LT3-C16",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Danny Smith presents; Dillon Jackson works the whiteboard. Location: a parking lot at dusk (split screen of an old 400 W metal halide pole and the same pole with an LED head; no business names visible) and the shop whiteboard. Labels of both fixtures read from photos or from the ground with binoculars or a lift under proper setup; no energized work shown. Keep the 'Example figures only' banner on screen in every scene with a dollar figure or rate. Lesson file: curriculum/levels/LT3/courses/LT3-C16/lessons/02-old-versus-new-working-out-energy-savings.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Split screen at dusk: an old metal halide pole on the left, the same pole with an LED head on the right. Danny in the foreground.",
+   "on_screen": "Old Versus New: Working Out the Energy Savings",
+   "says": "Energy savings come from the difference in watts between the old fixture and the new one, over the hours they run. Same formula as last lesson, with one extra step. Work it per fixture, then multiply by the number of fixtures.",
+   "seconds": 16
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Whiteboard with the formula written by Dillon.",
+   "on_screen": "kWh saved per year = (old watts - new watts) x hours / 1,000\nDollars saved = kWh saved x rate",
+   "says": "Kilowatt-hours saved per year equals old watts minus new watts, times annual hours, divided by a thousand. Dollars saved equals kilowatt-hours saved times the rate. And remember: example rates only. Never a real rate from memory.",
+   "seconds": 14
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Dillon works Example 1 on the whiteboard; numbers appear on screen.",
+   "on_screen": "Example figures only: made-up rates and costs for teaching, not our company's prices or any utility's actual rate.\n112 - 40 = 72 W\n72 x 4,380 / 1,000 = 315.36 kWh\n315.36 x $0.12 = about $37.84\nx 100 fixtures = about $3,784 a year",
+   "says": "Example one, stockroom troffers. Old troffer, a hundred twelve input watts. New LED, forty. Twelve hours a day, every day, so forty-three eighty hours. Example rate, twelve cents. That's seventy-two watts saved. Seventy-two times forty-three eighty, over a thousand, is about three hundred fifteen kilowatt-hours a fixture. Times twelve cents, about thirty-eight dollars. A hundred fixtures, about three thousand seven hundred eighty-four dollars a year, as an example.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Dillon works Example 2 for the pole lights.",
+   "on_screen": "Example figures only: made-up rates and costs for teaching, not our company's prices or any utility's actual rate.\n458 - 150 = 308 W\n308 x 4,200 / 1,000 = 1,293.6 kWh\n1,293.6 x $0.12 = about $155.23\nx 20 heads = about $3,105 a year",
+   "says": "Example two, the parking lot. Old four-hundred-watt metal halide, about four fifty-eight input watts with its ballast. New LED head, a hundred fifty. Dusk to dawn, about forty-two hundred hours. Same example rate, twenty poles. That's three hundred eight watts saved. Times forty-two hundred, over a thousand, about thirteen hundred kilowatt-hours a head. About a hundred fifty-five dollars each. Twenty heads, about thirty-one hundred dollars a year.",
+   "seconds": 27
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera beside the split-screen pole.",
+   "on_screen": "Biggest savings: old, high-wattage fixtures running the most hours",
+   "says": "Notice the pole saves about four times more per fixture: more watts saved and long hours. The biggest savings are usually where old, high-wattage fixtures run the most: parking lots, twenty-four seven areas, high bays.",
+   "seconds": 14
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Graphic of mistakes, each with a red X and the fix.",
+   "on_screen": "Lamp watts | 8,760 for everything | counting dead fixtures | ignoring controls | wrong divisor | real rates from memory",
+   "says": "Watch for the common mistakes. Using lamp watts for the old fixture leaves out the ballast. Using eighty-seven sixty hours for everything overstates savings, so ask. A dead fixture uses nothing today, so count only working ones and say so. Note dimming and controls. Divide by a thousand, not a hundred or ten thousand. And never state a real rate from memory.",
+   "seconds": 25
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Dillon on a service call at an old-technology site: photographing a label, asking the manager about hours, counting fixtures by area on a notepad.",
+   "on_screen": "Gather the facts: types, counts by area, input watts with label photos, hours and controls, mounting height, failure history",
+   "says": "Your most useful contribution is often the facts, more than the math. Fixture type, count and location by area. Input watts from the labels, with photos. Operating hours and how the lights are controlled. Mounting height and anything unusual, like high ceilings or damp locations. And which fixtures fail most, from the service history.",
+   "seconds": 22
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Dillon in the truck entering the facts in the service-order software on a tablet.",
+   "on_screen": "Record it in the service-order software for sales",
+   "says": "Record those facts in the service-order software. A sales rep with good field facts can build an accurate quote, including any utility incentives. On your next old-technology call, plan two extra minutes before you climb down and pack up: one label photo per fixture type, the hours, and a count by area. Now read the lesson and take the quiz.",
+   "seconds": 24
+  }
+ ]
+}
