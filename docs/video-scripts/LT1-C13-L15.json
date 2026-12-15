@@ -1,0 +1,91 @@
+{
+ "vid": "LT1-C13-L15",
+ "title": "The 15 Most Common Work Order Mistakes",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 200,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Office desk, computer showing the BuildOps web view of a training property. Chris seated, medium shot.",
+   "on_screen": "The 15 Most Common Work Order Mistakes",
+   "says": "These are the mistakes our supervisors find most often when they review work orders. Most of them are on the scoring checklist for your practice work orders, and the parts mistakes are critical: one of them fails the work order. Let's spot them on real-looking training work orders.",
+   "seconds": 19
+  },
+  {
+   "scene": 2,
+   "speaker": "Chris Munford",
+   "background": "Screen: Assets Worked On with the whole 'Pole Light' type checked; every pole highlighted.",
+   "on_screen": "Mistake: whole asset type checked",
+   "says": "First one. The whole Pole Light type is checked. That puts this visit on every pole on the property and ruins the history for all of them. Expand the type and check only the specific pole.",
+   "seconds": 14
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Screen: Inventory Items line showing fixture wire, quantity 1, unit Feet; then a catch-all line still reading the default description.",
+   "on_screen": "Mistake: 25 ft of wire logged as 1 | Catch-all with no description",
+   "says": "Here, twenty-five feet of wire logged as one. The customer's billed for one foot and the truck never gets restocked. Enter the quantity in the unit shown. And this catch-all line still has its default description. Nobody knows what was used. Clear it and type the full specs.",
+   "seconds": 19
+  },
+  {
+   "scene": 4,
+   "speaker": "Chris Munford",
+   "background": "Screen: the same photocell in Inventory Items and on a field order; then a cropped receipt photo with the totals cut off.",
+   "on_screen": "Mistake: double-logged part | Cropped receipt",
+   "says": "This photocell is in Inventory Items and on the field order. That bills the customer twice. Truck parts go in Inventory Items, bought parts on a field order, never both. And this receipt photo is cropped, totals missing, so the office can't match the cost. Photograph the whole receipt.",
+   "seconds": 20
+  },
+  {
+   "scene": 5,
+   "speaker": "Chris Munford",
+   "background": "Screen: Inventory Items showing No Inventory Item Used, while the summary says lamps were replaced.",
+   "on_screen": "Mistake: \"No\" button tapped when parts were used",
+   "says": "No Inventory Item Used, but the summary says two lamps were replaced. Somebody tapped No to make a red triangle go away. Those parts are never billed or restocked, and it's a false record. No buttons only when they're true. And matching the wrong part, wrong wattage, base, voltage, CCT or ballast type, is just as critical.",
+   "seconds": 23
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "Screen: a visit summary that includes an internal-style comment about the customer; then a Recommendations section left empty while the summary says more fixtures need work.",
+   "on_screen": "Mistake: internal comment in the summary | Repair only in the summary",
+   "says": "This summary has an internal comment in it. The customer reads that. Office-only information goes in the internal notes. And this one says six more poles need heads, but there's no recommendation and no flag. So it's never quoted.",
+   "seconds": 16
+  },
+  {
+   "scene": 7,
+   "speaker": "Chris Munford",
+   "background": "Screen: report timeline showing the signature time earlier than the last after photo; then a Finish answer of Yes on a visit whose work was not done.",
+   "on_screen": "Mistake: signature before the report was done | Wrong Finish answer",
+   "says": "Look at the times. The signature came before the last photo. The signed record is missing work. When a signature is required, it's always last. And this visit was answered Yes, completed, but the work isn't done and no return was flagged. Answer for this visit, and flag what's needed.",
+   "seconds": 20
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Screen: Travel tap missing with no note; clock still running two hours after the last photo. Then Chris to camera.",
+   "on_screen": "Mistake: missed tap with no note | Clock left running",
+   "says": "A missed Travel tap with no note, and a clock left running after the tech left the site. Wrong times on the bill and the job cost. Explain any missed tap in the internal notes, and Finish before you drive away. Our supervisors also catch working past the NTE, which we can never bill later, and leaving with a critical fixture out and no plan.",
+   "seconds": 26
+  },
+  {
+   "scene": 9,
+   "speaker": "Chris Munford",
+   "background": "On-screen ten-line checklist builds beside Chris.",
+   "on_screen": "Pre-finish check: tasks | assets | photos | parts | field order | no double-logging | summary + notes | recommendations | visit clock | signature, then Finish",
+   "says": "So run this two-minute check before every signature. Tasks noted and complete. Only the specific assets. Before, after and label photos. Visit dropdown reviewed, every part right. Field order complete or No Items Purchased. Nothing logged twice. Summary and internal notes. Recommendations and product notes. Travel and Work times make sense. Your hours go in our time app, not BuildOps timesheets. Then the signature when required, then Finish.",
+   "seconds": 27
+  },
+  {
+   "scene": 10,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, close-up; a de-energized fixture with a ballast on the desk.",
+   "on_screen": "Wrong part? Don't install it. Stop and call your supervisor.",
+   "says": "And remember, a wrong part isn't only a billing mistake. Wrong input voltage, a Type B tube with a live ballast, a driver with the wrong output, can overheat and create a fire or shock hazard. If it doesn't match, don't install it. Call your supervisor. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ],
+ "production_notes": "Spot-the-mistake desk video using the BuildOps web view on a training property with training data only; no real customers, addresses or names. Each mistake is staged on a training work order beforehand. The desk ballast prop is a removed, de-energized part. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/15-the-15-most-common-mistakes.md."
+}

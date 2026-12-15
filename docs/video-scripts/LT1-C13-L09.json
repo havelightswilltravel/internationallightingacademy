@@ -1,0 +1,75 @@
+{
+ "vid": "LT1-C13-L09",
+ "title": "Running the Visit Clock: Travel, Work, Break and Pause",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 160,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Shop lot beside a service van, Chris holding a phone with the BuildOps visit open; the status bar is visible.",
+   "on_screen": "Running the Visit Clock",
+   "says": "Five buttons run the clock on every visit: Travel, Work, Break, Pause and Finish. The status bar at the top shows where you are and the elapsed time. Your taps become the customer's bill and the job's cost, and they show when we arrived and how long we stayed. So tap each one as it happens.",
+   "seconds": 22
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Screen recording with the status bar in view: in the shop lot, a clock-in prompt appears and is completed, then Travel is tapped. Cut to Dillon pulling out of the lot.",
+   "on_screen": "Travel = when you leave for the site",
+   "says": "Travel, when I leave for the site. If the app asks me to clock in first, I do that, then tap Travel. And I tap it before I pull out, never while I'm driving.",
+   "seconds": 14
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: arrival at a training site; Work is tapped. Before that tap, Inventory Items shows locked; after it, it opens.",
+   "on_screen": "Work = when you arrive. Nothing logs until the visit is active.",
+   "says": "Work, when you arrive on site. Watch Inventory Items. Before Work, it's locked. After, it opens. You can't log parts, photos or time until the visit is active: Travel, then Work.",
+   "seconds": 12
+  },
+  {
+   "scene": 4,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Break tapped, timer keeps running; later Pause tapped, timer stops; Work tapped to resume.",
+   "on_screen": "Break = paid, clock runs. Pause = unpaid, clock stops. Ask your supervisor for our setting.",
+   "says": "Break is a paid break. The visit clock keeps running, so that time counts on the visit and the customer's bill. Pause is unpaid. The clock stops, and you tap Work to resume. Ask your supervisor for our company's setting on which to use. Until you know, don't guess.",
+   "seconds": 20
+  },
+  {
+   "scene": 5,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, medium close-up.",
+   "on_screen": "Late taps | No taps | Clock left running",
+   "says": "Three ways this goes wrong. Late taps make your time look short and lock you out of the report. No taps at all leave parts, photos and time locked. And leaving the clock running after you leave the site bills the customer for time we didn't work. Record your time honestly, and if you make a mistake, say so in a note.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "Second clip, screen recording: an internal note typed on the visit: 'Forgot to tap Travel; left shop at 7:40 a.m.'",
+   "on_screen": "Missed a tap? Internal note. Never change other times.",
+   "says": "Forgot to tap Travel? It happens. Don't fix it by changing other times. Write a short internal note, like this one, so the office can correct it. Then record your actual hours in our time app as usual. Never try to make the times look better than they were.",
+   "seconds": 20
+  },
+  {
+   "scene": 7,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: the trainer opens the BuildOps Timesheets section and points at it, then switches to a generic separate time app (name blurred).",
+   "on_screen": "We do NOT sign or submit timesheets in BuildOps.",
+   "says": "You'll see a Timesheets section in BuildOps, where some companies sign and submit pay hours. Our company does not sign or submit timesheets or timecards in BuildOps. Your hours go in our separate time app, and your trainer shows you how. Keep tapping the visit statuses anyway. They record the visit for the customer and the office.",
+   "seconds": 23
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, shop lot.",
+   "on_screen": "Your hours and the visit clock should tell the same story.",
+   "says": "Your hours and the visit clock should tell the same story. If they won't match, explain it in the internal notes and tell your supervisor. And Finish comes only after every report section is done, and the signature when the job needs one. Now read the lesson and take the quiz.",
+   "seconds": 20
+  }
+ ],
+ "production_notes": "Screen recordings on a training customer and property; keep the status bar visible in every app shot. The separate time app is shown generically with its name and logo blurred. Dillon drives only in the shop lot at walking speed for the departure shot; no phone handling while the vehicle moves (tap Travel before pulling out). Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/09-running-the-clock.md."
+}

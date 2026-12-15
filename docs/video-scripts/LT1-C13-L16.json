@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C13-L16",
+ "title": "Sign-Off: 7 Practice Work Orders and the Scoring Checklist",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 480,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Office desk with the BuildOps web view of a training customer ('Training Center', made-up) and a clipboard with the scoring checklist. Chris seated, medium shot.",
+   "on_screen": "Sign-Off: 7 Practice Work Orders",
+   "says": "You've studied the app, the parts and the writing. Now you prove it. This is built from our BuildOps work order training. You'll complete seven practice work orders on your own, in the mobile app, as if each job were real. Your supervisor reviews and scores every one with this checklist, and makes the sign-off decision.",
+   "seconds": 22
+  },
+  {
+   "scene": 2,
+   "speaker": "Chris Munford",
+   "background": "Screen: the training property with assets P1 to P8, troffers and a sign; seven dispatched jobs listed.",
+   "on_screen": "Training customer and property. Read the Visit Description and Notes from the Office: they're part of the test.",
+   "says": "The office sets up a training customer and property, with a few assets: pole lights P1 to P8, troffers and a sign, and one job per scenario, dispatched to you. The scenario facts are in the Visit Description and the Notes from the Office, so reading the work order before you roll is part of the test. You tap the statuses, take the photos on training fixtures, log the parts, write the summary and notes, get the signature from whoever plays the site manager when the scenario needs one, and finish. Ask your supervisor how quickly they're reviewed. Real work orders you complete on your own can be scored the same way.",
+   "seconds": 45
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, holding the clipboard.",
+   "on_screen": "Pass = all Critical items correct + no more than 2 Standard misses. Sign-off = 6 of 7 pass.",
+   "says": "Here's how it's scored. A work order passes when every critical item is correct and there are no more than two standard misses. Sign-off is six of seven passing. The parts section must be correct on every work order. And any critical miss means retraining before your next work order. Try each one on your own first, then compare your work with the key in the lesson.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Chris Munford",
+   "background": "On-screen checklist with Critical items in bold, over the clipboard.",
+   "on_screen": "Critical: every part logged | right item | right quantity and unit | no double-logging | field order complete | signature handled correctly | Finish answer and flag",
+   "says": "The critical items. Every part used is logged. The right item, with specs that match, and the catch-all only when the item isn't in the list, with a full description. Quantity and unit correct. Truck parts in Inventory Items, bought parts on a field order, never both. If you used a field order, it needs the vendor, Ship To, PO type, the full receipt photo, line items and Fulfilled status. The signature handled correctly. And the right Finish answer, with the right flag and a clear note.",
+   "seconds": 35
+  },
+  {
+   "scene": 5,
+   "speaker": "Chris Munford",
+   "background": "Same checklist, Standard items highlighted.",
+   "on_screen": "Standard: timestamps | tasks | forms | specific assets | photos | summary | internal notes",
+   "says": "The standard items. Travel and Work timestamps that make sense. Tasks completed with notes. Forms, or No Forms Used. The specific assets. Before and after photos, with the new label. A professional found, did, result summary. And internal notes, including product, upgrade, sales-opportunity and critical-fixture notes when they apply.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera; a short written hazard plan on a notepad beside the clipboard.",
+   "on_screen": "Before each work order: 1-2 lines on hazards and controls, starting with lockout.",
+   "says": "Each practice work order is also a planning exercise. Before you start, write one or two lines on the hazards the real job would have, ladder or lift work, shock, parking lot traffic, working alone after hours, and the controls you'd use, starting with lockout and working down to PPE. Your supervisor may ask you about it.",
+   "seconds": 23
+  },
+  {
+   "scene": 7,
+   "speaker": "Chris Munford",
+   "background": "Montage of training jobs with on-screen WO labels: pole lamps; troffer ballasts; supply-house photocell.",
+   "on_screen": "WO 1: pole lamps | WO 2: troffer ballasts | WO 3: supply-house run\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "The seven scenarios. One: poles P4 and P7 out, two matching lamps from the truck. Select P4 and P7 only, never the whole pole type. Two: three flickering troffers, three ballasts, six lamps, twelve feet of wire and six connectors, with every unit right, and the removed ballasts recorded for recycling. And read the office note: this manager declined an upgrade and wants fluorescent kept. Without that note, our repair-or-replace guide would point to Type B tubes and an upgrade conversation. Three: a photocell for a line voltage the truck doesn't carry, measured by a qualified person. Field order before checkout, full receipt, two line items, Fulfilled, and nothing in Inventory Items unless it came off the truck. Common fails: the whole pole type on one, wire logged as one or connectors left off on two, and the photocell logged in Inventory Items too on three.",
+   "seconds": 58
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Montage continues: wall pack with five burned housings nearby; a timeclock; a maintenance task list; an after-hours channel-letter sign.",
+   "on_screen": "WO 4: quote + sales note | WO 5: no parts | WO 6: maintenance tasks | WO 7: catch-all + no signature",
+   "says": "Four: one wall pack replaced, five more burned, and the manager wants an exterior upgrade quote. Five: a timeclock reset with no parts, both No buttons true, before and after photos of the settings. Six: a maintenance visit with four tasks, each with a note, and two pre-loaded lamps added through the briefcase, not entered twice. Seven: an after-hours sign repair with a part not in the list, and a signature that's required but can't be obtained. The keys: on four, Yes, Finish with note, Quotes Needed, with the upgrade request in a clear note. You don't flag it for sales. On five, the summary states the old and new on and off times. On seven, the catch-all with a full description, like LED sign power supply, twelve volt, sixty watt, one-twenty input, then No Customer Signature with the reason in the internal notes. If the work order had said no signature was needed, finishing without one would be correct. Common fails: answering No on four, skipping photos on five because nothing was replaced, Complete All with no notes on six, and a catch-all left with its default description on seven.",
+   "seconds": 76
+  },
+  {
+   "scene": 9,
+   "speaker": "Chris Munford",
+   "background": "Screen: the web view of a completed WO 4 from a trainee. Chris scrolls with a pen on the clipboard.",
+   "on_screen": "Scoring WO 4: timestamps, tasks, assets, photos",
+   "says": "Let's score one. Work order four. I keep the Visit Description open beside it, because I check each line against the scenario. Travel and Work: left the shop, arrived twenty minutes later. Makes sense. No tasks on this visit. Asset: the one wall pack, the specific one. Before photos show the dark fixture and the label, after photos show it lit with the new label. Good.",
+   "seconds": 26
+  },
+  {
+   "scene": 10,
+   "speaker": "Chris Munford",
+   "background": "Screen: Inventory Items line for the wall pack fixture, Each, 1; Purchase Orders shows No Items Purchased; Recommendations lists five fixtures with photos.",
+   "on_screen": "Parts: correct. Recommendation: 5 fixtures with photos and labels.",
+   "says": "Parts. One wall pack fixture from the truck, the right item, quantity one, Each. No Items Purchased, which is true. The recommendation lists the five burned fixtures with photos and label details. That's what the office needs to quote.",
+   "seconds": 16
+  },
+  {
+   "scene": 11,
+   "speaker": "Chris Munford",
+   "background": "Screen: Finish answer shown as Yes, Finish with note, Quotes Needed; internal note reads 'Site manager (name) asked on (date) for an exterior LED upgrade quote.'",
+   "on_screen": "Yes -> Finish with note -> Quotes Needed. Sales note in internal notes. Supervisor flags for sales.",
+   "says": "Finish: Yes, because the assigned wall pack was done. Finish with note, Quotes Needed. Correct. The internal note says the site manager asked on this date for an exterior upgrade quote. That's the sales opportunity, written clearly. The trainee did not flag it for sales. I read the note, and I flag the work order for sales. That's our rule.",
+   "seconds": 24
+  },
+  {
+   "scene": 12,
+   "speaker": "Chris Munford",
+   "background": "Screen: the visit summary, which mentions the five fixtures but reads 'see recommendation' for them; the signature section shows signature collected after the last photo. Chris marks the clipboard.",
+   "on_screen": "Standard miss: summary missing the wall pack location. Pass.",
+   "says": "The signature came after every other section. Good. The summary says found, did, result, and see recommendation for the five fixtures. But it doesn't say which wall of the building. That's one standard miss. The internal notes are used right, with the upgrade request and the manager's name. All critical items correct, one standard miss. This work order passes.",
+   "seconds": 24
+  },
+  {
+   "scene": 13,
+   "speaker": "Chris Munford",
+   "background": "Screen: a different trainee's WO 2 with the wire logged as 1 instead of 12 Feet. Chris marks a critical miss, then sits with the trainee (back of head only) re-doing the line at a training phone.",
+   "on_screen": "Critical miss = fail + retraining before the next work order",
+   "says": "Now a fail. Work order two, wire logged as one instead of twelve feet. That's a critical item, quantity and unit, so it fails. Before this trainee starts work order three, we sit down together, go back through units of measure, and they fix the line themselves. Then they move on. Retraining isn't a punishment. It's how we make sure that miss never reaches a real customer's bill.",
+   "seconds": 27
+  },
+  {
+   "scene": 14,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, close-up.",
+   "on_screen": "Six of seven is the start, not the finish.",
+   "says": "Passing six of seven is the start, not the finish. Your supervisor keeps spot-checking your real work orders with the same checklist, because every work order you complete is how our company keeps its customers. Now read the lesson, work through the seven practice work orders, and take the quiz.",
+   "seconds": 20
+  }
+ ],
+ "production_notes": "Screen recording of the BuildOps web view on a training customer and property with made-up names only ('Training Center'), plus a short montage of the scenarios filmed on training fixtures in the shop or classroom. Chris narrates as the scoring supervisor. The retraining clip shows the trainee from behind; no trainee names on screen. Scenario 3 mentions a voltage measured by a qualified person: do not film a live measurement; the qualified-persons line stays on screen for that scene. All parts shown are de-energized training parts. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/16-practice-work-orders-and-sign-off.md."
+}

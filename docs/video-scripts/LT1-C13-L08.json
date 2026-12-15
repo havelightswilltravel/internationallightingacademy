@@ -1,0 +1,99 @@
+{
+ "vid": "LT1-C13-L08",
+ "title": "Reading the Work Order Before You Roll",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 240,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Shop, beside a service van with the doors open. Chris holding a phone, medium shot.",
+   "on_screen": "Reading the Work Order Before You Roll",
+   "says": "Before you tap Travel, open the visit and scroll the whole thing, top to bottom. Every time. Five minutes of reading in the shop saves a second trip, a blown NTE, or a locked gate. The office usually contacts you the day before so you can review it and ask questions. Use that time.",
+   "seconds": 22
+  },
+  {
+   "scene": 2,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: My Visits with a gray card labeled Scheduled from a training property; the card is tapped open.",
+   "on_screen": "Gray card + Scheduled = nothing done yet",
+   "says": "On My Visits, each card shows the job type, job number and visit number, the customer and address, the visit description, and the start time and estimated duration. A gray card labeled Scheduled means nothing has been done on it yet. Tap it to open it.",
+   "seconds": 18
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: slow scroll, pausing on the header icons, the teardrop address pin, and the property contact field.",
+   "on_screen": "Header icons | Address pin | Property contact",
+   "says": "Up top, the half-circle icon shows budgeted versus actual hours, and the flag icon alerts dispatch. Tap the teardrop pin for directions. The property contact tells you who to check in with. If it's blank, call the office.",
+   "seconds": 15
+  },
+  {
+   "scene": 4,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Property Instructions expanded, showing a placeholder gate code, entrance and panel location.",
+   "on_screen": "Property Instructions: read BEFORE you arrive",
+   "says": "Property Instructions are where gate codes, the right entrance, where the panel or lift is, and badge and escort rules live. Always read these before you arrive, not in the parking lot.",
+   "seconds": 13
+  },
+  {
+   "scene": 5,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: View Past Jobs and Smart Recap opened, showing a prior visit with lamp specs and a product note.",
+   "on_screen": "Past jobs = your parts list",
+   "says": "View Past Jobs and Smart Recap show the work history at this property. What lamp, driver or fixture was installed last time, with specs. Notes like, use four thousand K Type B tubes in this building. Repeat failures, and access problems the last tech hit. If the history doesn't say which product to use, plan to ask the site manager and leave a note for future service.",
+   "seconds": 27
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Details with Customer PO, customer WO number and an NTE field showing an example amount; then Job Issue Description next to the Visit Description.",
+   "on_screen": "Example figures only: NTE $500. NTE = Not To Exceed.",
+   "says": "In Details you'll find the customer PO, their work order number, and the NTE, which means not to exceed. That's the dollar limit for this work. Example figures only: the NTE is five hundred dollars, and you find a pole head that also needs replacing. You don't do it and hope. Call from the site for an increase, and if it's not approved, flag NTE Exceeded.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Job Issue reads 'Parking lot lights out, multiple poles'; Visit 1 reads 'Diagnose and replace lamps where possible'. Then Notes from the Office with an attached cut sheet.",
+   "on_screen": "Job Issue = the whole problem. Visit Description = what YOU own on this visit.",
+   "says": "Don't mix up these two. The Job Issue is the overall problem. The Visit Description is what you're responsible for on this visit. A job can have several visits. If visit one says diagnose and replace lamps, and you did, you completed this visit's work. Then check Notes from the Office for extra instructions and attachments like cut sheets and fixture schedules.",
+   "seconds": 25
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Chris at the open van doors, gesturing to shelves of lamps, tubes and photocells.",
+   "on_screen": "Parts | Tools and equipment | Manpower | Access",
+   "says": "Plan the whole job, including the worst case. For a pole head that's out, bring the lamp and a photocell. For a flickering troffer, bring tubes, plus whatever our repair-or-replace guide says to install if the driver or ballast has failed. Think about manpower: ladder footing, an escort, a heavy fixture. And access: the gate code, the badge, the hours you may work, and where to park.",
+   "seconds": 27
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Shop, at the van. Dillon loads matching lamps from the past job, a spare photocell, picks the right ladder, and writes the gate code on his pre-task plan.",
+   "on_screen": "Plan the worst case: parts, tools, equipment, people, access, hazards, paperwork",
+   "says": "Now I use what I read. The lamps that match the past job. A spare photocell, because if the lamp isn't the problem, that's next. A ladder tall enough for these heads. Meter, lockout kit, flashlight. Is this a two-person job? Gate code written down. And who has to sign. Does it need a lift, and am I trained on it? If anything's missing, I tell my supervisor now, not from the site.",
+   "seconds": 29
+  },
+  {
+   "scene": 10,
+   "speaker": "Chris Munford",
+   "background": "Chris at the van with a pre-task plan sheet, close-up of the hierarchy written out.",
+   "on_screen": "Eliminate (lock out) -> Engineering (barricades) -> Administrative (close aisle) -> PPE",
+   "says": "Plan the hazards before you roll too. Relamping over a busy store aisle? Falls, shock, falling parts, people underneath. Start at the top: lock out the circuit to eliminate the shock hazard. Barricades or cones around the ladder. Ask the manager to close the aisle or work before opening. Then PPE. Write it down.",
+   "seconds": 22
+  },
+  {
+   "scene": 11,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, shop.",
+   "on_screen": "Something doesn't add up? Call before you roll.",
+   "says": "Wrong address or customer? Call the office before you roll. Visit unclear? Ask dispatch what you own. Missing parts? Tell your supervisor now, not from the site. Now read the lesson and take the quiz.",
+   "seconds": 14
+  }
+ ],
+ "production_notes": "Screen recordings on a training customer and property with made-up names; placeholder gate code and contact; NTE shown only as the labeled example. Dillon demonstrates truck loading in the shop. No customer logos anywhere. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/08-reading-the-work-order-before-you-roll.md."
+}

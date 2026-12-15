@@ -23,7 +23,7 @@ status bar at the top of the visit shows your current status and the elapsed tim
 | **Work** | When you arrive on site. **You cannot log parts, photos or time until the visit is active (Travel, then Work).** |
 | **Break** | A paid break. The visit clock keeps running, so the time counts on the visit and the customer's bill. |
 | **Pause** | An unpaid break. The visit clock stops. Tap Work to resume. |
-| **Finish** | Only after every Report section is complete and the signature is collected (see the finishing and flags lesson). |
+| **Finish** | Only after every Report section is complete and the signature, when the job requires one, is collected (see the finishing and flags lesson). |
 
 > **Our rule:** Ask your supervisor for our company's setting on when to use **Break** and when to
 > use **Pause**. Until you know, do not guess: the choice affects the customer's bill and how the
@@ -68,6 +68,6 @@ Receipts such as parking go where your trainer shows you in our time and expense
 
 - Travel when you leave, Work when you arrive: nothing can be logged until the visit is active.
 - Break is paid and the clock keeps running; Pause is unpaid and stops it. Ask your supervisor for our policy.
-- Finish only after every Report section and the signature are done.
+- Finish only after every Report section is done and, when the job requires one, the signature is collected.
 - Missed a tap? Explain it in an internal note; never adjust other times to hide it.
 - We do not sign or submit timesheets in BuildOps: record your hours in our separate time app.

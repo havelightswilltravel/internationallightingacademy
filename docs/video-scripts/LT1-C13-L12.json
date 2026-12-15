@@ -1,0 +1,107 @@
+{
+ "vid": "LT1-C13-L12",
+ "title": "Parts Deep Dive, Part 2: Logging Parts in Inventory Items and Field Orders",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 320,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Shop, beside a service van with stocked shelves. Chris holding a phone, medium shot.",
+   "on_screen": "Logging Parts: Inventory Items and Field Orders",
+   "says": "You picked the right part. Now you log it, and the first question for every part is where it came from. That decides where it goes in the app. Get this wrong and the customer is billed twice, or the cost disappears. Let's walk through truck parts, then a supply-house run.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Chris Munford",
+   "background": "On-screen four-row table over a shot of the van shelves, a supply-house bag, a customer's spare-parts shelf and a maintenance task with a briefcase icon.",
+   "on_screen": "Truck = Inventory Items | Bought = Field Order | Customer's stock = note only | Pre-loaded = Add Items to Visit Report",
+   "says": "Parts from your truck go in Inventory Items. It's called inventory even if tracking is off. It just means parts from your vehicle. Parts bought at a supply house for this job go on a field order under Purchase Orders. Parts already on site, the customer's own stock, aren't logged as items. Note them in the summary or internal notes. No Inventory Item Used is correct only when you used nothing from your truck. Parts pre-loaded on a maintenance task go in through the briefcase icon, with Add Items to Visit Report. Don't enter those again.",
+   "seconds": 38
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, close-up.",
+   "on_screen": "Never double-log.",
+   "says": "Our rule: never double-log. Bought parts go on the field order, not in Inventory Items. Truck parts go in Inventory Items, not on a field order. Logging a part in both places bills the customer twice. It's one of the critical items on your sign-off.",
+   "seconds": 18
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Screen recording, active visit on a training property: Inventory Items opened, Warehouse set to the truck, + Add Inventory Item tapped, Search Items used, then the filter icon sorting A to Z.",
+   "on_screen": "Active visit -> Inventory Items -> Warehouse (your truck) -> + Add Inventory Item",
+   "says": "The visit has to be active, Travel then Work. I scroll to the Report and tap Inventory Items. If tracking is on, I pick my warehouse up top, which is my truck. Then Add Inventory Item. I search part of the name, or use the filter icon to sort A to Z or pick a category. Blue category headers group the items. The blue numbers show what the system thinks is on my truck. If that's wrong, I tell the office.",
+   "seconds": 32
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Screen recording: an LED corn lamp item opened; Item Name locked, Description editable; Quantity Used entered as 2 with Unit of Measure Each; Add tapped. Insert of the old lamp label beside the phone.",
+   "on_screen": "Check the item against the old label. Quantity in the unit shown.",
+   "says": "I tap the item and check it against the old lamp's label. Item Name can't be changed. Description can. I check the warehouse, enter Quantity Used in the unit shown, here Each, so two lamps is two. Then Add. There's no separate save. Each item saves when you tap Add.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "On-screen units table: two corn lamps = 2 Each; 12 ft fixture wire = 12 Feet; six connectors = 6 Each; half a box of 100 connectors = 50 Each; four Type B tubes = 4 Each.",
+   "on_screen": "Enter the quantity in the unit shown. Small parts count.",
+   "says": "Units of measure are where good techs slip. About twelve feet of fixture wire, unit Feet, is twelve, not one. Six wire connectors is six, not left off because they're small. Half a box of a hundred connectors is fifty. Four Type B tubes in two fixtures is four, not two. Connectors, wire, tape, fittings and fuses cost money and get restocked. If you used it, log it.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Screen recording: Inventory Items with the Visit dropdown expanded; one line's quantity fixed with the pencil, one wrong line removed.",
+   "on_screen": "Expand the Visit dropdown. Check every line before you finish.",
+   "says": "Before I finish, I expand the Visit dropdown and check every line. Right item, right quantity, right unit. This one should be twelve feet, not one, so I tap the pencil and fix it. This one I added by mistake, so I remove it. This is my last chance before it flows to billing.",
+   "seconds": 22
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Screen recording: the catch-all item selected, its description cleared, and 'LED corn lamp 150W E39 5000K 120-277V' typed in; quantity 1.",
+   "on_screen": "Not in the list? Catch-all item. Clear the description. Type the full specs.",
+   "says": "Part not in the list? Don't skip it, and don't pick something close. Pick our catch-all item. Ask your supervisor for its exact name in our list. Clear its description and type exactly what you used, with specs, like this. Then the quantity and unit. That way the cost still lands on the job, and the office knows what to restock. A catch-all line left with the default description fails the work order.",
+   "seconds": 29
+  },
+  {
+   "scene": 9,
+   "speaker": "Chris Munford",
+   "background": "Supply-house counter, generic store with all signage blurred. Chris beside the counter, phone in hand, standing near the entrance where there is signal.",
+   "on_screen": "Field orders need signal. Create it before you reach the counter.",
+   "says": "Now a supply-house run. Field orders need a connection, so create and save the field order before you walk up to the counter. That way you have the PO number ready.",
+   "seconds": 12
+  },
+  {
+   "scene": 10,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Purchase Orders, + Add Purchase Order, vendor searched (generic placeholder name), Ship To = Vendor Location, PO Type chosen, description typed, Save; the PO number appears in Draft.",
+   "on_screen": "Vendor | Ship To | PO Type | Description | Save = PO number in Draft",
+   "says": "In the active visit, open Purchase Orders and tap Add Purchase Order. Pick the vendor. Ship To is Vendor Location if you're picking it up, Job Site if it's delivered there, or Warehouse if it goes to the shop. Choose the PO Type, check the date, and describe what you're buying. Tap Save, and the PO number shows up at the top in Draft status.",
+   "seconds": 26
+  },
+  {
+   "scene": 11,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Add Receipt, vendor document number, Packing Slip photo of a whole receipt with totals visible (amounts blurred), then two line items added and saved; status changes to Fulfilled.",
+   "on_screen": "Whole receipt, totals included. Line items. Status = Fulfilled.",
+   "says": "After you pay, open the field order and tap Add Receipt. Add the vendor's document number, confirm the warehouse, and under Packing Slip photograph the whole receipt, including the totals, while it's still flat and readable. Then add each line item with quantity received and unit cost if you know it, save the receipt and save again. The status changes to Fulfilled. Ask your supervisor whether we need full line items or a receipt photo only. Until you know, do both. Bought nothing? No Items Purchased, then Skip. Standard POs the office creates are view-only on your phone.",
+   "seconds": 39
+  },
+  {
+   "scene": 12,
+   "speaker": "Chris Munford",
+   "background": "Back at the shop beside the van; Chris holds a paper stock sheet.",
+   "on_screen": "The stock sheet still goes to your supervisor.",
+   "says": "Logging parts in the app doesn't replace our truck stock process. Today the stock sheet goes to your supervisor at the end of each day, and the next tech on that vehicle usually restocks it. That may move into the app, so follow your supervisor's current instructions. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ],
+ "production_notes": "Two screen recordings on a training customer and property in BuildOps, Dillon at the phone with voice-over, plus short on-site clips. Supply-house footage in a generic store or our own shop staged as one, with all store names, vendor names, logos and receipt prices blurred; the vendor in the app is a placeholder. No real customer names. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/12-logging-parts-inventory-and-field-orders.md."
+}

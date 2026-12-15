@@ -1,0 +1,107 @@
+{
+ "vid": "LT1-C13-L13",
+ "title": "Visit Summary, Internal Notes and Recommendations",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 280,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Office desk. Chris seated with a phone and a computer showing a training work order. Medium shot.",
+   "on_screen": "Visit Summary, Internal Notes and Recommendations",
+   "says": "Every visit has two audiences. The customer reads the visit summary. It's on the signed report and the PDF. The office reads the internal notes, and the customer never sees them. Recommendations go to the office so they can quote. And the flag at Finish tells dispatch what happens next. Put something in the wrong place and it causes real problems.",
+   "seconds": 24
+  },
+  {
+   "scene": 2,
+   "speaker": "Chris Munford",
+   "background": "On-screen four-row table: Visit Summary = customer; Additional Notes = office only; Recommendations = office, to quote; Flag at Finish = dispatch.",
+   "on_screen": "Summary = customer | Internal notes = office | Recommendations = quote | Flag = dispatch",
+   "says": "An internal comment in the summary embarrasses our company in front of the customer. And a needed repair written only in the summary never gets quoted, because nobody turns it into a recommendation. Each thing has one right place.",
+   "seconds": 16
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Chris reads aloud from a printed sheet: 'Fixed lights.' Then holds up a second sheet with a full summary.",
+   "on_screen": "Weak: \"Fixed lights.\"",
+   "says": "Here's a summary I see too often. Fixed lights. What can the customer learn from that? Nothing. Which lights? How many? What failed? Is it done? The office can't bill it right, and the next tech has no idea what's installed.",
+   "seconds": 16
+  },
+  {
+   "scene": 4,
+   "speaker": "Chris Munford",
+   "background": "Close-up on the second sheet; key phrases highlight as Chris reads.",
+   "on_screen": "Found -> Did -> Result",
+   "says": "Now the strong one. Found three of eight parking lot pole heads out on the north row, poles four, five and seven. Poles four and seven had failed one-fifty watt LED corn lamps, replaced with one-fifty watt E39 five thousand K. Pole five photocell failed, replaced. All eight heads tested on with photocells covered. Work complete. That's found, did, result, with locations, specs and counts.",
+   "seconds": 26
+  },
+  {
+   "scene": 5,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera.",
+   "on_screen": "If more is needed: \"see recommendation.\" No slang. No blame. No guesses.",
+   "says": "If more work is needed, the result says, see recommendation. And write it so the customer would be glad to read it. No slang, no complaints about the site or other contractors, no guesses. Just facts.",
+   "seconds": 14
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Screen recording: Add Summary tapped, voice-to-text dictation, the AI cleanup icon tapped, then the circular undo arrow, then the cleaned text read and Save tapped.",
+   "on_screen": "Voice-to-text | AI cleanup | Undo arrow | Read it, then Save",
+   "says": "I tap Add Summary and start it when I arrive. Voice-to-text saves a lot of typing. This icon is the AI cleanup. It fixes spelling and grammar. The circular arrow undoes it. Whatever it gives me, I read it before I save, to make sure the facts didn't change. Then Save.",
+   "seconds": 20
+  },
+  {
+   "scene": 7,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Additional Notes opened, a note typed and Save Note tapped; on-screen list of what belongs there.",
+   "on_screen": "Internal notes: part condition | safety and access | customer comments | what to bring | NTE approvals | check-in failures | no-signature or no-photo reasons",
+   "says": "Internal notes are for the office. Part condition and what you think caused it. Safety concerns and access problems. Customer comments the office should know. What to bring next time. NTE increase requests, with the approver's name and whether they emailed. Check-in system failures. And why there's no signature or no photos. They're still company records, so keep them professional.",
+   "seconds": 24
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Hallway in a training building with a mix of LED and fluorescent troffers; a technician talks with a site manager, then types a note.",
+   "on_screen": "No product note in the history? Ask the site manager. Write one for future service.",
+   "says": "If the history doesn't say which product to use, like a building with a mix of LED and fluorescent, ask the site manager and put a note in the app for future service. For example: per site manager, twelve two, use four thousand K Type B tubes in all four-foot troffers in this building going forward. Now the next tech doesn't have to ask.",
+   "seconds": 26
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Second clip: an all-fluorescent training site. Dillon asks the site manager about an upgrade quote; the manager declines; Dillon types the internal note on screen.",
+   "on_screen": "Declined: date | directions for future service | manager's name | sales follow-up 3-6 months",
+   "says": "This site is all old technology with no notes, so I ask the site manager whether a sales rep may give them an upgrade quote. Incentives can lower the cost a lot. They decline. So my note gets the date, the manager's name, directions for future service, keep relamping in kind until further notice, and a clear line: sales opportunity, follow up in three to six months. If they'd said yes, I'd add a recommendation with fixture types, counts and photos, and note they want a quote.",
+   "seconds": 35
+  },
+  {
+   "scene": 10,
+   "speaker": "Chris Munford",
+   "background": "Office desk: a supervisor role (Chris) opens the same work order on the web view, reads the note and applies the sales flag.",
+   "on_screen": "You leave the note. Your supervisor flags it for sales.",
+   "says": "Here's our rule. You don't flag a work order for sales. You leave a clear note that shows the sales opportunity, and your supervisor reviews it and flags the work order for sales. The dispatch flags at Finish, Parts Needed, Quotes Needed for out-of-scope repairs, NTE Exceeded, a return visit, are still yours to use.",
+   "seconds": 22
+  },
+  {
+   "scene": 11,
+   "speaker": "Chris Munford",
+   "background": "Training stairwell with one dark fixture; Chris standing on the landing.",
+   "on_screen": "Critical fixture out? Agree a plan with the site manager. Never leave without one.",
+   "says": "When the office has to decide, like a discontinued or decorative fixture, put the label photos and details in a recommendation and use the right flag. And critical fixtures. This stairwell light is out and the driver isn't on the truck. That's people falling on dark stairs. Tell the site manager now. Offer to move a fixture or driver from a less critical area. If that's not possible, agree on a temporary plan before you leave. Write the plan and the manager's name in the internal notes, and flag Parts Needed.",
+   "seconds": 36
+  },
+  {
+   "scene": 12,
+   "speaker": "Chris Munford",
+   "background": "Chris back at the desk, close-up.",
+   "on_screen": "Summary for the customer. Notes for the office. Recommendations for what's next.",
+   "says": "So: found, did, result for the customer. The details the office needs in internal notes. Out-of-scope work in recommendations. And never leave a critical fixture out without a plan. Now read the lesson and take the quiz.",
+   "seconds": 15
+  }
+ ],
+ "production_notes": "Desk and screen-recording scenes use a training customer and property with made-up names; the site manager is played by staff and is not named on screen (the note shows '(name)'). The stairwell is a training or cooperating site with the dark fixture locked out; no customer signage. Chris plays the supervisor in scene 10. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/13-visit-summary-internal-notes-and-recommendations.md."
+}

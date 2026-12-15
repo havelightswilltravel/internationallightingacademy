@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C13-L11",
+ "title": "Parts Deep Dive, Part 1: Picking the Right Part",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 360,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Parts bench in the shop, failed parts laid out in a row. Chris standing behind it, medium shot.",
+   "on_screen": "Our rule: every part used is logged, the right item, the right quantity and unit",
+   "says": "Parts are where most work orders go wrong, and they drive the job cost and the customer's bill. Our standard is simple. Every part used is on the work order, it's the right item, and it has the right quantity and unit. This lesson is about picking the right item. The next one is logging it. At this level you'll often log parts your lead installs. The work order is still yours to get right.",
+   "seconds": 30
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up: Dillon holds a failed part to camera, flashlight on the label, then photographs it with his phone.",
+   "on_screen": "Read the label. Photograph it. One wrong spec = wrong part.",
+   "says": "Step one, every time. Read the label on the old part and take a photo of it. Then match the new part on every spec. One wrong spec is the wrong part. Label missing or unreadable? Check the fixture label, past jobs and the work order attachments. Still not sure? Call your supervisor.",
+   "seconds": 21
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, a meter on the bench beside him.",
+   "on_screen": "Always measure voltage with a meter.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "One rule before we start. A label tells you what a part is rated for, not what voltage is actually at the fixture. Never rely on the label, the panel schedule or someone's word alone. Voltage is always measured with a meter, and only by a qualified person, in the right PPE, with a CAT-rated meter verified live-dead-live.",
+   "seconds": 23
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds up a 150 W LED corn lamp with an E39 base, then an E26 lamp beside it; on-screen base chart.",
+   "on_screen": "Lamps: type | wattage | base | voltage | CCT | length",
+   "says": "Lamps. Match the type, wattage, base, voltage, color temperature, and length for tubes. This corn lamp is a mogul base, E39, the big screw base in pole heads and high bays. This one's a medium E26. Color temperature: three thousand K is warm, four thousand neutral, five thousand cool. Match the room. One five thousand K lamp in a room of thirty-five hundred looks wrong.",
+   "seconds": 26
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds a 4-foot T8 fluorescent lamp and a Type B LED tube side by side; then shows a converted fixture's 'modified' label.",
+   "on_screen": "Type A = on the ballast | Type B = ballast bypass | Type C = remote driver",
+   "says": "LED tubes come in three types. Type A runs on the existing ballast. Type B bypasses the ballast: it's removed and line voltage goes to the sockets, so the fixture gets labeled as modified. Type C uses a separate driver. Our company replaces aging fluorescent with Type B for the most part. And HO lamps in signs always get Type B or an LED retrofit bar.",
+   "seconds": 26
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "Close-up of the modified-fixture label, Chris voice-over.",
+   "on_screen": "Never a Type B tube with a ballast connected. Never a fluorescent tube in a converted fixture.",
+   "says": "Picking the wrong type is a safety problem. Never put a Type B tube in a fixture that still has a ballast connected, or a fluorescent tube in a fixture converted to Type B. Read the fixture label before you relamp.",
+   "seconds": 16
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds a 2-lamp T8 ballast, then an LED troffer driver, reading each label to camera. Then an 'almost right' ballast beside it.",
+   "on_screen": "Ballast: lamp type + count | input voltage | start type. Driver: output | watts | input | dimming | fit",
+   "says": "Ballasts: lamp type and count, like two-lamp T8, input voltage, and start type. This almost-right one is instant start. The old one's programmed start, for a room with occupancy sensors. Don't swap those without asking, and at this level you replace ballasts only under supervision. Drivers: output current or voltage, wattage, input voltage, dimming, and whether it fits the fixture.",
+   "seconds": 24
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds a twist-lock photocell and a 12 V sign power supply; on-screen photocell/timeclock/contactor chart.",
+   "on_screen": "Photocell: voltage | style | load | pins. Contactor: coil voltage | poles | amps",
+   "says": "Photocells: voltage, twist-lock or button, load rating, and pin count on twist-lock. Timeclocks: voltage, channels, astronomic or not. Contactors: coil voltage, poles and amps. Some cities reserve control wiring for licensed electricians, so follow the stricter rule and ask if unsure. Wire: gauge, type, and the unit. Measure what you used. Twelve feet of wire logged as one is wrong.",
+   "seconds": 24
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds a metal halide lamp and an HID ballast, then a 150 W LED corn lamp; then sets the removed ballast in a marked recycling bin.",
+   "on_screen": "HID up to 400 W: LED ballast-bypass corn lamp. Over 400 W: gather info, the office decides.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "HID lamps, metal halide and high-pressure sodium, run on a ballast. Match the wattage, lamp type, base, usually E39, and the ballast's lamp type and wattage. When a ballast has failed on a fixture up to four hundred watts, our rule is an LED ballast-bypass corn lamp from the truck, logged as the exact item: wattage, base, CCT and voltage range. Over four hundred: gather info on the fixture and ballast, including line voltage measured by a qualified person, and the office decides.",
+   "seconds": 33
+  },
+  {
+   "scene": 10,
+   "speaker": "Chris Munford",
+   "background": "Chris at the bench beside a pole head on a stand; then a recycling bin labeled for magnetic ballasts.",
+   "on_screen": "Fixtures: model or cut sheet | watts | CCT | mounting | voltage | distribution",
+   "says": "For fixtures and heads, match the model or the cut sheet in the work order attachments, the wattage, CCT, mounting, like slip fitter, arm, yoke or trunnion, the voltage, and for poles, the light distribution the job calls for. And every removed magnetic ballast goes to the recycler, kept separate from suspect PCB ballasts, and counted on the work order.",
+   "seconds": 24
+  },
+  {
+   "scene": 11,
+   "speaker": "Chris Munford",
+   "background": "Chris at the bench with a 2x4 troffer and a wall pack beside him; on-screen repair-or-replace table.",
+   "on_screen": "Repair or replace: our decision guide",
+   "says": "Often the right part is decided before you get to the item list. A failed LED driver in an interior troffer or can: replace the fixture from your vehicle, not the driver, unless it's a specialized or decorative setting. Exterior wall pack or pole fixture up to a hundred fifty watts: check for a matching stocked driver first, then a fixture. Aging fluorescent gets Type B tubes, and on a site that's already a mix of LED and fluorescent, in most cases replace old with new. If the history doesn't say which product to use, ask the site manager and leave a note for future service.",
+   "seconds": 42
+  },
+  {
+   "scene": 12,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera; insert of a decorative fixture and a label photo being taken.",
+   "on_screen": "Larger, decorative, discontinued, costly or no replacement on the truck: gather info and photos. The office decides.",
+   "says": "Larger HID, decorative, costly or delicate fixtures, or anything you don't have a replacement for: gather photos and info on both the failed part and the fixture, and the office decides. Discontinued isn't always obvious. Unless you personally know the replacement, don't assume.",
+   "seconds": 17
+  },
+  {
+   "scene": 13,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the bench holding a driver with a scorched, unreadable label; he picks up his phone and calls.",
+   "on_screen": "Not sure? Don't guess. Call your supervisor.",
+   "says": "This driver's label is burned. Can't read it. Past jobs don't list it. So I'm not guessing. Calling my supervisor.",
+   "seconds": 8
+  },
+  {
+   "scene": 14,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera, close-up.",
+   "on_screen": "Think ahead: parts for the three most likely causes",
+   "says": "Wrong voltage or ballast type is a safety and callback problem, not just paperwork. So before a parking lot lights-out visit, list the parts for the three likely causes: lamp, photocell, ballast or driver. Check past jobs for specs and confirm each is on the truck. And if a critical fixture could be left dark, plan now what you'd offer the site manager. Now read the lesson and take the quiz.",
+   "seconds": 28
+  }
+ ],
+ "production_notes": "Parts-bench shoot in the shop; all parts are removed, de-energized samples. Dillon demonstrates; Chris presents. Show labels close enough to read but crop or blur any manufacturer or vendor brand names. No energized measurement is filmed; the meter is a prop on the bench, and the qualified-persons line stays on screen for scene 3. Repair-or-replace table matches the lesson. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/11-picking-the-right-part.md."
+}

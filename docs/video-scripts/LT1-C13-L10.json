@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C13-L10",
+ "title": "The Report Section, Top to Bottom",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 360,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Training pole lot, morning. Chris beside a lift-accessible pole with a dark head, phone in hand. Medium shot.",
+   "on_screen": "The Report Section, Top to Bottom",
+   "says": "Scroll below the job information in an active visit and you reach the Report section. This is the work order. Everything the office bills, the customer sees and the next tech reads comes from here. You work it top to bottom while you do the job, not all at the end. Let's watch one pole lamp job, phone and fixture side by side.",
+   "seconds": 25
+  },
+  {
+   "scene": 2,
+   "speaker": "Chris Munford",
+   "background": "Split screen: left, the app scrolling through the 13 Report sections; right, Chris pointing at the list.",
+   "on_screen": "Green check = done. Red triangle = required and incomplete.",
+   "says": "A green check means a section is done. A red triangle means a required section is still open, and if you tap Finish, the app marks it red. The office decides which sections are required, so ask your supervisor for our company's setting. And even when a section isn't required, complete it whenever it applies. Not required never means not important.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Chris in the pole lot; on-screen list of the 13 sections builds as he names them.",
+   "on_screen": "1 Assigned Tasks  2 Recommendations  3 Forms  4 Assets  5 Before Photos  6 Inventory Items  7 Equipment Used  8 Purchase Orders  9 After Photos  10 Visit Summary  11 Internal Notes  12 Timesheets  13 Signature",
+   "says": "Here are the thirteen sections in order. Assigned Tasks, Recommendations, Forms, Assets Worked On, Before Photos, Inventory Items, Equipment Used, Purchase Orders, After Photos, Visit Summary, Additional Notes, Timesheets, and Customer Signature. Your screen may not show every one, because the office controls them. We'll hit them in the order you'd actually use them on this job.",
+   "seconds": 23
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Split screen: left, Dillon at the base of the pole photographing the dark head and the pole number before any tools come out; right, Before Photos: Add, Images, camera, Attach Selected.",
+   "on_screen": "Before Photos: before you touch anything",
+   "says": "I'm on site, so I tap Work, and I start the visit summary with what I found: pole P4 head out, the other seven on. I'll add to it as I go. Next, before a tool comes out, before photos. Wide shot with the pole number, close-up of the dark head. Add, Images, camera, then Attach Selected.",
+   "seconds": 23
+  },
+  {
+   "scene": 5,
+   "speaker": "Chris Munford",
+   "background": "Split screen: left, the lead technician and Dillon at the locked-out pole; right, Assets Worked On with the Pole Light type expanded and only P4 checked.",
+   "on_screen": "Check the SPECIFIC asset. Never the type header.",
+   "says": "Assets Worked On. Assets are the customer's individual equipment we track, like Pole P4. Expand the asset type and check the specific pole. Never check the type header. That selects every pole on the property and ruins the history for all of them. Nothing to select? Tap No Asset Worked On.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "Split screen: left, Dillon installing the new lamp in the head from the lift, circuit locked out and verified; right, Inventory Items with one matching lamp, quantity 1, Each.",
+   "on_screen": "Inventory Items: log each part as you install it",
+   "says": "Before Dillon goes up, the pole circuit is locked out and verified dead, live-dead-live. The lift area is coned off and his harness is on. Now, Inventory Items. Every part or material from the truck, the right item, quantity and unit, logged as you install it. Equipment Used shows only if equipment tracking is on: toggle on the lift. Purchase Orders are for supply-house parts on a field order. Bought nothing? No Items Purchased, then Skip. The parts lessons go deeper.",
+   "seconds": 32
+  },
+  {
+   "scene": 7,
+   "speaker": "Chris Munford",
+   "background": "Chris to camera with a phone showing the No Inventory Item Used button.",
+   "on_screen": "\"No\" buttons are statements of fact.",
+   "says": "Several sections have a No button. No Forms Used, No Asset Worked On, No Inventory Item Used, No Items Purchased. Each one is a statement of fact on the customer's record. Use it only when it's true. Tapping No Inventory Item Used to clear a red triangle when you used parts is one of the most serious mistakes you can make. Those parts are never billed or restocked.",
+   "seconds": 27
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Split screen: left, the head lit at dusk test and the new lamp label photographed; right, After Photos attached.",
+   "on_screen": "After Photos: finished work, lights on, new label, area clean",
+   "says": "After photos are your proof of work. Finished work, the light on, the new part's label, and the area cleaned up. Take label photos of the old and new parts, and follow the site's photo rules.",
+   "seconds": 14
+  },
+  {
+   "scene": 9,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Assigned Tasks opened, a Task Note typed, then Mark as Complete; Forms with + Add Form and the No Forms Used option.",
+   "on_screen": "Assigned Tasks: note on every task, then Mark as Complete",
+   "says": "Assigned Tasks. Check it on every visit, not just maintenance. Open each task, write a task note, even all fixtures operating, log any pre-loaded parts with the briefcase icon, then Mark as Complete. Use bulk complete only for tasks that truly have nothing to document. Forms: Add Form and complete every field, or No Forms Used, then Yes.",
+   "seconds": 23
+  },
+  {
+   "scene": 10,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Recommendations with photos of two more failing heads; then the Visit Summary and Additional Notes fields.",
+   "on_screen": "Recommendations = outside today's scope. Summary = customer. Internal notes = office.",
+   "says": "Recommendations hold work you noticed that's outside today's scope, with photos, like two more poles with failing heads. The office uses it to quote. It's also where repair-or-replace and upgrade notes start: fixtures that need replacing, old technology the customer might upgrade, and parts to order, with label photos and specs. The visit summary is customer-facing: what you found, what you did and the result. Start it when you arrive. Additional Notes are internal, office only. The visit summary and notes lesson covers both.",
+   "seconds": 34
+  },
+  {
+   "scene": 11,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Timesheets section shown and skipped, then Customer Signature at the bottom.",
+   "on_screen": "Timesheets: not used for hours at our company. Signature: last, when required.",
+   "says": "Section twelve is Timesheets. At our company it's not used for hours. We don't sign or submit timesheets in BuildOps. Section thirteen, Customer Signature. Most jobs require one. When it's required, it's always last, because the signature captures a snapshot of the report at that moment.",
+   "seconds": 18
+  },
+  {
+   "scene": 12,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: Finish tapped with Assets still open; a red triangle appears; scroll to it, fix it, green check appears.",
+   "on_screen": "Red triangle at Finish? Scroll to it and fix it.",
+   "says": "Here's what happens if you skip one. Finish, and Assets Worked On turns red. Scroll to it, fix it, and the green check comes back. Then tap Finish again.",
+   "seconds": 12
+  },
+  {
+   "scene": 13,
+   "speaker": "Chris Munford",
+   "background": "Chris in the pole lot; on-screen two-column table, On the job | In the app, filling in row by row.",
+   "on_screen": "Shop: read the visit | Leave: Travel | Arrive: Work + start summary | Before photos | Lock out, work, log parts | Recommendations | After photos, assets, tasks, forms | Summary + notes | Signature, Finish",
+   "says": "So here's the order on a real visit. Read it in the shop. Travel when you leave. Work when you arrive, and start the summary. Before photos and labels before you touch anything. Lock out, verify, do the work, and log each part as it goes in. Recommendations when you notice other problems. After photos, assets, tasks and forms when you finish and test. Then wrap up the summary and internal notes, review the parts list, collect the signature when the job requires one, and Finish. Your hours go in our time app.",
+   "seconds": 37
+  },
+  {
+   "scene": 14,
+   "speaker": "Chris Munford",
+   "background": "Chris back in the pole lot, close-up.",
+   "on_screen": "Before Finish: read the report as if you were the office.",
+   "says": "Before you finish, scroll the whole report once more as if you were the office. Would you know what was found, what was done, what was used and what's still needed? If not, fix it now, before the signature. Now read the lesson and take the quiz.",
+   "seconds": 19
+  }
+ ],
+ "production_notes": "Split-screen shoot: Dillon and a lead technician do a lamp replacement in a pole head at a training lot; the phone screen is recorded at each matching step. The pole circuit is locked out and verified dead before any work in the head; lift work with harness and lanyard per our aerial lift rules, ground area coned off. The phone is used only on the ground or with the lift stopped and the platform secured. Training property and assets only (P1-P8); no customer names. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/10-the-report-section-top-to-bottom.md."
+}

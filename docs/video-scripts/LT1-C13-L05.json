@@ -4,73 +4,73 @@
  "course": "LT1-C13",
  "presenter": "Kyle McClelland",
  "source": "lesson",
- "target_seconds": 191,
+ "target_seconds": 240,
  "scenes": [
   {
    "scene": 1,
    "speaker": "Kyle McClelland",
-   "background": "Office space with a newly finished troffer retrofit, lights on. Kyle standing under the new fixtures, medium shot.",
+   "background": "Generic office space with a newly finished troffer retrofit, lights on. Kyle standing under the new fixtures, medium shot.",
    "on_screen": "Our Company's Job-Site Standards",
-   "says": "This lesson is our company's version of professionalism. Every habit in it is here because skipping it once cost us a payment, a callback or a customer's trust. The common thread is simple. We need to be a cut above our competition. That gets decided in the last ten minutes of every job.",
-   "seconds": 22
+   "says": "This lesson is our company's version of professionalism. Every habit in it is here because skipping it once cost us a payment, a callback or a customer's trust. The common thread is simple. We need to be a cut above our competition. And a lot of that gets decided in the last ten minutes of every job. Let's follow a technician through those ten minutes.",
+   "seconds": 26
   },
   {
    "scene": 2,
    "speaker": "Kyle McClelland",
-   "background": "A tech, freshly washed hands, wiping down a new troffer lens, then lifting a clean ceiling tile into place. Kyle voice-over.",
-   "on_screen": "Photograph dirty tiles first | Lift tiles with clean hands | Dirty work | Wipe fixtures, wash up, then tiles",
-   "says": "Ceiling tiles show every fingerprint and don't clean well. So: photograph any tiles that are already dirty and note it. Lift all the tiles with clean hands. Do the dirty work. Then wipe down the new fixtures, wash your hands, and only then put the tiles back. Clean bugs and dust out of fixtures, too, and note it. Only when they're locked out and verified dead.",
-   "seconds": 27
+   "background": "Same office. A technician, ladder set, lifts the ceiling tiles around the work area with clean hands, then, after the new troffers are in, wipes them down, washes up at a sink and only then sets the tiles back. Kyle voice-over.",
+   "on_screen": "Lift tiles clean -> do the dirty work -> wipe fixtures -> wash hands -> tiles back",
+   "says": "Ceiling tiles show every fingerprint and don't clean well. So first, photograph any tiles that are already dirty or damaged. Lift all the tiles in your work area with clean hands. Do the dirty work. Then wipe down the new fixtures, wash your hands, and only then put the tiles back. Clean bugs and dust out of fixtures and lenses too, and note it. Cleaning happens only on fixtures that are locked out and verified dead.",
+   "seconds": 30
   },
   {
    "scene": 3,
    "speaker": "Kyle McClelland",
-   "background": "The tech takes after photos from the same spot as the before photos, then uploads them in the phone app with the customer-visible setting switched on.",
-   "on_screen": "Right folder. Customer-visible.",
-   "says": "After photos, from the same spot as the before photos. Upload them to the company photo folder for that service order, not some other folder where nobody will find them. If the customer uses a portal, upload there too and set notes and photos so the customer can see them. Some customers deny payment when completion photos are missing.",
-   "seconds": 24
+   "background": "The technician takes after photos from the same spot as the before photos, then attaches them in the BuildOps photo section and in a generic customer portal mock-up with the customer-visible setting switched on.",
+   "on_screen": "Photos in the app AND the customer portal, set so the customer can see them",
+   "says": "After photos come from the same spot as the before photos. They go in the visit's photo sections in BuildOps, not left in your phone's gallery, and in the customer's work order portal if they use one. In a portal, set notes and photos so the customer can see them. Internal-only notes never reach the customer, and some customers deny payment when completion photos are missing.",
+   "seconds": 26
   },
   {
    "scene": 4,
    "speaker": "Kyle McClelland",
-   "background": "Close-up of the work order on the phone: exact part codes typed in, ending with 'see return'; then a paper return sheet being filled in.",
-   "on_screen": "Work order = what you did\nReturn sheet = what is still needed",
-   "says": "The work order describes only what you did, with exact part codes. '24 volt driver' is not a part code. If more is needed, end with 'see return.' The return sheet lists only what's still needed: parts with codes and quantities, equipment, people, time, access notes and photos. Write down lifts, supplies and recycling you used, too. If it's not on the work order, the customer never sees it.",
-   "seconds": 28
+   "background": "Phone screen recording: Inventory Items with one exact driver line, then the Visit Summary ending in 'see recommendation', then the Recommendations section with specs, quantities and photos.",
+   "on_screen": "Visit summary = what you did. Recommendations + flag = what is still needed.",
+   "says": "Every part is logged as the exact item, with the right quantity and unit. Twenty-four volt driver is not an item. The item that matches every spec on the old label is. The visit summary says only what you did and the result, and ends with see return or see recommendation if more is needed. What's still needed goes in Recommendations, with specs, quantities, people, time and photos, plus the right flag when you finish. Log extra equipment and job supplies too. If it's not on the work order, the customer never sees it.",
+   "seconds": 38
   },
   {
    "scene": 5,
    "speaker": "Kyle McClelland",
-   "background": "Intercut: the tech on a phone call in the hallway, notepad in hand, then checking an email approval on the phone.",
-   "on_screen": "Once an NTE is blown, we can never bill it.",
-   "says": "Know the not-to-exceed amount before you start. Once an NTE is blown, we can never bill it afterward. If you're getting close and another hour finishes the job, call for an increase from the site before you do that hour. Approved or denied, get the person's name and ask them to email the approval. Note it on the work order.",
-   "seconds": 25
+   "background": "Intercut: the technician on the phone with the site contact, standing beside the open work area; a generic work order Details screen showing an NTE field with an example amount.",
+   "on_screen": "Example figures only: $400 NTE, $350 used, one more hour of work",
+   "says": "Now the NTE, the not-to-exceed amount in the work order's Details. Once an NTE is blown, we can never bill it afterward. Example figures only: a four hundred dollar NTE, you're at three fifty, with another hour of work. You call for an increase before that hour, not after. Call from the site. Customers answer a tech on site faster than the office later. Approved or denied, get the person's name and ask them to email the approval, and note it internally. Not approved? Don't do the extra work. Stop and flag NTE Exceeded.",
+   "seconds": 38
   },
   {
    "scene": 6,
    "speaker": "Kyle McClelland",
-   "background": "The store manager signs the paperwork on a clipboard and prints her name beneath; the tech completes a phone check-out.",
-   "on_screen": "Signature + printed name | Check-out done",
-   "says": "Signatures on all paperwork, with the signer's printed name. Some customers question every signature they can't read. Then the customer's check-in and check-out. If their system fails, call dispatch or their service desk and write it in your notes, because customers can charge penalties for missed check-ins.",
-   "seconds": 22
+   "background": "The technician walks the site manager through the finished work, hands over the phone; the manager types a printed name, then signs. Then the technician calls a generic check-out line on speakerphone.",
+   "on_screen": "Signature last (when the job requires one), with a printed name. Then check out.",
+   "says": "Most jobs need a customer signature. When one is required, it's collected last, with the signer's printed name, because some customers question every signature they can't read. Then the customer's check-out, by phone line or app. If their system fails, call dispatch or the customer's service desk and write it in the internal notes. Customers can charge penalties for missed check-ins.",
+   "seconds": 24
   },
   {
    "scene": 7,
    "speaker": "Kyle McClelland",
-   "background": "The tech closes the van doors on an organized cargo area, sits in the driver's seat, and only then shifts into drive.",
-   "on_screen": "Everything done before you drive.",
-   "says": "Our rule: everything about the service gets done while you're on site and still clocked in. Work order, part codes, photos, return sheet, signatures, check-out, receipts, equipment stored, van organized. Then you put the truck in drive. Not before.",
-   "seconds": 19
+   "background": "Kyle at a doorway with a lift parked outside; the technician photographs a scuffed door frame before the lift moves, and a spotter guides the lift through slowly.",
+   "on_screen": "Photograph existing damage before you start. Spotter for lifts through doors.",
+   "says": "A few more standards. Before a lift comes through a door, inspect the door and frame, photograph any existing damage and tell the manager, or we get blamed for it. Move the lift slowly, with a spotter. Damage you find, like a cracked pole base, gets reported before you start. Watch your language. Arrive before the customer. And center fixtures unless you have approval, and ask when a layout looks wrong.",
+   "seconds": 28
   },
   {
    "scene": 8,
    "speaker": "Kyle McClelland",
-   "background": "Kyle back under the new fixtures, medium close-up.",
-   "on_screen": "Arrive before the customer. Photograph damage before you start.",
-   "says": "A few more. Appointments are not suggestions. Arrive before the customer. Watch your language. Center fixtures unless you're approved otherwise, and if a layout looks wrong, ask before you install. Photograph damage you find, like a scuffed door frame, and tell the manager before you start. Now read the lesson and take the quiz.",
-   "seconds": 24
+   "background": "The technician closes the van doors, everything stored, then sits in the cab with the app showing Finish complete before shifting into drive. Cut to Kyle, close-up.",
+   "on_screen": "Finish everything before you drive.",
+   "says": "Our rule is that everything about the service gets done on site, while you're still on that job. Work order complete, parts exact, photos where people can see them, what's needed written up, signature and check-out done. Then put the truck in drive. Now read the lesson and take the quiz.",
+   "seconds": 20
   }
  ],
- "production_notes": "Follow one technician through the last ten minutes of a troffer replacement; scene 5 is an intercut phone call. Do not show any real dollar NTE amounts or real customer portal branding; use a generic mock-up. Show the fixture cleaning only on locked-out, verified-dead fixtures. Lesson file: curriculum/levels/LT1/courses/LT1-C07/lessons/05-company-job-site-standards.md.",
+ "production_notes": "Follow one technician through the last ten minutes of a troffer replacement; scene 5 is an intercut phone call. Use our own office or a cooperating site with all customer signage, logos and portal branding removed; the portal is a generic mock-up. NTE shown only as the labeled example amount. Fixture cleaning and tile work only on a locked-out, verified-dead circuit. Lift through the doorway with a spotter, at walking speed, platform lowered. Kyle on camera in scenes 1 and 8; voice-over elsewhere. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/05-company-job-site-standards.md.",
  "old_vid": "LT1-C11-L05"
 }

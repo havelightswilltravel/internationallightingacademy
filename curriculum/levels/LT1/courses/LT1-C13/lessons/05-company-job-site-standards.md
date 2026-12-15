@@ -35,7 +35,7 @@ still clocked in to that job.** Put the truck in drive only when:
   notes never reach the customer, and some customers deny payment when completion photos are
   missing.
 - **What is still needed** is written up (Rule 2).
-- The **customer signature** is collected **last**, with the signer's **printed name**. Some
+- When the job requires a **customer signature** (most do), it is collected **last**, with the signer's **printed name**. Some
   customers question every signature they cannot read.
 - The customer's **check-in/check-out** (phone line or app) is done. If their system fails, call
   the dispatcher or the customer's service desk and **write it in the internal notes**: customers
@@ -113,7 +113,7 @@ photograph any existing damage and tell the manager - otherwise we will be blame
 
 ## Key Takeaways
 
-- Finish the work order, photos, return information, signature and check-out before you drive away.
+- Finish the work order, photos, return information, signature (when required) and check-out before you drive away.
 - Log the exact item for every part and put photos where the office and customer can see them.
 - Visit summary = what you did; Recommendations and flags = what is still needed.
 - Never exceed an NTE; request increases from the site and get the approval by name and email.

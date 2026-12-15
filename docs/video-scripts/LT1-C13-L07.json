@@ -1,0 +1,75 @@
+{
+ "vid": "LT1-C13-L07",
+ "title": "Our Work Order App: Setup, Login and Offline Mode",
+ "course": "LT1-C13",
+ "presenter": "Chris Munford",
+ "source": "lesson",
+ "target_seconds": 160,
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Chris Munford",
+   "background": "Shop break room, Chris holding a phone, medium shot.",
+   "on_screen": "Our Work Order App: Setup, Login and Offline Mode",
+   "says": "Every work order at our company is done in the BuildOps mobile app on your phone. No paper tickets. Dispatch sends your visits in the app, you complete the work order in the app, and the customer signs in the app. Let's get your phone set up right, once.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: installing BuildOps from the app store, then the permission prompts accepted one at a time. Chris voice-over.",
+   "on_screen": "Allow: Location | Camera | Photos | Microphone | Notifications",
+   "says": "Download BuildOps from your app store. Then allow every permission it asks for. Location gives you directions and tracks your visits. Camera and Photos are for before, after, label and receipt photos. Microphone powers voice-to-text for your notes. Notifications bring new visits and messages from dispatch. Missing permissions cause most photo, location and syncing problems.",
+   "seconds": 22
+  },
+  {
+   "scene": 3,
+   "speaker": "Chris Munford",
+   "background": "Screen recording: the sign-in screen with a placeholder username and a masked password; tap Sign In.",
+   "on_screen": "Your login comes from the office.",
+   "says": "Your username and password come from the office. You can't create or look up your own account. Enter them and tap Sign In. If it won't let you in, call the office. They manage the accounts.",
+   "seconds": 14
+  },
+  {
+   "scene": 4,
+   "speaker": "Chris Munford",
+   "background": "Screen recording, slow tour: My Visits with Scheduled Visits and Open Work, the Global Search bar, then the three-bar menu opening Visits, Timesheets, Quotes, Knowledge Hub and Help.",
+   "on_screen": "My Visits | Global Search | Menu: Visits, Timesheets, Quotes, Knowledge Hub, Help",
+   "says": "The home screen. My Visits shows your Scheduled Visits and Open Work. Global Search is at the top. The three-bar menu opens Visits, Timesheets, Quotes, Knowledge Hub and Help. Your screens may look a little different, because the office controls which sections show. Spend ten minutes tapping through with your trainer before your first real visit.",
+   "seconds": 22
+  },
+  {
+   "scene": 5,
+   "speaker": "Chris Munford",
+   "background": "Close-up of the menu with Timesheets highlighted, then a cut to a generic separate time app on the same phone (no brand shown).",
+   "on_screen": "We do NOT sign or submit timesheets in BuildOps. Hours go in our separate time app.",
+   "says": "You'll see Timesheets in the menu. Our company does not sign or submit timesheets or timecards in BuildOps. Your hours go in a separate time app, and your trainer shows you how. You still tap Travel, Work, Break and Pause in BuildOps, because those record the visit.",
+   "seconds": 19
+  },
+  {
+   "scene": 6,
+   "speaker": "Chris Munford",
+   "background": "Parking garage, low level, no signal bars on the phone. A technician keeps filling in the report and taking photos. Chris voice-over.",
+   "on_screen": "Works offline: reports, photos, assets, item lists, status changes, quotes",
+   "says": "Now offline mode. The app saves your work on the phone and syncs when you're back in signal. Reports, photos, assets, item lists, status changes and quotes all work offline. Newly dispatched visits, field orders, tasks and after-hours jobs need a connection. So in a basement, garage or rural site, keep working.",
+   "seconds": 21
+  },
+  {
+   "scene": 7,
+   "speaker": "Chris Munford",
+   "background": "The technician walks up the ramp to the street, opens the app, waits for the sync indicator to finish, then gets in the truck.",
+   "on_screen": "Sync before you leave the area. Never delete the app with unsynced work.",
+   "says": "Before you leave the area, open the app where you have signal and let it sync. Never delete or reinstall the app with unsynced work on it, or that work is gone. Need parts from a supply house? Create the field order where you have signal, before you get to the counter. And start the day fully charged, with a charger in the truck.",
+   "seconds": 26
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Chris in the break room, close-up.",
+   "on_screen": "Something looks wrong? Call the office before you roll.",
+   "says": "If a visit is missing, check your signal, then call dispatch. If an address or customer looks wrong, call before you roll. Don't guess. Now read the lesson and take the quiz.",
+   "seconds": 13
+  }
+ ],
+ "production_notes": "Screen recordings on a training login with a training customer and property only; mask the password and any real names, addresses or phone numbers. The separate time app is shown generically, with its name and logo blurred. Parking-garage clip: technician walks on the pedestrian walkway, not the drive lane; no customer signage in frame. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/07-app-setup-and-offline-mode.md."
+}
