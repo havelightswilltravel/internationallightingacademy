@@ -34,7 +34,7 @@
    "scene": 4,
    "speaker": "Danny Smith",
    "background": "Fault 2 staged: neutral is good but still dead. Qualified tech in PPE measures hot to neutral at the line terminal, checks settings, then measures switch leg to neutral while waving a hand. Meter inset reads zero on the switch leg.",
-   "on_screen": "2. Line voltage hot-neutral | 3. Settings | 4. Switch leg | No output = replace | Qualified persons only",
+   "on_screen": "2. Line voltage hot-neutral | 3. Settings | 4. Switch leg | No output = replace | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Second fault. A qualified tech measures across hot and neutral at the line terminal. Good voltage. Check the settings: vacancy mode needs a button press, and a light-level setting can hold lights off. Then, with motion present, measure the switch leg to neutral. Good line, right settings, and no voltage on the switch leg? The device isn't passing power. Replace it. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 34
   },
@@ -50,7 +50,7 @@
    "scene": 6,
    "speaker": "Danny Smith",
    "background": "Ceiling system: tech measures line hot to neutral at the power pack leads, then sets meter to DC volts and measures red and black at the pack output. Meter shows line present, 0 VDC.",
-   "on_screen": "Line in? 24 VDC out? Line in + no low voltage out = replace the pack | Qualified persons only",
+   "on_screen": "Line in? 24 VDC out? Line in + no low voltage out = replace the pack | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Ceiling system. Your job is to isolate the power pack from the sensor. First, is the pack receiving line power? Measure across its hot and neutral. Next, is it sending low voltage? Meter on DC volts at the Class 2 output, commonly red plus 24 and black common, confirm on the label. Line in but no low voltage out: replace the power pack. That's our staged fault.",
    "seconds": 26
   },
@@ -58,7 +58,7 @@
    "scene": 7,
    "speaker": "Danny Smith",
    "background": "Graphic flowchart over the ceiling shot: pack output, sensor terminals, LED activity, relay.",
-   "on_screen": "At sensor: 24 V + no switching = sensor | 24 V leaves pack, not at sensor = cable",
+   "on_screen": "At sensor: 24 V + no switching = sensor | 24 V leaves pack, not at sensor = cable | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "If the pack is sending low voltage, measure at the sensor terminals. Voltage there means the cable's good. Voltage at the sensor but no switching, and no LED activity in test mode? Replace the sensor. Low voltage leaves the pack but doesn't reach the sensor? The cable or a connection is open or shorted. Repair it. Sensor LED lights on motion but lights stay off? Check the pack relay.",
    "seconds": 27
   },

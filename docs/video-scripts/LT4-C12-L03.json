@@ -50,7 +50,7 @@
    "scene": 6,
    "speaker": "Danny Smith",
    "background": "Dillon at a switch leg with a meter: high-impedance reading shows voltage, LoZ reading collapses. Then lock applied and live-dead-live test.",
-   "on_screen": "Ghost voltage does NOT prove a conductor is safe\nLOTO + live-dead-live before work | Qualified persons only",
+   "on_screen": "Ghost voltage does NOT prove a conductor is safe\nLOTO + live-dead-live before work | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Fourth, electrical interactions: sags when elevators or compressors start, MWBC neutral problems, and ghost voltage. A high-impedance meter can read voltage on an 'off' conductor from capacitive coupling, and drivers may glow. A LoZ function helps tell it from real backfeed. But ghost voltage doesn't prove anything is safe. Lock out and verify absence of voltage, live-dead-live. Treat unexplained voltage as real. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 34
   },

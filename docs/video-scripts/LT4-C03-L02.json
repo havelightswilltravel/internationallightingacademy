@@ -66,7 +66,7 @@
    "scene": 8,
    "speaker": "Danny Smith",
    "background": "Qualified tech in PPE measures line voltage hot to neutral at the clock, then sets bypass ON and measures the load terminal; meter readout inset. Presenter voice-over.",
-   "on_screen": "Line on line terminal? | Line voltage good? | Force ON | Load voltage? None = replace | Qualified persons only",
+   "on_screen": "Line on line terminal? | Line voltage good? | Force ON | Load voltage? None = replace | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Line and load checks. First, confirm line is landed on the line terminal. Swapped line and load is a common reason a device never works after someone else replaced it. A qualified tech verifies line voltage hot to neutral. Then force it on: bypass on the clock, or cover the photocell and wait. Line present but no load voltage, replace the device. Load voltage but lights off, look downstream. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 37
   },

@@ -26,7 +26,7 @@
    "scene": 3,
    "speaker": "Dillon Jackson",
    "background": "Close-up: area light voltage label showing 277-480 V and 'suitable for wet locations'.",
-   "on_screen": "Assume 480 V until you measure. Meter and PPE rated for it. | Qualified persons only",
+   "on_screen": "Assume 480 V until you measure. Meter and PPE rated for it. | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Site lighting is often on 277 volts, or 480 line-to-line, to cut voltage drop over long runs. Treat every exterior luminaire as potentially 480 volts until you measure, and make sure your meter and PPE are rated for it. Long runs mean real voltage drop, and low voltage at the last pole can make drivers shut down or flicker. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 33
   },

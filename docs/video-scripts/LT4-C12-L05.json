@@ -34,7 +34,7 @@
    "scene": 4,
    "speaker": "Danny Smith",
    "background": "Parking lot pole; newer tech starts to set a meter on an energized pulse-start socket. Danny stops him. Dillon performs as newer tech; Danny on camera.",
-   "on_screen": "STOP: Ignitor disconnected, circuit locked out, before the open-circuit reading",
+   "on_screen": "STOP: Ignitor disconnected, circuit locked out, before the open-circuit reading | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Here's the shortcut you have to catch. On pulse-start metal halide and high-pressure sodium, the ignitor gets disconnected, with the circuit locked out, before the open-circuit socket reading. Never meter a pulse-start socket with the ignitor connected. And chart values are typical; the ballast label governs. Then I ask, 'What does that reading tell you?'",
    "seconds": 22
   },
@@ -42,7 +42,7 @@
    "scene": 5,
    "speaker": "Danny Smith",
    "background": "Same pole; Danny with a clipboard listing the corrections.",
-   "on_screen": "Energized readings: qualified persons only, in PPE\nCapacitor: de-energized capacitance test after discharge\nSensors: verify ground AND neutral | Qualified persons only",
+   "on_screen": "Energized readings: qualified persons only, in PPE\nCapacitor: de-energized capacitance test after discharge\nSensors: verify ground AND neutral | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Lead techs make sure the procedure is followed as corrected. Energized readings like 'check power' or socket voltage are taken only by persons qualified under our NFPA 70E program, in the required PPE. Everyone else works de-energized, then verifies live-dead-live. The HID capacitor check is a de-energized capacitance test after discharging. And motion sensors never use ground as a current return. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 34
   },

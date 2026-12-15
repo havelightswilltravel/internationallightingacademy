@@ -26,7 +26,7 @@
    "scene": 3,
    "speaker": "Dillon Jackson",
    "background": "Qualified tech in PPE measures line voltage at the device before lockout; presenter voice-over.",
-   "on_screen": "Replace if line voltage is good (qualified, energized check) | Qualified persons only",
+   "on_screen": "Replace if line voltage is good (qualified, energized check) | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Our company guide says replace if line voltage is good. That means confirm proper voltage is reaching the device before you blame it. No voltage? A new device won't fix it; the problem's upstream, like a tripped breaker, an upstream GFCI or a loose splice, and you write it up. That voltage check is energized work, done by a qualified person in the required PPE, before lockout. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 36
   },
