@@ -1,0 +1,91 @@
+{
+ "vid": "LT3-C01-L01",
+ "title": "The Job Mindset at This Level: Installation, Circuits and Exterior Work",
+ "course": "LT3-C01",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 200,
+ "production_notes": "Matthew Berrett presents; Dillon Jackson plays the technician working through the job, with a second technician as the helper (unnamed). Locations: service van tailgate in a parking lot at dusk (no customer signage or logos visible), a stockroom with a lay-in ceiling, and a rear-door wall pack. The second-circuit scene is staged on a training junction box that is genuinely locked out on both circuits; the only meter use shown is the live-dead-live absence-of-voltage check after lockout. Lock, tag, DMM, proving unit, platform ladder, cones and hi-vis vests as props. Lesson file: curriculum/levels/LT3/courses/LT3-C01/lessons/01-the-job-mindset-at-this-level.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Parking lot at dusk beside a service van, tailgate down. Medium shot of Matthew.",
+   "on_screen": "The Job Mindset at This Level",
+   "says": "Welcome to level three. You already know the five habits from the Foundation course. What changes now is the work. You start installing fixtures, not just repairing them. You work on branch circuits, switches, outlets and breakers. You read drawings. And more of your work is outside, on poles, walls and parking lots, often at night. The habits stay the same. The stakes get higher.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew, the van behind him.",
+   "on_screen": "Bigger work = bigger consequences",
+   "says": "Think about it. A new fixture that isn't supported right can fall on someone. A mislabeled breaker can leave a dead circuit live. A truck parked in a drive lane can get hit. So let's walk one real job and apply each habit to it.",
+   "seconds": 18
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Dillon at the tailgate reading a work order on a tablet; a helper stands beside him. Matthew voice-over.",
+   "on_screen": "Work order: 2 new 2x4 LED fixtures in a stockroom + replace a dead wall pack",
+   "says": "Here's the work order. Install two new two-by-four LED fixtures in a stockroom, and replace a dead wall pack at the rear door. Our tech has a helper. Habit one: safety first. Name the hazards, then pick controls in hierarchy order.",
+   "seconds": 16
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Graphic of the hierarchy, with job examples appearing beside each level. Matthew voice-over.",
+   "on_screen": "1 Elimination  2 Substitution  3 Engineering  4 Administrative  5 PPE",
+   "says": "Elimination comes first: lock out the circuits and verify absence of voltage live-dead-live before touching any conductor. Substitution: a platform ladder or a lift instead of an extension ladder for a heavy fixture. Engineering: cones and barricades at the rear door, a second person to hold the fixture. Administrative: the pre-task brief and a spotter. PPE last: glasses for overhead drilling, gloves, hard hat, hi-vis outside. If your list starts with gloves and glasses, start over at the top.",
+   "seconds": 32
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Dillon loading a cart from the van: fixtures, whips, support wire, a spare wall pack, anchors, a hole saw. Matthew voice-over.",
+   "on_screen": "Plan for the worst case: tools, equipment, manpower, parts",
+   "says": "Habit two: plan the whole job before you leave the shop, including the worst case. Two fixtures, whips and support wire. A spare wall pack with a matching back plate. Anchors for block wall. A hole saw for the whip entry. And what if the wall pack runs through a contactor or photocontrol, not just a breaker? A second trip to the shop is time the customer paid for and didn't get.",
+   "seconds": 29
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Inside the stockroom. The helper sets cones and stages the ladder while Dillon applies a lock and tag at the panel. Then the helper breaks down boxes while Dillon makes splices. Matthew voice-over.",
+   "on_screen": "Think ahead. No idle hands.",
+   "says": "Habits three and four: think several steps ahead, and keep every hand busy. While our tech locks out, the helper sets the cones and stages the ladder. While he makes the splices, the helper breaks down boxes and stages recycling. If your helper is standing around waiting, your plan has a gap.",
+   "seconds": 21
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "At the rear-door wall pack box, locked out. Dillon performs live-dead-live on a proving unit and finds a second set of conductors. He steps down.",
+   "on_screen": "Second circuit in the box? Stop. Lock out both. Test everything.",
+   "says": "Habit five: never caught off guard. I opened this box and there's a second circuit in it. So I stop. I find that breaker, lock it out too, and test every conductor live-dead-live. Only then do I work. That's why we planned for it.",
+   "seconds": 18
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew on camera in the stockroom.",
+   "on_screen": "Panel directory wrong? Confirm by testing, then correct or report it. Sprinkler pipe or duct in the way? Stop, photograph, call your lead.",
+   "says": "Other common surprises: the panel directory is wrong. You don't trust the label. You confirm it by testing after lockout, then correct or report the directory. A sprinkler pipe or duct sits where the new fixture goes? Stop, take a photo and call your lead. Don't move it.",
+   "seconds": 19
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Exterior, parking lot at dusk, a dark pole light near the entrance. Matthew on camera.",
+   "on_screen": "Our rule: never leave a critical fixture out without a plan agreed with the site manager",
+   "says": "And our rule: never leave a site with a critical fixture out, like an entrance, a stairwell or a key parking area, unless you've discussed a plan with the site manager. Offer to take parts, or a whole fixture, from a less critical spot, like a back room or a corner of the lot.",
+   "seconds": 22
+  },
+  {
+   "scene": 10,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at the van tailgate, close-up.",
+   "on_screen": "Read the lesson, then take the quiz",
+   "says": "And remember: anyone may stop a job for safety, no permission needed. Calling it for efficiency or quality needs your manager's buy-off. Now read the lesson and take the quiz.",
+   "seconds": 12
+  }
+ ]
+}

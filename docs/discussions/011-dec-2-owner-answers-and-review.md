@@ -152,3 +152,19 @@ The program lead's follow-up answers, applied as company rules:
   the wire recycled; universal waste rules) apply everywhere; the office-specific process is learned hands-on with the trainer.
 - Technicians flag **Quotes Needed** themselves when a repair is beyond the visit. Sales and upgrade opportunities are a note; the supervisor flags those for sales.
 - **Project production:** the supervisor tracks daily production directly in BuildOps, or from a production dashboard built for that project. The project's complexity decides whether a dashboard is needed. Hours go in the separate time app on projects too.
+
+## December 15 answers
+The program lead's follow-up answers, applied as company rules:
+- **Tools:** technicians own their own tools; some more specialized tools are provided by the company. A red-tagged
+  tool is not used. It must be repaired or replaced: a technician-owned tool within 30 days; a company-owned tool is
+  replaced by the company.
+- **Sharps:** we do not train on sharps; the program teaches basic first aid only. Never pick up needles or other
+  sharps: keep people away, mark or barricade the area if needed, and tell the site manager and your supervisor.
+  Broken glass or lamp shards with blood on them are basic cleanup with gloves and a dustpan, or left to the site.
+- **Wheel chocks:** only large trucks over 15,000 lb require chocks.
+- **Daily pre-trip / DVIR:** the medical card and electronic logs are not part of the daily checks. The technician is
+  responsible for keeping their own medical card current if the vehicle they drive requires one.
+- **Minor maintenance:** a technician may replace a battery, replace bulbs and fill engine oil, plus a few other minor
+  things the supervisor approves; that is about it. Transmission and hydraulic fluid are checked, not filled.
+  Everything else goes to the shop.
+- **Energized demonstrations:** the lead technician is qualified for the energized demonstrations.

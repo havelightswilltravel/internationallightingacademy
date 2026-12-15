@@ -11,8 +11,8 @@
    "speaker": "Matthew Berrett",
    "background": "Shop at dawn, a trainer and an LT2 technician by a service truck. Matthew in the foreground, medium shot.",
    "on_screen": "Safety Is the Foundation",
-   "says": "A tech who can install a retrofit perfectly but forgets to verify the circuit dead isn't a good technician. They're an accident that hasn't happened yet. So before LT2 teaches anything new, we go back through all of it. Here's the rule for this level: you can't progress until safety is first on your mind in every task. Let's walk one ordinary service day.",
-   "seconds": 27
+   "says": "A tech who can install a retrofit perfectly but forgets to verify the circuit dead isn't a good technician. They're an accident that hasn't happened yet. So before we teach you a single task, this lesson maps all the safety training ahead of you. Here's the rule: you can't progress until safety is first on your mind in every task. Let's walk one ordinary service day.",
+   "seconds": 26
   },
   {
    "scene": 2,
@@ -34,8 +34,8 @@
    "scene": 4,
    "speaker": "Matthew Berrett",
    "background": "The tech applies a personal lock and tag at the breaker, tries the switch, then tests live-dead-live at the fixture with a meter and rubber insulating gloves.",
-   "on_screen": "Treat all wiring as live | Own lock and tag | Live-dead-live",
-   "says": "The lockout. Treat all wiring as live until you've locked it out and verified it dead yourself, even if you turned it off yourself. Get site approval, de-energize at the control then the breaker, your own lock and tag. Try the switch, return it to off, then live-dead-live with the right meter and gloves. Breaker can't be locked? Stop and call your supervisor. A tag alone is never enough.",
+   "on_screen": "Treat all wiring as live | Own lock and tag | Live-dead-live | A tag alone is never enough",
+   "says": "The lockout. Treat all wiring as live until it's locked out and verified dead, even if you turned it off yourself. Get site approval, de-energize at the control then the breaker, your own lock and tag. Try the switch, return it to off, then live-dead-live with the right meter and gloves. For now, you verify only under a qualified person's direct supervision. Breaker can't be locked? Stop and call your supervisor.",
    "seconds": 28
   },
   {
@@ -66,11 +66,11 @@
    "scene": 8,
    "speaker": "Matthew Berrett",
    "background": "Matthew with the trainer and the LT2 tech by the truck at the end of the day.",
-   "on_screen": "Firm-grasp checklist: 'Yes, every time, without being reminded'",
-   "says": "None of this is new. What's new is that from now on, you run it yourself. Work through the firm-grasp checklist in this lesson. Yes means every time, without being reminded. If any line is a no or a usually, tell your trainer, and that's what you work on before any new task. Now read the lesson and take the quiz.",
-   "seconds": 24
+   "on_screen": "Firm-grasp checklist: mark it now | Go over it with your trainer in week one | Re-mark after each safety course | Trainer initials each true 'Yes'",
+   "says": "You'll learn every one of these in detail. Starting today, you watch for them on every task. Mark the firm-grasp checklist now: yes, usually or not yet. Most lines will be not yet, and that's expected. Go over it with your trainer in your first week, mark it again after each safety course, and your trainer initials the true yeses on a real job. Now read the lesson and take the quiz.",
+   "seconds": 29
   }
  ],
- "production_notes": "Trainer and LT2 tech walk one service day; freeze each step and pop a label naming the LT1 safety training in play. Needle scene uses a capped, clearly fake prop; broken lamp cleanup uses a simulated broken lamp. Energized verification by a qualified person in required PPE. The trainer's closing line ('None of this is new...') can be delivered by the on-camera trainer. Lesson file: curriculum/levels/LT2/courses/LT2-C13/lessons/02-safety-is-the-foundation.md.",
+ "production_notes": "Trainer and a brand-new tech walk one service day; freeze each step and pop a label naming the LT1 safety training in play. Needle scene uses a capped, clearly fake prop; broken lamp cleanup uses a simulated broken lamp. Energized verification by a qualified person in required PPE. The trainer's closing line ('You'll learn every one of these in detail...') can be delivered by the on-camera trainer. Lesson file: curriculum/levels/LT1/courses/LT1-C01/lessons/02-safety-is-the-foundation.md.",
  "old_vid": "LT2-C01-L02"
 }

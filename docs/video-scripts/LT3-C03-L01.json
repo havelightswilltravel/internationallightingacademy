@@ -4,7 +4,7 @@
  "course": "LT3-C03",
  "presenter": "Dillon Jackson",
  "source": "lesson",
- "target_seconds": 196,
+ "target_seconds": 200,
  "scenes": [
   {
    "scene": 1,
@@ -26,9 +26,9 @@
    "scene": 3,
    "speaker": "Dillon Jackson",
    "background": "Overhead close-up: presenter's hands flip a single-pole, then a 3-way switch, then a dimmer, pointing to terminals.",
-   "on_screen": "Single-pole: ON/OFF | 3-way: dark common, no ON/OFF | Dimmer: rated W or VA",
-   "says": "Switches. A single-pole has two brass terminals plus a green ground, with ON and OFF on the toggle. A 3-way has one dark common terminal, two lighter travelers, and no ON/OFF marking. A 4-way has four terminals plus ground. Dimmers are rated in watts or VA and marked for lamp types. Our company guide says trace 3-ways with a diagram or write them up for an electrician.",
-   "seconds": 27
+   "on_screen": "Single-pole: ON/OFF | 3-way: dark common, no ON/OFF | Dimmer: rated W or VA | 3-way: write it up until you finish the 3-Way & 4-Way course",
+   "says": "Switches. A single-pole has two brass terminals plus a green ground, with ON and OFF on the toggle. A 3-way has one dark common terminal, two lighter travelers, and no ON/OFF marking. A 4-way has four terminals plus ground. Dimmers are rated in watts or VA and marked for lamp types. Our company guide says trace 3-ways with a diagram or write them up for an electrician. Until you've finished the 3-Way and 4-Way Switching course, write it up.",
+   "seconds": 32
   },
   {
    "scene": 4,
@@ -79,6 +79,6 @@
    "seconds": 8
   }
  ],
- "production_notes": "Tabletop video per the lesson's video suggestion; devices off-circuit. Presenter flips each device and the editor circles each marking. Lesson line 40 says 'At LT1, write it up' for 3-way tracing; the course is now in LT3, so the script states the company guide's rule without the level reference. Confirm what LT3 techs may do with 3-way circuits.",
+ "production_notes": "Tabletop video per the lesson's video suggestion; devices off-circuit, nothing connected. Presenter flips each device and the editor circles each marking. Scene 3 states the lesson's 3-way rule: trace with the company diagram or write it up for an electrician, and write it up until the 3-Way & 4-Way Switching course is complete. No customer or vendor logos on device packaging.",
  "old_vid": "LT3-C03-L01"
 }

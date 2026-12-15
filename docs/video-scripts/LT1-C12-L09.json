@@ -19,9 +19,9 @@
    "scene": 2,
    "speaker": "Danny Smith",
    "background": "Table graphic, each row appearing as Danny names it.",
-   "on_screen": "Bulbs: change | Engine oil: check and fill\nTransmission fluid: check only | Hydraulic fluid: check only\nOther small non-engine repairs: supervisor approves | Everything else: the shop",
-   "says": "You may change bulbs: headlights, turn signals, tail, brake, marker and trailer lights. You may check and fill engine oil. Transmission fluid and hydraulic fluid, you check only. You do not fill them. A few other small non-engine repairs, like wiper blades, washer fluid or tire pressure, only if your supervisor approves. Ask for our list. Everything else goes to the shop: brakes, steering, the engine, hydraulics, electrical faults, tires and wheels, body damage, and hitch and trailer repairs.",
-   "seconds": 32
+   "on_screen": "Battery: replace | Bulbs: replace | Engine oil: check and fill\nTransmission fluid: check only | Hydraulic fluid: check only\nA few other minor things: supervisor approves | Everything else: the shop",
+   "says": "You may replace a battery. You may replace bulbs: headlights, turn signals, tail, brake, marker and trailer lights. You may check and fill engine oil. Transmission fluid and hydraulic fluid, you check only. You do not fill them. A few other minor things, only if your supervisor approves. That's about it. Everything else goes to the shop: brakes, steering, the engine, hydraulics, electrical faults, tires and wheels, body damage, and hitch and trailer repairs.",
+   "seconds": 30
   },
   {
    "scene": 3,
