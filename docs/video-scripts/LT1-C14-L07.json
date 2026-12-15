@@ -1,0 +1,115 @@
+{
+ "vid": "LT1-C14-L07",
+ "title": "Energy & Kilowatt-Hours",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Danny Smith presents. Locations: a parking lot at dusk with an old metal halide pole fixture next to a new LED pole fixture (film from the ground, no lift work on camera, no customer logos or signage in frame); shop whiteboard. Every dollar figure is shown with the 'Example figures only' label and said as an example rate. Props: clipboard with the calculations written out, calculator, office troffer and an occupancy sensor for the whiteboard segment, a work order on a tablet (generic screen, no customer data). Nothing is energized or measured. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/07-energy-and-kilowatt-hours.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Parking lot at dusk. Danny stands between an old metal halide pole light and a new LED pole light on the next pole, holding a clipboard. Wide, then medium shot.",
+   "on_screen": "Energy & Kilowatt-Hours",
+   "says": "Power, in watts, is how fast energy is used. Energy is how much gets used over time. Think of a car. Speed is like power, and the miles you drive are like energy. Utilities bill customers for energy, in kilowatt-hours. That's why this lesson matters every time a customer asks what a retrofit would save. Power is the rate. Energy is the total.",
+   "seconds": 25
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the clipboard as Danny writes the formula.",
+   "on_screen": "kWh = watts × hours ÷ 1,000\n1 kWh = 1,000 W for 1 hour = 100 W for 10 hours",
+   "says": "The formula: kilowatt-hours equal watts times hours, divided by 1,000. One kilowatt-hour is 1,000 watts for one hour, or 100 watts for 10 hours, or 10 watts for 100 hours. Watt-hours divided by 1,000 gives kilowatt-hours.",
+   "seconds": 14
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Clipboard close-up, calculation written step by step.",
+   "on_screen": "100 W × 12 h = 1,200 Wh = 1.2 kWh\n12 h × 365 = 4,380 h a year -> 438 kWh a year",
+   "says": "Say a 100 watt fixture runs 12 hours. 100 times 12 is 1,200 watt-hours. Divide by 1,000: 1.2 kilowatt-hours. Now run it 12 hours a day, all year. 12 times 365 is 4,380 hours. 100 times 4,380, divided by 1,000, is 438 kilowatt-hours a year. Multiply by days per year before you divide.",
+   "seconds": 21
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Clipboard close-up; Danny points along the row of parking-lot poles.",
+   "on_screen": "50 fixtures × 100 W = 5,000 W = 5 kW\n5 kW × 3,000 h = 15,000 kWh a year",
+   "says": "Now a whole building. Fifty fixtures drawing 100 watts each is 5,000 watts, or 5 kilowatts. Run them 3,000 hours a year, and that's 5 times 3,000, or 15,000 kilowatt-hours a year. If you convert to kilowatts first, you skip the divide by 1,000 at the end.",
+   "seconds": 19
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Graphic table over the parking lot as the lights come on.",
+   "on_screen": "24/7: 8,760 h | Dusk to dawn: about 4,000-4,400 h\nOffice: about 2,600-3,100 h | Retail: about 5,100 h\nTypical example values",
+   "says": "You'll need typical yearly hours. Garages and stairwells on 24/7: 24 times 365 is 8,760 hours. Parking lots like this one, on a photocell from dusk to dawn, average about 11 to 12 hours a night: about 4,000 to 4,400 hours. An office: about 2,600 to 3,100. A retail store open 14 hours a day, every day: about 5,100. These are examples. Real hours depend on the site's schedule, controls and location.",
+   "seconds": 29
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny with the clipboard; the example-figures callout appears before the first number.",
+   "on_screen": "Example figures only\nCost = kWh × rate\n438 kWh × $0.12 (example rate) = $52.56 a year",
+   "says": "To get cost, multiply kilowatt-hours by the rate per kilowatt-hour. The rates in this video are made-up examples. Real rates vary by utility, customer, season and time of day, and they include demand charges and fees. At an example rate of 12 cents, our 438 kilowatt-hour fixture costs 438 times 0.12, about 52 dollars and 56 cents a year. In training we always use example rates.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny points up at the metal halide fixture, then the LED fixture. Calculation builds on screen.",
+   "on_screen": "Example figures only\nOld: 100 × 458 W × 4,000 h ÷ 1,000 = 183,200 kWh\nNew: 100 × 150 W × 4,000 h ÷ 1,000 = 60,000 kWh\nSavings: 123,200 kWh a year",
+   "says": "Now the poles behind me. Say a site has 100 metal halide fixtures drawing about 458 watts each. That's a 400 watt lamp plus ballast losses. They're replaced with 150 watt LED fixtures, running 4,000 hours a year. Old: 100 times 458 times 4,000, divided by 1,000, is 183,200 kilowatt-hours. New: 100 times 150 times 4,000, divided by 1,000, is 60,000. Savings: 123,200 kilowatt-hours a year. Use the input watts from the label, not just the lamp watts.",
+   "seconds": 31
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny under the LED pole.",
+   "on_screen": "123,200 kWh × $0.12 (example rate) ≈ $14,784 a year\nExample figures only",
+   "says": "At the same example rate of 12 cents, that's about 14,784 dollars a year. Again, example figures only. This is how lighting retrofits pay for themselves, and why customers care about watts. Fewer watts for the same hours is the whole story.",
+   "seconds": 17
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Shop whiteboard. Danny holds an office troffer's label and an occupancy sensor.",
+   "on_screen": "Fewer watts: LED, dimming | Fewer hours: time clocks, photocells, sensors\n40 W × 3,000 h ÷ 1,000 = 120 kWh -> 40 W × 2,100 h ÷ 1,000 = 84 kWh",
+   "says": "Energy is watts times hours, so you can cut it two ways. Fewer watts, with LED and dimming. Or fewer hours, with time clocks, photocells, occupancy sensors and daylight controls. A 40 watt office fixture on a time schedule runs 3,000 hours a year: 120 kilowatt-hours. Add an occupancy sensor that cuts its hours by 30 percent, and it runs 2,100 hours: 84 kilowatt-hours. That's 36 saved per fixture, per year. LED plus controls usually saves the most. Controls and utility incentive programs are covered in later courses.",
+   "seconds": 35
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard, crossing out common mistakes.",
+   "on_screen": "Divide Wh by 1,000 | 150 W = 0.15 kW | Use input watts\nHours per day × days per year | kW is a rate, kWh is an amount",
+   "says": "Watch the common mistakes. Forgetting to divide by 1,000. Mixing watts and kilowatts: 150 watts is 0.15 kilowatts. Using lamp watts instead of input watts, which include the ballast or driver. Using hours per day for a yearly answer. And confusing kilowatts, a rate, with kilowatt-hours, an amount. Slow down and check your units on every problem.",
+   "seconds": 23
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard.",
+   "on_screen": "50,000 h ÷ 8,760 ≈ 5.7 years (24/7)\n50,000 h ÷ 4,000 ≈ 12.5 years (dusk to dawn)",
+   "says": "The same hours tell you how long a fixture lasts. An LED fixture rated for 50,000 hours lasts about 5.7 years on 24/7, but about 12.5 years on a dusk-to-dawn photocell. LED ratings usually mean the light has dropped to a set level, like 70 percent, not that the fixture goes dark. That matters when a customer asks how long new fixtures will last.",
+   "seconds": 26
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Back in the parking lot. A site manager (back to camera) talks with Danny, who writes on a tablet.",
+   "on_screen": "Don't quote prices. Gather: fixture count, lamp and ballast type and watts, controls, hours\nLeave a clear note. Your supervisor flags it for sales.",
+   "says": "Now a real job. A site manager asks, how much would we save going to LED out here? At this level, you don't quote prices. But you can gather what a sales rep needs: how many fixtures, the lamp and ballast type and watts from the labels, how they're controlled, and how many hours they run. Put it in a clear note on the work order and tell your supervisor, who flags it for sales. Then tell the site manager someone will follow up. And if the site is all older technology with no note in the service software, ask the site manager whether a sales rep may give them a quote. Utility incentives can lower the cost a lot. If they decline, note the date, directions for future service and the manager's name.",
+   "seconds": 54
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny under the LED pole, medium shot.",
+   "on_screen": "kWh = watts × hours ÷ 1,000",
+   "says": "Watts times hours, divided by 1,000. Fewer watts, fewer hours. Now read the lesson and take the quiz.",
+   "seconds": 7
+  }
+ ]
+}

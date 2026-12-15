@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L09",
+ "title": "AC vs DC, Frequency, and What Drivers and Ballasts Do",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Danny Smith presents. Use an animation of the 60 Hz sine wave (no oscilloscope on a live circuit). The opened LED driver is a scrap unit, de-energized and its capacitors discharged by a qualified person before filming; keep hands off capacitor terminals on camera anyway. The HID ballast and capacitor and the fluorescent ballast are removed scrap parts. Props: battery lantern (DC), plug-in table lamp (AC, unplugged on the bench), DMM showing the dial only, scrap LED driver with the case open, constant-current and constant-voltage driver labels (brands blanked), magnetic HID ballast with capacitor, electronic fluorescent ballast, small landscape transformer, emergency driver with its battery. No vendor names or logos. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/09-ac-dc-frequency-and-what-drivers-do.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room bench. Danny holds a battery lantern beside a plug-in table lamp. Medium shot.",
+   "on_screen": "AC vs DC, Frequency, and What Drivers and Ballasts Do",
+   "says": "This lantern runs on a battery. This lamp plugs into the wall. Both make light, but the current inside them behaves differently. One is direct current, DC. The other is alternating current, AC. Knowing the difference tells you how to set your meter, what a driver does, and why a fixture can still shock you after the breaker is off. Let's take them one at a time.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny opens the lantern's battery door and points to the + and − marks.",
+   "on_screen": "DC: one direction, fixed polarity (+ and −)\nBatteries | LED driver output | 0-10 V control | solar",
+   "says": "Direct current flows one way, with a fixed positive and negative side. You'll find it in the batteries in emergency packs, exit signs and cordless tools, at the output of LED drivers, in low-voltage control signals like 0-10 volt dimming, and in solar panels. Polarity matters on DC. An LED only lights when it's connected the right way around, plus to plus. Reverse it, and it may do nothing, or the part may be damaged. Emergency batteries are DC, and they can power the lamps when normal power is off.",
+   "seconds": 36
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Full-screen animation of a 60 Hz sine wave, with one cycle highlighted and the zero crossings marked. Danny voice-over.",
+   "on_screen": "AC: reverses direction | 60 Hz in North America (50 Hz in much of the world)\n120 zero crossings per second",
+   "says": "Alternating current reverses direction many times a second. The voltage rises from zero to a positive peak, falls back through zero to a negative peak, and returns. That smooth shape is a sine wave, and one full trip is one cycle. Cycles per second is frequency, measured in hertz. North American utilities supply 60 hertz. Much of the world uses 50. And since the wave crosses zero twice each cycle, that's 120 zero crossings a second. Your meter, your drivers and your ballasts all deal with that back-and-forth every second.",
+   "seconds": 36
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Animation of a utility line with step-down transformers feeding a building; cut to Danny.",
+   "on_screen": "Transformers raise and lower AC voltage\nThey don't work on steady DC",
+   "says": "Why AC? Because transformers can easily raise and lower AC voltage. Utilities send power long distances at very high voltage, which needs less current and loses less energy in the wires. Then transformers step it down to 480, 277, 208 and 120 volts for buildings. Transformers don't work on steady DC. That's the whole reason your building has AC in the walls.",
+   "seconds": 25
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Sine wave animation with RMS and peak lines marked; table builds on screen.",
+   "on_screen": "Meters show RMS. Peak = RMS × 1.414\n120 V -> about 170 V | 208 V -> about 294 V | 277 V -> about 392 V | 480 V -> about 679 V",
+   "says": "When we say 120 volts AC, we mean the effective, or RMS, value. That's the value that heats the same as 120 volts DC. The actual voltage swings higher at each peak: RMS times 1.414. A 120 volt circuit peaks at about 170 volts. 208 peaks at about 294, 277 at about 392, and 480 at about 679. Your meter displays RMS, and a true-RMS meter reads correctly on the distorted waveforms electronic drivers create. So a 277 volt circuit puts almost 400 volts on its conductors at every peak.",
+   "seconds": 36
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a DMM dial, not connected to anything, as Danny turns it from V~ to V⎓.",
+   "on_screen": "AC volts: V~ | DC volts: V⎓\nThe wrong setting can read 0 V on a live circuit\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Set your meter to the right type before any reading. AC volts is the V with the wavy line. DC volts is the V with the straight line. A DC setting on an AC circuit, or the reverse, can read zero or nonsense. And a misleading zero volts is exactly the reading that gets people hurt. Check the dial every time.",
+   "seconds": 24
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Slow-motion footage of a spinning shop fan blade under old magnetic lighting, appearing to slow; cut to Danny.",
+   "on_screen": "60 Hz light flickers 120 times a second\nStroboscopic effect: spinning machinery can look slowed or stopped",
+   "says": "Light on 60 hertz brightens and dims twice each cycle, 120 times a second. Old magnetic fluorescent and HID ballasts let that flicker through. Most people don't notice it, but it gives some people headaches. And near rotating machinery, it can make a spinning shaft or saw blade look slowed or stopped. That's the stroboscopic effect, and it's a real hazard in shops and plants. Good electronic ballasts and LED drivers cut flicker greatly. Cheap ones may not.",
+   "seconds": 31
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Bench. Danny points with a pen (not fingers) to each section of a scrap LED driver with the case open. Labels appear on screen.",
+   "on_screen": "Scrap driver: de-energized and discharged\nInput and filter -> Rectifier -> Power factor correction -> Capacitors -> Switching converter -> Regulated output",
+   "says": "LEDs need low-voltage DC at a controlled current. The building supplies high-voltage AC. The driver bridges the gap. This is a scrap driver, de-energized and discharged, opened for training only. Here's the input and filter, which accepts the line voltage and blocks electrical noise. The rectifier turns AC into pulsing DC. Power factor correction draws current smoothly from the line. These big capacitors smooth the DC and store energy. The switching section converts it to what the LEDs need, and the output holds it steady. On a working driver, those capacitors can hold a charge after the power is off. More on that in a minute.",
+   "seconds": 42
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Close-ups of a constant-current driver label and a constant-voltage driver label, brands blanked.",
+   "on_screen": "Constant current: 350, 500, 700 or 1,050 mA; voltage floats (for example 25-42 V DC)\nConstant voltage: 12 or 24 V DC (tape light, sign modules)\nReplacement must match output type, current or voltage, and watts",
+   "says": "Drivers come in two output types. Constant current drivers, used in most fixtures and LED boards, hold the current steady, like 350, 500, 700 or 1,050 milliamps, and let the voltage float within a range. Constant voltage drivers, for tape light and sign modules, hold a steady 12 or 24 volts DC, and each product connected in parallel draws its own current. A replacement must match the output type, the output current or voltage, and the wattage range. Lesson 15 shows you how to read the label. Read the old label and match it exactly.",
+   "seconds": 38
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny holds an electronic fluorescent ballast beside a magnetic HID ballast with its capacitor.",
+   "on_screen": "Ballast: high starting voltage | limits current | heats cathodes (some types)\nMagnetic: 60 Hz | Electronic: typically above 20,000 Hz",
+   "says": "Fluorescent and HID lamps are gas discharge lamps. Once lit, the gas conducts more and more easily, so without a limit the current would climb until the lamp destroyed itself. The ballast gives a high starting voltage to strike the arc, limits the current once it's running, and on some types heats the lamp cathodes. Magnetic ballasts use a heavy coil, and for HID often a capacitor and an igniter, and run at 60 hertz. Electronic ballasts run at high frequency, typically above 20,000 hertz. That improves efficiency and nearly eliminates flicker and hum. Once the arc strikes, the ballast keeps the current from running away.",
+   "seconds": 42
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a small landscape lighting transformer.",
+   "on_screen": "Transformer: changes AC voltage with two coils\nLower secondary voltage = higher secondary current",
+   "says": "A transformer changes AC voltage up or down with two coils. You'll see them in landscape lighting, 120 volts down to 12, in neon and sign transformers that step up to thousands of volts, and in buildings, 480 down to 208 and 120. Remember: lower voltage on the secondary means higher current on that side, for the same power. Same watts, lower volts, more amps.",
+   "seconds": 26
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the HID capacitor; Danny keeps his hands clear of the terminals.",
+   "on_screen": "Safety: Treat capacitors as live until discharged\nOur rule: replacement capacitor matches µF; voltage rating equal or higher, never lower",
+   "says": "Drivers, electronic ballasts and HID ballasts all contain capacitors. Capacitors store charge, and they can stay charged after the power is off, even with the circuit locked out. Large HID ballast capacitors and driver capacitors can give you a shock. Treat them as live until discharged. Keep your fingers off the terminals, and follow the discharge procedure you're trained on. Our rule: a replacement capacitor must match the microfarad rating of the original. Its voltage rating may be equal or higher, never lower.",
+   "seconds": 33
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny holds an emergency driver with its battery connector, medium shot.",
+   "on_screen": "Emergency drivers, ballasts, exit signs: battery power stays on after lockout\nName every energy source before your hands go in",
+   "says": "Emergency ballasts, emergency drivers, exit signs and battery packs have their own batteries. Locking out the branch circuit does not make them dead. Batteries don't care about your lockout. So before you replace a driver in a fixture that has an emergency driver, name every energy source: the branch circuit, any unswitched emergency feed, the battery, and stored charge in the capacitors. Lock out, disconnect the battery as the manufacturer instructs, and verify absence of voltage before your hands go inside.",
+   "seconds": 32
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny at the bench, medium shot.",
+   "on_screen": "DC: one way | AC: back and forth | Drivers and ballasts: in between",
+   "says": "DC flows one way, AC goes back and forth, and drivers and ballasts sit in between. Now read the lesson and take the quiz.",
+   "seconds": 10
+  }
+ ]
+}

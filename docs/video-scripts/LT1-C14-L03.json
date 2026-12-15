@@ -4,81 +4,121 @@
  "course": "LT1-C14",
  "presenter": "Danny Smith",
  "source": "lesson",
- "target_seconds": 179,
+ "target_seconds": 480,
+ "production_notes": "Danny Smith presents throughout. Props: clear water tank on an adjustable stand, hose with interchangeable nozzles, bucket, a capped hose end, low-voltage DC battery-switch-lamp training board, CAT-rated DMM, 12 AWG and 14 AWG wire spools, pair of work gloves and a spray bottle, and a browned lamp socket removed from service. The only energized reading (scene 8) is on the low-voltage battery trainer and still carries the qualified-persons line; resistance is measured with the battery removed. The troffer in scenes 12-13 is a training troffer shown locked out (lock and tag visible on its supply). Training room, no customer logos or vendor names. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/03-voltage-current-resistance.md.",
  "scenes": [
   {
    "scene": 1,
    "speaker": "Danny Smith",
-   "background": "Training room with a bench holding a clear water-tank-and-hose demonstration and a battery, switch and lamp training board. Danny standing between them, medium shot.",
+   "background": "Training room. A bench holds a clear water-tank-and-hose demonstration and a battery, switch and lamp training board. Danny between them, medium shot.",
    "on_screen": "Voltage, Current & Resistance",
-   "says": "You don't need to be an engineer to change a ballast. But you do need to understand what electricity is doing. It helps you read labels, choose the right parts, understand your meter, and recognize when something's wrong before it hurts you. Let's start with the circuit.",
-   "seconds": 19
+   "says": "Every electrical circuit can be described with three quantities: voltage, current and resistance. Learn them well enough to explain each one to a customer in one sentence. To help, I've got a water demonstration on one side and a battery training board on the other. The water picture is useful, and at the end I'll show you exactly where it breaks down, because some of those spots are dangerous.",
+   "seconds": 28
   },
   {
    "scene": 2,
    "speaker": "Danny Smith",
    "background": "Close-up of the training board: battery, switch, lamp and wires. Danny points to each as it's named.",
    "on_screen": "Source | Conductors | Load | Control | Protection",
-   "says": "A circuit is a complete path for current, from a source, through a load, and back to the source. The source gives the push. Conductors carry the current. The load, like a lamp or driver, uses the energy. A control, like a switch, opens or closes the path. And protection, a breaker or fuse, opens it on an overload or fault.",
-   "seconds": 25
+   "says": "A circuit is a complete path for current, from a source, through a load, and back to the source. The source gives the push, like a panel or this battery. Conductors carry the current. The load, like a lamp or driver, uses the energy. A control, like a switch, relay, occupancy sensor or photocell, opens or closes the path. And protection, a breaker or fuse, opens it on an overload or fault. Every circuit you'll ever work on has these parts, from a desk lamp to a parking lot.",
+   "seconds": 36
   },
   {
    "scene": 3,
    "speaker": "Danny Smith",
-   "background": "Danny raises the water tank higher; the hose stream gets stronger. Split screen with the battery circuit.",
-   "on_screen": "Voltage = pressure (volts, V or E)",
-   "says": "Voltage is electrical pressure, the push between two points. Think of the height of this tank. Higher tank, more pressure. It's measured in volts, and always between two points, like hot to neutral. Here's the key: voltage can be there even when nothing flows. A switched-off fixture still has voltage on its supply side.",
+   "background": "Danny lifts one wire off the board; the lamp goes dark. Graphic of a hot wire touching a grounded fixture housing.",
+   "on_screen": "Open: path broken, current stops\nShort or ground fault: unintended low-resistance path, very high current",
+   "says": "Break the path anywhere, an open switch, a broken wire, a burned-out lamp, and current stops. That's an open circuit. If current finds an unintended low-resistance path, like a hot wire touching a neutral or a grounded fixture housing, that's a short circuit or a ground fault. Very high current flows until the breaker trips. Lesson 12 covers faults in detail.",
    "seconds": 24
   },
   {
    "scene": 4,
    "speaker": "Danny Smith",
-   "background": "Water flowing out of the hose into a bucket; then Danny closes the switch on the training board and the lamp lights.",
-   "on_screen": "Current = flow (amps, I)",
-   "says": "Current is the flow, like gallons per minute out of this hose. It's measured in amps. Current only flows when there's a complete circuit. Close the switch, the lamp lights. And remember this: current is what heats wires, trips breakers and injures people.",
-   "seconds": 19
+   "background": "Danny raises the water tank higher; the hose stream gets stronger. Split screen with the battery circuit.",
+   "on_screen": "Voltage = pressure (volts, E or V)\nAlways measured between two points",
+   "says": "Voltage is electrical pressure, the push. Think of the height of this tank. Raise it and the stream gets stronger. Voltage is measured in volts, and its symbol in formulas is E or V. It's always measured between two points, like hot to neutral or across a lamp. There's no such thing as the voltage of one wire by itself. And voltage can be there when nothing flows. A switched-off fixture still has voltage on its supply side, and an open switch has full voltage across its terminals. Pressure is there, waiting.",
+   "seconds": 37
   },
   {
    "scene": 5,
    "speaker": "Danny Smith",
-   "background": "Danny swaps a wide nozzle for a narrow one; the flow drops. Insert of wire spools labeled 12 AWG and 14 AWG.",
-   "on_screen": "Resistance = opposition (ohms, R)\nSmaller AWG number = larger wire",
-   "says": "Resistance is opposition to flow, measured in ohms. Narrow the nozzle and less water comes out. More resistance, less current at the same voltage. Longer wire adds resistance. Bigger wire lowers it, and watch out, a smaller AWG number means a larger wire. Twelve gauge is bigger than fourteen.",
-   "seconds": 22
+   "background": "Water flowing out of the hose into a bucket; then Danny closes the switch on the training board and the lamp lights.",
+   "on_screen": "Current = flow (amps, I)\n1 mA = 1/1,000 A",
+   "says": "Current is the flow, like gallons per minute out of this hose. It's measured in amps, and its symbol is I. A milliamp is a thousandth of an amp. You'll see milliamps on LED drivers and in shock tables. Current only flows when there's a complete circuit. Close the switch, the lamp lights. And remember this: current is what heats wires, trips breakers and injures people. No complete path, no current, no matter how much voltage is there.",
+   "seconds": 31
   },
   {
    "scene": 6,
    "speaker": "Danny Smith",
-   "background": "Training board. Danny reads volts across the lit lamp with a DMM; then opens the switch, removes the battery, and measures the lamp's resistance in ohms mode.",
-   "on_screen": "Measure resistance only on de-energized components",
-   "says": "Now the meter. Across the lit lamp, I read voltage. To measure the lamp's resistance, I remove the power first. Resistance is measured only on de-energized components. That's a meter rule and a safety rule.",
-   "seconds": 16
+   "background": "Danny swaps a wide nozzle for a narrow one; the flow drops. Insert of wire spools labeled 12 AWG and 14 AWG.",
+   "on_screen": "Resistance = opposition (ohms, R)\nLonger wire: more | Larger wire: less | Hotter metal: more | Corrosion: more\nSmaller AWG number = larger wire",
+   "says": "Resistance is opposition to flow, measured in ohms, symbol R. Narrow the nozzle and less water comes out. More resistance, less current at the same voltage. Material matters: copper is low, rubber and glass are very high. Double the length of a wire and you double its resistance. Bigger wire lowers it, and watch out, a smaller AWG number means a larger wire. Twelve gauge is bigger than fourteen. Most metals rise in resistance as they heat up. And corrosion, loose terminals and broken strands all add resistance. A hot incandescent filament has many times its cold resistance.",
+   "seconds": 39
   },
   {
    "scene": 7,
    "speaker": "Danny Smith",
-   "background": "Danny holds a pair of work gloves next to a spray bottle of water; graphic of a body with a current path.",
-   "on_screen": "Safety: Wet or sweaty skin = lower resistance = more current",
-   "says": "Conductors let current flow: copper, aluminum, steel, water with minerals in it, and the human body. No insulator is perfect. And your body's resistance drops sharply when your skin is wet, sweaty or broken. Lower resistance means more current through you at the same voltage. That's why wet locations raise your shock risk.",
-   "seconds": 23
+   "background": "Danny at the whiteboard with a four-row table.",
+   "on_screen": "Voltage up -> current up\nResistance up -> current down\nNear zero resistance (short) -> very high current\nInfinite resistance (open) -> zero current",
+   "says": "The three are tied together. Same resistance, more voltage, more current. Same voltage, more resistance, less current. Resistance near zero, like a short, and current goes very high until protection opens. Resistance infinite, like an open, and current goes to zero. Lesson 5 turns this into Ohm's law. Keep this table in your head when a reading surprises you.",
+   "seconds": 24
   },
   {
    "scene": 8,
    "speaker": "Danny Smith",
-   "background": "Close-up of a browned lamp socket and a melted wire connector held in Danny's hand (removed parts).",
-   "on_screen": "Browned socket = resistance heating. Report it.",
-   "says": "Here's where this shows up in the field. A loose or corroded connection adds resistance at one small spot. Current through that spot makes heat. Over time it discolors, the insulation melts, and it can start a fire. When you see a browned socket like this, report it. Don't just replace the lamp and walk away.",
-   "seconds": 23
+   "background": "Training board. Danny reads volts across the lit lamp with a DMM; then opens the switch, removes the battery, and measures the lamp's resistance in ohms mode.",
+   "on_screen": "Live reading shown on a low-voltage trainer\nQualified persons only: check live voltage only after your supervisor deems you qualified.\nMeasure resistance only on de-energized components",
+   "says": "Now the meter, on this low-voltage training board. Across the lit lamp, I read voltage. That's a live reading, so on a real job it's for qualified persons, and you watch and record. To measure the lamp's resistance, I open the switch and take the battery out first. An ohmmeter supplies its own small test current from its battery. Connected to a live circuit, it gives false readings and can be damaged. Resistance is measured only on de-energized components. That's a meter rule and a safety rule.",
+   "seconds": 35
   },
   {
    "scene": 9,
    "speaker": "Danny Smith",
+   "background": "Danny holds a capped hose end, then points to an empty receptacle box on the board. Graphic: an arc jumping across a dirty, damp surface.",
+   "on_screen": "An open outlet does not leak electricity. But touch it and YOU can complete the loop.\nHigh voltage can jump through air as an arc",
+   "says": "Here's where the water picture breaks down. An open pipe spills water. An open receptacle or a cut wire does not leak electricity into the room. Current needs a complete loop back to the source. But touch that open end, and you can become the loop. Also, water needs a pipe. High enough voltage can jump through air as an arc, especially across dirty or damp surfaces. And a wire is always full of free electrons. Voltage is just what makes them move. Water flows from high to low and stops. Current flows in a continuous loop, out on the hot and back on the neutral. And in AC wiring, the electrons only move back and forth in place. It's the energy that travels.",
+   "seconds": 50
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny, direct to camera, holding the open switch on the board.",
+   "on_screen": "Safety: No flow does not mean no voltage",
+   "says": "The most dangerous water-analogy mistake is thinking, the switch is off, nothing's flowing, so it's safe. No flow does not mean no voltage. An open switch, an open neutral, or a fixture with a failed lamp can all have full voltage present with no current flowing, waiting for you to complete the loop. So the switch being off tells you nothing about whether it's safe to touch. Lock it out, and verify it dead with a meter.",
+   "seconds": 31
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a pair of work gloves next to a spray bottle of water; graphic of a body with a current path.",
+   "on_screen": "Safety: Wet or sweaty skin = lower resistance = more current",
+   "says": "Conductors let current flow: copper, aluminum, steel, water with minerals in it, and the human body. No insulator is perfect. Damaged, wet or dirty insulation can fail, and a dirty, damp fiberglass ladder isn't the insulator a clean, dry one is. Your body's resistance drops sharply when your skin is wet, sweaty or broken. Lower resistance means more current through you at the same voltage. That's why wet locations raise your shock risk. Lesson 5 puts numbers on it with Ohm's law.",
+   "seconds": 33
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Training troffer, locked out, lens open. Close-up of a browned, brittle socket, then the removed socket in Danny's hand.",
+   "on_screen": "Browned socket = resistance heating. Report it.",
+   "says": "Here's where this shows up in the field. You open a troffer to change lamps and find one socket browned and brittle. That's resistance heating. A loose or corroded connection adds resistance at one small spot, and current through it makes heat. Over time it discolors, the insulation melts, and it can start a fire. Don't just replace the lamp and walk away. The new lamp will fail again, or worse. When you see browned sockets, melted connectors or darkened wire insulation in a fixture, you're looking at resistance heating.",
+   "seconds": 36
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny beside the locked-out troffer; checklist builds on screen.",
+   "on_screen": "Locked out and verified? | Replacement socket on the truck? | Other fixtures on this circuit? | Tell the site contact",
+   "says": "Before you touch anything, plan the whole repair. Is the circuit locked out and verified dead? Do you have a replacement socket on the truck, or is this a return trip? What about the other fixtures on this circuit? They may be in the same condition. Fix or replace the damaged part under the right procedure, report it, and tell the site contact what you found. Plan it before you start, so you don't end up with a fixture apart and no parts.",
+   "seconds": 33
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
    "background": "Danny at the bench, medium shot.",
    "on_screen": "Volts = pressure | Amps = flow | Ohms = opposition",
    "says": "Pressure, flow, opposition. Volts, amps, ohms. Now read the lesson and take the quiz.",
-   "seconds": 8
+   "seconds": 6
   }
  ],
- "production_notes": "Props: clear water tank on an adjustable stand, hose with interchangeable nozzles, bucket, battery-switch-lamp training board (low-voltage DC), DMM, 12 AWG and 14 AWG wire spools, a browned lamp socket and melted connector removed from service. Theory lesson, so no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C04/lessons/01-voltage-current-resistance.md.",
  "old_vid": "LT1-C12-L01"
 }

@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L04",
+ "title": "Conductors, Insulation, Wire Gauge & Ampacity",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Danny Smith presents; Dillon Jackson demonstrates the stripping in scene 4 (hands and voice-over by Danny). Shop workbench, nothing energized in this video. Props: short pieces of 18, 14, 12, 10 and 8 AWG copper and one aluminum conductor, wire gauge, THHN/THWN-2 600 V wire with legible printing, wire strippers, a stranded conductor stripped cleanly and one nicked with cut strands, fixture whip, fixture label reading 'use supply wires rated for at least 90°C' (blank out any brand), melted splice removed from service, damaged extension cord with both ends cut off and a recycling bin for the wire, red tag on a failed charger, 15, 20 and 30 A breakers (loose). No vendor names or logos on wire, connectors or labels. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/04-conductors-insulation-wire-gauge-and-ampacity.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Shop workbench with short pieces of 18, 14, 12, 10 and 8 AWG copper and a piece of aluminum laid out in a row. Medium shot of Danny.",
+   "on_screen": "Conductors, Insulation, Wire Gauge & Ampacity",
+   "says": "You won't size building wiring at this level. That's design and electrician work. But you'll handle wire every day: fixture whips, ballast and driver leads, splices, pole-base connections and extension cords. So you need to recognize the wire in front of you, know whether it's right for the job, and spot wire that's overloaded, damaged or the wrong kind. Let's start with what the wire is made of.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a copper conductor in one hand and a larger aluminum conductor in the other. Insert of terminal markings AL/CU and CO/ALR.",
+   "on_screen": "Copper: the standard\nAluminum: about 60% as conductive, must be larger, needs AL, AL/CU or CO/ALR terminals",
+   "says": "Copper is the standard. It's an excellent conductor, strong and easy to terminate. Aluminum shows up on larger feeders, some older branch circuits and some pole runs. It conducts about 60 percent as well as copper, so it has to be larger to carry the same current. And it needs connectors and terminals marked for aluminum, like AL, AL/CU or CO/ALR. Copper is what you'll handle on almost every lighting job.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny, direct to camera.",
+   "on_screen": "Safety: Never splice aluminum to copper unless the connector is listed for it",
+   "says": "Never splice aluminum to copper with an ordinary twist-on connector unless the connector is listed for that combination. Aluminum expands, contracts and oxidizes differently from copper. The wrong connection loosens, heats up and can start a fire. If you find aluminum branch wiring, stop and ask your supervisor how our company handles it. Copper-clad aluminum is treated like aluminum for terminations in many cases. Check the device marking.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Dillon's hands strip a stranded conductor cleanly with the stripper set to the right gauge. Then a close-up of a nicked conductor with cut strands. Danny voice-over.",
+   "on_screen": "Solid: building wire | Stranded: whips, leads, cords\nDon't cut strands",
+   "says": "Solid wire is one conductor, common in building wiring. Stranded wire is many fine strands twisted together. It's more flexible, so you'll find it in fixture whips, ballast and driver leads, and cords. When you strip stranded wire, don't cut strands. Watch Dillon: stripper set to the right gauge, close, pull. Clean. Now here's a nicked one, with strands cut off. Every missing strand means less copper to carry current, and that makes a hot spot.",
+   "seconds": 30
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny holds each wire piece next to a wire gauge as it's named.",
+   "on_screen": "Smaller AWG number = larger wire\n18: fixture leads | 14: 15 A | 12: 20 A | 10: 30 A or long 20 A runs | 8 and up: site lighting, feeders",
+   "says": "Wire size in the U.S. is American Wire Gauge, AWG, and it runs backward: the smaller the number, the larger the wire. Eighteen gauge is fixture wire and the leads inside fixtures. Fourteen gauge goes with 15 amp circuits. Twelve gauge goes with 20 amp circuits, the most common commercial lighting circuit. Ten gauge goes with 30 amp circuits, or 20 amp circuits on long runs to cut voltage drop. Eight and larger is for long site-lighting runs and feeders. Hold a few pieces next to each other and you'll learn the sizes by sight.",
+   "seconds": 38
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Graphic table over the row of wire pieces.",
+   "on_screen": "Every 3 gauge numbers smaller: copper area about doubles\nCopper, per 1,000 ft: 14 AWG 3.1 Ω | 12 AWG 1.9 Ω | 10 AWG 1.2 Ω | 8 AWG 0.76 Ω",
+   "says": "A rule of thumb: every three gauge numbers smaller, the copper area roughly doubles and the resistance roughly halves. Here's the approximate resistance of 1,000 feet of copper: about 3.1 ohms for fourteen gauge, 1.9 for twelve, 1.2 for ten, and 0.76 for eight. Small numbers, but on a long run they add up. You'll use them for voltage drop in Lesson 14. Going from fourteen to twelve, or twelve to ten, adds about 60 percent more copper each time. Past one gauge, sizes continue as one aught, two aught and so on, then in thousands of circular mils, called kcmil. You'll see those on feeders, not lighting branch circuits.",
+   "seconds": 44
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Extreme close-up of the printing on a piece of THHN/THWN-2 600 V wire as Danny reads it aloud.",
+   "on_screen": "THHN: high heat (90°C), nylon jacket, dry and damp\nTHWN-2: wet rated, 90°C wet or dry\n600 V: maximum insulation voltage",
+   "says": "Insulation keeps the current in the conductor and keeps you out of the circuit. The letters on the wire tell you its rating. Let's read this one: THHN, THWN-2, 600 volts. THHN means thermoplastic, high heat, 90 degrees Celsius, with a nylon jacket, for dry and damp locations. THWN-2 adds wet locations, and the dash-two means 90 degrees wet or dry. Six hundred volts is the most the insulation is rated for. Most building wire you'll see is dual-marked like this. Read the printing on any wire before you use it.",
+   "seconds": 36
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a fixture whip next to a fixture label that reads 'Use supply wires rated for at least 90°C.'",
+   "on_screen": "Fixture label calls for 90°C wire? Older 60°C wiring can bake and crack. Report it.",
+   "says": "Some fixtures, especially recessed and some HID fixtures, get hot where the supply wires connect. Their labels may say, use supply wires rated for at least 90 degrees C. Older 60 degree wiring can bake and crack in those fixtures. If the label calls for a higher-temperature wire than what's in the ceiling, report it. Don't connect it and leave.",
+   "seconds": 24
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny bends a piece of cracked, brittle insulation; then cuts both ends off a damaged extension cord and drops the wire in the recycling bin; then hangs a red tag on a failed charger.",
+   "on_screen": "Never tape over damaged insulation\nDamaged cord: cut off both ends, recycle the wire, never repair\nOther failed equipment: red-tag it",
+   "says": "Watch for cracked, brittle or melted insulation, nicks from sharp fixture edges, and bare copper showing outside a splice. Never tape over a damaged conductor and move on. Report it, and repair it only if it's within your training and scope. Extension cords are temporary, so inspect them before each use. At our company, a damaged cord gets both ends cut off and the wire recycled. Cords are never repaired. Any other failed equipment, like a tool or a charger, gets red-tagged and removed from service. Damaged insulation is both a shock hazard and a fire hazard.",
+   "seconds": 39
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny at the bench with a bundle of wires taped together and a photo of a hot attic.",
+   "on_screen": "Ampacity: the most current a wire can carry continuously without exceeding its temperature rating\nLimited by size, material, insulation, surrounding heat, bundling",
+   "says": "Ampacity is the most current a wire can carry continuously without going over its temperature rating. Current makes heat, and too much overheats the wire, damages the insulation and can start a fire. Ampacity depends on wire size, copper versus aluminum, the insulation rating, how hot the surroundings are, like an attic or a rooftop, and bundling. Many wires in one conduit can't shed heat as well. And there's a catch. Higher-rated insulation can carry more, but terminals and devices often limit you to the 60 or 75 degree values.",
+   "seconds": 36
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny holds up 15, 20 and 30 A breakers next to 14, 12 and 10 AWG wire.",
+   "on_screen": "14 AWG: 15 A | 12 AWG: 20 A | 10 AWG: 30 A\nNever install a larger breaker to stop tripping\nExample figures only: real sizing is done by designers and electricians using the NEC",
+   "says": "Remember these common copper limits: fourteen gauge on a 15 amp breaker, twelve on a 20, ten on a 30. The breaker is chosen to protect the wire. That's why you never put a larger breaker on a circuit to stop it tripping. A 30 amp breaker on twelve gauge wire would let the wire overheat before the breaker ever tripped. These are simplified examples. Real sizing is done by designers and electricians using the NEC and local rules. If a breaker keeps tripping, something is wrong. Find out why, and call your supervisor.",
+   "seconds": 38
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a melted splice removed from a fixture, in Danny's hand, beside a piece of 18 AWG fixture wire.",
+   "on_screen": "Fixture wire (often 18 AWG): one fixture's current, usually well under 1 A",
+   "says": "Fixture wire inside a fixture is small, often eighteen gauge, because it carries only that fixture's current, usually well under one amp. It's protected because the fixture's total current is small, not because it could carry a branch circuit's worth. Now look at this splice, removed from service. The insulation is melted and the copper is darkened. Too much heat at one spot did that, from a poor connection or more current than the wire was meant to carry. Heat is what ruins wire.",
+   "seconds": 34
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny fans out wire pieces in black, red, blue, brown, orange, yellow, white, gray, green and bare.",
+   "on_screen": "Hot: black, red, blue (120/208 V) | brown, orange, yellow (277/480 V)\nNeutral: white or gray | Ground: green or bare\nColor is a clue, not proof\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Wire colors tell you what a wire is supposed to be. Black, red and blue are hots on 120/208 volt systems. Brown, orange and yellow on 277/480. White or gray is neutral. Green or bare is ground. But that's a convention, not a guarantee. Wires get re-marked, installers make mistakes, and a white wire is sometimes a hot in a switch loop. Our rule: colors, schedules and labels never tell you the voltage. Measure with a meter. Colors help you think. The meter tells you the facts.",
+   "seconds": 35
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a heat-damaged fixture whip, medium shot.",
+   "on_screen": "Job example: heat-damaged whip\nHazards: shock, fire, ladder | Lock out and verify | Match the label's temperature rating",
+   "says": "Say you're replacing a heat-damaged fixture whip. Name the hazards first: shock, fire from the damaged insulation, and the ladder. Locking out and verifying dead eliminates the shock hazard. Bring wire and connectors rated for the job, and check the new wire's temperature rating against the fixture label. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ]
+}

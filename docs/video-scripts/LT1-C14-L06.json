@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L06",
+ "title": "Power: Watts, Volts and Amps",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Danny Smith presents at a whiteboard and holds a universal-voltage (120-277 V) LED troffer driver for the label close-up (blank out any brand). Nothing is energized and no readings are taken; the 277 V incandescent case is shown on paper only, never staged. The qualified-persons line appears where the script tells the trainee the voltage must be measured with a meter. Props: universal LED driver, 120 V-only driver, 100 W incandescent lamp, magnetic metal halide ballast with label, four-lamp T8 ballast label, 20 A breaker (loose), calculator. No vendor names or logos. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/06-power-and-amperage-calculations.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room whiteboard. Danny holds a universal LED driver, medium shot.",
+   "on_screen": "Power: Watts, Volts and Amps",
+   "says": "Power is the rate a fixture uses energy, measured in watts, symbol P. A 100 watt fixture uses energy twice as fast as a 50 watt one. Customers, designers and utilities all talk in watts, so you need to move easily between watts, volts and amps. One formula does it. Every circuit calculation you'll do on the job, from amps per fixture to fixtures per circuit, starts here.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny draws the power circle on the board: P on top, E and I on the bottom.",
+   "on_screen": "P = E × I | I = P ÷ E | E = P ÷ I",
+   "says": "Power equals volts times amps. P equals E times I. It's the same circle as Ohm's law, with P on top and E and I on the bottom. The version you'll use more than any other is amps equals watts divided by volts. If you know any two of watts, volts and amps, you can find the third.",
+   "seconds": 23
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny writes the 120 V examples on the board.",
+   "on_screen": "120 W ÷ 120 V = 1 A\n60 W -> 0.5 A | 1,200 W -> 10 A | 1,800 W -> 15 A",
+   "says": "Here's your reference point. A 120 watt load on 120 volts: 120 divided by 120 is 1 amp. Memorize it. At 120 volts, every 120 watts is one amp. So a 60 watt fixture draws half an amp. Twelve hundred watts of lighting draws 10 amps. An 1,800 watt work light draws 15 amps. That 1,800 watt work light uses most of a 20 amp circuit by itself. Run these until you can do the 120 volt ones in your head.",
+   "seconds": 32
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny writes the 277 V and 208 V examples.",
+   "on_screen": "277 W ÷ 277 V = 1 A\n40 W troffer -> 0.14 A | 150 W wall pack -> 0.54 A\n200 W at 208 V -> 0.96 A",
+   "says": "Commercial buildings often run lighting at 277 volts. Same pattern: at 277 volts, every 277 watts is one amp. A 40 watt LED troffer: 40 divided by 277, about 0.14 amps. A 150 watt LED wall pack: about 0.54 amps. Some fixtures connect hot to hot, at 208 or 480 volts. A 200 watt fixture at 208 volts draws about 0.96 amps. And a 1,000 watt metal halide lamp plus its ballast, about 1,080 watts input at 480 volts, draws 2.25 amps. Notice the pattern again: higher voltage, less current for the same watts.",
+   "seconds": 38
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Extreme close-up of the universal driver label: input 120-277 V. Then Danny at the board.",
+   "on_screen": "Universal driver, 40 W input\n120 V: 40 ÷ 120 = 0.33 A | 277 V: 40 ÷ 277 = 0.14 A",
+   "says": "Now this universal driver. Its label says 120 to 277 volts, and the fixture draws 40 watts input. At 120 volts, 40 divided by 120 is 0.33 amps. At 277, it's 0.14 amps. Same light, same 40 watts. The driver regulates its output, so with about 2.3 times the voltage, the current drops by that same 2.3 times. That's why commercial buildings light at 277: less current, more fixtures per circuit, and less voltage drop. With a universal driver, the same fixture works on either system.",
+   "seconds": 34
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a 100 W incandescent lamp next to the board calculation. Paper-only example; never staged.",
+   "on_screen": "120 V lamp (144 Ω) on 277 V: 277 ÷ 144 ≈ 1.9 A, about 530 W -> fails",
+   "says": "Careful. Higher voltage, less current is true only for equipment built to deliver fixed power across a voltage range. It's not true for a fixed resistance. A 100 watt, 120 volt incandescent lamp has a hot resistance of 144 ohms. Put it on 277, and by Ohm's law it draws 277 divided by 144, about 1.9 amps. That's more than double its normal 0.83. Its power tries to jump to about 530 watts. The filament fails almost instantly, and the bulb can rupture. Never assume a lamp or part will handle a higher voltage.",
+   "seconds": 38
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a 120 V-only driver, label to camera.",
+   "on_screen": "Match equipment to the MEASURED voltage\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "The same goes for a 120-volt-only driver or ballast on 277. Its parts aren't built for it, and it fails, sometimes with smoke or a pop. So you match equipment to the measured voltage, measured with a meter by a qualified person. Never go by the work order, a label or a panel schedule alone. The work order can be wrong. The label can be wrong. The meter reading is what counts.",
+   "seconds": 29
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny writes the two extra formulas and checks the lamp.",
+   "on_screen": "P = I² × R: heat at a bad connection\nP = E² ÷ R: 120 × 120 ÷ 144 = 100 W",
+   "says": "Combine Ohm's law and Watt's law and you get two more. Power equals current squared times resistance. That's why heat at a bad connection rises with the square of the current. And power equals voltage squared divided by resistance. Check our lamp: 120 times 120 is 14,400. Divided by 144, that's 100 watts. It checks out. You'll use the current-squared version again for hot splices and voltage drop.",
+   "seconds": 27
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Close-ups of a four-lamp T8 ballast label and a metal halide ballast label (brands blanked), then Danny.",
+   "on_screen": "Use INPUT watts or input amps from the label, not lamp watts\n4-lamp T8: 128 lamp W, about 110 W input | 400 W metal halide: about 455-460 W input",
+   "says": "For circuit math, use input watts, not lamp watts. A four-lamp T8 troffer has 128 watts of lamps but draws about 110 watts with a typical electronic ballast. A 400 watt metal halide fixture draws about 455 to 460 watts, because the ballast has its own losses. LED labels usually list input watts, which include the driver. Watts divided by volts is a close estimate, and real current runs a little higher because of power factor. When the label lists input current, use it. Good LED drivers have a power factor of 0.9 or more, so the estimate is close. The label is your source for input watts.",
+   "seconds": 43
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a 20 A breaker next to the board.",
+   "on_screen": "Continuous lighting load: 80% of the breaker\n20 A × 0.80 = 16 A usable",
+   "says": "How many fixtures fit on a circuit? Lighting is usually a continuous load, on for three hours or more. In most cases the NEC limits that to 80 percent of the breaker rating. A 20 amp breaker times 0.8 gives you 16 amps usable. Another way to say it: the circuit is sized at 125 percent of the continuous load.",
+   "seconds": 24
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny works the fixture count on the board.",
+   "on_screen": "60 W fixtures on 20 A\n120 V: 16 ÷ 0.50 = 32 fixtures (1,920 W ÷ 60 W = 32)\n277 V: 16 ÷ 0.217 ≈ 73.8 -> 73 fixtures\nAlways round down",
+   "says": "Take a 60 watt fixture. At 120 volts it draws 0.5 amps, and 16 divided by 0.5 is 32 fixtures. At 277 volts it draws about 0.217 amps, and 16 divided by that is about 73.8. Always round down: 73 fit, and the 74th puts the circuit over. Or do it in watts. 20 amps at 120 volts is 2,400 watts, and 80 percent of that is 1,920. Divided by 60 is 32. Same answer. At 277 volts, the circuit is 5,540 watts, and 80 percent is 4,432. Real circuits often carry fewer fixtures, for voltage drop, inrush and switching.",
+   "seconds": 40
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard; answers appear after a pause.",
+   "on_screen": "Try it: 240 W on 120 V = ?  ->  2 A\n100 W on 277 V = ?  ->  about 0.36 A\n40 W troffers on 20 A, 277 V at 80% = ?  ->  4,432 ÷ 40 = 110.8 -> 110",
+   "says": "Try these. A 240 watt load on 120 volts? 240 divided by 120 is 2 amps. A 100 watt LED fixture on 277 volts? About 0.36 amps. How many 40 watt troffers fit on a 20 amp, 277 volt circuit using the 80 percent rule? 4,432 watts divided by 40 is 110.8, so 110. In practice, far fewer, for voltage drop and control reasons.",
+   "seconds": 26
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny, direct to camera.",
+   "on_screen": "Our rule: Never add fixtures to a circuit, or move them between circuits, without approval",
+   "says": "You don't design circuits at this level. Our rule: never add fixtures to an existing circuit, or move fixtures between circuits, without approval. Each fixture adds current, and an overloaded circuit overheats wiring and trips breakers. If a customer asks for extra fixtures, note it and pass it to your supervisor. An extra fixture on a full circuit can be the reason the breaker trips next week. Write down what the customer asked for and where.",
+   "seconds": 30
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Service vehicle at the shop. Danny holds a work order and a universal driver.",
+   "on_screen": "Job example: work order says 120 V, site is a large warehouse\nBring a universal 120-277 V driver | Voltage measured before installing\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Here's a real one. You're sent to replace a failed driver. The work order says 120 volts, but the site is a large warehouse, and those are often 277. Which driver do you bring? A universal 120 to 277 volt driver covers both cases. And you still have the circuit voltage measured with a meter before you install anything. Measure first, then install. Now read the lesson and take the quiz.",
+   "seconds": 28
+  }
+ ]
+}

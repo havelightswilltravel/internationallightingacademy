@@ -4,81 +4,121 @@
  "course": "LT1-C14",
  "presenter": "Danny Smith",
  "source": "lesson",
- "target_seconds": 184,
+ "target_seconds": 480,
+ "production_notes": "Danny Smith presents. The training board must be a low-voltage trainer (battery or low-voltage supply): three lamps in series on the left, three in parallel on the right. Show power being removed before each lamp is pulled and before resistance is measured. No live meter readings in this video. Ceiling shot: an occupied office or training ceiling with several troffers on one circuit, filmed from the floor, no customer logos. The two-lamp fluorescent fixture and LED board (scene 11) are a training fixture shown locked out and verified dead, lens open; no qualified-persons line is needed for that absence-of-voltage state. Props: low-voltage training board, CAT-rated DMM, holiday light string, two-lamp fluorescent fixture with a series-wired ballast label, LED board with visible series strings. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/08-series-and-parallel-circuits.md.",
  "scenes": [
   {
    "scene": 1,
    "speaker": "Danny Smith",
-   "background": "Training room bench with a training board: three lamps wired in series on the left, three in parallel on the right, all lit. Danny beside it, medium shot.",
+   "background": "Training room bench with a low-voltage training board: three lamps wired in series on the left, three in parallel on the right, all lit. Danny beside it, medium shot.",
    "on_screen": "Series & Parallel Circuits",
-   "says": "Every circuit you'll work on is built from two patterns: series and parallel. Once you know them, the pattern of what's out on a job, one lamp, one fixture or a whole row, starts telling you where the problem is. That's where safe, efficient troubleshooting starts.",
-   "seconds": 19
+   "says": "Every circuit you work on is built from two patterns: series and parallel. Once you know them, the pattern of what's out on a job, one lamp, one fixture or a whole row, starts telling you where the problem is. That's where safe, efficient troubleshooting starts. This is also the base for the Troubleshooting Methodology course. Let's build both on the board.",
+   "seconds": 25
   },
   {
    "scene": 2,
    "speaker": "Danny Smith",
    "background": "Close-up of the series side of the board; Danny traces the single path with a finger.",
-   "on_screen": "Series: one path | same current | voltages add up | one open stops everything",
-   "says": "In a series circuit, components connect end to end. One path. The current is the same through every part. Resistances add up. The voltage divides among the parts, and the drops add up to the source. Three 40 ohm resistors on 120 volts: 120 ohms total, one amp through each, 40 volts across each one.",
-   "seconds": 24
+   "on_screen": "Series: one path | same current | resistances add | voltage divides\nThree 40 Ω on 120 V: 120 Ω, 1 A, 40 V each",
+   "says": "In a series circuit, components connect end to end. One path. The current is the same through every part. Resistances add up. The voltage divides among the parts, and the drops add up to the source. Three 40 ohm resistors on 120 volts: 120 ohms total, one amp through each, and 40 volts across each one. Check it: 40 plus 40 plus 40 is 120 volts, the source voltage. Every part shares the same current, so every part shares the same fate.",
+   "seconds": 33
   },
   {
    "scene": 3,
    "speaker": "Danny Smith",
-   "background": "Board is de-energized, Danny removes one lamp from the series side, re-energizes: all three series lamps stay dark.",
-   "on_screen": "One open in series = everything stops",
-   "says": "Now watch. Power off, I pull one lamp from the series string, power back on. All three are out. In series, if one part opens, everything stops, because the only path is broken. That's why a switch or breaker, which is in series with the load, turns the light off.",
-   "seconds": 20
+   "background": "Danny at the whiteboard, drawing a 20 Ω and a 100 Ω resistor in series.",
+   "on_screen": "20 Ω + 100 Ω on 120 V: 1 A | 20 V and 100 V\nThe larger resistance gets the larger share of the voltage",
+   "says": "Now unequal ones: 20 ohms and 100 ohms in series on 120 volts. Total is 120 ohms, so the current is 1 amp. The 20 ohm resistor drops 20 volts. The 100 ohm drops 100. The larger resistance gets the larger share of the voltage. Remember that. In Lesson 11, it explains why an open neutral can push dangerous overvoltage onto a small load. Try one: two 60 ohm resistors in series on 120 volts. That's 120 ohms, 1 amp, and 60 volts across each.",
+   "seconds": 34
   },
   {
    "scene": 4,
    "speaker": "Danny Smith",
-   "background": "Close-up of the parallel side; Danny traces each branch across the source.",
-   "on_screen": "Parallel: many paths | same voltage | currents add up | one open, the rest keep working",
-   "says": "In a parallel circuit, each component connects directly across the source. Multiple paths. The voltage is the same across every branch. Branch currents add up. Three fixtures at half an amp each on 120 volts: each gets 120, total is 1.5 amps. And total resistance is always less than the smallest branch.",
-   "seconds": 23
+   "background": "Danny switches the board off, removes one lamp from the series side, switches it back on: all three series lamps stay dark.",
+   "on_screen": "One open in series = everything stops",
+   "says": "Now watch. Power off, I pull one lamp from the series string, power back on. All three are out. In series, if one part opens, everything stops, because the only path is broken. That's why a switch or breaker, which is in series with the load, turns the light off. Anything every fixture's current must pass through is in series with all of them.",
+   "seconds": 26
   },
   {
    "scene": 5,
    "speaker": "Danny Smith",
-   "background": "Board de-energized, Danny removes one lamp from the parallel side, re-energizes: the other two stay lit.",
-   "on_screen": "One open in parallel = the others stay lit",
-   "says": "Same test on the parallel side. Power off, pull a lamp, power on. The other two stay lit. They still have full voltage and still draw their own current. The total just drops, from 1.5 amps to 1.0.",
-   "seconds": 15
+   "background": "Quick cuts: a switch, a fuse, a two-lamp ballast label, a holiday light string, an LED board. Danny voice-over, then on camera.",
+   "on_screen": "In series: switches, fuses, breakers | lamps on many two-lamp ballasts | LEDs on a board\nOld series street-lighting circuit? Don't touch it. Call your supervisor.",
+   "says": "Where do you see series in lighting? Switches, fuses, breakers and thermal protectors. Lamps on many two-lamp rapid-start and programmed-start ballasts, and on old T12 magnetic ballasts. When one lamp fails on those, both go out or glow dimly. LEDs on a board, wired in strings. A holiday light string is the classic: 50 lamps on 120 volts, 2.4 volts each. Unless those lamps have built-in shunts, one broken filament darkens the whole string. And if you ever find a fixture on an old series street-lighting circuit, which can run at thousands of volts, don't touch it. Stop and call your supervisor.",
+   "seconds": 41
   },
   {
    "scene": 6,
    "speaker": "Danny Smith",
-   "background": "Office ceiling with a row of lit troffers on one circuit; camera pans along the row. Then an insert of an old fluorescent fixture with two lamps out together.",
-   "on_screen": "Fixtures on a branch circuit = parallel",
-   "says": "Look up. These troffers are all on one circuit, wired in parallel. Each gets full circuit voltage, and one burned-out fixture doesn't turn off the rest. Most modern instant-start ballasts wire the lamps in parallel too. But some older ballasts wire lamps in series, so when one lamp fails, the others in that series go out or dim together.",
-   "seconds": 25
+   "background": "Close-up of the parallel side; Danny traces each branch across the source.",
+   "on_screen": "Parallel: many paths | same voltage | currents add\nThree fixtures at 0.5 A on 120 V: 120 V each, 1.5 A total",
+   "says": "In a parallel circuit, each component connects directly across the source. Multiple paths. The voltage is the same across every branch, and the branch currents add up. Three fixtures at half an amp each on 120 volts: each gets 120 volts, and the total is 1.5 amps. Receptacles on a circuit are in parallel too. Four fixtures at 0.2 amps on 277 volts? That's 0.8 amps total. The fixtures share the voltage, not the current.",
+   "seconds": 30
   },
   {
    "scene": 7,
    "speaker": "Danny Smith",
-   "background": "Danny under the row of troffers, medium shot.",
-   "on_screen": "Safety: Each added fixture increases circuit current. Never add loads without approval.",
-   "says": "Real systems combine both. The breaker and switch are in series, feeding fixtures in parallel. And here's the safety piece. Because fixtures are in parallel, every one you add increases the total current. Adding fixtures without approval can overload the circuit, cause nuisance tripping and overheat the wiring.",
-   "seconds": 23
+   "background": "Danny at the whiteboard.",
+   "on_screen": "Two 240 Ω in parallel = 120 Ω | Four = 60 Ω\n120 Ω and 240 Ω: 1/RT = 1/120 + 1/240 -> RT = 80 Ω\nCheck: 1 A + 0.5 A = 1.5 A = 120 V ÷ 80 Ω",
+   "says": "In parallel, total resistance goes down as you add branches. It's always less than the smallest branch. Two equal 240 ohm lamps: half of one, 120 ohms. Four of them: 240 divided by 4, 60 ohms. Different values use the reciprocal formula. For 120 and 240 ohms, it works out to 80 ohms. Check it with currents at 120 volts: 1 amp plus half an amp is 1.5 amps, and 120 divided by 80 is 1.5. It matches. More paths, easier flow, like opening more checkout lanes. Try one: three 360 ohm lamps in parallel. That's 360 divided by 3, or 120 ohms.",
+   "seconds": 41
   },
   {
    "scene": 8,
    "speaker": "Danny Smith",
-   "background": "Graphic table over footage of the troffer row with one fixture dark, then the whole row dark.",
-   "on_screen": "One lamp out -> that lamp and socket\nTwo out together -> series pair or ballast\nWhole row out -> upstream\nOne fixture out -> that fixture",
-   "says": "Use the pattern. One lamp out, others working: check that lamp and socket first. Two lamps out together: a series-wired pair or a ballast failure. A whole row out: the problem is upstream, in series with all of them, like the breaker, switch, sensor or wiring. One fixture out, rest of the row working: it's in that fixture's branch.",
-   "seconds": 25
+   "background": "Board switched off, power source disconnected. Danny measures resistance across each side with the DMM; close-ups of both displays.",
+   "on_screen": "Resistance measured with the board de-energized\nSeries: resistances add | Parallel: less than any one lamp",
+   "says": "You can see it on the board. Power off and the supply disconnected, I measure each side. The series string reads the three lamp resistances added together. The parallel side reads less than any single lamp. Resistance readings are always taken de-energized. That's the board confirming the math.",
+   "seconds": 19
   },
   {
    "scene": 9,
    "speaker": "Danny Smith",
-   "background": "Danny at the training board, medium shot.",
-   "on_screen": "",
-   "says": "Where is the problem in the circuit? That question is the foundation of troubleshooting. Now read the lesson and take the quiz.",
-   "seconds": 10
+   "background": "Board back on. Danny switches it off, removes one lamp from the parallel side, switches it on: the other two stay lit.",
+   "on_screen": "One open in parallel = the others stay lit\nTotal current: 1.5 A -> 1.0 A",
+   "says": "Same test on the parallel side. Power off, pull a lamp, power on. The other two stay lit. They still have full voltage and still draw their own current. On our three-fixture example, the total just drops from 1.5 amps to 1.0. The fixtures don't depend on each other. That's what you'd see on any branch circuit.",
+   "seconds": 23
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Office ceiling with a row of lit troffers on one circuit; camera pans along the row. Danny voice-over.",
+   "on_screen": "Fixtures on a branch circuit = parallel\nFull voltage each | one failure doesn't darken the rest | different sizes can share",
+   "says": "Look up. These troffers are all on one circuit, wired in parallel. Each gets full circuit voltage, and one burned-out fixture doesn't turn off the rest. A 40 watt and a 100 watt fixture can share the circuit, each drawing its own current. Wired in series, the voltage would be split, every fixture would have to match, and one failure would darken the room. Most instant-start fluorescent ballasts wire their lamps in parallel too. Fixtures can be added or removed, and the others are unaffected, within the circuit's capacity. That's why buildings wire lighting in parallel. Look at any ceiling and you're looking at a parallel circuit.",
+   "seconds": 43
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Training fixture, locked out and verified dead, lens open: a two-lamp fluorescent with a series-wired ballast label, then an LED board with its strings visible.",
+   "on_screen": "Series-wired two-lamp ballast: one lamp fails, both go out\nLED board: series strings in parallel",
+   "says": "But some ballasts are different. This old two-lamp fixture is locked out and verified dead. Its ballast label shows the lamps wired in series. That's why, when one lamp failed, both went dark. Some newer two-lamp ballasts wire lamps in series too, so read the label. And this LED board has several series strings connected in parallel. One open string, one dark section. Breaker and switch in series, fixtures in parallel, strings inside the fixture. Real systems combine both. If part of an LED board is dark, suspect one open string: a failed LED or a bad connection.",
+   "seconds": 39
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Danny under the row of troffers, medium shot.",
+   "on_screen": "Safety: Each added fixture increases circuit current. Never add loads without approval.",
+   "says": "Here's the safety piece. Because fixtures are in parallel, every one you add increases the total current. Adding fixtures without approval can overload the circuit, cause nuisance tripping and overheat the wiring. Overloaded wiring is a fire hazard. If a customer wants more fixtures on a circuit, note it and pass it to your supervisor.",
+   "seconds": 22
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Graphic table over footage of the troffer row with one fixture dark, then the whole row dark.",
+   "on_screen": "One lamp out -> that lamp and socket\nTwo out together -> series pair or ballast\nWhole row out -> upstream\nOne fixture out -> that fixture's branch",
+   "says": "Use the pattern. One lamp out, others working: check that lamp and socket first. Two lamps out together: a series-wired pair or a ballast failure. Try a known-good pair of lamps before you condemn the ballast. A whole row out: the problem is upstream, in series with all of them, like the breaker, switch, sensor, contactor or wiring. One fixture out, rest of the row working: it's in that fixture's branch. Ask yourself: is everything on this path, or does the path split? Pattern first, then parts.",
+   "seconds": 35
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Store aisle with alternating dark and lit fixtures (staged with the lights switched), Danny with a work order.",
+   "on_screen": "Dark fixtures on one circuit -> upstream: plan for a qualified person and an electrician\nScattered -> lamps, ballasts, drivers",
+   "says": "Say you're sent to a store where half the aisle lights are out. If the dark fixtures are all on one circuit, the problem is probably upstream. Plan for breaker, switch, contactor or wiring problems, and the people you may need: a qualified person for readings, an electrician for the panel. If they're scattered, plan for lamps, ballasts or drivers. Where is the problem in the circuit? That question is the foundation of troubleshooting. Plan the parts and people before you go. Now read the lesson and take the quiz.",
+   "seconds": 36
   }
  ],
- "production_notes": "Training board must be a low-voltage or otherwise safe trainer; show power being removed before each lamp is pulled. Ceiling shot: occupied office or training ceiling with several troffers on one circuit; no customer logos. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C04/lessons/04-series-and-parallel-circuits.md.",
  "old_vid": "LT1-C12-L04"
 }

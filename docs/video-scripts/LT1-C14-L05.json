@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L05",
+ "title": "Ohm's Law With Lighting Examples",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Danny Smith presents at a whiteboard with a calculator on camera; a trainee (non-speaking, unnamed) works the scene 13 problems at the board. Show each calculation written out as Danny says it. Scene 5 meter reading is on a cold, unpowered 100 W incandescent lamp held out of any socket, so no qualified-persons line is needed. Props: whiteboard, calculators, CAT-rated DMM, 100 W 120 V incandescent lamp, a browned splice removed from service, 12 V landscape lamp. Nothing is energized. No vendor names or logos. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/05-ohms-law.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room whiteboard. Danny with a calculator in hand, medium shot.",
+   "on_screen": "Ohm's Law With Lighting Examples\nE = I × R",
+   "says": "Ohm's law is the most-used formula in electrical work. It ties voltage, current and resistance together: E equals I times R. Volts equal amps times ohms. Today we'll work it with real lighting examples, on the board, with a calculator. Grab yours and work along. You'll use it to check readings, explain failures and understand why lockout comes first.",
+   "seconds": 24
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny draws the Ohm's law circle: E on top, I and R on the bottom, then covers each letter with his hand.",
+   "on_screen": "E = I × R | I = E ÷ R | R = E ÷ I",
+   "says": "Here's the memory aid. Draw a circle and split it with a line across. E goes on top. Split the bottom into I and R. Now cover the letter you want. Cover I, and you see E over R: amps equal volts divided by ohms. Cover R, and you see E over I. Cover E, and you see I next to R, so multiply. You'll know it by heart soon enough.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny writes five numbered steps on the board.",
+   "on_screen": "1. Write what you know, with units\n2. Write what you want\n3. Pick the formula\n4. Calculate\n5. Does it make sense?",
+   "says": "Work every problem the same way. Write what you know, with units. Write what you're looking for. Pick the formula with the unknown alone on one side. Plug in the numbers and calculate. Then check that the answer makes sense. A 120 volt lamp drawing 300 amps doesn't. Go back and look for the mistake. It's often milliamps versus amps, or kilohms versus ohms. The five steps keep you out of those mistakes.",
+   "seconds": 29
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny works both examples on the board.",
+   "on_screen": "Heater: 120 V ÷ 24 Ω = 5 A\nLamp: 120 V ÷ 0.5 A = 240 Ω",
+   "says": "Example one. A 120 volt circuit feeds a 24 ohm heater element. Current equals volts divided by ohms: 120 divided by 24 is 5 amps. Example two. An incandescent lamp at 120 volts draws half an amp. Resistance equals volts divided by amps: 120 divided by 0.5 is 240 ohms while it's lit. That lamp uses 120 times 0.5, or 60 watts. You'll learn the power formula in the next lesson.",
+   "seconds": 28
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a 100 W, 120 V incandescent lamp, out of any socket, and touches the meter probes to its base contacts. Close-up of the meter showing about 10 Ω.",
+   "on_screen": "Hot: 144 Ω | Cold: about 10 Ω\nInrush: 120 ÷ 10 = 12 A | Running: 120 ÷ 144 ≈ 0.83 A",
+   "says": "Now a 100 watt, 120 volt incandescent lamp. Lit, its hot resistance is 144 ohms. But this lamp is out of the socket, cold and unpowered, and the meter reads about 10 ohms. A tungsten filament's resistance rises enormously as it heats past 2,000 degrees. So at switch-on, the cold filament lets an inrush flow: 120 divided by 10 is 12 amps, for a split second. Once hot, it's about 0.83 amps. That's why incandescent lamps usually fail the moment you switch them on. The filament is the same; only its temperature changed.",
+   "seconds": 37
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the meter switching between about 10 Ω and OL as Danny touches and lifts the probes.",
+   "on_screen": "Power off and verified dead\nNear 0 Ω: continuous path | A value: part intact | OL: open, no path",
+   "says": "Field lesson: a low reading on a cold lamp, a few ohms to a few tens of ohms, means the filament is intact. OL, over limit, means it's open. Broken. Same idea for any continuity test with power off and verified dead. Near zero ohms is a continuous path. A specific value means the part is intact. OL means there's no path. Just don't expect a cold reading to match what you calculate from the watts.",
+   "seconds": 30
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny writes the shock table on the board.",
+   "on_screen": "Dry skin: 120 V ÷ 100,000 Ω = 1.2 mA\nWet skin: 120 V ÷ 1,000 Ω = 120 mA\nWet skin at 277 V: about 277 mA\nExample body resistances; real values vary widely",
+   "says": "Now the one that matters most. Say your body's resistance is about 100,000 ohms with dry skin, and about 1,000 ohms when it's wet, sweaty or broken. Real values vary widely. At 120 volts, dry skin: 120 divided by 100,000 is 1.2 milliamps, a tingle. Wet skin: 120 divided by 1,000 is 120 milliamps. That's potentially fatal. Same voltage, 100 times the current. At 277 volts with wet skin, it's about 277 milliamps. Look back at the shock table in Lesson 1. That's deep in the range where breathing can stop and the heart can fail. This is why wet locations, sweat and 277 volt lighting demand respect.",
+   "seconds": 43
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny, direct to camera.",
+   "on_screen": "Safety: The only way to make the current through you zero is to make the voltage zero",
+   "says": "You can't control your body's resistance on a hot day in an attic. The only way to make the current through you zero is to make the voltage zero. Lock it out and verify it dead. That's Ohm's law explaining why lockout comes first. It's not about being careful. It's about removing the hazard.",
+   "seconds": 22
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny sketches a panel, a long wire run and a fixture on the board.",
+   "on_screen": "Wire: 0.4 Ω × 10 A = 4 V lost\n120 V - 4 V = about 116 V at the fixtures",
+   "says": "Example five. A 12 gauge run to a fixture and back has 0.4 ohms of resistance. The fixtures draw 10 amps. Volts lost in the wire: 10 times 0.4 is 4 volts. On a 120 volt circuit, the fixtures get only about 116. Lesson 14 shows how that grows on long runs. That's Ohm's law again. The wire is just another resistance in the circuit, and current through it drops voltage. Long runs and heavy loads make it worse.",
+   "seconds": 32
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a browned splice removed from service, then writes on the board.",
+   "on_screen": "Bad splice: 0.2 Ω at 10 A -> 2 V and 20 W of heat\nAt 20 A -> 20 × 20 × 0.2 = 80 W",
+   "says": "Example six. A loose, corroded splice has 0.2 ohms. A good one is close to zero. It carries 10 amps. Voltage across it: 10 times 0.2 is 2 volts. The heat is amps times amps times ohms: 10 times 10 times 0.2 is 20 watts. That's about what a small soldering iron uses, packed into a splice the size of your fingertip. And heat rises with the square of current. At 20 amps, that same splice makes 80 watts. Over weeks, that heat browns the insulation, softens the connector and can start a fire.",
+   "seconds": 38
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a 12 V landscape lamp.",
+   "on_screen": "12 V ÷ 7.2 Ω ≈ 1.67 A\nLow voltage does not mean low current",
+   "says": "Example seven. A 12 volt landscape lamp with a hot resistance of 7.2 ohms draws 12 divided by 7.2, about 1.67 amps. Low voltage does not mean low current. Low-voltage lighting often draws more current than line-voltage lighting of the same wattage, so those runs need heavier wire than you'd expect. Same watts, lower volts, more amps. Don't assume a 12 volt run can use small wire.",
+   "seconds": 27
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Danny holds up an LED driver and a magnetic ballast, label sides to camera (brand names blanked).",
+   "on_screen": "Drivers and ballasts are not resistors\nUse the label's input current or input watts",
+   "says": "One limit. Ohm's law is exact for resistive loads like incandescent lamps and heaters. But an LED driver or electronic ballast isn't a resistor. It draws whatever it needs to deliver its rated power. And a magnetic ballast coil reads only a few ohms, but on AC it draws much less current than that suggests. So you can't take an ohm reading and calculate their current. Use the input current or input watts on the label. Electrical Fundamentals II explains why coils behave that way. For those loads, the label is your source.",
+   "seconds": 37
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "A trainee works two problems on the board while Danny watches; the answers appear after a pause.",
+   "on_screen": "Your turn: 0.1 Ω splice at 16 A = ?  ->  1.6 V\nWet skin (1,000 Ω) at 480 V = ?  ->  480 mA",
+   "says": "Your turn. Our trainee is working these at the board, and you should too. A splice with 0.1 ohms carries 16 amps. What's the voltage across it? Pause and work it. 16 times 0.1 is 1.6 volts. Next, using 1,000 ohms for wet skin, what's the shock current at 480 volts? 480 divided by 1,000 is 0.48 amps. That's 480 milliamps, far into the deadly range. Two more from the lesson. A 12 ohm heater element on 120 volts draws 10 amps. A lamp drawing a quarter amp on 120 volts has a hot resistance of 480 ohms. Work them yourself.",
+   "seconds": 40
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny at the board, medium shot.",
+   "on_screen": "Job example: \"This fixture gets really hot near the wires\"\nBring connectors, wire, a whip and your lockout kit",
+   "says": "On the job, a customer says one fixture gets really hot near the wires. Now you know what to expect: a bad connection making heat. Bring connectors, wire, a replacement whip and your lockout kit, and check the neighboring fixtures while you're there. Think it through before you climb. Now read the lesson and take the quiz.",
+   "seconds": 23
+  }
+ ]
+}

@@ -56,7 +56,7 @@ from what you might expect:
 
 Useful rules of thumb:
 - Every **3 gauge sizes** smaller in number, the copper area roughly **doubles** (and resistance
-  roughly halves). Going up two sizes, from 14 AWG to 12 AWG or from 12 AWG to 10 AWG, adds about
+  roughly halves). Going up one standard size, from 14 AWG to 12 AWG or from 12 AWG to 10 AWG, adds about
   60% more copper each time.
 - Sizes larger than 1 AWG continue as 1/0, 2/0, 3/0, 4/0 ("one aught," "two aught"), then in thousands
   of circular mils (kcmil). You will see those on feeders, not on lighting branch circuits.

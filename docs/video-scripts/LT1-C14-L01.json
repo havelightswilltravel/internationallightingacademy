@@ -1,0 +1,99 @@
+{
+ "vid": "LT1-C14-L01",
+ "title": "Why Electrical Fundamentals Matter",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Danny Smith presents. Dillon Jackson performs the GFCI demonstration in scene 7 (he is a qualified person for it; the trainee only watches). Locations: shop lot at a service vehicle with a failed 2x4 LED troffer on the tailgate (de-energized scrap unit); shop whiteboard; hierarchy of controls poster. GFCI demo: 120 V GFCI receptacle on a guarded, enclosed training board with a plug-in lamp; use the TEST button only, no open terminals, cover on; Dillon in the PPE our electrical safety program requires. Props: 20 A single-pole breaker (loose, not installed), calculator and notebook. No customer logos or vendor names on the vehicle, fixtures or board. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/01-why-electrical-fundamentals-matter.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Shop lot beside a service vehicle. A failed 2x4 LED troffer lies on the tailgate. Medium shot of Danny with one hand on the fixture.",
+   "on_screen": "Why Electrical Fundamentals Matter",
+   "says": "This troffer is dead, and the job looks simple. Swap the driver, close it up, move on. But look at the decisions hiding in it. Is this circuit 120 volts or 277? Which driver do I grab? Why did the breaker on this circuit trip last week? Every one of those answers comes from the basics in this course. That's what the next twenty hours are about.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Same location, closer shot on Danny.",
+   "on_screen": "A foundation course, not an electrician apprenticeship\nScope: the stricter of company policy and local rules",
+   "says": "First, what this course is. It's a foundation for lighting technicians. It is not an electrician apprenticeship. Some work, like installing new branch circuits or working inside panelboards, may be reserved by state or city law for licensed electricians. You'll learn enough theory to work safely around that work, understand what an electrician tells you, and know when to stop and escalate. You follow the stricter of our company policy and the local rules. Not sure? Ask your supervisor before you start.",
+   "seconds": 33
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Quick cuts: a driver label with 120-277 V, a breaker panel door (closed), a row of dark troffers with one lit, a browned lamp socket. Danny voice-over.",
+   "on_screen": "Driver choice -> voltage systems\nBreaker keeps tripping -> overloads and faults\nRow out, one fixture works -> series and parallel\nBrowned socket -> resistance and heat",
+   "says": "You could learn this job by copying your trainer. That works until the day something is different. Theory is what gets you through the different day. A browned socket? That's resistance and heat. A whole row out but one fixture working? That's series and parallel. A tech who understands the circuit checks the right thing first, instead of swapping parts until the light comes on. Theory also helps you tell a customer how much a retrofit saves, and explain why turning off one breaker may not make a shared neutral safe.",
+   "seconds": 36
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny at the shop whiteboard with four words written on it. Medium shot.",
+   "on_screen": "Shock | Burns | Arc flash and arc blast | Falls",
+   "says": "Respect starts with knowing how electricity hurts people. There are four main ways. Shock, when you become part of the circuit. Burns, often deep inside where you can't see them. Arc flash and arc blast, when a fault jumps through the air. That's most serious at panels and switchgear, and it's one reason panel work is restricted. And falls. Even a small shock can make you jerk back off a ladder, and in lighting work the fall often does the most damage.",
+   "seconds": 33
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Graphic of the body-current table over a slow push-in on Danny.",
+   "on_screen": "About 1 mA: a tingle\n6 to 30 mA: painful, you may not be able to let go\n50 to 150 mA: breathing can stop, death possible\n1 to 4.3 A: heart fibrillation, death likely",
+   "says": "Voltage is the push, but it's current through your body that does the damage. And it takes very little. About one milliamp, a thousandth of an amp, is a tingle. Six to thirty milliamps is painful, and you may not be able to let go. Fifty to a hundred and fifty milliamps can stop your breathing. One to about four amps can throw your heart into fibrillation, an uncoordinated quiver. Death is likely. Those numbers come from OSHA's electrical safety publications.",
+   "seconds": 32
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny holds up a loose 20 A breaker, close-up on its handle marking.",
+   "on_screen": "A breaker protects the wire. It does not protect you.\nElectricity takes every available path, including you",
+   "says": "Now compare that with a 20 amp lighting circuit. A breaker trips at whole amps. Your body is badly hurt by thousandths of an amp. A breaker protects the wire from overheating. It does not protect you. And electricity doesn't take only the path of least resistance. It takes every available path. If you're one of those paths, some of the current goes through you. That's why we never count on a breaker to keep us safe.",
+   "seconds": 31
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Dillon at a guarded, enclosed training board with a lamp plugged into a GFCI receptacle, in required PPE. He presses the TEST button; the lamp goes out. Danny voice-over.",
+   "on_screen": "GFCI: designed to protect people, trips at about 5 mA\nDemonstration by a qualified person\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "A GFCI is different. It's designed to protect people, and it trips at about five milliamps. Watch Dillon on this guarded training board. He's qualified to work on it energized. You watch; you don't do this part. The lamp is plugged into the GFCI. He presses the test button, and it trips. The lamp goes out. Lesson 12 shows you how it senses that small leak.",
+   "seconds": 26
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny walking along the service vehicle, tracking shot. Rules appear one at a time.",
+   "on_screen": "Treat every conductor as energized until locked out and verified dead\nAlways measure voltage with a meter\nQualified persons only: check live voltage only after your supervisor deems you qualified.\nStop work for safety: no permission needed",
+   "says": "Your rules at this level. Treat every conductor as energized until it's locked out and verified dead with a meter, live-dead-live. Always measure voltage with a meter. Never trust a panel schedule, a label, a wire color or anyone's word, not even a supervisor's. Live readings are for qualified persons. At this level, you usually watch and record. Anyone can stop a job for safety, no permission needed. Calling a job for wrong parts, labor or equipment needs your manager's buy-off. And if it's something you haven't been trained on, stop, make the area safe and call your supervisor.",
+   "seconds": 40
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny beside the hierarchy of controls poster, pointing to each level.",
+   "on_screen": "Elimination > Substitution > Engineering > Administrative > PPE",
+   "says": "Every task starts with naming the hazards and choosing controls in order. Elimination comes first: de-energize, lock out, verify dead. No voltage, no shock. Then substitution, like a battery tool instead of a corded one. Engineering controls, like GFCI protection and covers left in place. Administrative controls, like procedures and qualified-person rules. PPE is last. Gloves are there for when everything above them fails. They are never the plan. The higher the control, the less it depends on people doing everything perfectly.",
+   "seconds": 33
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny writes the units and prefixes on the whiteboard.",
+   "on_screen": "Volts V | Amps A | Ohms Ω | Watts W | Kilowatt-hours kWh | Hertz Hz\nmilli = ÷ 1,000 | kilo = × 1,000 | mega = × 1,000,000\n350 mA = 0.35 A | 1.5 kW = 1,500 W",
+   "says": "Last, the units. Volts for push, amps for flow, ohms for opposition, watts for power, kilowatt-hours for energy over time, and hertz for AC cycles per second. Then the prefixes. Milli means a thousandth, so 350 milliamps is 0.35 amps. Kilo means a thousand, so 1.5 kilowatts is 1,500 watts. Mega means a million. LED drivers list their output in milliamps, so you'll convert all the time. Milliamps to amps, divide by 1,000.",
+   "seconds": 29
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny back at the poster, medium close-up.",
+   "on_screen": "The first control is turning it off.",
+   "says": "Keep a calculator and a notebook, and work every example yourself. And remember: the first control is turning it off. Build your own formula sheet as you go, and check it against the one in Lesson 18. And ask questions. Questions are part of the job. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ]
+}

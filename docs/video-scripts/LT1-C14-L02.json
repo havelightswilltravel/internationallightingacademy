@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L02",
+ "title": "Atoms, Charge and Current Flow",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 400,
+ "production_notes": "Danny Smith presents; Dillon Jackson performs and narrates the clamp-meter segment (scene 12) as a qualified person, in the PPE our electrical safety program requires, using a CAT-rated clamp meter. Clamp demo setup: a listed line splitter between a cord and a plug-in work light, so no conductors are exposed and nothing is opened; the trainee only watches. Props: animation of an atom and a copper atom, clear tube packed end to end with marbles, low-voltage battery-switch-lamp training board, 12 AWG copper and a piece of plastic insulation, removed browned connector, LED board in its packaging. Training room, no customer logos or vendor names. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/02-atoms-charge-and-current-flow.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room. Danny beside a screen showing a slowly spinning atom animation. Medium shot.",
+   "on_screen": "Atoms, Charge and Current Flow",
+   "says": "You'll never see an electron. But a simple picture of what's happening inside a wire answers a lot of questions you'll have in the field. Why copper carries current and plastic doesn't. Why the light comes on the instant you flip the switch. Why a circuit has to be a complete loop. And why the electricity doesn't pile up in the fixture. Let's build that picture.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Full-screen animation: nucleus with protons and neutrons, electrons moving around it. Danny voice-over.",
+   "on_screen": "Protons (+) | Neutrons (no charge) | Electrons (−)\nOpposite charges attract. Like charges repel.",
+   "says": "Everything is made of atoms. In the center, the nucleus, are protons, which are positive, and neutrons, which have no charge. Around it move electrons, which are negative. A normal atom has the same number of protons and electrons, so the charges balance. Opposite charges attract. Like charges repel. That push and pull between charges is the force behind everything electrical.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Animation of a copper atom with one loosely held outer electron drifting away; cut to Danny holding a piece of copper wire and a strip of plastic insulation.",
+   "on_screen": "Copper: 29 electrons, one loose outer electron\nFree electrons = conductor | Tightly held electrons = insulator",
+   "says": "A copper atom has 29 electrons, but only one in its outer shell, and that one is held loosely. It drifts from atom to atom. We call those free electrons, and a copper wire is packed with them. That's what makes copper a great conductor. Aluminum conducts too, but not as well, so an aluminum wire has to be bigger to carry the same current. In insulators like plastic, rubber, glass and porcelain, the electrons are held tight, so very little current can flow. That's why they cover and support conductors.",
+   "seconds": 36
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny holding the copper wire.",
+   "on_screen": "The source supplies the push, not the electrons",
+   "says": "Here's a key idea. The wire is already full of free electrons before you turn anything on. The utility or a battery doesn't supply the electrons. It supplies the push that moves the electrons already in the wire. That's why a wire can carry current the instant voltage is applied.",
+   "seconds": 20
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard writing the definition.",
+   "on_screen": "1 amp = 1 coulomb of charge per second\n(about 6.24 billion billion electrons' worth)",
+   "says": "Charge is counted in coulombs. One coulomb is the charge of about 6.24 billion billion electrons. Current is how much charge passes a point each second, and one amp is one coulomb per second. You won't need that big number on the job. You need the idea: current is a rate of flow, like gallons per minute in a pipe.",
+   "seconds": 24
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Bench. Danny holds a clear tube packed end to end with marbles, pushes one in at the left end; a marble pops out the right end. Slow-motion replay.",
+   "on_screen": "The push travels almost instantly\nEach electron drifts only a tiny distance",
+   "says": "So if electrons drift along at a fraction of a millimeter per second, why does the light come on instantly? Watch this tube. It's completely full of marbles. I push one in at this end, and one pops out the other end right away. Each marble moved only a tiny bit, but the push traveled through the whole line. A wire works the same way. The lamp lights immediately, even though no single electron traveled from the panel to the lamp.",
+   "seconds": 32
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Animation of electrons shuffling back and forth in place inside a wire, beside a saw blade cutting with a back-and-forth stroke. Danny voice-over.",
+   "on_screen": "AC: electrons move back and forth in place, 60 times a second",
+   "says": "With alternating current, the kind in building wiring, the electrons don't travel down the wire at all. They move back and forth in place, 60 times a second. Energy still gets delivered, the same way a saw blade moving back and forth still cuts.",
+   "seconds": 18
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Low-voltage battery, switch and lamp training board. Danny closes the switch, the lamp lights; he opens it, the lamp goes out; he lifts one wire off a terminal, the lamp stays dark.",
+   "on_screen": "A circuit is a complete loop: source -> load -> back to source\nLow-voltage battery trainer",
+   "says": "Now the training board. This is a low-voltage battery board, so it's safe to handle on camera. Battery, switch, lamp. Close the switch, the lamp lights. Open it, it goes out. Current needs a complete loop, from the source, through the load, and back to the source. Break the loop anywhere, an open switch, a broken wire, a burned-out filament or a loose neutral, and current stops everywhere in that loop.",
+   "seconds": 28
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny beside the board, which shows two arrows drawn on tape: OUT on one wire, BACK on the other.",
+   "on_screen": "Same current out on the hot, back on the neutral\nThe load uses energy, not electrons",
+   "says": "And the electrons aren't used up in the fixture. The same current that goes out on the hot comes back on the neutral. What the fixture uses is energy, which it turns into light and heat. Remember that for troubleshooting. In a simple circuit, hot and neutral current are the same. A GFCI uses exactly that fact. If some current leaks out through a person to ground, hot and neutral no longer match, and the GFCI trips. Keep that in mind; it comes back in Lesson 12.",
+   "seconds": 35
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a browned, melted connector removed from service. Insert graphic of the energy table.",
+   "on_screen": "Incandescent: mostly heat | LED: light plus heat | Motor: motion\nLoose connection: heat in the wrong place",
+   "says": "Where does that energy go? An incandescent lamp turns it mostly into heat, with a little light. An LED turns it into light, plus heat at the chips and in the driver. A motor turns it into motion. And a loose connection like this one turns it into heat, in exactly the wrong place. Heat shows up wherever current flows through resistance. You'll calculate it in Lesson 5.",
+   "seconds": 27
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Whiteboard: one arrow labeled conventional current going + to −, another labeled electron flow going − to +.",
+   "on_screen": "Conventional current: + to − (diagrams, labels)\nElectron flow: − to + (what electrons do)\nSame answers either way",
+   "says": "One thing that confuses people is direction. Early scientists guessed current flowed positive to negative, and most diagrams and labels still use that. We call it conventional current. The electrons actually move negative to positive. Both describe the same circuit and give the same answers. On AC, the direction reverses 60 times a second anyway, so don't let a book or a co-worker trip you up.",
+   "seconds": 26
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Bench. Dillon, in required PPE, with a work light plugged into a line splitter. He clamps the meter around the single conductor loop on the splitter, then around the whole cord. Close-ups of both displays.",
+   "on_screen": "Clamp ONE conductor. Hot and neutral together read about zero.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Current makes a magnetic field around the wire, and a clamp meter senses that field without touching the conductor. I'm qualified to take this reading. At your level, you watch and record. This line splitter separates the hot and the neutral of a working cord. Clamp one conductor, and the meter reads the work light's current. Now I clamp around the whole cord, hot and neutral together. Equal current going opposite ways, so the fields cancel. It reads about zero. Always clamp one conductor.",
+   "seconds": 34
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny holds an LED board in its packaging, then lifts it out by the edges.",
+   "on_screen": "Ballasts, transformers, relays and contactors use magnetism\nStatic (ESD) can damage LED chips and drivers: handle boards by the edges",
+   "says": "That same magnetism is how ballasts, transformers, relays and contactors work. Last, static electricity. That's charge that builds up on a surface, like the zap from a door handle after you walk across carpet. Static can damage LED chips and the electronics in drivers and sensors. Handle LED boards by their edges, don't touch the chips, and keep new boards and drivers in their packaging until you install them. Dry air and carpet make static worse, so take extra care there.",
+   "seconds": 32
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny at the bench, medium shot.",
+   "on_screen": "Read the lesson and take the quiz",
+   "says": "Free electrons, a complete loop, and the push that moves them. Next, Lesson 3 puts names and units on the push, the flow and the opposition. Now read the lesson and take the quiz.",
+   "seconds": 14
+  }
+ ]
+}
