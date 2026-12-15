@@ -81,7 +81,7 @@ Lighting work often happens around people: offices, classrooms, stores, and hosp
 2. Remove your waste (lamps, ballasts, boxes) unless arrangements were made otherwise.
 3. Walk the area to make sure everything works and nothing was left behind.
 4. Finish the work order in the app before you leave, then review the work with the site contact
-   and collect the signature last (the work order lessons later in this course show how).
+   and, when the job requires one (most do), collect the signature last (the work order lessons later in this course show how).
 5. Check out per site rules.
 
 ## Key Takeaways

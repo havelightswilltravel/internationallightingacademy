@@ -1,0 +1,75 @@
+{
+ "vid": "LT2-C14-L07",
+ "title": "Practice: Making the Call in the Field",
+ "course": "LT2-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 160,
+ "production_notes": "Round-table training session in the shop training room. Danny Smith leads; Dillon Jackson and two unnamed technicians answer (only Dillon speaks). Four anonymized photos on a screen: an office troffer, a decorative lantern, a 400 W metal halide high-bay and a dark dock-door light. Remove all customer names, logos and identifiable people from the photos. Lesson file: curriculum/levels/LT2/courses/LT2-C14/lessons/07-practice-scenarios.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room; Danny stands by a screen, three technicians at the table.",
+   "on_screen": "Four questions for every call:\n1 What failed, and how do I know?\n2 Which row of the table?\n3 What do I gather or record?\n4 Anything critical? What is the plan?",
+   "says": "Let's practice making the call. For every service call, answer four questions. What failed, and how do I know? Which row of the decision table applies? What do I need to gather or record? And is anything critical, and what's the plan with the site manager?",
+   "seconds": 18
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Screen: photo of a dark 2x4 lay-in troffer in an office.",
+   "on_screen": "1. Office troffer: 277 V in, no output. Lay-in fixture on the van.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Photo one. A 2 by 4 lay-in troffer in an accounting office. A qualified tech measured 277 volts at the driver input, no output. There's a lay-in fixture on the van.",
+   "seconds": 12
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the table.",
+   "on_screen": "Answer: replace the FIXTURE. Match CCT. Photos. Parts on the work order.",
+   "says": "Interior troffer, ordinary setting. Replace the fixture with the one on the van. Set the color temperature to match the neighbors, photograph the old label and the new fixture lit, and put the parts on the work order.",
+   "seconds": 15
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Screen: decorative post-top lantern.",
+   "on_screen": "2. Decorative lantern: gather info on driver and fixture. Office decides.",
+   "says": "Photo two, a decorative post-top lantern with a failed driver. One of you said, just put a van pole head on it. No. Decorative exterior is not a van fixture swap. Gather photos and info on both the driver and the fixture, and the office decides.",
+   "seconds": 18
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Screen: 400 W metal halide high-bay in a warehouse.",
+   "on_screen": "3. 400 W MH high-bay: corn-cob lamp, if it fits and the notes allow. Over 400 W: info + measured voltage.",
+   "says": "Photo three, a 400 watt metal halide high-bay with a failed ballast. Up to 400 watts, so install the corn-cob lamp from the van, as long as it fits and the notes say nothing against bypass lamps. Wire it per the instructions and apply the labels. If this were a 1000 watt sports light, you'd gather info on the fixture and ballast, including line voltage measured by a qualified person.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Screen: dark dock-door light at dusk. Dillon answers.",
+   "on_screen": "4. Dock-door light, part on order: critical. Talk with the site manager. Never leave without a plan.",
+   "says": "That's critical. Trucks come in at night. I'd tell the site manager the part has to be ordered, and offer parts or a fixture from a less critical spot. We agree on a plan, and I record it with the manager's name and what I moved. I don't leave it dark without a plan.",
+   "seconds": 22
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny to the table, medium shot.",
+   "on_screen": "All-old site, no notes: ask the manager, note it, ask about a quote. Decline? Note it; your supervisor flags sales opportunities.",
+   "says": "And a quick one from the lesson. An all-fluorescent store with no notes. Ask the site manager which product to use, note it, and ask if a sales rep may quote an upgrade. Declined? Record the date, the directions and the manager's name, for a three to six month follow-up. You note it; your supervisor flags it for sales.",
+   "seconds": 24
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny facing camera.",
+   "on_screen": "Diagnose | find the row | gather and record | plan for critical fixtures",
+   "says": "In every scenario the safe steps are the same. Name the hazards, start with lockout, plan the parts and photos before you climb, and leave every fixture you touched safe. When you don't know, don't guess. Now work the twelve scenarios in the lesson, then take the quiz.",
+   "seconds": 19
+  }
+ ]
+}

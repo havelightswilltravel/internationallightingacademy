@@ -1,0 +1,115 @@
+{
+ "vid": "MGR-C12-L03",
+ "title": "The Daily Truck Stock Process",
+ "course": "MGR-C12",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 320,
+ "production_notes": "Staff-only Manager Module video. Locations: shop at end of day and the next morning, service van with rear doors open, labeled shop shelves. On camera: Kyle McClelland (presenter); Dillon Jackson as the technician turning in the sheet and as the next-morning restocking tech; Danny Smith as the supervisor. Props: three printed work orders (no customer names), a paper truck stock sheet, labeled shelf bins matching the stock sheet names, straps and bins for securing the load. The van load must be secured on camera. Caption the paper step as current practice that will be digitized.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Shop at the end of the day, vans backing in. Medium shot of Kyle by a van.",
+   "on_screen": "The Daily Truck Stock Process",
+   "says": "Every part a tech uses today has to be back on the truck before the next call. That only happens if the paperwork happens every single day. In this video we'll follow one truck from the end of one day to the start of the next, and look at what you, as the operations manager, have to do to keep it working.",
+   "seconds": 25
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Callout over a shot of a paper stock sheet on a clipboard.",
+   "on_screen": "Our rule: the truck stock sheet goes to the supervisor on paper at the end of each day.\nThe next tech on the vehicle restocks it.\nThis step will be digitized soon. Follow your office's current procedure.",
+   "says": "Here's our current rule. The truck stock sheet is turned in to the supervisor on paper at the end of each day. The tech who uses the vehicle next usually pulls the parts used and restocks the truck. This step will be digitized soon, so follow the procedure your office uses right now. When it changes, the habits stay the same: record what was used, get it to the supervisor the same day, and restock before the next use.",
+   "seconds": 32
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the tailgate with three work orders and the stock sheet, writing.",
+   "on_screen": "Fill the sheet from the day's work orders",
+   "says": "I had three calls today. I go through each work order and write down every part I used. Two lay-in fixtures on the first call, a photocell and a wall pack on the second, four Type B tubes on the third. Small stuff counts too, so I add the wire nuts and the tape. Then it goes to my supervisor before I leave.",
+   "seconds": 25
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny Smith, as supervisor, takes the sheet from Dillon and glances over it.",
+   "on_screen": "A missing sheet is a question today, not at month end",
+   "says": "Thanks. Every sheet, every day. If a sheet is missing, I ask about it that same day, not at the end of the month. And I look it over right away, while the day is still fresh for both of us.",
+   "seconds": 16
+  },
+  {
+   "scene": 5,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle by the shop shelves.",
+   "on_screen": "Why daily: tomorrow's call, easy checks, usage data for min/max",
+   "says": "Why does it have to be daily? A part used today and not restocked is missing on tomorrow's call. A daily sheet is easy to check against the day's work orders. Last week's memory is not. And the usage on these sheets is the data you use to set min/max. If the sheets are sloppy, your min/max is built on bad numbers.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Next morning. Dillon, as the tech assigned to the van, pulls parts from labeled shelves, then loads and straps them into the van bins.",
+   "on_screen": "Next morning: pull the parts, restock the bins, secure the load",
+   "says": "Next morning, whoever has the van pulls the parts on the sheet from the shop shelves and puts them in the right bins. Fixtures and tubes get strapped down. Nothing loose that can slide in a hard stop. If the shop is out of something on the sheet, I tell my supervisor so it gets ordered, and I note it so the next person knows.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny pulls one bin from the van and counts it against the sheet and the work order Inventory Items on a tablet.",
+   "on_screen": "Spot-check: sheet vs. work order Inventory Items",
+   "says": "Every so often I pull one bin and check it against the sheet and against the Inventory Items on the work orders. They should match. When they don't, it's usually a habit, like logging everything at the end of the day or forgetting small items. That's a coaching talk, not a blame talk. Fix the habit, and the numbers fix themselves.",
+   "seconds": 24
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of shelf labels that match the stock sheet item names.",
+   "on_screen": "Make restocking easy: shelf labels match the stock sheet and the software item list\nRestocking draws down shop stock: reorder at min",
+   "says": "Your part is to make this easy. Label the shop shelves with the same names as the stock sheet and the item list in the software. And remember that restocking trucks draws down shop stock, so watch the shop min/max and reorder at min. If a tech has to hunt for a part, restocking gets skipped.",
+   "seconds": 22
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at the open van, pointing to the pull sheet, the tape, bagged sockets.",
+   "on_screen": "Pull-sheet rules: keep what is on it, pull off excess\nPull-sheet items stay on the truck\nAt least two rolls of tape\nSockets bagged and labeled by code",
+   "says": "Enforce the pull-sheet rules the same way every time. The pull sheet is the truck's stock list. Keep what's on it, pull off excess and unused material, and write missing items on the sheet so they get restocked. Tape, wire nuts and push-in connectors are truck stock, not tool-bag stock. Every truck carries at least two rolls of tape. Sockets are bagged and labeled by type with their code.",
+   "seconds": 28
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "A tagged box of special parts going onto a parts-return shelf; then an empty, swept van floor.",
+   "on_screen": "Special parts: unneeded to the return shelf; still needed back tagged to their shelf\nEnd-of-day clean-out unless it is a multi-day job",
+   "says": "Special parts pulled for a job: unneeded ones go to the parts-return shelf. Still-needed ones go back, tagged, to the shelf they came from, unless the tech is certain they're going back the next day, with a note to the dispatcher. And at the end of each day, trash, materials, tools and equipment come out of the vehicle unless it's a multi-day job.",
+   "seconds": 25
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle beside a van with a loose box of lamps, then the same van properly secured.",
+   "on_screen": "Safety check: spot-check how the truck is loaded, not just what is in it",
+   "says": "Restocking is also a load-securing job. Lamps, fixtures, ladders and heavy boxes have to be secured so they can't shift in a sudden stop. And broken mercury lamps in a closed van are a hazard. When you spot-check a truck, check how it's loaded, not just what's in it.",
+   "seconds": 20
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Tablet showing a draft digital stock form beside the paper sheet.",
+   "on_screen": "Going digital: same item names as the software\nRun paper and digital side by side\nTrain everyone before the switch date",
+   "says": "When the sheet goes digital, a common practice is to use the same item names as the service software, so usage flows straight into restocking and min/max. Run paper and digital side by side for a short time and compare. Train every tech and supervisor before the switch date, and update this lesson and the technician lessons. When that day comes, the program lead updates the steps, and you roll the change out in your office.",
+   "seconds": 30
+  },
+  {
+   "scene": 13,
+   "speaker": "Kyle McClelland",
+   "background": "Back at the van. Medium shot.",
+   "on_screen": "Read the lesson, then take the quiz",
+   "says": "Record it, turn it in the same day, restock before the next use. Now read the lesson and take the quiz.",
+   "seconds": 8
+  }
+ ]
+}

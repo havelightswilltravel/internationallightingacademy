@@ -1,0 +1,75 @@
+{
+ "vid": "LT2-C14-L06",
+ "title": "Gathering the Information and Photos the Office Needs",
+ "course": "LT2-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 160,
+ "production_notes": "Over-the-shoulder footage at a building wall with decorative cylinder fixtures (no storefront signs or logos). Dillon Jackson is the technician; circuit locked out before any fixture is opened for photos. The line-voltage reading in scene 5 is taken by a qualified technician in required PPE with a CAT-rated meter, and the qualified-persons line stays on screen. Show a tape measure in the mounting photo. Software screens generic and unbranded. Lesson file: curriculum/levels/LT2/courses/LT2-C14/lessons/06-gathering-info-and-photos-for-the-office.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Exterior wall with a row of decorative cylinder fixtures, one dark. Medium shot.",
+   "on_screen": "\"Wall light out, need new one\" = a second trip",
+   "says": "When the guide says the office decides, the office can only decide well with what you send. A write-up that says wall light out, need new one, means somebody goes back to look. A complete write-up lets the office price a repair and a replacement, order the right part and finish it in one return visit. So write up both the failed part and the fixture, every time.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Graphic checklist over footage of the fixture.",
+   "on_screen": "Minimum: fixture label | driver or ballast label | wattage | MEASURED line voltage | mounting",
+   "says": "The minimum: the fixture label with the complete model number and date code. The driver or ballast label with the complete part number, input voltage, output, wattage and dimming type. The wattage. The line voltage, measured. And the mounting: lay-in, recessed, wall box, arm or slip-fitter, bolt pattern and mounting height.",
+   "seconds": 20
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon, with the circuit locked out, photographs the fixture label and driver label close up, then steps back for a full-elevation photo.",
+   "on_screen": "Label close-ups: every character readable | Full elevation: fixture, mounting, surroundings",
+   "says": "With the circuit locked out, I shoot the fixture label and the driver label close enough to read every character. If glare hides part, I take a second one. Then a full-elevation photo: the whole fixture, its mounting and the wall around it.",
+   "seconds": 17
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon measures the backplate and bolt pattern with a tape in frame, photographs the wiring, then walks the wall counting fixtures and spots one with a battery test switch.",
+   "on_screen": "Mounting with a tape in the photo | Wiring before you disconnect | Count matching fixtures | Emergency units?",
+   "says": "Mounting, with the tape in the photo. The wiring, before I disconnect anything. Then I walk the wall. Six matching fixtures, two more are dim, so more failures are coming. And this one has a battery test switch. Emergency units need emergency-rated replacements, so that goes in the write-up.",
+   "seconds": 20
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "A qualified technician in required PPE reads line voltage at the fixture with a CAT-rated meter.",
+   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Line voltage is measured with a meter by a qualified person, never copied from a label, a panel schedule or someone's word. If you're not qualified yet, don't skip it and don't copy it. Ask a qualified tech on site, or tell your supervisor the reading still needs to be taken.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny to camera.",
+   "on_screen": "Also: location | controls | environment | color temperature | access | what you found",
+   "says": "Add the rest: exactly where it is, controls like a photocell or sensor, wet or cold locations, color temperature, access, like lift height or after-hours only, and what you found and how you confirmed it. Never reach into an energized fixture for a better photo. If you can't shoot it safely, describe it in writing.",
+   "seconds": 22
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon in the van, entering the write-up and attaching photos in the service-order software.",
+   "on_screen": "Example: \"North wall, 3rd from east corner, 14 ft. Labels attached. 277 V measured, no driver output. 6 matching, 2 dim. No emergency features. Left off and safe; site manager informed.\"",
+   "says": "I put it all where the software asks for it, attach the photos, and write a short, factual note. Since this repair is beyond today's visit, I flag Quotes Needed when I finish, the way BuildOps taught us.",
+   "seconds": 15
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny at the base of a lift.",
+   "on_screen": "Think ahead: plan your photos and measurements before you go up.",
+   "says": "You often get one chance at a fixture 25 feet up. Decide which photos and measurements you need before you climb, and take your tape and phone with you. Now read the lesson and take the quiz.",
+   "seconds": 15
+  }
+ ]
+}

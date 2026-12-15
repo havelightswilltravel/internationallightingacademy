@@ -1,0 +1,99 @@
+{
+ "vid": "MGR-C12-L01",
+ "title": "What to Stock and Why",
+ "course": "MGR-C12",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 320,
+ "production_notes": "Staff-only Manager Module video. Locations: a clean, labeled shop stockroom, then the open rear doors of a service van parked in the shop. On camera: Kyle McClelland (presenter) and Danny Smith (operations manager) at a desk. Props: lay-in 2x4 and 2x2 fixtures and can fixtures in boxes, exterior drivers, wall pack and pole fixtures, LED corn lamps, Type B tubes, a sign retrofit bar, connectors, two rolls of tape, bagged and labeled sockets, photocells, fuses, a printed pull sheet, a labeled customer-specific bin. Van load must be secured (straps, bins, ladder racked). Cover or remove all manufacturer, supplier and customer logos and names; no real prices on shelf labels or screens.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Shop stockroom doorway, labeled shelves behind. Medium shot of Kyle.",
+   "on_screen": "What to Stock and Why",
+   "says": "Welcome to the stockroom. This is where first-trip fixes start, or where they fail. As an operations manager, you decide what sits on these shelves and on every truck. Get it right and your techs finish the job on the first visit. Get it wrong and you pay in return trips, counter buys and customers who wait. Let's walk the shelves, then the back of a van, and talk about why each item earns its spot.",
+   "seconds": 30
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle walking slowly along a shelf. Split-screen graphic: an empty bin on one side, an overflowing aisle on the other.",
+   "on_screen": "Too little: return trips, counter prices, waiting customers\nToo much: money on shelves, old parts, clutter, losses",
+   "says": "Inventory is a balancing act. Too little, and techs can't finish on the first trip. They run to the counter, pay higher prices, and the customer waits. Too much, and your money sits on a shelf. Parts age or go obsolete. The shop and the trucks get cluttered, and things go missing. The goal is easy to say and hard to do: the right parts, in the right place, in the right amount.",
+   "seconds": 29
+  },
+  {
+   "scene": 3,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle beside a shelf of boxed lay-in and can fixtures. Close-up of the shelf labels.",
+   "on_screen": "Stock follows our repair-or-replace guide",
+   "says": "Here's the big idea in this lesson. Our stock follows our repair-or-replace guide. That guide tells techs what they can install on their own without calling the office. But it only works if the part is on the truck. Start with interior. When a troffer or a can light has a failed LED driver, we replace the fixture, not the driver, unless it's in a specialized setting like high-end retail or it's a decorative fixture. So every truck carries lay-in fixtures, two by fours and two by twos, and can fixtures.",
+   "seconds": 36
+  },
+  {
+   "scene": 4,
+   "speaker": "Kyle McClelland",
+   "background": "Shelf of exterior drivers, boxed wall packs and pole fixtures, then a bin of corn lamps sorted by size and base.",
+   "on_screen": "Exterior up to 150 W: stocked driver first, otherwise the fixture\nHID up to 400 W: LED ballast-bypass lamp",
+   "says": "Next, exterior. Wall packs and pole fixtures up to 150 watts get a matching driver first, if we stock one, and a fixture if we don't. So we stock some exterior drivers, plus replacement wall pack and pole fixtures. For HID fixtures up to 400 watts, the guide calls for an LED ballast-bypass lamp, often called a corn cob lamp. Ballast-bypass means the old ballast comes out of the circuit when the lamp goes in. Stock those in the common sizes and bases.",
+   "seconds": 33
+  },
+  {
+   "scene": 5,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle holding a Type B tube, then a sign retrofit bar on the next shelf.",
+   "on_screen": "Aging fluorescent: Type B LED tubes\nSign HO lamps: always Type B or an LED retrofit bar",
+   "says": "Aging fluorescent gets Type B LED tubes. Type B means the tube is wired straight to line voltage with no ballast. So we keep Type B tubes in the common lengths and color temperatures. For sign techs there's one more rule: high output fluorescent lamps in signs always get Type B tubes or an LED retrofit bar. Those trucks carry both.",
+   "seconds": 24
+  },
+  {
+   "scene": 6,
+   "speaker": "Kyle McClelland",
+   "background": "Open rear doors of a service van. Slow pan across secured bins, a printed pull sheet clipped inside the door.",
+   "on_screen": "The pull sheet is the truck's stock list",
+   "says": "Now the back of the van. Besides the guide items, every truck carries the everyday stock on the pull sheet. Connectors. Tape, at least two rolls per truck. Sockets, bagged and labeled by code. Wire, photocells and fuses. If it's on the pull sheet, it lives on the truck. And notice how it's loaded. Lamps, fixtures and boxes are secured so nothing shifts in a hard stop.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at a shelf where the same boxed LED fixture is marked for both service and upgrade projects.",
+   "on_screen": "Our rule: we tend to stock items that are also used in upgrades",
+   "says": "Here's a rule from our company's experience. It's easier to stock items that are also used in upgrades, so we tend to do that. When the same LED fixture, tube or corn lamp goes into both service calls and upgrade projects, it moves faster and stays fresh. We buy it in larger quantities at better prices, and the customer's sites stay consistent. So when you're choosing between two similar products, favor the one your upgrade projects already use.",
+   "seconds": 31
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic: three office icons with different customer mixes, parking lots, grocery stores, signs.",
+   "on_screen": "Stock and tools vary by office and customer base",
+   "says": "Stock is not the same in every office. What you stock, and the tools you keep on hand, vary by office and customer base. An office with lots of parking lots needs more exterior fixtures and corn lamps. An office with many grocery stores needs case and cooler lighting parts. An office with many sign customers needs sign power supplies and retrofit bars. Local utility incentive programs can shift what customers buy, too, and that changes what you stock.",
+   "seconds": 32
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny Smith at a desk with a printed report of Parts Needed flags and counter receipts, three items circled. Report shows no customer names.",
+   "on_screen": "Job example: three months of Parts Needed flags",
+   "says": "Here's what that looks like in practice. I pulled our last three months of Parts Needed flags and counter purchases. The same three parts kept showing up: a two by two lay-in fixture, a small wall pack, and a photocell. Every one of those was a return trip that could have been a first-trip fix. So all three went on the truck stock list, and we raised the shop levels to cover them.",
+   "seconds": 29
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle beside a labeled customer-specific bin; the label shows only a generic property code.",
+   "on_screen": "Customer-specific parts: labeled bin + property notes\nCustomer-owned stock: noted on the work order, not our inventory",
+   "says": "Two more kinds of stock. Customer-specific parts, like a decorative fixture or a special driver, go in labeled bins for that customer, and you record them in the property notes. Customer-owned stock on site is different. Techs use it the way the customer directs and note it on the work order. It's not our inventory, so don't log it as ours.",
+   "seconds": 24
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Back in the stockroom doorway. Medium shot.",
+   "on_screen": "Read the lesson, then take the quiz",
+   "says": "So remember: stock follows the repair-or-replace guide, favor items that also serve upgrades, and set stock for your own office's customers. Now read the lesson and take the quiz.",
+   "seconds": 12
+  }
+ ]
+}

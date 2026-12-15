@@ -4,73 +4,81 @@
  "course": "LT2-C13",
  "presenter": "Danny Smith",
  "source": "lesson",
- "target_seconds": 199,
+ "target_seconds": 200,
+ "production_notes": "Bench and exterior-wall segments per the lesson's video suggestion. Danny Smith presents; Dillon Jackson performs. Programming is shown on an unpowered driver; installation with lockout in place and absence of voltage verified. The supply reading in scene 9 is energized work by a qualified technician in required PPE with a CAT-rated meter; keep the qualified-persons line on screen. Do not show prices, brand names or app branding; blur the app logo. The decision table on screen must match the lesson's table. The lesson refers to a 'Repair or Replace?' decision card in the Troubleshooting Library (LED category); confirm it exists before release. Lesson file: curriculum/levels/LT2/courses/LT2-C13/lessons/05-company-driver-field-notes.md.",
+ "old_vid": "LT2-C10-L05",
  "scenes": [
   {
    "scene": 1,
    "speaker": "Danny Smith",
-   "background": "Shop training bench: a failed constant-current driver, a wide-range programmable driver, and a phone. Danny at the bench, medium shot.",
-   "on_screen": "Job Mindset: Programmable Driver Swap",
-   "says": "Before you program and install a driver, plan the whole job. Hazards: line voltage and an overdriven board that overheats. Controls: lock out and verify dead before you program or wire, and never set more current than the board's rating. Think ahead: bring the label data, the app on a charged phone, a marker, and the fixture information the office needs if a new fixture is the better buy.",
-   "seconds": 28
+   "background": "Shop training bench: a failed constant-current driver, a wide-range programmable driver and a phone. Medium shot.",
+   "on_screen": "Company Field Notes: Programmable Drivers, Repair-or-Replace and Write-Ups",
+   "says": "This lesson is what our company has learned in the field about LED drivers. Our monthly meetings keep coming back to three things. Drivers are getting harder to match. New fixtures are often the better buy. And when the office decides, your write-up decides which option the customer gets.",
+   "seconds": 20
   },
   {
    "scene": 2,
    "speaker": "Danny Smith",
-   "background": "Same bench, Danny to camera. On-screen two arrows: driver prices up, fixture prices down.",
-   "on_screen": "Drivers: harder to match. New fixtures: cheaper, 5+ yr warranty.",
-   "says": "Our monthly meetings keep coming back to this. Replacement drivers keep getting more expensive and harder to find, and whole product lines disappear. Meanwhile new LED fixtures, especially wall packs, keep getting cheaper, with warranties of five years or more. A replacement driver usually has a short warranty or none. Real prices come from the office, never from a training video.",
-   "seconds": 24
+   "background": "Same bench, Danny to camera. Graphic: two arrows, drivers up, fixtures down.",
+   "on_screen": "Drivers: costlier, harder to match, little or no warranty\nNew fixtures: cheaper, 5+ year warranties\nExample figures only: real prices come from the office",
+   "says": "Replacement drivers keep getting more expensive and harder to find, and whole product lines disappear. New LED fixtures, especially wall packs, keep getting cheaper, with warranties of five years or more. As an example only, a driver might cost about the same as a whole new wall pack, with little or no warranty. Real prices come from the office, never from a training video.",
+   "seconds": 26
   },
   {
    "scene": 3,
    "speaker": "Danny Smith",
-   "background": "Close-up: senior tech reads the failed driver's label; output current circled. Presenter voice-over.",
-   "on_screen": "1 Find original mA and voltage range",
-   "says": "Our company stocks wide-range programmable constant-current drivers, set from a phone app, usually through NFC. One stocked part replaces many. Step one: find the original output current and voltage range from the label or fixture data. The new driver's voltage window has to cover the LED board's forward voltage.",
-   "seconds": 20
+   "background": "Graphic: the lesson's four-row decision table over footage of a van's fixture shelves.",
+   "on_screen": "Interior troffers and cans: replace the FIXTURE from your vehicle\nSpecialized interior: info on driver + fixture, office decides\nExterior up to 150 W: matching stocked driver first, else the vehicle fixture\nDecorative exterior or no replacement: info on driver + fixture, office decides",
+   "says": "So our decision guide, taught in full in the Repair or Replace course, builds that in. Interior troffers and cans with a failed driver: replace the fixture, using the one on your vehicle. Specialized settings, like high-end retail or a decorative fixture: gather info on the driver and the fixture, and the office decides. Exterior wall packs and poles up to 150 watts: a matching stocked driver first, and if there isn't one, the fixture on your vehicle. Decorative exterior, or nothing on the van: info on both, and the office decides.",
+   "seconds": 37
   },
   {
    "scene": 4,
    "speaker": "Danny Smith",
-   "background": "Close-up: phone held against the unpowered programmable driver; app screen shows the matching mA. Tech writes the current on the driver label with a marker.",
-   "on_screen": "2 Program UNPOWERED  3 Mark it on the driver + work order",
-   "says": "Step two: program the output current with the driver unpowered, before you install it. On most NFC drivers, the new setting is stored right away but doesn't show or take effect until it's powered up. Step three: mark the programmed current on the driver label and write it on the work order, so the next tech knows the setting.",
+   "background": "Close-up: Dillon reads the failed driver's label; output current circled. Danny voice-over.",
+   "on_screen": "Programmable driver 1: find the original mA and output voltage range",
+   "says": "When the guide says repair, a programmable driver often does it. Our company stocks wide-range programmable constant-current drivers, set from a phone app, usually through NFC. One part replaces many. Step one: find the original output current and voltage range from the label or fixture data. The new driver's voltage window has to cover the LED board's forward voltage.",
    "seconds": 24
   },
   {
    "scene": 5,
    "speaker": "Danny Smith",
-   "background": "Dillon installs the driver in a locked-out fixture, then restores power and reads the setting back in the app; presenter voice-over.",
-   "on_screen": "4 Install locked out → power up → verify",
-   "says": "Step four: install it locked out and verified dead, restore power, and verify the light output and stability. And remember the safety rule: never program more current than the LED board is rated for. Overdriving shortens LED life and can overheat the fixture.",
-   "seconds": 17
+   "background": "Close-up: phone against the unpowered driver; app shows the matching mA. Dillon writes the current on the driver label.",
+   "on_screen": "2 Program it UNPOWERED  3 Mark it on the driver and the work order",
+   "says": "Step two: program the output current with the driver unpowered, before you install it. On most NFC drivers the setting is stored right away, but it doesn't show or take effect until it's powered up. Step three: mark the programmed current on the driver and write it on the work order.",
+   "seconds": 20
   },
   {
    "scene": 6,
-   "speaker": "Danny Smith",
-   "background": "Exterior building wall with a row of wall packs. Dillon photographs a fixture label, then steps back for a full-elevation photo; presenter voice-over.",
-   "on_screen": "Write-up: label photo | full elevation | count matching fixtures",
-   "says": "Now the write-up, because it decides which option the customer gets. The office can only offer a new fixture if you give them what they need to price both. For the driver: a full label photo, the complete part code, and the output connector. For the fixture: a label photo, a full-elevation photo of the fixture and what's around it, and a count of matching fixtures and their condition.",
-   "seconds": 28
+   "speaker": "Dillon Jackson",
+   "background": "Dillon installs the driver in a locked-out fixture, restores power, checks the light.",
+   "on_screen": "4 Install locked out, power up, verify\nNever program more current than the board is rated for",
+   "says": "Step four: I install it locked out and verified dead, restore power, and check the light output is steady. And I never program more current than the LED board is rated for. Overdriving shortens LED life and can overheat the fixture.",
+   "seconds": 16
   },
   {
    "scene": 7,
    "speaker": "Danny Smith",
-   "background": "Close-up on one wall pack with a test switch and indicator light; tech writes on the return sheet.",
-   "on_screen": "Look for test switches, indicator lights, battery labels",
-   "says": "Check for emergency battery units. On one of our jobs, a quote for new wall packs had to be redone because most of the standard wall packs turned out to be emergency units. Emergency units need emergency-rated replacements. For pole fixtures, add the measured primary voltage, the location on the property, the pole shape, and whether a photocell is needed.",
-   "seconds": 24
+   "background": "Exterior wall with a row of wall packs. Dillon photographs a driver label, then the output connector. Danny voice-over.",
+   "on_screen": "Driver: full label photo | complete part code | output connector",
+   "says": "Now the write-up. For the driver: a full label photo and the complete part code. 24 volt driver is not a part code. Add input voltage, output, wattage, dimming type, and the output connector. For plug-in drivers, photograph the output tip and the cord cap. Best practice is to bring back a labeled sample.",
+   "seconds": 22
   },
   {
    "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon steps back for a full-elevation photo, counts the row, and stops at one wall pack with a test switch.",
+   "on_screen": "Fixture: label photo | full elevation | count of matching fixtures | emergency units?",
+   "says": "For the fixture: a label photo, a full-elevation photo, and a count of the matching fixtures and their condition. And I look for test switches and battery labels. On one of our jobs, a wall pack quote had to be redone because most of them turned out to be emergency units. For poles, add measured voltage, location on the property, pole shape and whether it needs a photocell.",
+   "seconds": 27
+  },
+  {
+   "scene": 9,
    "speaker": "Danny Smith",
-   "background": "Danny back at the bench, to camera.",
-   "on_screen": "Diagnose before you replace | Qualified persons only",
-   "says": "All of this assumes the driver is actually the problem. Measure hot to neutral first. Full-brightness strobing usually means the driver; flicker on a single-board fixture points to the board or fixture. Never leave a fixture strobing. When it's a close call, use the Repair or Replace decision card with your supervisor. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live. Now read the lesson and take the quiz.",
-   "seconds": 34
+   "background": "A qualified technician in required PPE measures hot to neutral at a fixture with a CAT-rated meter; Danny back at the bench for the close.",
+   "on_screen": "Diagnose before you replace\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "All of this assumes the driver is really the problem. Measure hot to neutral first. Full-brightness strobing usually means the driver. Flicker on a single-board fixture points to the board or fixture. Never leave a fixture strobing. Now read the lesson and take the quiz.",
+   "seconds": 18
   }
- ],
- "production_notes": "Bench and exterior-wall segments per the lesson's video suggestion. Do not show prices, brand names or app branding; blur the app logo. Programming shown on an unpowered driver; installation shown with LOTO in place. The 'Repair or Replace?' card is referenced in the lesson as a draft-policy tool in the Troubleshooting Library; confirm it exists before release.",
- "old_vid": "LT2-C10-L05"
+ ]
 }

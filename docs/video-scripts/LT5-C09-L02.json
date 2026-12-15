@@ -34,9 +34,9 @@
    "scene": 4,
    "speaker": "Danny Smith",
    "background": "Danny picks up the driver with the bulged capacitor, then the surge-damaged outdoor driver.",
-   "on_screen": "Driver failure: replace, match it\nSurge clusters: replace, recommend protection, grounding check by an electrician",
-   "says": "This driver's capacitor dried out and bulged; heat makes that worse. Fix: replace the driver with a matching one. And if the fixture is in insulation or a hot ceiling, fix the installation too. This outdoor driver failed in a cluster after a storm. That's surge. Replace it, recommend surge protection, and have an electrician check grounding.",
-   "seconds": 23
+   "on_screen": "Failed driver: interior troffer or can = vehicle fixture | Exterior up to 150 W = stocked driver, else fixture | Otherwise: photos and info, office decides | Surge clusters: recommend protection, grounding check by an electrician",
+   "says": "This driver's capacitor dried out and bulged; heat makes that worse. Follow our repair-or-replace guide. Interior troffers and cans get the fixture from your vehicle. Exterior up to 150 watts gets a stocked driver if one matches, otherwise the fixture. Anything else, photos and info to the office. In insulation or a hot ceiling? Fix the installation too. Outdoor drivers failing in a cluster after a storm is surge. Recommend surge protection and an electrician's grounding check.",
+   "seconds": 31
   },
   {
    "scene": 5,

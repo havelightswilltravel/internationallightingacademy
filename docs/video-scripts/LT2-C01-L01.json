@@ -1,0 +1,75 @@
+{
+ "vid": "LT2-C01-L01",
+ "title": "The Job Mindset at This Level: Lifts, Light Sources and Troubleshooting",
+ "course": "LT2-C01",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 176,
+ "production_notes": "Matthew Berrett presents in the shop while a lift trailer is loaded behind him; Dillon Jackson appears in the short cuts. Cuts: boom lift pre-use inspection and barricaded drop zone; a cooled metal halide lamp being removed with gloves and a capacitor discharged as trained on a locked-out fixture; a voltage reading by a qualified technician in required PPE with a CAT-rated meter (keep the qualified-persons line on screen); parts staged at the base of a lift; a phone call with a site manager about a critical fixture. Lift tie-off per the Aerial Work Platforms course. No customer logos. Lesson file: curriculum/levels/LT2/courses/LT2-C01/lessons/01-the-job-mindset-at-this-level.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Shop floor, a lift trailer being loaded in the background. Medium shot.",
+   "on_screen": "The Job Mindset at This Level",
+   "says": "Welcome to LT2. This year you start working from aerial lifts, on HID, fluorescent and LED systems, and on troubleshooting calls where nobody knows yet what's wrong. The heights are greater and the voltages are often higher. The habits from the Foundation course didn't go away. They got more important, because the cost of skipping one is higher.",
+   "seconds": 23
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew; graphic of the hierarchy of controls.",
+   "on_screen": "Eliminate > Substitute > Engineering > Administrative > PPE last",
+   "says": "Safety first, every task. Name the hazards and pick your controls in order. Eliminate first, like locking out or working from the ground. Then substitute, then engineering controls like guardrails and barricades, then procedures and spotters. PPE comes last. Then plan the whole job before you leave the shop: the lift, the trailer, parts for the worst case, your meter, and enough people.",
+   "seconds": 25
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon inspects a boom lift, then sets barricades around the drop zone.",
+   "on_screen": "Inspect every shift | Failed lift = red-tagged | Plan the drop zone | Trained on this model?",
+   "says": "Inspect the lift before every shift. If it fails, it's red-tagged and never used. Plan the setup: ground conditions, overhead lines, the drop zone and barricades for the public. Follow the tie-off rules for that lift type. And only run lifts you've been trained and familiarized on. A different model is a reason to stop and call.",
+   "seconds": 23
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Cut: Dillon lets a metal halide lamp cool, then removes it with gloves; capacitor discharged on a locked-out fixture.",
+   "on_screen": "HID: let it cool | Capacitors hold a charge | All lamps recycled | Label bypass conversions",
+   "says": "Light sources. HID lamps stay hot after they go off, so let them cool. A metal halide lamp with a broken outer bulb can give off harmful UV, so replace it right away. Capacitors can hold a charge, so discharge them as you were trained. All lamps are recycled, never crushed. And ballast-bypass conversions put line voltage at the socket, so label every one and check for labels before you relamp.",
+   "seconds": 28
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Cut: a qualified technician in PPE reads voltage at a fixture with a CAT-rated meter.",
+   "on_screen": "Always measure voltage with a meter\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Troubleshooting. Always measure voltage with a meter. Never rely on a panel schedule, a label or someone's word. Diagnose before you replace, because a new part on an unknown problem is a guess. Follow the repair-or-replace decision guide, and when you don't know, gather the information and let the office decide.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon stages the next fixture's parts at the base of a lift while another technician works in the basket.",
+   "on_screen": "Think ahead | No idle hands | Never caught off guard",
+   "says": "When the basket is up, I'm prepping the next part, cleaning up and keeping the drop zone clear. The person up there is never waiting on me. And I'm watching for people walking in, weather and the fixture that's wired differently.",
+   "seconds": 16
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Cut: Dillon on the phone with a site manager beside a dark fixture.",
+   "on_screen": "Critical fixture out? Never leave without a plan agreed with the site manager.",
+   "says": "Critical fixtures. Never leave a site with a critical fixture out unless you've discussed a plan with the site manager. Offer to take parts or a fixture from a less critical location.",
+   "seconds": 13
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew to camera, medium shot.",
+   "on_screen": "Unsafe: stop, no permission needed\nWrong labor, materials or equipment: manager's buy-off first",
+   "says": "And know when to stop. Not trained for it? Make it safe, call your supervisor and suggest new or revised training. Unsafe? You have full authority to stop the job, no permission needed. Wrong labor, materials or equipment? That needs your manager's buy-off first. Now read the lesson and take the quiz.",
+   "seconds": 21
+  }
+ ]
+}

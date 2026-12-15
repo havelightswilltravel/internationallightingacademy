@@ -50,9 +50,9 @@
    "scene": 6,
    "speaker": "Danny Smith",
    "background": "Scenario 4: a dark exit sign over a corridor door. The LT1 photographs it and calls.",
-   "on_screen": "Life safety out of service: tell your supervisor AND the site contact",
-   "says": "Scenario four: a dark exit sign. That's life-safety equipment. You tell your supervisor and the site contact. Same for failed emergency lights and blocked exits. And remember, injury, shock, fire or immediate danger means 911 if needed, then your supervisor. A leaking ballast goes to your supervisor, who brings in our safety lead.",
-   "seconds": 24
+   "on_screen": "Life safety out of service: tell your supervisor AND the site contact | Never leave a critical fixture out without a plan with the site manager",
+   "says": "Scenario four: a dark exit sign. That's life-safety equipment. You tell your supervisor and the site contact. Same for failed emergency lights and blocked exits. A critical fixture out, like an entrance or stair light, that you can't fix? Ask the site manager about taking parts from a less critical fixture. Never leave with a critical fixture out without a plan. And remember, injury, shock, fire or immediate danger means 911 if needed, then your supervisor. A leaking ballast goes to your supervisor, who brings in our safety lead.",
+   "seconds": 36
   },
   {
    "scene": 7,
@@ -71,6 +71,6 @@
    "seconds": 14
   }
  ],
- "production_notes": "Four on-site scenarios with a supervisor and an LT1; the LT1 explains, the supervisor (Danny) gives feedback. All hazard props (scorched wiring, open junction box with exposed copper) must be de-energized mock-ups. Do not show real names in the sample report; blur or use 'Supervisor' and 'Site contact'. Lesson file: curriculum/levels/LT1/courses/LT1-C07/lessons/04-reporting-problems-and-escalation.md.",
+ "production_notes": "Four on-site scenarios with a supervisor and an LT1; the LT1 explains, the supervisor (Danny) gives feedback. All hazard props (scorched wiring, open junction box with exposed copper) must be de-energized mock-ups. Do not show real names in the sample report; blur or use 'Supervisor' and 'Site contact'. Lesson file: curriculum/levels/LT1/courses/LT1-C13/lessons/04-reporting-problems-and-escalation.md.",
  "old_vid": "LT1-C11-L04"
 }

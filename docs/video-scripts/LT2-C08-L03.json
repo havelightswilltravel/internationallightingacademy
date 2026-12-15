@@ -18,9 +18,9 @@
    "scene": 2,
    "speaker": "Dillon Jackson",
    "background": "Graphic of the company HID sequence over bench footage.",
-   "on_screen": "1 Socket voltage (OCV) | 2 Good OCV: change lamp | 3 No OCV: line voltage | 4 No line: fuses | 5-9 Capacitor, ballast, socket, ignitor | 10 Fresh lamp",
-   "says": "Our company's HID sequence is built around one fast measurement: socket voltage, or open-circuit voltage, OCV. That's what the ballast puts across the socket with no lamp drawing current. Proper OCV, change the lamp. No proper OCV, test line voltage at the fixture. No line voltage, test the fuses, including the pole base. Then the capacitor, ballast, socket, and ignitor last.",
-   "seconds": 24
+   "on_screen": "1 Socket voltage (OCV) | 2 Good OCV: change lamp | 3 No OCV: line voltage | 4 No line: fuses | 5-9 Capacitor, ballast (decision guide), socket, ignitor | 10 Fresh lamp after a kit",
+   "says": "Our company's HID sequence is built around one fast measurement: socket voltage, or open-circuit voltage, OCV. That's what the ballast puts across the socket with no lamp drawing current. Proper OCV, change the lamp. No proper OCV, test line voltage at the fixture. No line voltage, test the fuses, including the pole base. Then the capacitor, the ballast, the socket, and the ignitor last.",
+   "seconds": 26
   },
   {
    "scene": 3,
@@ -50,9 +50,9 @@
    "scene": 6,
    "speaker": "Dillon Jackson",
    "background": "Ballast windings checked for continuity with the diagram; close-up of a heat-darkened mogul socket.",
-   "on_screen": "Open winding or burnt coil = replace the ballast kit | pulse-rated socket where there's an ignitor",
-   "says": "With power locked out and the capacitor discharged, check each ballast winding for continuity against the diagram. Open winding, scorched coil, or a strong burnt-varnish smell means replace the ballast kit. Confirm the supply's on the right tap: 277 on the 480 tap gives low OCV and no start. Check the mogul socket's center contact springs back, and use a pulse-rated socket where there's an ignitor.",
-   "seconds": 26
+   "on_screen": "Open winding or burnt coil = failed ballast: decision guide (corn cob lamp up to 400 W; office decides above) or a kit when that's the call | pulse-rated socket where there's an ignitor",
+   "says": "With power locked out and the capacitor discharged, check each ballast winding for continuity against the diagram. An open winding, scorched coil, or burnt-varnish smell means a failed ballast. Follow the decision guide: a corn cob lamp up to 400 watts, the office decides above that, or a kit when that's the call. Confirm the supply's on the right tap. And use a pulse-rated socket where there's an ignitor.",
+   "seconds": 28
   },
   {
    "scene": 7,

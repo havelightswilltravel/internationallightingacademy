@@ -26,9 +26,9 @@
    "scene": 3,
    "speaker": "Matthew Berrett",
    "background": "Close-up of the old and new ballast labels side by side; Matthew's finger moves across lamp type, count, voltage, start type.",
-   "on_screen": "Match: lamp type - lamp count - input voltage - start type - size - features",
-   "says": "The new ballast has to match. Lamp type, like F32T8. Number of lamps. Input voltage: 120, 277, or universal, and confirm the circuit voltage. Start type. Physical size and mounting. And features like dimming or emergency. If anything's unclear, ask before installing. Don't make it work with a different ballast. A 120-volt ballast on 277 fails immediately.",
-   "seconds": 23
+   "on_screen": "Most aging fluorescent: Type B LED tubes | Ballast match: lamp type - lamp count - input voltage - start type - size - features | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Our rule first: a like-for-like ballast goes in only when your supervisor, the service notes or the site manager call for it. Most aging fluorescent fixtures get Type B LED tubes instead. When it is a ballast, it has to match: lamp type, lamp count, input voltage, start type, size and mounting, and features like dimming. Confirm the circuit voltage with a meter, never a label. A 120-volt ballast on 277 fails immediately.",
+   "seconds": 29
   },
   {
    "scene": 4,

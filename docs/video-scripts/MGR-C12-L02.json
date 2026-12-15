@@ -1,0 +1,107 @@
+{
+ "vid": "MGR-C12-L02",
+ "title": "Setting Min/Max Levels",
+ "course": "MGR-C12",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Staff-only Manager Module video. Location: office or training room with a large whiteboard. On camera: Kyle McClelland (presenter) and Danny Smith (operations manager) working the math at the whiteboard. Props: whiteboard markers, a boxed 150 W LED corn lamp, a printout of weekly usage with no customer names. Every number on the board is labeled \"Example\". No supplier names, real prices or real lead times.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle beside a blank whiteboard, a boxed corn lamp on the table. Medium shot.",
+   "on_screen": "Setting Min/Max Levels",
+   "says": "Run out of a part and it costs you a return trip. Pile up parts and it costs you money and shelf space. Min/max is how you avoid both. In this video, Danny works out a min and a max for one item at the whiteboard. Then we'll see how those numbers change when the office and its customers change. Min/max sounds like math, and it is. But it's really a way of thinking, and you'll keep adjusting these numbers for as long as you run an office.",
+   "seconds": 35
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle writes MIN and MAX on the board with an arrow between them.",
+   "on_screen": "Min = the reorder point\nMax = the level you order back up to",
+   "says": "Two definitions. Min is the reorder point. When stock falls to the min, you reorder. Max is the level you order back up to, and no more. Min keeps you from running out. Max keeps you from piling up. Without a min, you find out you're out when a tech calls from a parking lot. Without a max, every reorder is a guess, and guesses tend to run high.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of Kyle at the board, then the rule as a callout.",
+   "on_screen": "Our rule: min/max is an ever-moving target. It differs by office, customer base and needs, and at times by utility incentive programs.",
+   "says": "Now our company's rule. Min/max is an ever-moving target. It differs by office, by customer base and needs, and at times by utility incentive programs. There's no single company-wide number for a corn lamp or a wall pack. Each office sets its own levels and adjusts them as the work changes. If someone hands you another office's list, treat it as a starting point, not the answer.",
+   "seconds": 27
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny Smith at the whiteboard writing three headings: USAGE, LEAD TIME, SAFETY STOCK.",
+   "on_screen": "1. Usage per week\n2. Lead time in weeks\n3. Safety stock",
+   "says": "A common way to set it uses three numbers for each item. Usage: how many you use in a typical week. You get that from the work orders and the daily truck stock sheets. Lead time: how many weeks the supplier takes to deliver. And safety stock: a cushion for busy weeks and late deliveries. Be honest with the usage number. Use a typical week, not your best or your slowest. And count the counter buys too, because those are usage you didn't stock for.",
+   "seconds": 34
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny writes the two formulas under the headings.",
+   "on_screen": "Min = (usage per week x lead time in weeks) + safety stock\nMax = min + a normal order quantity",
+   "says": "Here's the math. Min equals usage per week times lead time in weeks, plus safety stock. Max equals min plus a normal order quantity. That's often a few weeks of usage, or the supplier's case quantity. In plain words, the min covers what you'll use while you wait for the order to arrive, plus a cushion. The max keeps you from ordering a pile just because the price looked good.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny fills in the numbers for the 150 W corn lamp. Every figure on the board is marked Example.",
+   "on_screen": "Example figures only\nUsage 6/week, lead time 1 week, safety stock 4\nMin = 6 x 1 + 4 = 10\nMax = 10 + 12 (one case) = 22",
+   "says": "Let's run it for a 150 watt LED corn lamp, with example numbers only. Say the office uses six a week. The supplier delivers in one week. Safety stock is four. Min is six times one, plus four, which is ten. They come in cases of twelve, so max is ten plus twelve, twenty-two. When the count drops to ten, order a case.",
+   "seconds": 25
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny draws a second column labeled Office B. Figures marked Example.",
+   "on_screen": "Example figures only\nOffice B: twice the parking-lot customers\nMin = 12 x 1 + 6 = 18\nMax = 18 + 24 (two cases) = 42",
+   "says": "Now take a second office with twice as many parking-lot customers. Usage might be twelve a week, still an example. Same one-week lead time, but they raise the cushion to six, because a busy week hurts more. Min is twelve plus six, eighteen. They order two cases at a time, so max is eighteen plus twenty-four, forty-two. Same item, same company, different numbers. That's why each office sets its own.",
+   "seconds": 28
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at the board adding a note: Utility incentive for LED wall packs starts. Arrows: wall packs up, corn lamps watch.",
+   "on_screen": "When an incentive program starts or ends, upgrade demand shifts",
+   "says": "Then a local utility starts paying incentives for LED wall packs. Customers start upgrading. Because we stock items that also serve upgrades, that same wall pack now moves faster on both projects and service calls, so raise its levels. And as those sites convert, fewer HID fixtures are left needing corn lamps. Watch that usage drop, and lower the corn lamp levels before they turn into dead stock.",
+   "seconds": 27
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Split graphic: shop shelves on the left, a truck bin on the right.",
+   "on_screen": "Shop min/max: all trucks and projects, supplier lead times\nTruck min/max: a few days of calls, restocked from the shop",
+   "says": "Set min/max in two places. The shop covers all the trucks and projects, using supplier lead times. The truck covers a few days of calls for that tech's typical work, and it's restocked from the shop. Truck space is limited, so truck levels are smaller and focused on the repair-or-replace items and the pull-sheet basics. Use the same item names on the truck list and in the shop, so the numbers line up.",
+   "seconds": 29
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle beside a checklist graphic of change triggers.",
+   "on_screen": "Review regularly (often quarterly) and after: new or lost customers, incentive changes, lead-time changes, discontinued parts, seasons, repeated Parts Needed flags",
+   "says": "Review min/max on a regular schedule. A common practice is quarterly. Also review it whenever something changes: a new large customer, a customer lost, an incentive program starting or ending, a supplier lead time change, a discontinued part, or repeated Parts Needed flags and counter buys. Seasons matter too. Before the fall time change, when more exterior outages get noticed, check photocells, exterior drivers and corn lamps. Put the quarterly review on your calendar so it actually happens.",
+   "seconds": 31
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at a back shelf of dusty boxes of fluorescent ballasts and HID lamps.",
+   "on_screen": "Dead and slow stock: review at least annually\nUse it, return it, or write it off with leadership's approval",
+   "says": "Last, dead and slow stock. Items that haven't moved in a long time tie up money and space. Review them at least once a year. Use them on suitable jobs, return them to the supplier if that's allowed, or write them off with leadership's approval. Old technology like fluorescent ballasts and HID lamps should shrink over time as sites convert to LED. Dead stock isn't free just because you already paid for it. It's taking space that fast-moving parts could use.",
+   "seconds": 32
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Back at the whiteboard. Medium shot.",
+   "on_screen": "Read the lesson, then take the quiz",
+   "says": "Usage, lead time and a cushion. Set it per office, and keep it moving with the work. Review it on a schedule, and change it when your customers, incentives or suppliers change. Now read the lesson and take the quiz.",
+   "seconds": 16
+  }
+ ]
+}

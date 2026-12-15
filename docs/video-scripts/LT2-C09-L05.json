@@ -17,8 +17,8 @@
   {
    "scene": 2,
    "speaker": "Dillon Jackson",
-   "background": "Lower third: Dillon Jackson, Operations Manager. Dillon at the panel.",
-   "on_screen": "Measure L-N, L-L, L-G | compare to the label | doesn't match? Stop. | Qualified persons only",
+   "background": "Lower third: Dillon Jackson, Lead Technician. Dillon at the panel.",
+   "on_screen": "Measure L-N, L-L, L-G | compare to the label | doesn't match? Stop.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "I'm Dillon. These standards come from problems we've seen in photos at our monthly meetings. Here's how we do it. Step one, before you mount anything, and always on exterior jobs, measure the supply: line to neutral, line to line, line to ground. Compare it with the new product's label. We've destroyed many new fixtures by assuming. If it doesn't match, stop. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 34
   },
@@ -58,9 +58,9 @@
    "scene": 7,
    "speaker": "Dillon Jackson",
    "background": "Same wall pack at dusk, lit; tech writes on the work order.",
-   "on_screen": "Test function after every exterior upgrade | couldn't test? Say so",
-   "says": "Then test function. We always check interior upgrades, but exterior ones get missed because the controls are hard to find. Operate the lights through their control, or do a cover test on the photocell. If you couldn't test function, say so on the work order. For HID conversions: choose a lamp that fits, set and record the color, follow the customer's standard on bypass, and label every converted fixture.",
-   "seconds": 28
+   "on_screen": "Test function after every exterior upgrade | couldn't test? Say so\nHID ballast failed: corn cob lamp up to 400 W | larger: office decides",
+   "says": "Then test function. Exterior upgrades get missed because the controls are hard to find. Operate the lights through their control, or do a cover test on the photocell. If you couldn't test function, say so on the work order. For HID: up to 400 watts, a corn cob lamp from your vehicle; larger, the office decides. Choose a lamp that fits, set the color, follow the customer's standard on bypass, and label every converted fixture.",
+   "seconds": 30
   },
   {
    "scene": 8,

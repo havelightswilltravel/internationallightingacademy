@@ -1,0 +1,115 @@
+{
+ "vid": "LT4-C10-L02",
+ "title": "The Field Information Sales Needs",
+ "course": "LT4-C10",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 280,
+ "production_notes": "Location: one floor of an older office building after a service call, with a lift area and a high-bay storage room. Danny Smith presents; Dillon Jackson performs the survey. Opening the troffer is shown with lockout and absence-of-voltage verification first. The site manager is played by an unnamed extra. The finished survey table in scene 10 is a mock screen with made-up data; no customer names. If voltage is mentioned only as 'measured by a qualified person', the qualified notice is on screen.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Office hallway, Danny medium shot, Dillon with clipboard and phone behind.",
+   "on_screen": "The Field Information Sales Needs",
+   "says": "A sales rep can't quote an upgrade, or apply for an incentive, without knowing what's installed now. You're the one in the ceilings, on the lifts and in the back rooms. A good field survey saves a trip, speeds up the quote and makes the application accurate. A wrong count or wattage can mean a wrong quote, a rejected application or a failed inspection.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny with a clipboard, a plan sketch of the floor behind him.",
+   "on_screen": "The incentive compares what is there now with what will be installed",
+   "says": "Accuracy matters because an incentive is based on what's there now compared with what will be installed. Sales and the utility both work from your numbers. So count carefully, read the actual labels instead of guessing, and write down exactly what you saw. Here's the list of what to collect, and Dillon will walk one floor to show how it's done.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon walking room to room, counting and writing.",
+   "on_screen": "Count by type and by area",
+   "says": "First, counts. I go room by room and group identical fixtures. This room: twelve 2x4 troffers, three-lamp. Hallway: six 2x2s. I write the fixture type too, troffer, downlight, strip, high-bay, because that picks the replacement product.",
+   "seconds": 14
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Close-up of lamp markings on a fluorescent tube.",
+   "on_screen": "Lamp type, count per fixture, wattage: e.g. F32T8, F54T5HO, 400 W metal halide",
+   "says": "Next, lamp type, how many per fixture and wattage. The lamp markings tell you, like F32T8, or F54T5HO, or a 400 watt metal halide. That gives sales the existing watts.",
+   "seconds": 12
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Dillon at the panel applying lock and tag, verifying absence of voltage at the troffer, then photographing the ballast label.",
+   "on_screen": "Read labels only after lockout and verification. A survey is not a reason to take a shortcut.",
+   "says": "To read a ballast nameplate, he locks out and verifies first, then photographs the label. That gives input watts and voltage. A survey is never a reason to skip lockout. If sales needs the line voltage, it comes from records or is measured by a qualified person.",
+   "seconds": 19
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Text card over the hallway shot.",
+   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified. PPE and a CAT-rated meter verified live-dead-live.",
+   "says": "Any voltage reading on an energized circuit is for qualified persons only, after your supervisor deems you qualified, in the required PPE, with a CAT-rated meter verified live-dead-live.",
+   "seconds": 11
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Dillon asking an unnamed site manager questions; then noting wall switches and a dead occupancy sensor.",
+   "on_screen": "Mounting height | Operating hours | Controls and whether they work | Condition | Photos",
+   "says": "Then mounting height, measured or estimated. Ask the site manager what hours each area is lit: hours a day, days a week, and any area that never goes dark. Note the controls: switches, time clocks, photocells, sensors, and whether they work. That occupancy sensor is dead, and that's worth writing down. Note condition and problems, and photograph each fixture type, its label, the ceiling and any access problem.",
+   "seconds": 27
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Whiteboard math. Every money figure labeled Example.",
+   "on_screen": "kWh per year = watts x annual hours / 1,000 | cost = kWh x rate",
+   "says": "Why do hours matter so much? Energy is watts times hours. Divide by a thousand and you get kilowatt-hours, the unit on the bill. Multiply by the rate and you get cost.",
+   "seconds": 13
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Whiteboard example worked line by line.",
+   "on_screen": "Example figures only: 40 troffers x 90 W, 3,744 h = about 13,480 kWh | LED 35 W = about 5,240 kWh | save about 8,240 kWh, about $990 a year at an example $0.12",
+   "says": "Example figures only. Forty fluorescent troffers at about ninety watts, running 3,744 hours a year, use about 13,480 kilowatt-hours. Forty LED troffers at thirty-five watts use about 5,240. That saves about 8,240 a year, roughly nine hundred ninety dollars at an example rate of twelve cents. Run those same fixtures around the clock and the savings more than double. So always ask about hours.",
+   "seconds": 26
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Dillon in the truck cab with a tablet.",
+   "on_screen": "One line per type per area | photos attached | gaps noted | sent the same day",
+   "says": "Organize it the way your office does, in the service software or the survey form. Ask your supervisor which, since tools change. One line per fixture type per area. Attach photos to the line they belong to. Note what you couldn't see, like high-bays not counted because there was no lift. An honest gap beats a guess.",
+   "seconds": 23
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Mock screen of a finished survey table with made-up rows.",
+   "on_screen": "Attach to the work order with the manager's name and phone. Your supervisor flags it for sales.",
+   "says": "Attach it to the work order the same day with the site manager's name and phone number, and leave a clear note. You don't flag it for sales; your supervisor does that.",
+   "seconds": 13
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at a ladder in an occupied office area, setting up a wet-floor style caution sign and checking the ladder.",
+   "on_screen": "The survey itself has hazards: opening fixtures, ladders in occupied spaces, reaching into ceilings",
+   "says": "Don't forget the survey is a task too, with its own hazards. Opening fixtures means lockout and verification. Ladders in occupied spaces mean keeping people clear and setting up properly. Reaching into ceilings means sharp edges and dust. Before I start counting, I name those hazards and pick my controls, the same as any other job. If the building is big, or I'd need a lift I don't have, I ask the office whether the survey needs its own visit.",
+   "seconds": 32
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny facing camera in the hallway.",
+   "on_screen": "Service work and critical fixtures come first.",
+   "says": "Plan the survey before you leave the shop: the form, a tape measure, a charged phone, and when you'll count, like while your helper stages or cleans up. The service call always comes first, especially critical fixtures. Never leave with one out without a plan discussed with the site manager. Now read the lesson and take the quiz.",
+   "seconds": 23
+  }
+ ]
+}

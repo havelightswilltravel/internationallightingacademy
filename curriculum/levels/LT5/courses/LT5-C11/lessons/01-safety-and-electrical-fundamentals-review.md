@@ -60,7 +60,7 @@ energized work is justified. The core steps:
 ### Hazardous materials
 - Fluorescent and HID lamps contain **mercury**: manage as universal waste; follow breakage
   procedures.
-- Pre-1979 ballasts not marked "No PCBs" are treated as potentially PCB-containing.
+- Any ballast not marked "No PCBs" is treated as potentially PCB-containing.
 
 ## Electrical Fundamentals (LT1, LT2, LT5)
 ### Core formulas

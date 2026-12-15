@@ -34,7 +34,7 @@
    "scene": 4,
    "speaker": "Dillon Jackson",
    "background": "Fault two: completely dark fixture. Tech locks out, verifies, opens the wireway and inspects; then follows the company procedure to re-energize for testing, in PPE, and measures at the ballast input leads.",
-   "on_screen": "Measure at ballast input: hot-neutral and hot-ground | No voltage = upstream | Correct = in the fixture | Qualified persons only",
+   "on_screen": "Measure at ballast input: hot-neutral and hot-ground | No voltage = upstream | Correct = in the fixture\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Fault two: completely dark. Lock out, verify, open the wireway and inspect for burnt sockets, scorched wiring or a leaking ballast. Then follow your company's procedure for re-energizing for testing, wear PPE, and measure at the ballast input leads, hot to neutral and hot to ground. No voltage, the problem's upstream. Correct voltage, it's in the fixture. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 32
   },

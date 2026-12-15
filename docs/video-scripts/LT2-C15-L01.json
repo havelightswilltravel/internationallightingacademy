@@ -1,0 +1,91 @@
+{
+ "vid": "LT2-C15-L01",
+ "title": "The Daily Stock Sheet",
+ "course": "LT2-C15",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "End-of-day scene in a parked service van and the shop's restocking shelves next morning. Dillon Jackson is the technician; Danny Smith receives the sheet as supervisor and presents. Props: a paper stock sheet on a clipboard with the lesson's sections (job time, travel, non-job time, parts used by service order, shortages, vehicle and equipment concerns), work orders with example service-order numbers, labeled parts on shop shelves. Use only example SO numbers; no customer names, prices or real part brands visible. Because the stock-sheet method will be digitized, keep the paper-specific shots (scenes 3 and 7) easy to replace. Lesson file: curriculum/levels/LT2/courses/LT2-C15/lessons/01-the-daily-stock-sheet.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Shop yard at the end of the day, beside a service van. Medium shot.",
+   "on_screen": "The Daily Stock Sheet",
+   "says": "Your vehicle is a rolling stockroom. Every part you use on a call has to be billed to the right customer and put back on the vehicle, or the next technician shows up at a job without it. The daily stock sheet is how our company connects those two things.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny.",
+   "on_screen": "Right: billed, restocked, and the office sees what moves\nWrong or missing: unbilled parts, short vehicle, second trips",
+   "says": "When the sheet is right, the customer is billed for what was used, the vehicle gets restocked, and the office can see which parts move and which sit. When it's wrong or missing, parts go unbilled, the vehicle runs short, and somebody makes a second trip.",
+   "seconds": 18
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Graphic of the three steps over footage of Dillon handing the paper sheet to Danny at the shop.",
+   "on_screen": "Today: 1 Record it during the day | 2 Turn it in to your supervisor, on paper, at the end of each day | 3 The next tech on the vehicle usually restocks",
+   "says": "Here's how it works today. During the day, you record what you used, job by job. At the end of each day, you turn the stock sheet in to your supervisor, on paper. Then the technician who uses the vehicle next usually pulls the parts from the shop shelves and restocks it from your sheet. Every day, not at the end of the week.",
+   "seconds": 26
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a crumpled stock sheet in a van door pocket.",
+   "on_screen": "Our rule: the stock sheet is turned in every day",
+   "says": "Our rule: the stock sheet is turned in every day. A sheet that sits in the door pocket for three days means three days of parts nobody restocked, and a vehicle that keeps running shorter. If you're not sure which method applies at your office, ask your supervisor.",
+   "seconds": 19
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny to camera.",
+   "on_screen": "This step is changing. The purpose is not: every part used is recorded the same day.",
+   "says": "This step is changing. Our company plans to move the stock sheet into a digital system. When that happens, the method will change: paper or app, who gets it, who restocks. The purpose won't. Every part used is recorded the same day, so it's billed and restocked. Always follow the current method your supervisor gives you.",
+   "seconds": 22
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "In the van, Dillon fills in the clipboard sheet section by section.",
+   "on_screen": "Job time | Travel | Non-job time (initial each) | Parts used by service order | Shortages | Vehicle and equipment concerns",
+   "says": "The layout can vary by office, but these are the sections. Time on each job, matching what I logged on the work order. Travel, kept separate from job time. Non-job time, like a supply-house run or shop time, and I initial each one. Parts used, by service order. Shortages, even if I didn't use the part. And vehicle and equipment concerns, like this slow-leaking lift tire.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the clipboard with three work orders fanned out beside him.",
+   "on_screen": "Example day: 3 service orders + 1 supply-house run (initialed) + 1 vehicle concern",
+   "says": "Here's my day. Three service calls and a run to the supply house for a driver. Each call gets its own time and its own parts, listed under its service order. The supply-house run is non-job time, so I initial it. The lift tire goes under concerns. Anything I red-tag goes there too, so the next tech knows not to use it.",
+   "seconds": 25
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Close-up of two parts entries, weak and strong, on screen.",
+   "on_screen": "Weak: \"2 lamps, 1 driver, tape\"\nStrong: \"SO 4471: (2) F32T8/841 lamps; (1) 1050 mA programmable LED driver set to 700 mA\"",
+   "says": "Be exact, so whoever restocks pulls the same part. Two lamps, one driver, tape, doesn't work. Service order 4471: two F32T8 841 lamps, and one 1050 milliamp programmable driver set to 700. That works. The quantities on the stock sheet and the work order must agree, or the customer's billed wrong or the van is restocked wrong.",
+   "seconds": 23
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Next morning: Dillon reads the sheet at the shop shelves, pulls parts and checks each off as it goes on the van.",
+   "on_screen": "Restocking: read the sheet | pull and check off | report what you cannot restock | read the concerns",
+   "says": "When I'm the next tech on the van, I read the last sheet, shortages and concerns included. I pull the parts and check them off as they go on. Anything the shop is out of, I tell my supervisor before I leave. And I don't use anything that was red-tagged.",
+   "seconds": 20
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny at the van's open side door, comparing a work order with the shelves.",
+   "on_screen": "Think ahead: compare today's work orders with your stock before you leave",
+   "says": "Fill in the sheet after each job while you still remember. It takes a minute. And before you leave the shop, compare today's work orders with what's on the vehicle. If the shop is out of a part you'll likely need, you find out now, not at the customer's site. Now read the lesson and take the quiz.",
+   "seconds": 23
+  }
+ ]
+}

@@ -26,7 +26,7 @@
    "scene": 3,
    "speaker": "Danny Smith",
    "background": "Tech clamps a single lighting branch-circuit hot conductor, centered in the jaw; reading on screen. Presenter voice-over.",
-   "on_screen": "Clamp ONE conductor | center it | close the jaws fully | true-RMS on LED loads",
+   "on_screen": "Clamp ONE conductor | center it | close the jaws fully | true-RMS on LED loads\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "The golden rule: clamp one conductor at a time. Here, one lighting branch-circuit hot, centered in the jaw, jaws fully closed. That's the load current on that circuit. Use a true-RMS clamp, because LED drivers and electronic ballasts draw distorted current, and an average-responding clamp can read significantly low. Zero DC clamps first, and record the reading with the circuit number and time.",
    "seconds": 25
   },
@@ -58,7 +58,7 @@
    "scene": 7,
    "speaker": "Danny Smith",
    "background": "Fixture junction box with a clamp on the supply conductor in inrush mode; bank of LED fixtures switched on; peak reading captured.",
-   "on_screen": "Inrush: breakers trip at switch-on | welded contacts | sensors failing early -> capture it for your lead",
+   "on_screen": "Inrush: breakers trip at switch-on | welded contacts | sensors failing early -> capture it for your lead\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "At the fixture junction box, inrush mode. LED drivers draw a very brief, very high current at switch-on, often many times running current for a fraction of a millisecond. Switch the bank on, and the meter captures the peak. Use it when breakers trip at switch-on but not after, contacts weld, or sensors fail early. At LT2, recognize the symptom and capture the data for your lead.",
    "seconds": 27
   },

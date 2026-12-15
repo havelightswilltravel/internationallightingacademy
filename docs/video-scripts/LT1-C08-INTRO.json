@@ -3,58 +3,50 @@
  "title": "Attics, Crawl Spaces and Tight Spaces (course intro)",
  "course": "LT1-C08",
  "presenter": "Matthew Berrett",
- "source": "outline",
- "target_seconds": 125,
+ "source": "lesson",
+ "target_seconds": 69,
  "scenes": [
   {
    "scene": 1,
    "speaker": "Matthew Berrett",
-   "background": "Building attic access hatch with a ladder below; Matthew at the base with a headlamp and a radio. Medium shot. Lower third: Matthew Berrett, Operations Manager.",
+   "background": "Staged attic in a training building, Matthew crouched on a walk board laid across the joists, headlamp on. Medium shot.",
    "on_screen": "Attics, Crawl Spaces and Tight Spaces",
-   "says": "Sooner or later a fixture, a junction box or a run of cable puts you in an attic, a crawl space or some other tight spot. These are places where it's hard to see, hard to move and hard to get out fast. This course is about planning for that before you go in, so nothing in there catches you off guard.",
-   "seconds": 25
+   "says": "In your first year, you'll be sent into attics and crawl spaces. They're hot or wet, dark and cramped, and hard to get out of fast. This course teaches you to plan the trip before you go in, so nothing in there catches you off guard.",
+   "seconds": 18
   },
   {
    "scene": 2,
    "speaker": "Matthew Berrett",
-   "background": "Inside a hot attic: insulation, dust in the air from a work light. Matthew voice-over.",
-   "on_screen": "Heat | Insulation | Dust",
-   "says": "First, the conditions. Attics get hot, and heat wears you down faster than you expect. Insulation and dust irritate your skin, eyes and lungs. You'll learn how to dress for it, what protection to wear, how to pace the work, and when it's time to come out and cool down. Bring water, and tell your partner how long you expect to be up there.",
-   "seconds": 26
+   "background": "Close-ups: a foot on a joist beside the walk board, nails through the roof deck, insulation, a headlamp and a spare, a water bottle.",
+   "on_screen": "Step only on joists or walk boards | Heat, nails, dust, pests | Headlamp and a spare | Tell someone | Clear way out",
+   "says": "You'll learn the hazards and the controls. Step only on joists or a walk board, never the ceiling between them. Work in the cool hours, light the space, tell someone you're going in and keep your way out clear. Dust masks are voluntary and encouraged.",
+   "seconds": 18
   },
   {
    "scene": 3,
    "speaker": "Matthew Berrett",
-   "background": "Close-up: work boots stepping only on joists; a board laid across joists as a walkway.",
-   "on_screen": "Step only on joists or a walk board. Never on the ceiling between them.",
-   "says": "Second, footing. Between the joists is usually just the ceiling below, and it won't hold you. You'll learn to keep your weight on framing or a proper walk board, and to watch for nails, wiring and other things you can trip over or hit your head on.",
-   "seconds": 19
+   "background": "Matthew points his light at loose, pebble-like vermiculite insulation (prop) without touching it.",
+   "on_screen": "Vermiculite? Stop. Don't disturb it. Call.",
+   "says": "Loose, pebbly vermiculite insulation may contain asbestos. Don't disturb it. Back out and call your supervisor.",
+   "seconds": 6
   },
   {
    "scene": 4,
    "speaker": "Matthew Berrett",
-   "background": "Crawl space entrance with a work light set inside; a partner outside with a radio.",
-   "on_screen": "Light the space | Keep in contact | Know your way out",
-   "says": "Third, light, communication and getting out. You'll learn to light the space properly, keep in contact with someone outside, and know your way out before you need it. If something goes wrong, you want to be able to get out quickly, and you want someone to know where you are.",
-   "seconds": 20
+   "background": "Exterior, a closed utility vault lid with a posted DANGER - PERMIT-REQUIRED CONFINED SPACE - DO NOT ENTER sign. Matthew stands well back.",
+   "on_screen": "Permit space? You don't go in. Stop and call. | Never go in after a collapsed coworker: call 911",
+   "says": "The most important point: some spaces, like utility vaults, need a permit, because the air or the conditions can kill. At this level, you never enter one. Stop and call your supervisor. And if someone collapses inside, never go in after them. Call 911 and keep others out.",
+   "seconds": 19
   },
   {
    "scene": 5,
    "speaker": "Matthew Berrett",
-   "background": "Matthew at the crawl space entrance, medium close-up.",
-   "on_screen": "Space might need a permit? STOP and call.",
-   "says": "Fourth, and this is the big one. Some spaces need a permit before anyone goes in, because the air or the conditions can hurt you. You'll learn the signs of a space like that. If you think you're looking at one, you don't go in. You stop and call your supervisor.",
-   "seconds": 20
-  },
-  {
-   "scene": 6,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew at the attic hatch, medium shot.",
-   "on_screen": "Start Lesson 1",
-   "says": "Plan the space before you plan the fixture. Know how you're getting in, what's in there, how you're getting out, and who knows you're in there. Now start the first lesson, and take each quiz as you go.",
-   "seconds": 15
+   "background": "Matthew back in the attic doorway, medium close-up.",
+   "on_screen": "Start with Lesson 1",
+   "says": "Plan the space before you plan the fixture. Start with lesson 1, and take the quiz at the end.",
+   "seconds": 8
   }
  ],
- "production_notes": "Course overview written from the outline only; the lessons are not written yet. Check all content (PPE, heat limits, permit-space recognition and procedures) against the final lessons and the company's confined-space and heat-illness programs before production. Do not show anyone entering a space that could be a permit-required confined space. Staged attic and crawl space in a training or company building; no customer logos.",
+ "production_notes": "Short course intro built from the current LT1-C08 lessons. Staged attic in a training or company building with a walk board across the joists; vermiculite is a harmless prop. Do not show anyone entering a space that could be a permit-required confined space; the vault lid stays closed. No customer logos or company names visible.",
  "old_vid": "LT3-C13-OVERVIEW"
 }

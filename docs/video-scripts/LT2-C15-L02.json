@@ -1,0 +1,83 @@
+{
+ "vid": "LT2-C15-L02",
+ "title": "Standard Stock: What Lives on the Vehicle and Why",
+ "course": "LT2-C15",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 200,
+ "production_notes": "Danny Smith presents as the supervisor walking a lighting van's shelves category by category, with a lift truck alongside. Props: labeled bins of lamps, Type B tubes, corn-cob lamps, ballasts, programmable and exterior drivers, bagged sockets, emergency parts, a few boxed lay-in and can fixtures, miscellaneous parts; a box of special-order parts with a return tag; the parts-return shelf. Dillon Jackson appears carrying the special-order box. No brand names or prices visible. Lesson file: curriculum/levels/LT2/courses/LT2-C15/lessons/02-standard-stock-and-restocking.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Shop yard, a lighting van and a lift truck side by side with doors open. Medium shot.",
+   "on_screen": "Standard Stock: What Lives on the Vehicle and Why",
+   "says": "Every service vehicle carries a standard stock: the parts used on most calls, so you can fix common problems on the first visit. It's not whatever happens to be in the van. It's a list, and the list is the plan.",
+   "seconds": 16
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny holding a pull sheet.",
+   "on_screen": "Each region or office sets its own standard stock",
+   "says": "Each region or office sets its own standard stock, because customers, fixture types and utility programs differ by area. Our company tends to stock items that are also used in upgrades. Your supervisor gives you the list for your vehicle. At many offices, that's the pull sheet.",
+   "seconds": 19
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny walks the shelves, tapping each bin: lamps, tubes, corn-cob lamps, ballasts, drivers.",
+   "on_screen": "Lamps | Ballasts | Drivers: each bin finishes a call on the first visit",
+   "says": "Let's walk it. Lamps: common LED, fluorescent and HID lamps, Type B tubes and corn-cob lamps, for spot relamping and conversions on fixtures staying in place. A few common ballasts, for older systems the site manager hasn't converted. Programmable LED drivers and some exterior drivers, for repairs where our decision guide says repair.",
+   "seconds": 21
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Continues: socket bags, emergency parts, boxed fixtures, small parts.",
+   "on_screen": "Sockets | Emergency lighting | Fixtures | Miscellaneous",
+   "says": "Sockets, shunted and non-shunted, medium and mogul, for burned sockets and Type B conversions. Emergency ballasts, drivers and batteries, because failed emergency units turn up on routine calls. Lay-in troffers, cans and wall packs as stocked, for fixture swaps. And the small stuff: photocells, connectors, tape, fuses. Small parts that stop a job when they're missing.",
+   "seconds": 22
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny holds up a boxed lay-in fixture.",
+   "on_screen": "No lay-in fixture on the van = the repair-or-replace rule cannot be followed",
+   "says": "The repair-or-replace decision guide depends on this stock. If there's no lay-in fixture on the van, the rule to replace the troffer with the fixture on your vehicle can't be followed.",
+   "seconds": 12
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon carries a tagged box of special-order parts to the parts-return shelf.",
+   "on_screen": "Special parts: not needed, parts-return shelf | still needed, return with a tag | going back tomorrow, keep it and note the dispatcher",
+   "says": "These special parts were pulled for one job last week and have been riding around ever since. Not needed anymore, so they go on the parts-return shelf. If they were still needed but not used yet, I'd return them with a tag to the shelf they came from. I keep them on the van only if I'm certain I'm going back tomorrow, and I leave the dispatcher a note.",
+   "seconds": 28
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny to camera.",
+   "on_screen": "Truck stock stays on the truck | No shopping on the clock without office approval | Report every shortage",
+   "says": "A few more habits. Your stock list is your vehicle's stock: keep what's on it, take off what's not. Truck stock stays on the truck. If you take tape or wire nuts for your tool bag, write it on the sheet. No shopping on the clock for non-job items without office approval. And report shortages, even ones you didn't cause.",
+   "seconds": 24
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny.",
+   "on_screen": "Every part used goes on the work order AND the stock sheet",
+   "says": "Our rule: every part used goes on the work order and the stock sheet. A part used and not recorded is a part the customer wasn't billed for and the next tech won't have.",
+   "seconds": 14
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny at the van, medium shot.",
+   "on_screen": "Min and max change: use the current list. Tell your supervisor what you actually use.",
+   "says": "Most offices set a minimum and maximum for each item. Those numbers change with the customer base and incentive programs, so use the current list, not memory. And if you keep running out of a part, or keep carrying one you never use, tell your supervisor. It's a living list, and you're the best source for improving it. Now read the lesson and take the quiz.",
+   "seconds": 26
+  }
+ ]
+}

@@ -4,73 +4,105 @@
  "course": "LT2-C10",
  "presenter": "Danny Smith",
  "source": "lesson",
- "target_seconds": 204,
+ "target_seconds": 320,
+ "production_notes": "Per the lesson's video suggestion: panel and last-fixture readings on a long 277 V parking garage circuit, taken by Dillon Jackson as a qualified technician in the PPE the label or company PPE table requires, with a CAT-rated meter verified on a known source before and after, under the lead's direction at the panelboard; the qualified-persons line stays on screen for every live reading, including the clamp-meter shot. Clipboard and whiteboard examples must match the lesson's numbers exactly. Power meter comparison of a high-PF LED driver and a normal-PF magnetic ballast on a bench test setup. No brand names on meters or drivers. Lesson file: curriculum/levels/LT2/courses/LT2-C10/lessons/04-power-factor-and-voltage-drop.md.",
+ "old_vid": "LT2-C07-L04",
  "scenes": [
   {
    "scene": 1,
    "speaker": "Danny Smith",
-   "background": "Long parking garage with 277 V LED fixtures on the ceiling; a lighting panel in a utility room at one end. Medium shot.",
+   "background": "Long parking garage with 277 V LED fixtures on the ceiling; a lighting panel room at one end. Medium shot.",
    "on_screen": "Power Factor and Voltage Drop Basics",
-   "says": "Two numbers explain a lot of strange lighting problems: power factor and voltage drop. They decide how loaded a circuit really is, and why the last fixture on a long run flickers. Knowing them lets you plan a circuit, or a test, before you're standing at the panel.",
-   "seconds": 19
+   "says": "Two ideas explain a lot of strange lighting problems: power factor and voltage drop. They decide how loaded a circuit really is, and why the last fixture on a long run flickers. But first, one calculation you should be able to do in your head.",
+   "seconds": 18
   },
   {
    "scene": 2,
    "speaker": "Danny Smith",
-   "background": "Whiteboard with the formulas.",
-   "on_screen": "PF = W / VA | Watts: real power | VA: volts x amps",
-   "says": "Watt's law, P equals V times I, is exactly true for incandescent lamps. For ballasts and drivers, it's only part of the story. Watts are real power, converted to light and heat. Volt-amps are volts times amps measured in the circuit. Power factor is watts divided by volt-amps. A fixture with power factor 0.5 draws twice the current it needs, and that extra current still heats wire and uses breaker capacity.",
-   "seconds": 28
+   "background": "Whiteboard: Amps = Watts / Volts, with the lesson's table.",
+   "on_screen": "Amps = Watts / Volts\n120 W on 120 V = 1 A\n277 W on 277 V = 1 A\n60 W on 120 V = 0.5 A",
+   "says": "Amps equal watts divided by volts. 120 watts on 120 volts is 1 amp. 277 watts on 277 volts is 1 amp. So keep this in your head: at 120 volts, every 120 watts is an amp. At 277 volts, every 277 watts is an amp. A 60 watt fixture on 120 volts draws half an amp. On 277 volts, about 0.22 amps. And 1,920 watts of lighting on 120 volts is 16 amps, which is the 80 percent limit of a 20 amp circuit.",
+   "seconds": 34
   },
   {
    "scene": 3,
-   "speaker": "Danny Smith",
-   "background": "Power meter connected to a high-PF LED driver, then to an old normal-power-factor magnetic ballast; watts and VA on screen.",
-   "on_screen": "High PF: commonly 0.9 or above | use the spec sheet's input current, not W / V",
-   "says": "Look at the power meter. On this high power factor LED driver, watts and volt-amps are close. On this old normal power factor magnetic ballast, volt-amps run well above watts. Breakers and wire respond to amps, not watts. So when you estimate circuit load, use the input current from the spec sheet, not watts divided by volts. Commercial specs usually require PF of 0.9 or above.",
+   "speaker": "Dillon Jackson",
+   "background": "Dillon, in required PPE, takes a clamp-meter reading on a loaded 120 V lighting circuit at a panel; Danny voice-over. Whiteboard insert: 20 x 60 W = 1,200 W; 1,200 / 120 = 10 A.",
+   "on_screen": "20 fixtures x 60 W = 1,200 W | 1,200 / 120 V = 10 A\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "That lets you check a clamp-meter reading at a glance. Twenty 60 watt fixtures on a 120 volt circuit is 1,200 watts. 1,200 divided by 120 is 10 amps. If the clamp reads way more than that, something is going on. This simple math assumes a power factor of 1. That's true for incandescent, and close for good LED drivers. Now let's refine it.",
    "seconds": 26
   },
   {
    "scene": 4,
    "speaker": "Danny Smith",
-   "background": "Clipboard close-up with the current formula worked out.",
-   "on_screen": "I = W / (V x PF) | 40 W at 277 V, PF 0.95 = about 0.15 A | at 120 V = about 0.35 A",
-   "says": "Current, single-phase: watts divided by volts times power factor. A 40 watt troffer at 277 volts, PF 0.95, draws about 0.15 amps. The same fixture at 120 volts draws about 0.35. Higher voltage, less current. And most commercial lighting is a continuous load, three hours or more, so on a standard breaker, keep it to about 80 percent. On a 20 amp breaker, that's 16 amps.",
-   "seconds": 26
+   "background": "Whiteboard: W, VA and PF definitions.",
+   "on_screen": "Watts = real power | VA = volts x amps | PF = W / VA",
+   "says": "Watts are real power, what gets turned into light and heat, and what the meter bills. Volt-amps are the volts times the amps measured in the circuit. Power factor is watts divided by volt-amps. A fixture with a power factor of 0.5 draws twice the current it needs. That extra current does no useful work, but it still heats wire and uses up breaker capacity. Ten 50 watt fixtures with a power factor of 0.5 draw as much current as ten 100 watt fixtures at a power factor of 1.",
+   "seconds": 36
   },
   {
    "scene": 5,
    "speaker": "Danny Smith",
-   "background": "Qualified tech in proper PPE measures voltage at the panel, then at the last fixture on the loaded garage circuit; readings shown on screen.",
-   "on_screen": "Measure under load: panel vs farthest fixture | energized work = PPE, CAT-rated meter, verify meter before and after | Qualified persons only",
-   "says": "Now voltage drop. Every wire has resistance, so some voltage gets used up before it reaches the load. Measure it under load: at the panel, then at the farthest fixture, at about the same time. This is energized work. Wear the PPE the label or our PPE table requires, use a CAT-rated meter, verify it on a known source before and after, and work under your lead's direction at any panelboard. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
-   "seconds": 38
+   "background": "Bench: power meter on a high-PF LED driver, then on an old normal-power-factor magnetic ballast; watts and VA on screen.",
+   "on_screen": "High PF: commonly 0.9 or above\nFor circuit load, use the spec sheet's INPUT CURRENT",
+   "says": "Look at the power meter. On this high power factor LED driver, watts and volt-amps are close. On this old normal power factor ballast, volt-amps run well above watts. Breakers and wire respond to amps, not watts. So when you estimate circuit load, use the input current from the spec sheet, not watts divided by volts. Look for PF of 0.9 or more, and the input current listed at each voltage. Commercial specs usually require high power factor. Many small, cheap LED lamps are low.",
+   "seconds": 34
   },
   {
    "scene": 6,
    "speaker": "Danny Smith",
-   "background": "Clipboard: VD formula worked step by step.",
-   "on_screen": "VD = 2 x K x I x L / CM | 12 AWG Cu, 12 A, 300 ft: about 14.2 V = 5.1%",
-   "says": "The formula: two, times K, times current, times one-way length, divided by circular mils. K is about 12.9 for copper. Example: a 277 volt circuit, 12 AWG copper, 12 amps, 300 feet one way. Two times 12.9 times 12 times 300 is 92,880. Divide by 6,530 for 12 AWG: about 14.2 volts, or 5.1 percent. With 10 AWG, 3.2 percent. With 8 AWG, 2 percent.",
-   "seconds": 26
+   "background": "Clipboard close-up with the current formula worked out.",
+   "on_screen": "I = W / (V x PF)\n40 W at 277 V, PF 0.95 = about 0.15 A\nSame fixture at 120 V = about 0.35 A",
+   "says": "With power factor, current is watts divided by volts times power factor. A 40 watt troffer at 277 volts with a power factor of 0.95 draws about 0.15 amps. The same fixture at 120 volts draws about 0.35. Higher voltage, less current. That's why commercial lighting uses 277 volts.",
+   "seconds": 20
   },
   {
    "scene": 7,
    "speaker": "Danny Smith",
-   "background": "Garage fixture at the end of the run flickering; Danny points to it.",
-   "on_screen": "NEC recommendation: 3% branch, 5% total | symptoms: hard starts, dimming, cycling, LED dropouts",
-   "says": "The NEC's informational note recommends no more than 3 percent drop on the branch and 5 percent total. That's a recommendation, though energy codes and specs often make it mandatory. Symptoms of too much drop: fluorescent and HID slow to start, HID dimming or cycling, and LED drivers flickering, dropping out or failing early. A circuit that reads fine with the lights off can be low with them on.",
-   "seconds": 28
+   "background": "Danny at the panel room door, panel closed behind him.",
+   "on_screen": "Continuous load = 3 hours or more\nStandard breaker: keep it to about 80%\n20 A breaker = 16 A",
+   "says": "The NEC calls a load that runs three hours or more a continuous load. Most commercial lighting is. On a standard breaker, keep a continuous load to about 80 percent of the rating. A 20 amp breaker is 16 amps. A 15 amp breaker is 12 amps. On a 20 amp breaker that's about 4,430 volt-amps at 277 volts, but only 1,920 at 120 volts. Branch circuits and wire sizing come in more detail at LT3.",
+   "seconds": 30
   },
   {
    "scene": 8,
    "speaker": "Danny Smith",
+   "background": "Garage fixture at the end of the run flickering; Danny points to it.",
+   "on_screen": "Voltage drop symptoms: slow or failed starts | HID dimming or cycling | LED dropouts, flicker, early failure",
+   "says": "Now voltage drop. Every wire has resistance, so some voltage gets used up before it reaches the load. Too much, and you see it: fluorescent and HID slow to start, especially cold. HID dimming or cycling. LED drivers flickering, dropping out or failing early when the voltage is near the bottom of their range.",
+   "seconds": 22
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Clipboard: VD formula worked step by step.",
+   "on_screen": "VD = 2 x K x I x L / CM\nK = 12.9 copper | 21.2 aluminum\n12 AWG Cu, 12 A, 300 ft at 277 V: about 14.2 V = 5.1%",
+   "says": "Here's the single-phase formula. Two, times K, times current, times one-way length, divided by circular mils. K is about 12.9 for copper. The two is for out and back. Example: 277 volts, 12 AWG copper, 12 amps, 300 feet. Two times 12.9 times 12 times 300 is 92,880. Divide by 6,530 for 12 AWG, and you get about 14.2 volts. That's 5.1 percent.",
+   "seconds": 25
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Clipboard: three wire sizes compared.",
+   "on_screen": "12 AWG: 5.1% | 10 AWG: 3.2% | 8 AWG: 2.0%\nNEC recommendation: 3% branch, 5% total",
+   "says": "Same circuit on 10 AWG is 3.2 percent. On 8 AWG, 2 percent. The NEC's informational note recommends no more than 3 percent on the branch and 5 percent total. That's a recommendation, though energy codes and job specs often make it mandatory. For three-phase, replace the two with 1.732.",
+   "seconds": 20
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon, in required PPE with a CAT-rated meter, measures at the panel, then at the farthest fixture with the lights on; readings shown on screen.",
+   "on_screen": "Measure under load: panel, then farthest fixture, at about the same time\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "You can also measure it. With the circuit loaded, I read the voltage at the panel, then at the farthest fixture, at about the same time. The difference is the drop. A circuit can read fine with the lights off and be well low with them on. This is energized work, so I'm wearing the PPE the label calls for, my meter was proven on a known source before and after, and I work under my lead's direction at the panel.",
+   "seconds": 32
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
    "background": "Danny in the garage, medium shot.",
-   "on_screen": "",
-   "says": "Use input current for load, keep continuous load to about 80 percent, and measure drop under load. Larger wire or higher voltage reduces it. Now read the lesson and take the quiz.",
-   "seconds": 13
+   "on_screen": "Use input current | about 80% continuous | measure drop under load",
+   "says": "So use the input current for load, keep continuous load to about 80 percent, and measure drop under load. Larger wire or higher voltage reduces it. Now read the lesson and take the quiz.",
+   "seconds": 14
   }
- ],
- "production_notes": "Per the lesson's video suggestion: panel and last-fixture readings on a long 277 V garage circuit, filmed with proper PPE by a qualified tech under lead direction; clipboard voltage-drop example must match the lesson's numbers; power meter comparison of a high-PF LED driver and a normal-PF magnetic ballast. Lesson file path is LT2-C01/04 (course code differs from vid LT2-C07).",
- "old_vid": "LT2-C07-L04"
+ ]
 }

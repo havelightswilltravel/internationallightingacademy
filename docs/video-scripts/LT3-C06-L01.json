@@ -1,0 +1,91 @@
+{
+ "vid": "LT3-C06-L01",
+ "title": "Where You Stand: Electrical Awareness at This Level",
+ "course": "LT3-C06",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Matthew Berrett presents and plays the supervisor on the walk-through; Dillon Jackson plays the technician answering. Location: a training building's back room or electrical room with generic equipment: a lighting panelboard, a lighting contactor cabinet, an emergency inverter and a main switchboard (exterior views only). All equipment doors stay closed and all covers stay on during filming. The 'dead front removed' stop is shown only as a still photo or animation of an electrician at a de-energized training panel, never staged on live equipment. Use a generic arc-flash label with no customer or study-firm names. Keep the 'Company stance; your company decides its own' callout on screen for both stance scenes. This course is awareness training, not NFPA 70E qualification or certification; do not present it as either. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/01-where-you-stand-awareness-at-this-level.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Store back room, Matthew and Dillon at the door. Medium shot.",
+   "on_screen": "Where You Stand: Electrical Awareness at This Level",
+   "says": "Your first-year training taught you why electricity hurts, what an arc flash is, and that an unqualified person stays outside the limited approach boundary. That was enough while your work stayed inside the fixture, locked out. Now you work closer to the source: panels, lighting breakers, branch circuits, contactors, and beside electricians while they work.",
+   "seconds": 22
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew.",
+   "on_screen": "Awareness training. Not a certification. It does not make you qualified for energized work.",
+   "says": "So let me be clear about what this course is. It's our company's awareness training, drawn from OSHA and NFPA 70E. It is not a certification, and it does not make you qualified for energized work. It teaches you to recognize where the danger is, read what the equipment is telling you, and stay on the right side of the line.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew writes 'Qualified = task + equipment' on a whiteboard.",
+   "on_screen": "Qualified is task by task. Your supervisor decides.",
+   "says": "A qualified person has the training, the skills and the knowledge of the equipment and its hazards, and can identify and avoid them. Two things matter most. Qualification is for a specific task on specific equipment. You can be qualified for a reading at a fixture and unqualified inside a panel. And your supervisor decides. Feeling confident is not the same thing. Until your supervisor deems you qualified for a task, you are unqualified for it.",
+   "seconds": 30
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Walk-through: Matthew and Dillon stop at a closed lighting panelboard with a label. Matthew asks; Dillon answers.",
+   "on_screen": "Stop 1: lighting panel, door closed, dead front on. Who works on this?",
+   "says": "Here's how it plays out on a job. First stop, a lighting panel, door closed, dead front on. Who works on this? You do, operating a lighting breaker after the checks from the breakers course. Next, a lighting fixture with its circuit locked out and verified dead. That's yours too.",
+   "seconds": 20
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Still photo or animation: an electrician at a training panel with the dead front off. Then the walk-through moves to a closed contactor cabinet and an emergency inverter.",
+   "on_screen": "Dead front off: an electrician; you only under an electrician's supervision\nContactor cabinet open: qualified persons\nEmergency inverter: isolate every source, then verify",
+   "says": "Same panel with the dead front off? Now there's exposed live bus. That's an electrician, and you only under an electrician's supervision. A contactor or lighting control cabinet has live line-voltage terminals when open. That's qualified persons, and you lock out before you work inside. An emergency inverter has stored energy and more than one source. Isolate every source and verify before you work.",
+   "seconds": 26
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Walk-through stops at the main switchboard. Dillon guesses he could work it with an electrician; Matthew shakes his head and corrects him.",
+   "on_screen": "Main switchboard, switchgear, medium voltage: not lighting technicians",
+   "says": "Last stop, the main switchboard. Our tech guessed he could work it with an electrician. Wrong. Main switchboards, switchgear and medium voltage have very high fault energy. They are not lighting technician work. Nobody at our company works on medium voltage.",
+   "seconds": 16
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew on camera in an occupied-looking store aisle (no customer branding).",
+   "on_screen": "Company stance; your company decides its own.\nQualified, authorized technicians only. Risk assessment, PPE and an energized work permit unless an exemption applies.",
+   "says": "You'll get asked, can't you just do it live? Company stance, and your company decides its own. Our company allows qualified, authorized technicians to work on energized lighting during business hours when shutting it off would create a hazard, like darkening an occupied store. OSHA lists removal of illumination as an example of an increased hazard. NFPA 70E still requires a risk assessment, the right PPE and an energized work permit unless an exemption applies.",
+   "seconds": 30
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew.",
+   "on_screen": "Not qualified and authorized? If you can't lock it out, you don't work on it. Call your supervisor.",
+   "says": "Notice who that covers: qualified, authorized technicians. The first answers are temporary lighting, splitting the work by circuit, or scheduling after hours. If you're not qualified and authorized, your answer is simple. If you can't lock it out, you don't work on it. Call your supervisor.",
+   "seconds": 18
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew back at the closed panel, pointing at the cover.",
+   "on_screen": "Company stance; your company decides its own.\nDead front: never on your own; only under an electrician's supervision.\nOne reset attempt. Never mains, switchgear, switchboards or medium voltage.",
+   "says": "The other question: can you take the panel cover off? The dead front is the inner cover that keeps the live bus out of reach. Company stance again. At our company, a technician working under an electrician's supervision may remove a dead front and swap a breaker. Never on your own. The qualified-person rule, PPE and boundaries still apply. One reset attempt on a tripped lighting breaker. And some states and cities reserve this for licensed electricians, so confirm it's allowed there. Follow the stricter rule.",
+   "seconds": 34
+  },
+  {
+   "scene": 10,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew taps the arc-flash label on the closed panel, close-up.",
+   "on_screen": "Anyone may stop a job for safety. No permission needed.",
+   "says": "And you have full authority to stop a job for safety, no permission needed. This label tells you how bad it can get. Your training tells you what you're allowed to do. Now read the lesson and take the quiz.",
+   "seconds": 16
+  }
+ ]
+}

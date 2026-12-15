@@ -27,8 +27,8 @@
    "speaker": "Dillon Jackson",
    "background": "Dillon close-up.",
    "on_screen": "Energized testing = qualified person under NFPA 70E, with required PPE",
-   "says": "Safety first. At LT1 you work de-energized. Voltage measurements on a live circuit are done only by a person qualified under our company's NFPA 70E electrical safety program, wearing the required PPE. If you're not qualified for energized testing, the de-energized checks still find most problems, and the rest gets written up.",
-   "seconds": 21
+   "says": "Safety first. Until your supervisor has deemed you qualified for energized testing, you work de-energized. Voltage measurements on a live circuit are done only by a person qualified under our company's NFPA 70E electrical safety program, wearing the required PPE. If you're not qualified, the de-energized checks still find most problems, and the rest gets written up.",
+   "seconds": 23
   },
   {
    "scene": 4,
@@ -58,7 +58,7 @@
    "scene": 7,
    "speaker": "Dillon Jackson",
    "background": "Qualified coworker in PPE measures voltage at the socket with the switch on while the new tech watches.",
-   "on_screen": "About 120 V at the socket = power is there | none = upstream | Qualified persons only",
+   "on_screen": "About 120 V at the socket = power is there | none = upstream\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Many calls end there: good lamp in, remove your lock per procedure, test. Still dark? A qualified person measures voltage at the socket, center contact to shell, switch on. About 120 volts means power's there, so suspect the socket contact or lamp again. No voltage means upstream. The switch can be checked for continuity with the circuit locked out and verified dead. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 34
   },
@@ -71,6 +71,6 @@
    "seconds": 26
   }
  ],
- "production_notes": "Start-to-finish recessed can call per the lesson's video suggestion. Lockout and live-dead-live shown in full before any lamp or socket work. Energized voltage check at the socket is performed only by the qualified coworker in required PPE. Use a staged flattened socket tab for the close-up. Lesson file path is LT1-C08/03 (course code differs from vid LT2-C03); its safety callout is written to LT1 scope ('At LT1 you work de-energized'), which may need review for an LT2 course.",
+ "production_notes": "Start-to-finish recessed can call per the lesson's video suggestion. Lockout and live-dead-live shown in full before any lamp or socket work. Energized voltage check at the socket is performed only by the qualified coworker in required PPE. Use a staged flattened socket tab for the close-up. Lesson file path is LT1-C08/03 (course code differs from vid LT2-C03).",
  "old_vid": "LT2-C03-L03"
 }

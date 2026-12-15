@@ -19,7 +19,7 @@
    "speaker": "Chris Munford",
    "background": "A tech signs in at the security desk, receives a visitor badge, and clips it where it's visible. Presenter voice-over.",
    "on_screen": "Check in | Wear your badge where it can be seen | Check out",
-   "says": "Start with check-in. Go to the site contact, front desk or security first, every time. Sign in, get your badge and wear it where people can see it. When you leave, check out the same way. Turn the badge back in. And follow our own check-in and check-out on your phone, too. Both matter.",
+   "says": "Start with check-in. Go to the site contact, front desk or security first, every time. Sign in, get your badge and wear it where people can see it. When you leave, check out the same way. Turn the badge back in. If the customer uses a phone or app check-in, do that too. Both matter.",
    "seconds": 22
   },
   {
@@ -50,9 +50,9 @@
    "scene": 6,
    "speaker": "Chris Munford",
    "background": "The tech asks a site contact for permission before photographing a fixture; then frames a close-up that keeps people and screens out of the shot.",
-   "on_screen": "Photos: follow the site's rules. No people, screens or documents. Company system only.",
-   "says": "Photos. We need them for every work order, but some sites prohibit photography or require permission. Ask when you check in. When photos are allowed, keep people, computer screens, documents and security-sensitive areas out of the frame. Upload only to the company system, never to personal social media or messaging apps. If photos aren't allowed, write a clear description and tell your supervisor.",
-   "seconds": 27
+   "on_screen": "Photos: ask first. No people, screens, documents or security equipment. Work order app only. | No photos allowed? Describe it, and note it in the internal notes.",
+   "says": "Photos. We need them for every work order, but some sites prohibit photography or require permission. Ask when you check in. When photos are allowed, frame tight, and keep people, screens, documents and security equipment out of the shot. Take them only inside the work order app, never on social media or personal chats. If photos aren't allowed, describe the condition in the visit summary and note site does not allow photos in the internal notes.",
+   "seconds": 30
   },
   {
    "scene": 7,
@@ -63,6 +63,6 @@
    "seconds": 14
   }
  ],
- "production_notes": "Written from the outline only (no lesson file yet); must be checked against the lesson when it is written, especially scene 5 (confidentiality agreement handling) and scene 6 (what to do when photos are not allowed), which are conservative assumptions. Photo rules in scene 6 follow the existing lesson LT1-C07/03 (curriculum/levels/LT1/courses/LT1-C07/lessons/03-work-orders-documentation-and-photos.md). Use generic security desk and badges; no real facility names or logos.",
+ "production_notes": "Built from the lesson (curriculum/levels/LT1/courses/LT1-C13/lessons/02-customer-site-rules-badging-escorts-security-photos.md). Use a generic security desk, visitor badges and a mock-up of the work order app; no real facility names, logos or software branding. Photo framing shots leave out screens, people and camera domes.",
  "old_vid": "LT1-C11-NEW-siterules"
 }

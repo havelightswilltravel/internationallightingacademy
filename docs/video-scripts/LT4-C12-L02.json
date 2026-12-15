@@ -33,10 +33,10 @@
   {
    "scene": 4,
    "speaker": "Danny Smith",
-   "background": "Dillon at a lighting panel: lock applied, live-dead-live test, clamps and voltage leads installed, cover closed, re-energized. Danny voice-over.",
-   "on_screen": "Tool 1: Data logging\nInstall de-energized under LOTO whenever possible",
-   "says": "Tool one: a recording meter. Choose the point, usually the branch circuit at the panel. Install it with the circuit de-energized whenever possible: lock out, verify absence of voltage, connect leads and clamps, route leads so covers close, then re-energize. If it must be installed energized, only a qualified person in appropriate PPE does it.",
-   "seconds": 22
+   "background": "Dillon at a lighting panel with an electrician supervising: lock applied, live-dead-live test, clamps and voltage leads installed, dead front and cover closed, re-energized. Danny voice-over.",
+   "on_screen": "Tool 1: Data logging | Install de-energized under LOTO whenever possible | Dead front off: only under an electrician's supervision (company stance; your company decides its own) | Qualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Tool one: a recording meter. Choose the point, usually the branch circuit at the panel. Install it with the circuit de-energized whenever possible: lock out, verify absence of voltage, connect leads and clamps, route leads so covers close, then re-energize. At our company, the dead front comes off only under an electrician's supervision; your company sets its own rule. If it must be installed energized, only a qualified person in appropriate PPE does it.",
+   "seconds": 30
   },
   {
    "scene": 5,
@@ -50,7 +50,7 @@
    "scene": 6,
    "speaker": "Danny Smith",
    "background": "Qualified senior tech in arc-rated PPE scans a panel through an installed IR window; thermal image shows one hot lug.",
-   "on_screen": "Tool 2: Thermal imaging, under load\nQualified person in PPE, or IR windows. Never reach in.",
+   "on_screen": "Tool 2: Thermal imaging, under load | Qualified person in PPE, or IR windows. Never reach in. | Dead front off: only under an electrician's supervision (company stance; your company decides its own)",
    "says": "Tool two: a thermal imager. Scan under load. A loose connection carrying little current won't show. Compare similar parts; one much hotter than its neighbors is suspect. Opening a panel cover for thermography exposes energized parts. A qualified person in PPE from the arc-flash risk assessment does it, or you scan through IR windows. Never reach into or touch anything in an energized panel.",
    "seconds": 26
   },
@@ -87,6 +87,6 @@
    "seconds": 9
   }
  ],
- "production_notes": "Hands-on demo lesson: senior technician performs logger install (de-energized, LOTO, live-dead-live), thermal scan through an IR window or by a qualified tech in full arc-rated PPE, and splice checks under LOTO; presenter voice-over. Never show anyone reaching into an energized panel. Screen recordings: generic logger software and NLC event log (no customer names).",
+ "production_notes": "Hands-on demo lesson: senior technician performs logger install (de-energized, LOTO, live-dead-live) with an electrician supervising the dead-front removal, thermal scan through an IR window or by a qualified tech in full arc-rated PPE, and splice checks under LOTO; presenter voice-over. Dead-front lines follow governance section 7 (only under an electrician's supervision; company stance callout). Never show anyone reaching into an energized panel. Screen recordings: generic logger software and NLC event log (no customer names).",
  "old_vid": "LT4-C10-L02"
 }

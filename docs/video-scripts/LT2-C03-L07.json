@@ -19,16 +19,16 @@
    "speaker": "Kyle McClelland",
    "background": "Kyle close-up, direct to camera.",
    "on_screen": "Safety concern: you have full authority to stop the job",
-   "says": "First, safety. If you see a safety concern, you have full authority to stop the job. You don't need permission. You don't need to be sure. Live voltage where it should be dead, a power line too close, ground that won't hold the lift, someone pressuring you to skip a lockout. Stop, make it safe, and call your manager. Nobody here will ever fault you for that.",
-   "seconds": 27
+   "says": "First, safety. If you see a safety concern, you have full authority to stop the job. You don't need permission. Shoppers walking under the lift, a fixture that won't stay secure, a lift that fails inspection, someone pressuring you to skip a lockout. Stop, make it safe, then tell the site contact and your supervisor. You're informing them, not asking. Nobody here will fault you for an honest safety stop.",
+   "seconds": 28
   },
   {
    "scene": 3,
    "speaker": "Kyle McClelland",
    "background": "Customer site: a tech steps down from a ladder, puts out cones, and calls on the phone. Kyle voice-over.",
    "on_screen": "Stop | Make it safe | Call your manager",
-   "says": "Here's what that looks like. He stops, steps back, keeps people clear, and calls. He tells his manager what he found, what he's done to leave it safe and what he needs. Then he writes it down. That's not quitting a job. That's doing the job right.",
-   "seconds": 19
+   "says": "Here's what that looks like. He stops, steps back, keeps people clear, and calls. He tells his supervisor what he found and what he's done to leave it safe. If the crew can fix the cause safely, they fix it and restart. Then he writes it down. That's not quitting a job. That's doing it right.",
+   "seconds": 22
   },
   {
    "scene": 4,
@@ -49,18 +49,18 @@
   {
    "scene": 6,
    "speaker": "Kyle McClelland",
-   "background": "Shop: the tech back at the counter with the work order, writing a return sheet and pulling the right parts with the supervisor.",
-   "on_screen": "Regroup: what's needed so the next trip is productive",
-   "says": "Once a job is called, for either reason, regroup. What exactly do we need so the next trip is productive? Parts with codes and quantities, the right equipment, the right number of people, the time, and the access notes. Write it on the return sheet. A called job only pays off if the next trip finishes it.",
-   "seconds": 22
+   "background": "Customer site: the tech photographs the wrong cartons, talks with the site manager under a fixture, then calls his supervisor.",
+   "on_screen": "Regroup: part numbers and counts | photos | safe, clean site | next steps | same-day report\nCritical fixture out? Agree a plan with the site manager first",
+   "says": "Once a job is called, for either reason, regroup. Get the exact part numbers and counts, take photos, leave the site safe and clean, agree on next steps with the site contact, and report it to your supervisor the same day. And never leave the site with a critical fixture out unless you've discussed a plan with the site manager.",
+   "seconds": 24
   },
   {
    "scene": 7,
    "speaker": "Kyle McClelland",
-   "background": "Safety meeting room: a whiteboard reading 'From our safety meetings'. Kyle stands beside it.",
-   "on_screen": "From our safety meetings",
-   "says": "We talk about these calls at our safety meetings, the good ones and the ones we'd do differently. The pattern is always the same. The techs who stopped for safety were right to. The trips that were wasted were the ones where someone called a job without a plan. So: safety, stop now. Everything else, call your manager first.",
-   "seconds": 24
+   "background": "Safety meeting room: an anonymized job photo on screen of a bucket truck at a storefront, boom over the entrance, cones only at the rear bumper. Kyle stands beside it.",
+   "on_screen": "From our safety meetings: shoppers under the bucket = safety stop",
+   "says": "This one's from our safety meetings. A bucket truck at a storefront, the boom over the entrance, cones only at the rear bumper, and shoppers walking under the basket. That's a safety stop. Lower the basket, cone off the whole area, and work out the entrance with the site manager before you restart.",
+   "seconds": 21
   },
   {
    "scene": 8,
@@ -71,6 +71,6 @@
    "seconds": 9
   }
  ],
- "production_notes": "Written from the outline only (no lesson file yet). Must be checked when the lesson is written: the outline calls for 'real examples from our safety meetings'; scene 7 is deliberately general and should be replaced with one or two approved, anonymized examples once the lesson includes them. The examples of manager options in scene 5 are illustrative and should be confirmed. Related existing content: lesson LT2-C13/02 (stop-work call) and LT1-C07/05 (return sheet).",
+ "production_notes": "Checked against the written lesson (Dec 2026). Scene 7 uses the lesson's anonymized 'shoppers under the bucket' safety-meeting example; use an approved photo with company names, logos and identifiable people removed. Manager options in scene 5 are illustrative. Kyle McClelland on camera at the shop; field cutaways with a generic crew. No customer logos.",
  "old_vid": "LT1-C14-NEW-stopwork"
 }

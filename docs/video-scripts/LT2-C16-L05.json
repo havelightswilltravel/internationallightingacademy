@@ -18,7 +18,7 @@
    "scene": 2,
    "speaker": "Danny Smith",
    "background": "On-screen safety callout over a shot of a CAT-rated meter being checked on a known source.",
-   "on_screen": "Energized checks: qualified + PPE + verified meter. Then LOTO, live-dead-live. | Qualified persons only",
+   "on_screen": "Energized checks: qualified + PPE + verified meter. Then LOTO, live-dead-live. | Qualified persons only\nDead front or breaker swap: only under an electrician's supervision (company stance; your company decides its own)",
    "says": "First, the safety rule that covers every card. Every check power, line voltage, switch leg or socket voltage step is energized diagnostic work, for persons qualified under the employer's NFPA 70E program, with the required PPE and a verified CAT-rated meter. Before touching conductors, sockets or components: lock out, tag out, verify dead live-dead-live. Panel interiors, contactors and branch circuits are electrician work unless we've qualified you; a dead front or breaker swap only under an electrician's supervision. Check live voltage only once your supervisor has deemed you qualified for this task, wearing the required PPE, with a CAT-rated meter verified live-dead-live.",
    "seconds": 41
   },
@@ -66,7 +66,7 @@
    "scene": 8,
    "speaker": "Danny Smith",
    "background": "Danny in front of a closed panel and a contactor enclosure; on-screen escalate list.",
-   "on_screen": "Escalate: panels, breakers, contactors, relays, branch circuits, neon, sealed cases, networks",
+   "on_screen": "Escalate: panels, breakers, contactors, relays, branch circuits, neon, sealed cases, networks\nCompany stance; your company decides its own",
    "says": "Know when to stop. Contactor or coil replacement, relay panels, breakers that trip within tolerance or feel loose or hot, neon glass and secondary work, harness repairs that break a refrigerated case seal, and network equipment all go to the electrician, specialist or controls provider. For breakers: open the dead front or swap a breaker only under an electrician's supervision, our company's policy. For relays, start by calling the facility's controls monitoring service.",
    "seconds": 29
   },

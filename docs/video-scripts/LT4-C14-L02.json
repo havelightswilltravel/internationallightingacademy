@@ -1,0 +1,123 @@
+{
+ "vid": "LT4-C14-L02",
+ "title": "Wire Tugger Setup and Pulling",
+ "course": "LT4-C14",
+ "presenter": "Dillon Jackson",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Location: a parking lot with two hand holes about 200 ft apart, coned and barricaded, with high-visibility vests on all crew. Dillon Jackson presents and runs the puller; Chris Munford is the feeder at the reels (crew of two). Lockout of the pole circuit and absence-of-voltage verification are filmed. Props: capstan puller with foot switch and conduit adapter, rated double-braided pulling rope, swivel, mesh pulling grip, sheave, lubricant, reel stands, radios, mule tape, tape and labels. The kink and stop in scene 11 is staged at low tension. Nobody stands in line with the loaded rope or steps over it. No brand names visible.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Dillon Jackson",
+   "background": "Parking lot at a hand hole, puller on its stand beside it. Dillon medium shot in a vest.",
+   "on_screen": "Wire Tugger Setup and Pulling",
+   "says": "A wire tugger, or cable puller, pulls conductors through conduit when the pull is too long, too heavy or has too many bends to do by hand. In our work you'll mostly see it on parking-lot and site lighting: new pole circuits pulled underground from hand hole to hand hole, or replacement conductors after a pole knockdown or a failed run. Today we're pulling new pole conductors through about two hundred feet of conduit between these two hand holes.",
+   "seconds": 32
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up of the capstan with rope wrapped three times; Dillon's hands tailing the rope; his foot on the foot switch.",
+   "on_screen": "Capstan puller: grips only while the operator tails the rope. Foot switch stops it.",
+   "says": "This is a capstan puller. A motor turns this drum, the capstan. The rope wraps around it a few times, and I pull on the loose end, which is called tailing the rope. The capstan only grips while I keep tension on the tail. So I control the pull with my hands and this foot switch. Let off the foot switch, and it stops.",
+   "seconds": 26
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Text card over the lot.",
+   "on_screen": "Scope varies by state and city. Follow the stricter of company policy and local rules. Confirm with your supervisor first.",
+   "says": "Before anything else: in many areas, pulling conductors into raceways and connecting branch circuits is electrical work that must be done by, or under the supervision of, a licensed electrician, and some jobs need a permit and inspection. You follow the stricter of company policy and local rules. Before you pull wire on a job, confirm with your supervisor that it's allowed in that location and that you're authorized.",
+   "seconds": 28
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Equipment laid out on a tarp; each piece highlighted as named.",
+   "on_screen": "Puller | Mounting | Rated pulling rope | Sheaves | Swivel | Pulling grip | Lubricant | Radios",
+   "says": "Here's what a pull takes. The puller, with guards, a foot switch that returns to off, and a good cord on GFCI. The mounting, here a conduit adapter, rated for the puller. A low-stretch, double-braided pulling rope rated well above the puller's capacity, with no cuts, glazing or core showing. Sheaves to guide the rope. A swivel so the rope's twist doesn't twist the conductors. A pulling grip sized for the bundle. Lubricant that's compatible with the insulation. And charged radios. Never use a hardware-store rope, a ratchet strap or a fish tape as the line on a powered pull.",
+   "seconds": 40
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Animated graphic: a rope snapping back along its line; a figure standing off to the side, safe.",
+   "on_screen": "Stand to the side of the rope's line. Never step over a loaded rope.",
+   "says": "Now the hazards. A loaded synthetic rope stores energy like a stretched rubber band. If the rope, the grip or an anchor fails, it snaps back hard. So stand to the side of the rope's line, never in line with it, and never step over a loaded rope. Gloves, sleeves, hair and hands can be drawn into the capstan, so keep your hands well back, follow the manual's distance, never wrap the rope around your hand or body, and wear snug gloves and sleeves.",
+   "seconds": 34
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up of a rope wrap crossing over another on the capstan (staged, puller off).",
+   "on_screen": "Rope overlap: the rope can lock and keep pulling. Stop with the foot switch.",
+   "says": "Watch for this. If one wrap crosses over another, the rope can lock and keep pulling even when you let go of the tail. Stop the puller with the foot switch immediately. Other hazards: a puller that isn't anchored can lurch toward the conduit. Too much tension, a sharp bend or a missing bushing can strip insulation, and that becomes a shock and fault hazard after power is restored. And an open hand hole is a trip hazard in a lot full of traffic, so cone and barricade.",
+   "seconds": 35
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the panel applying lock and tag; then verifying absence of voltage in the hand hole after lockout.",
+   "on_screen": "Lock out and verify every circuit in the raceway and boxes",
+   "says": "The electrical hazard is pulling into a conduit that has other live conductors, or a box that's still energized. So lock out and verify every circuit in the raceway and in the boxes you work in, before anyone touches the conduit. A dark pole doesn't mean a dead circuit. Photocells and time clocks can bring it back on, and the panel schedule can be wrong. So verify at the point of work, every time. Then barricade the open hand holes before the rope goes in.",
+   "seconds": 34
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the truck tailgate with a checklist; Chris loading reel stands.",
+   "on_screen": "Plan the pull: run length and bends | conductor max pulling tension | what's already in the conduit | equipment | people",
+   "says": "All of this is planned before we leave the shop. Know the run: length, conduit size and how many bends. Long runs or many bends need more force, so ask your supervisor whether the pull needs a calculation or should be split at a hand hole. Know the conductors: size, count and the maker's maximum pulling tension. Don't exceed it. Know what's already in the conduit, like a pull string or mule tape. Load the right equipment, plus tape, labels, cones, your lockout kit and meter. And plan the people: one operator at the puller, one feeder at the reels.",
+   "seconds": 40
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon with a notepad by the truck.",
+   "on_screen": "Worst cases: crushed conduit | broken mule tape | conductors too short",
+   "says": "What's the worst case? A conduit blocked by a crushed section. A mule tape that breaks halfway. Conductors that come up too short. Decide now what you bring for each, like a spare pull line, a conduit rodder or extra conductor, and who you call. That's how a crew of two avoids a drive back to the shop. Then name the hazards of the pull and your controls before the puller ever leaves the truck. Rope whip, the capstan, traffic, open hand holes and live circuits. If you can't control one, you don't start the pull.",
+   "seconds": 38
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Feed end: Chris staggering and taping conductors, fitting the mesh grip and swivel; reels on stands; bushings at the conduit end. Far end: Dillon mounting the puller on the conduit adapter and wrapping the capstan.",
+   "on_screen": "Rope through > make up the head > reels on stands > mount the puller > wrap the capstan",
+   "says": "Here's the procedure. Use the mule tape the base contractor left to pull the rope through. At the feed end, strip back and stagger the conductors so the bundle is smooth, put on the grip, tape it tight and add the swivel. Bushings in at the conduit ends. Reels go on stands so the wire comes off straight without kinks. At my end, I mount the puller with its adapter, lined up with the conduit, and wrap the capstan with the number of wraps the manual calls for. More wraps give more pull for the same tail force.",
+   "seconds": 39
+  },
+  {
+   "scene": 11,
+   "speaker": "Chris Munford",
+   "background": "Chris at the feed end with a radio, lubricating the conductors as they enter the conduit, hands well back from the entry.",
+   "on_screen": "Radio check: go | slow | stop. Anyone may call stop.",
+   "says": "Radio check. I hear you clear. We're using go, slow and stop. I'm lubing and feeding, hands away from the conduit entry. Ready when you are. Go. While you pull, I'll keep the reels turning freely so there's no kink, and if anything looks wrong at this end, I'm calling stop. Don't wait for me to explain why.",
+   "seconds": 23
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon tailing the rope with even tension, standing to the side of the rope's line. Then Chris calls stop as a conductor kinks at the reel; Dillon releases the foot switch at once.",
+   "on_screen": "Stop at once: pull gets harder | rope overlaps | feeder calls stop | conductors kink",
+   "says": "I tail the rope with even tension, standing to the side, using the foot switch. There, Chris called stop. The conductors kinked at the reel, and I let off the foot switch right away. Stop at once if the pull suddenly gets harder, the rope overlaps, the feeder calls stop or the wire kinks. Find out why before you pull harder. Never just add force. Forcing a stuck pull is how ropes break and insulation gets stripped.",
+   "seconds": 31
+  },
+  {
+   "scene": 13,
+   "speaker": "Dillon Jackson",
+   "background": "At the pole hand hole: Dillon cuts, tapes and labels conductor ends; removes the grip; inspects the conductors.",
+   "on_screen": "Leave enough for connections | cut, tape and label | inspect for damage",
+   "says": "When it's through, leave enough conductor at each end for connections, as the plans require. Cut and tape the ends, label the conductors, take off the grip, and inspect the wire that came through for damage. After the pull, a qualified person may test the insulation before it's energized, as our procedure and the job require. Connections and energizing follow our normal lockout and verification steps.",
+   "seconds": 26
+  },
+  {
+   "scene": 14,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon facing camera with the coiled rope.",
+   "on_screen": "Rated gear. Stand to the side. Lock out first. Plan the worst case.",
+   "says": "A good pull is a quiet one. Two people who planned it, can hear each other, and stop the moment something changes. So use rated gear, stand to the side of a loaded rope, keep your hands away from the capstan, lock out every circuit first, and plan the whole pull before you leave the shop. Now read the lesson and take the quiz.",
+   "seconds": 26
+  }
+ ]
+}

@@ -54,7 +54,7 @@ Work one row per **group** — the same fixture type, source and mounting in the
 | Square or Round Pole | Decides which arm or adapter will fit |
 | Tapered Pole Size (base and top) | Both ends; a straight pole has the same number twice |
 | Can Size | Canopy or soffit recessed can diameter |
-| Voltage | From the label or panel schedule; "not verified" if unconfirmed |
+| Voltage | Measured with a meter by a qualified person (the label or panel schedule is only a starting point); "not verified" until measured |
 | Photo# | Fixture, mounting, label and any damage |
 | Comments | Outages, day-burners, cycling, broken lenses, aiming, rust, base and anchor-bolt condition, controls |
 

@@ -26,7 +26,7 @@
    "scene": 3,
    "speaker": "Danny Smith",
    "background": "Conference room: tech meets the facility manager (back to camera) with a reflected ceiling plan.",
-   "on_screen": "Before you go: drawings • 12 months of bills • hours by area • known problems • access rules",
+   "on_screen": "Before you go: drawings \u2022 12 months of bills \u2022 hours by area \u2022 known problems \u2022 access rules",
    "says": "Before you go, get the basics: building drawings or a reflected ceiling plan, 12 months of utility bills, the hours each area is occupied, and known problems like dark areas, glare or nuisance tripping. Ask about escorts, secure areas, ceiling heights, lift access, and whether occupied spaces can be entered during business hours. Number the spaces on the plan to match your form.",
    "seconds": 25
   },
@@ -34,7 +34,7 @@
    "scene": 4,
    "speaker": "Danny Smith",
    "background": "Tech in an office counting troffers, entering data on a tablet; on-screen fields list.",
-   "on_screen": "Every space: ID & type • fixture type • lamp & ballast/driver • quantity\nmounting height • controls • hours • measured fc • condition",
+   "on_screen": "Every space: ID & type \u2022 fixture type \u2022 lamp & ballast/driver \u2022 quantity\nmounting height \u2022 controls \u2022 hours \u2022 measured fc \u2022 condition",
    "says": "Record the same fields in every space so the data totals later: space ID and type, fixture type, lamp and ballast or driver, quantity, mounting height, existing controls, operating hours, measured light level, and condition. Input watts, not lamp watts. A three-lamp F32T8 fixture is not 96 watts. Use manufacturer tables or an approved wattage table.",
    "seconds": 22
   },
@@ -42,15 +42,15 @@
    "scene": 5,
    "speaker": "Danny Smith",
    "background": "Tech on a step ladder, three points of contact, shining a flashlight on a ballast label through the open lens door (no disassembly); then a 400 W metal halide high bay label from a lift.",
-   "on_screen": "Read labels with a flashlight. Don't disassemble energized fixtures.\nNo 'No PCBs' label on a pre-1979 ballast → flag it",
-   "says": "Identify equipment from labels. Ballast and driver labels give type, voltage, lamp configuration and often input watts. Use a flashlight from the ladder, with three points of contact and the right angle. Don't disassemble energized fixtures. For metal halide, note wattage and probe-start or pulse-start. A pre-1979 ballast without a 'No PCBs' label gets flagged. Count mercury lamps for recycling.",
-   "seconds": 24
+   "on_screen": "Read labels with a flashlight. Don't disassemble energized fixtures.\nNo 'No PCBs' label \u2192 treat as PCB, flag it",
+   "says": "Identify equipment from labels. Ballast and driver labels give type, voltage, lamp configuration and often input watts. Use a flashlight from the ladder, with three points of contact and the right angle. Don't disassemble energized fixtures. For metal halide, note wattage and probe-start or pulse-start. A ballast without a 'No PCBs' label is treated as PCB and flagged. Count mercury lamps for recycling.",
+   "seconds": 25
   },
   {
    "scene": 6,
    "speaker": "Danny Smith",
    "background": "Tech holds the meter level at desk height, stands aside; blinds closed.",
-   "on_screen": "Warm up • level at task height • out of the light • several points • note daylight",
+   "on_screen": "Warm up \u2022 level at task height \u2022 out of the light \u2022 several points \u2022 note daylight",
    "says": "Light levels: let lamps warm up, hold the sensor level at task height, about 30 inches for desks, and keep your shadow off it. Take readings under fixtures, between them and at tasks. Note daylight, or take readings with blinds closed or at night. Compare to IES targets. Over-lit spaces are an opportunity; under-lit ones mean the customer should know the look will change.",
    "seconds": 26
   },
@@ -74,7 +74,7 @@
    "scene": 9,
    "speaker": "Danny Smith",
    "background": "Tech in the truck reviewing the completed inventory against the plan, ticking spaces.",
-   "on_screen": "Close out: every space entered • photos tied to space IDs • access issues noted • debrief the customer",
+   "on_screen": "Close out: every space entered \u2022 photos tied to space IDs \u2022 access issues noted \u2022 debrief the customer",
    "says": "Close out before you leave. Walk back through the plan and confirm every space has an entry, including closets, stairwells, mechanical rooms and exterior. Tie photos to space IDs. Note access issues like high ceilings over equipment, hard-lid ceilings or asbestos warnings, because they drive labor. Debrief the customer and confirm hours.",
    "seconds": 21
   },

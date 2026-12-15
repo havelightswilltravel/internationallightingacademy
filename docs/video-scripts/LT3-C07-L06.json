@@ -1,0 +1,115 @@
+{
+ "vid": "LT3-C07-L06",
+ "title": "Ground-Up Projects: Site Lighting, Details, Addenda, RFIs and As-Builts",
+ "course": "LT3-C07",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 400,
+ "production_notes": "Danny Smith presents; Dillon Jackson plays the lead technician in the job trailer. Location: a job trailer on a new-building site (no general contractor, owner or project names visible; generic title blocks). Props: a made-up full construction set (C, L, S, A and E sheets including an E1.x site lighting plan, photometric plan, pole schedule, and detail sheet E5.01 with detail 3), a project manual open to a Division 26 section, a VOID stamp, a printed addendum, a printed RFI with a written answer, a red pen, a tape measure, an as-built set. Exterior shot of a building corner and an empty pole base location from a safe area, hard hats and hi-vis on site. Lesson file: curriculum/levels/LT3/courses/LT3-C07/lessons/06-ground-up-projects-addenda-rfis-and-as-builts.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Job trailer on a new-building site, drawing set and project manual on the table. Medium shot of Danny.",
+   "on_screen": "Ground-Up Projects: Site Lighting, Details, Addenda, RFIs and As-Builts",
+   "says": "A ground-up project is a new building on an empty or cleared site. Nothing exists yet, so the set describes everything. Compared with a T.I., the set is bigger, with more disciplines. Site lighting, poles, wall packs and underground circuits, is often part of our work. The set changes more over the life of the job. And as-builts matter more, because they become the only record of what's buried and hidden.",
+   "seconds": 28
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Dillon flips through sheets by discipline letter; each letter appears on screen.",
+   "on_screen": "C civil | L landscape | S structural | A architectural | E site plan | E photometric | E riser and control diagrams",
+   "says": "Here's what a full set adds. Civil sheets show curbs, islands, paving and underground utilities that affect pole and conduit locations. Landscape shows trees and planters that can block light or hit a pole. Structural has pole base and foundation details. Architectural has the elevations with wall pack heights. And electrical adds the site plan, the photometric plan, and riser and control diagrams.",
+   "seconds": 25
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Close-up on the site lighting plan: a pole tag, then the pole schedule row.",
+   "on_screen": "Pole tag -> pole schedule: fixture type, height, heads, arm, distribution, base",
+   "says": "On the site plan, each pole has a type tag that matches the pole or site fixture schedule. That row gives you the fixture type, pole height, number of heads, arm type, distribution type and base type. Notes and details cover the base height above grade, the anchor bolts, the conduit from the building, the hand holes, and the circuits feeding each run.",
+   "seconds": 25
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Dillon lays the photometric plan over the site plan; a grid of foot-candle numbers.",
+   "on_screen": "Photometric plan = predicted light levels on the ground. Moving a pole needs approval.",
+   "says": "The photometric plan is the designer's prediction of light on the ground, shown as a grid of foot-candle values. So if a pole has to move for a curb or a tree, the light on the ground changes. That's why a pole move needs approval. You don't just shift it six feet because it's easier.",
+   "seconds": 22
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Dillon points at a detail bubble on the lighting plan reading 3/E5.01, then flips to sheet E5.01 and finds detail 3, a pendant mounting detail.",
+   "on_screen": "3/E5.01 = detail 3 on sheet E5.01",
+   "says": "Plans show where things go. Details show how to build them, at a bigger scale. Watch our lead follow this bubble. Three over E five point oh one means detail three on sheet E five point oh one. And there it is, the pendant mounting detail. A section cut works the same way, a line with arrows and a label, and it shows a slice through the building for mounting heights and clearances.",
+   "seconds": 29
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up of common details: pole base and anchor bolts, hand hole, wall pack height, a control wiring diagram.",
+   "on_screen": "Larger-scale detail and smaller-scale plan disagree? The contract decides. Note it and ask.",
+   "says": "You'll see details for pendants and seismic bracing, recessed fixtures in hard ceilings, pole bases and anchor bolt layouts, hand holes, wall pack heights, and control wiring. A larger-scale detail usually governs over a smaller plan when they disagree, but the contract decides. Note the conflict and ask.",
+   "seconds": 19
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Dillon opens the project manual to a Division 26 section and flips to Part 3.",
+   "on_screen": "Spec sections: Part 1 General | Part 2 Products | Part 3 Execution\nDivision 01: rules for the whole project",
+   "says": "Now the project manual. Each spec section has three parts. Part one, general: submittals, quality, warranty. Part two, products: what's allowed. Part three, execution: how to install, test and clean. For field work, part three is where you live. And Division one, general requirements, sets rules for the whole project: submittals, substitutions, RFIs, closeout and as-builts.",
+   "seconds": 22
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Dillon pulls a superseded sheet from the set and stamps it VOID; then holds up an addendum.",
+   "on_screen": "Addendum: during bidding | Revision: clouded and reissued | Bulletin or ASI | RFI answer | Change order",
+   "says": "Drawings change from the day they're issued. An addendum changes the bid documents during bidding, before the contract is signed. A revision reissues sheets with the changes clouded. A bulletin, or architect's supplemental instructions, brings new instructions during construction. An RFI answer is the design team's written reply to a question. And a change order is an agreed change to scope, cost or time.",
+   "seconds": 26
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera holding the VOID-stamped sheet.",
+   "on_screen": "One current set. Check the date and revision. Verbal changes are not changes.",
+   "says": "So, rules for the set on site. One current set. Superseded sheets are pulled or marked void, because working from an old sheet is how the wrong fixture goes in the wrong place. Check the sheet's date and revision before you work from it, paper or app. And verbal changes are not changes. If someone tells you to move a fixture, it comes through your lead in writing.",
+   "seconds": 27
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Dillon reads a printed RFI aloud; on-screen the five parts highlight.",
+   "on_screen": "Give your lead: the question | where | what you found + photo | a suggestion | the impact",
+   "says": "An RFI, a request for information, is a formal written question to the design team, usually through the general contractor. Your lead or project manager sends it. Your job is to give them a good one. The question, in a sentence or two. Where: sheet, grid line or room, detail. What you found, with a photo. A suggested fix if you have one. And the impact: what's on hold.",
+   "seconds": 28
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the example RFI text, then Dillon pointing at a duct above an open ceiling in a site photo.",
+   "on_screen": "Example: E2.01, Room 214, grid C-4. Type A conflicts with supply duct (photo). Suggest one tile east, same circuit. Room 214 on hold.",
+   "says": "Like this. Sheet E two oh one, room two fourteen, grid C four. Type A fixture conflicts with the supply duct, photo attached. Suggest shifting one tile east, circuiting unchanged. Room two fourteen on hold pending response. Then work somewhere else while it's open. An RFI sent two weeks before you get there is answered when you arrive. One sent from the lift stops the crew.",
+   "seconds": 26
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Outside at the building corner: Dillon measures with a tape from the corner toward a hand hole location, then marks the route in red on the as-built set.",
+   "on_screen": "As-builts: underground routes from fixed points, moved poles, final circuits, control zones, approved substitutions",
+   "says": "Last, as-builts. On a ground-up job they're the only record of what nobody will see again. Record underground conduit routes, depth and hand holes, dimensioned from fixed points like a building corner or a curb, not from a pole that might move. Poles and wall packs that moved, final circuit numbers and panels, control zones, and approved substitutions. At closeout they go with the O and M manuals, warranties, attic stock and corrected panel directories.",
+   "seconds": 30
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera outside a partly built building, a temporary power panel in the background.",
+   "on_screen": "Ground-up sites can be partly energized. Never assume \"the building isn't on yet.\" Lock out and verify every task.",
+   "says": "One safety point. A ground-up site can be partly energized while other trades work. Temporary power, generator feeds and newly energized panels can show up overnight. Never assume a circuit is dead because the building isn't on yet. Lock out and verify absence of voltage before every task. Years from now, a tech will lock out a breaker based on what you wrote. Now read the lesson and take the quiz.",
+   "seconds": 28
+  }
+ ]
+}

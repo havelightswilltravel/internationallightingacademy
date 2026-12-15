@@ -50,9 +50,9 @@
    "scene": 6,
    "speaker": "Danny Smith",
    "background": "Office corridor; emergency troffer. Newer tech unplugs the battery connector before opening the fixture.",
-   "on_screen": "Battery fixtures are energized until the battery connector is unplugged\nDead front or breaker swap: only under an electrician's supervision",
-   "says": "Emergency call. Battery-equipped fixtures, like emergency ballasts, bug eyes and exits, are treated as energized until the battery connector is unplugged. And contactors, panels and relays stay 'write it up for an electrician' unless our company has qualified you. A dead front or breaker swap happens only under an electrician's supervision.",
-   "seconds": 20
+   "on_screen": "Battery fixtures are energized until the battery connector is unplugged | Dead front or breaker swap: only under an electrician's supervision. Company stance; your company decides its own.",
+   "says": "Emergency call. Battery-equipped fixtures, like emergency ballasts, bug eyes and exits, are treated as energized until the battery connector is unplugged. And contactors, panels and relays stay 'write it up for an electrician' unless our company has qualified you. A dead front or breaker swap happens only under an electrician's supervision. That's our company's stance; your company sets its own.",
+   "seconds": 24
   },
   {
    "scene": 7,

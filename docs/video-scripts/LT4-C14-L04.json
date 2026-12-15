@@ -3,82 +3,122 @@
  "title": "Pole Installation Rigging: Slings, Shackles and Ratchet Straps",
  "course": "LT4-C14",
  "presenter": "Dillon Jackson",
- "source": "outline",
- "target_seconds": 188,
+ "source": "lesson",
+ "target_seconds": 480,
  "scenes": [
   {
    "scene": 1,
    "speaker": "Dillon Jackson",
-   "background": "Parking lot island with a pole base and anchor bolts; boom truck parked and outriggers set; a new light pole on cribbing. Dillon with a crew of three. Wide shot.",
-   "on_screen": "Job Mindset: Setting a Light Pole",
-   "says": "Job Mindset for setting a light pole. The big hazards are a suspended load, struck-by and crushing, overhead lines and traffic. Controls start with keeping people out from under the load and away from lines, then barricades, then a planned lift and PPE. Plan the whole job in the shop: the pole's weight, the rigging, tag lines, crew, and what happens if the bolts don't line up.",
-   "seconds": 27
+   "background": "Parking lot island with a finished anchor base and bolts; boom truck parked with outriggers set on pads; a new 25-foot steel pole strapped on a trailer. Dillon with one other technician. Wide shot.",
+   "on_screen": "Job Mindset: Standing a Light Pole",
+   "says": "Job Mindset for standing a light pole. The big hazards are a suspended load, getting struck or crushed, overhead lines, and traffic. Your best controls come first: keep people out from under the load and keep every part of it away from lines. Then barricades, a planned lift, and your PPE. Plan the whole job in the shop: the pole's weight, the rigging, the tag line, and what you'll do if the bolts don't line up.",
+   "seconds": 30
   },
   {
    "scene": 2,
    "speaker": "Dillon Jackson",
-   "background": "Dillon beside the pole, pointing to the manufacturer's data or tag.",
-   "on_screen": "Know the load: pole + arms + fixtures",
-   "says": "Rigging starts with knowing the load. What does the pole weigh, with arms and fixtures if they go up attached? That number comes from the manufacturer's data, not a guess. Every piece of rigging you choose has to be rated for that load, the way you're going to use it.",
-   "seconds": 20
+   "background": "Dillon beside the boom truck, pointing at its load chart plate. Medium shot.",
+   "on_screen": "Boom truck: usually under 300 lb and under 30 ft (load chart decides) | Larger: crane service | 2-person crew | Bases often by an excavation company",
+   "says": "Here's how our company does pole installs. Smaller poles our boom truck can lift are usually under 300 pounds and under 30 feet. The truck's load chart at your actual reach decides, not the rule of thumb. Larger poles go to a crane service we subcontract. Pole installs are two-person jobs. We can set our own anchors and bases, but we often sub that to an excavation company. Then our crew pulls the wire and stands the pole.",
+   "seconds": 31
   },
   {
    "scene": 3,
    "speaker": "Dillon Jackson",
-   "background": "Close on sling tags: synthetic web sling and wire rope sling, tags readable.",
-   "on_screen": "Every sling: readable tag with its working load limit (WLL)",
-   "says": "Slings. Use the type and size your company's rigging plan calls for, and every sling must have a readable tag showing its working load limit. No tag, no lift. Inspect before every use: cuts, burns, broken wires, crushing, damaged fittings. A sling that fails inspection is taken out of service, not set aside for later.",
-   "seconds": 22
+   "background": "Close-ups at the anchor base: tape measure across the bolt pattern compared with the pole's base plate drawing; a nut run down a bolt by hand; conduit stub-up and pulled wire at the base.",
+   "on_screen": "Check the base: bolt pattern & size | projection | threads | concrete cure | conduit & wire | grounding",
+   "says": "Before the lift, check the base. Measure the bolt circle and bolt size against the base plate slots. A mismatch is a stop: call your supervisor. Make sure the bolts stick up far enough for leveling nuts, plate, washers and top nuts. Run a nut down each bolt by hand. Ask whether the concrete has cured long enough. Don't guess. Check the conduit stub-up, that the wire's pulled with enough length, and the grounding.",
+   "seconds": 30
   },
   {
    "scene": 4,
    "speaker": "Dillon Jackson",
-   "background": "Dillon demonstrates hitches with a training sling on a short pole section: vertical, choker, basket.",
-   "on_screen": "The hitch and the angle change the capacity",
-   "says": "How you hitch it matters. A vertical hitch, a choker and a basket each have different capacities, and sling angle changes the load on each leg. The tag shows capacities for the hitches. Protect slings from sharp edges on the pole or base with softeners. If you're not sure of the capacity in your setup, stop and ask before you lift.",
-   "seconds": 24
+   "background": "Dillon at the base, medium close-up; on-screen callout.",
+   "on_screen": "We dig the base? 811 locate first | Drilling, coring or chipping concrete = silica: JSA approved by the foreman or safety supervisor",
+   "says": "If our crew digs or sets the base, the 811 utility locate has to be complete before anyone digs. And any drilling, coring or chipping of concrete is silica work. That needs a job safety analysis completed and approved by the foreman or safety supervisor before you start. And if the base doesn't check out, the pole stays on the trailer. A phone call before you leave the shop beats a wasted trip with a boom truck.",
+   "seconds": 31
   },
   {
    "scene": 5,
    "speaker": "Dillon Jackson",
-   "background": "Close on a screw-pin shackle (clevis): rated marking on the body, pin fully seated.",
-   "on_screen": "Shackles: rated & marked • pin fully seated • load in line",
-   "says": "Shackles, also called clevises, connect the sling to the hook or the pole's lifting point. Use only rated, marked shackles, sized for the load. Seat the pin fully. Load them in line, the way they're designed. Never use a shackle that's bent, worn or missing its markings.",
-   "seconds": 19
+   "background": "Dillon with the pole's spec sheet; graphic adds pole, arms and two heads to a weight total.",
+   "on_screen": "Example figures only: pole + 2 heads ~265 lb, plan 300 lb | sling 2,500 lb in choker | shackle 4-3/4 t | weakest part sets the limit",
+   "says": "Know the load. Here's an example, figures only. A 25-foot steel pole with two heads estimated at 265 pounds, planned at 300. A sling tagged 2,500 pounds in a choker and a shackle marked four and three-quarter tons leave a wide margin. But the weakest part of the system, often the boom truck at that reach, still sets the limit. Your own sling tag, shackle and load chart govern.",
+   "seconds": 28
   },
   {
    "scene": 6,
    "speaker": "Dillon Jackson",
-   "background": "Pole strapped to the truck bed with ratchet straps; Dillon checks a strap's tag and tension.",
-   "on_screen": "Ratchet straps: securing loads, NOT lifting",
-   "says": "Ratchet straps have a job too: securing the pole for transport and holding things in place. They're tie-downs, not lifting slings. Check their rating tags, inspect the webbing and ratchet, and don't use a cut or frayed strap. A pole that shifts on the truck is a load out of control before you even get to the site.",
-   "seconds": 23
+   "background": "Close-up: 2-inch twisted-eye polyester web sling with a readable tag; edge protector placed where the sling crosses a square pole's corner.",
+   "on_screen": "Web sling: tag readable | choker rating above the load | edge protection on corners | fails inspection = red-tag it",
+   "says": "Our sling is a web sling in a choker hitch around the shaft, 6, 8 or 10 feet so it reaches the hook without a flat angle. The tag must be readable, and the choker rating must be above the load with a wide margin. Inspect it every time. A sling that fails inspection is red-tagged and removed from service. Put edge protection wherever the sling crosses a square pole's corners or an arm, before you take a strain.",
+   "seconds": 32
   },
   {
    "scene": 7,
    "speaker": "Dillon Jackson",
-   "background": "Pole being raised by the boom; two crew members hold tag lines from a distance; one signal person faces the operator.",
-   "on_screen": "Tag lines on every lift\nOne signal person\nNobody under the load",
-   "says": "On installs, not just removals, use tag lines to control the pole as it goes up and swings over the base. Hands stay on the tag line, not the pole, until it's nearly in place. One designated signal person talks to the operator, using the agreed signals, and anyone can call stop. Nobody stands under the load, ever.",
-   "seconds": 23
+   "background": "Close-up: rated screw-pin anchor shackle with WLL forged on the bow; pin through the sling eye, bow on the running part. Then a red X graphic over a ratchet strap hooked to a boom.",
+   "on_screen": "Shackle (our 'clevis'): rated & marked | pin fully seated | pin through the eye, bow on the running part | Ratchet straps are tie-downs, NOT slings",
+   "says": "The shackle is what our procedure calls the clevis. Bring a rated, marked screw-pin anchor shackle, never a hitch clevis. Seat the pin fully. Put the pin through the sling eye and let the bow bear on the running part of the sling, so the moving webbing can't turn the pin loose. And ratchet straps are tie-downs, not slings. Never lift a pole, a head or anything else with one.",
+   "seconds": 28
   },
   {
    "scene": 8,
    "speaker": "Dillon Jackson",
-   "background": "Pole lowered onto anchor bolts; crew guides it with tag lines; nuts started before rigging is released.",
-   "on_screen": "Don't release the rigging until the pole is secured",
-   "says": "Here's a common mistake: releasing the rigging as soon as the pole touches the base. Keep the load on the rigging until the pole is set on the bolts and secured the way the plan says. Then release, inspect your gear and put it away properly.",
-   "seconds": 18
+   "background": "Dillon walks the trailer, checking strap tags and tension, then the flag on the overhang.",
+   "on_screen": "Straps: total WLL at least half the pole weight | 25 ft pole = at least 4 | edge protectors | flag overhang over 4 ft | re-check after a few miles",
+   "says": "Moving the pole: the working load limits of all your straps added together must be at least half the pole's weight. A long load needs more than one: generally two for the first 10 feet, plus one for each extra 10 feet, so a 25-foot pole needs at least four. Protect the straps with edge protectors. Flag any overhang over 4 feet, with lights at night. Re-check the straps after the first few miles. A damaged strap is red-tagged.",
+   "seconds": 32
   },
   {
    "scene": 9,
    "speaker": "Dillon Jackson",
-   "background": "Dillon facing camera with the crew behind.",
+   "background": "Boom truck with outriggers fully extended on pads; graphic of the pole at full height and during the tip-up with a 20-foot clearance ring from an overhead line.",
+   "on_screen": "Operator trained, qualified, certified where required | outriggers on firm ground | 20 ft from lines up to 350 kV | qualified rigger",
+   "says": "Only an operator who's trained, qualified, and certified where OSHA requires it runs the boom truck. Outriggers fully set on firm ground with pads, and stay within the load chart. Unless the line voltage is confirmed, keep every part of the boom, load line, rigging and pole at least 20 feet from lines up to 350 kV. Picture the pole at full height and during the tip-up. When anyone is in the fall zone guiding the load, a qualified rigger rigs it. Your supervisor decides who's qualified.",
+   "seconds": 35
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Two-person crew at the pre-lift talk; then cones set in a circle larger than the pole is tall.",
+   "on_screen": "One operates. One rigs, signals and runs the tag line. Anyone can call stop. Fall zone larger than the pole is tall.",
+   "says": "With a two-person crew, one of you operates the boom truck and the other rigs, gives signals and handles the tag line. Hold a pre-lift talk: weight, load chart, rigging, overhead lines, the fall zone, who signals, and the worst case. Agree on the signals, and anyone can call stop. Barricade a fall zone larger than the pole is tall, and keep cars and people out. On a crane job, the crane company's operator runs the lift under its lift plan.",
+   "seconds": 32
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Sling choked high on the shaft just below the arms; tag line tied to the butt; operator takes a strain and the pole tips up slowly; second technician on the tag line outside the cones.",
+   "on_screen": "Rig above the center of gravity | tag line on the butt | take a strain, tip up slowly | don't drag the base plate",
+   "says": "Pre-assemble arms, heads and pole wiring on the ground as the plan calls for, and recheck the weight, because heads move the center of gravity up. Choke the sling above the center of gravity, high on the shaft just below the arms or tenon. Tie the tag line to the butt. The tag-line person stays out of the fall zone and the swing path. Take a strain, then tip it up slowly until it hangs vertical and stops swinging. Don't drag the base plate.",
+   "seconds": 34
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Pole held a few inches above the bolts; second technician lines up the plate slots with flat palms on the shaft; washers and nuts started hand-tight; level held on two faces.",
+   "on_screen": "Guide with the tag line or flat palms. NEVER hands or feet under the base plate. | Land on leveling nuts | plumb on 2 faces | tighten, then release",
+   "says": "Boom over the base slowly and hold it a few inches above the bolts. Line up the slots and the hand hole using the tag line or flat palms on the shaft. Never put hands or feet under the base plate. Land on the leveling nuts and start washers and top nuts hand-tight while the boom holds most of the load. Plumb it with a level on two faces 90 degrees apart, and tighten the nuts to the pole maker's instructions.",
+   "seconds": 32
+  },
+  {
+   "scene": 13,
+   "speaker": "Dillon Jackson",
+   "background": "Technician in a boom lift, harness tied to the platform anchor, removes the sling from the standing pole.",
+   "on_screen": "Release only after it's plumbed and tightened | remove the sling from a boom lift | never climb the pole",
+   "says": "The common mistake is letting the rigging go as soon as the pole touches the base. Release the load only after it's plumbed and tightened. Then remove the sling from a boom lift with your harness on the platform's anchor. Never climb the pole to reach it. If you have to stop partway, never leave a pole hanging or standing on loose nuts. Set it back down on blocking, or tighten it and secure the site.",
+   "seconds": 30
+  },
+  {
+   "scene": 14,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up at the hand hole as wiring begins; then Dillon to camera with the standing pole behind.",
    "on_screen": "Now read the lesson, take the quiz, then show your evaluator",
-   "says": "Know the load, check every tag, keep people out from under it, and control it the whole way. Now read the lesson and take the quiz, then show your evaluator.",
-   "seconds": 12
+   "says": "Then the wiring at the hand hole. Lock out and verify by our procedure before you splice, then energize and check the rest of the lot. Remember the worst cases you planned for: a base that doesn't match, wire not pulled, wind over the truck's limit. Check the base, rig it right, keep everyone out from under it, and plumb it before you let go. Now read the lesson and take the quiz, then show your evaluator.",
+   "seconds": 31
   }
  ],
- "production_notes": "New lesson; source: outline only. Content is deliberately general and conservative; it must be checked against the written lesson and the company's rigging plan when the lesson exists, including sling types/sizes, WLL tables, hitch capacity factors, signal method, qualified rigger/signal-person requirements, overhead power line clearances and any equipment-specific rules. Do not show numeric capacities on screen until the lesson provides them. Confirm whether the lesson has a hands-on sign-off; drop 'then show your evaluator' if not. Props: boom truck with outriggers set, generic light pole on cribbing, tagged web and wire rope slings, rated screw-pin shackles, ratchet straps, softeners, tag lines, cones/barricades. Film away from overhead lines.",
+ "production_notes": "Rewritten from the written lesson (it replaces the Nov 24 outline script). Two-person crew only on camera: one operates the boom truck, the other rigs, signals and runs the tag line. Props: boom truck with outriggers on pads, new 25 ft steel pole on a trailer with four rated ratchet straps, edge protectors and a red overhang flag, 2 in twisted-eye polyester web sling with readable tag, rated screw-pin anchor shackle with forged WLL, dry non-conductive tag line, cones, level, tape measure, pole spec sheet, boom lift with harness for sling removal. Weights and capacities in scene 5 are the lesson's example figures and must be labeled 'Example figures only' on screen. Film away from overhead lines; the 20 ft clearance is shown as a graphic. Nobody under the load or with hands under the base plate, even in a 'wrong way' shot. No concrete drilling shown (silica JSA rule is spoken only). Generic pole and lot, no customer signage. Sign-off: skill LT4-S17.",
  "old_vid": "LT4-C12-NEW-poleinstall"
 }

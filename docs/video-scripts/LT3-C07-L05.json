@@ -1,0 +1,123 @@
+{
+ "vid": "LT3-C07-L05",
+ "title": "Tenant Improvement (T.I.) Drawing Sets",
+ "course": "LT3-C07",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 400,
+ "production_notes": "Danny Smith presents; Dillon Jackson plays the crew lead reading the set with a technician (unnamed). Location: an empty, partly demolished suite (no tenant or landlord names, logos or addresses visible), a folding table, and the existing lighting panel with its door closed and dead front on. Props: a small made-up T.I. drawing set with generic title blocks (cover with sheet index, ED demolition plan, A reflected ceiling plan, E lighting plan, fixture schedule, panel schedule showing 'LP-1, circuit 23, existing spare'), a printed set of landlord tenant work rules, a phone for photos. The 'spare' discovery is made by reading the closed panel's directory and handle positions and by tracing the circuit visually above the ceiling; no panel is opened and no live reading is shown. Lesson file: curriculum/levels/LT3/courses/LT3-C07/lessons/05-tenant-improvement-drawing-sets.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Half-demolished office suite, folding table with a drawing set. Medium shot of Danny.",
+   "on_screen": "Tenant Improvement (T.I.) Drawing Sets",
+   "says": "A tenant improvement, or T.I., is construction inside an existing building to get a space ready for a tenant. A new office suite, a store in a shopping center, a clinic. The structure, the main service and the shared systems are already there. The T.I. changes what's inside the suite.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny gestures around the suite: old fixtures still up, new boxes on the floor.",
+   "on_screen": "Remove | Reuse or relocate | Install | Tie in to existing",
+   "says": "For you, T.I. work usually means four things. Removing existing fixtures and wiring. Reusing or relocating some fixtures. Installing new fixtures, controls and emergency lighting. And tying in to an existing panel and existing circuits that may also serve other spaces. That last one is what makes T.I. work different.",
+   "seconds": 20
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Dillon opens the set to the cover sheet and runs a finger down the sheet index; Danny holds up the landlord rules.",
+   "on_screen": "Start with the sheet index and current revisions\nGet the landlord's tenant work rules before day one",
+   "says": "Our crew lead starts where you always start: the cover sheet. The sheet index tells you which sheets exist and the current revision of each. A T.I. set is smaller than a new building set, but every sheet mixes what exists with what's new. Also get the landlord's tenant work rules before the first day: approved hours for noisy work, freight elevator use, shutdown notice for shared circuits, who may open the building's panels, and how to protect common areas.",
+   "seconds": 32
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Dillon holds the electrical demolition plan up beside the existing fixtures. Legend close-up.",
+   "on_screen": "Demolition plan: (E) remain | dashed or (D) remove | (R) relocate | (ER) existing relocated | make safe",
+   "says": "Next, the electrical demolition plan. It shows what's there and what happens to it. Read the legend, because designers mark it differently, but these are common. Light or gray lines, or E, means existing to remain. Dashed, or D, means remove. R means remove and reinstall somewhere else, and on the new plan it shows up as E R in its new spot. And make safe means de-energize and terminate it so the rest of the circuit still works.",
+   "seconds": 32
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Close-up of demolition notes on the sheet.",
+   "on_screen": "\"Maintain circuit continuity beyond the work area\" = the circuit leaves the suite",
+   "says": "Read the notes, too. Remove wiring back to the nearest remaining box. Maintain continuity to fixtures beyond the work area. Fixtures returned to the owner, or turned over to us to dispose of or recycle. Those make safe and continuity notes are clues. They tell you the circuit leaves this suite.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera, the corridor visible through the suite door.",
+   "on_screen": "A T.I. circuit may feed other tenants, a corridor or egress lighting. Lock out and verify every conductor before you cut.",
+   "says": "And that's the safety point. A circuit in a T.I. suite may also feed other tenants, the corridor, or the egress lighting. Never cut a conductor until you've locked out its source and verified absence of voltage at that point, every conductor. If shutting it off would darken an occupied space or an exit path, stop and talk to your lead first.",
+   "seconds": 25
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Dillon unfolds the reflected ceiling plan; tags circled: 'ACT 9'-0\" AFF', 'GWB 10'-0\"'.",
+   "on_screen": "RCP = ceiling seen in a mirror on the floor\nACT 9'-0\" AFF: tile, 9 ft above finished floor\nGWB: hard lid",
+   "says": "Now the reflected ceiling plan, the RCP. It shows the ceiling as if you're looking down at it in a mirror on the floor, so it lines up with the floor plan. It's usually an architectural sheet, and it sets fixture location. It tells you ceiling type and height, like A C T nine foot A F F, acoustical tile nine feet above finished floor, or G W B, gypsum board, a hard lid. Plus the grid layout, and the diffusers, sprinkler heads and sensors, all on one sheet.",
+   "seconds": 36
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Split screen: a tile ceiling, a hard-lid ceiling, an open-to-structure ceiling.",
+   "on_screen": "Tile grid: lay-in, clips and support\nHard lid: cutouts, frames, plan box access\nOpen to structure: hang from structure",
+   "says": "Ceiling type changes the whole install. In a tile grid, you use lay-in fixtures with clips and support from the Installation Tools course. In a hard lid, recessed fixtures need cutouts and frames, and you plan access to the junction boxes. Open to structure, you hang pendants or surface fixtures from the structure at the height the plan gives.",
+   "seconds": 24
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Dillon compares the RCP and the lighting plan side by side; one fixture is shifted. He photographs the ceiling.",
+   "on_screen": "RCP sets location. Lighting plan sets circuiting and control. They disagree? Don't pick one. Tell your lead.",
+   "says": "The RCP sets location. The electrical lighting plan sets circuiting and control. Different people draw them, and sometimes they disagree. A fixture shifted on one and not the other. A duct where a fixture is shown. Don't choose one yourself. Note it, photograph the field condition, and tell your lead. It may need an RFI, which is next lesson.",
+   "seconds": 24
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Dillon reads the panel schedule: 'LP-1, circuit 23, existing spare'. They walk to the closed panel; the directory says spare but the handle is on. Dillon follows the circuit above the ceiling to a box in the neighbor suite's direction.",
+   "on_screen": "\"Existing spare\" is a claim, not a fact. Confirm it in the field.",
+   "says": "Here's the job example. The plan says connect the new suite lighting to L P one, circuit twenty-three, existing spare. T.I. drawings are often based on old records, so they're less reliable. At the panel, the directory says spare, but that breaker is on. Our lead traces it above the ceiling and finds it feeding the suite next door. That spare isn't spare. If we had landed our new lighting on it, we'd have tied two tenants together, and the next person to lock it out would leave the neighbor in the dark.",
+   "seconds": 37
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera by the closed panel.",
+   "on_screen": "Trace and verify. Lock out and verify live-dead-live. Dead-front work only under an electrician's supervision. Update the directory and redlines.",
+   "says": "So what are the controls? Confirm in the field by tracing and verifying, not by reading the directory. Before connecting, lock out and verify absence of voltage live-dead-live. Follow our breaker rules, and dead-front work only under an electrician's supervision. And when you're done, update the panel directory and the redlines. Then tell your lead about the circuit you found.",
+   "seconds": 24
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Dillon points to the control schedule and an emergency battery unit; then to a corridor exit sign.",
+   "on_screen": "Energy code controls apply to altered spaces\nCorridor egress lighting through the suite = critical fixture",
+   "says": "Energy codes usually apply to the altered spaces, so expect occupancy sensors, daylight controls and a lighting control schedule. Read the sequence of operations before you install. Emergency lighting may come from battery units, an existing emergency circuit or a generator. And if the corridor's egress lighting runs through the suite, treat it as a critical fixture. Never leave it dark without a plan agreed with the site manager or building manager.",
+   "seconds": 29
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Back at the shop: Dillon and the technician list items on a whiteboard next to the T.I. set.",
+   "on_screen": "Plan in the shop: relocated fixtures, circuits leaving the suite, ceiling types, worst case",
+   "says": "Plan the T.I. before you leave the shop. Which existing fixtures get relocated? Then you need to take them down carefully and store them somewhere safe. Which circuits leave the suite? Then someone has to be told before a shutdown. What ceilings are you cutting into? That decides your tools and your supports. And what's the worst case? A spare breaker that isn't spare. Now you've already planned for it.",
+   "seconds": 28
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny at the folding table, the set stacked in order.",
+   "on_screen": "Read in order: cover, notes and legend, demo plan, RCP, lighting plan, schedules, panel schedule, details. List every question before demolition.",
+   "says": "So read the set in order. Cover sheet, notes and legend, the demolition plan, the RCP, the lighting plan, the fixture and control schedules, the panel schedule, then details and specs. List every question and conflict for your lead before demolition starts. Questions answered in the shop don't stop a crew on site. Now read the lesson and take the quiz.",
+   "seconds": 24
+  }
+ ]
+}

@@ -67,8 +67,8 @@ fixture using a line splitter (clamping a whole cord reads near zero).
 - **HID fixtures** usually have a ballast in the fixture housing or a remote box. Note the
   wattage and whether it is probe-start or pulse-start metal halide, as this affects input
   watts.
-- **Older magnetic ballasts** may be marked "No PCBs." If a pre-1979 ballast is not marked
-  "No PCBs," treat it as potentially PCB-containing and flag it for proper disposal pricing.
+- **Older magnetic ballasts** may be marked "No PCBs." Our rule: any ballast that is not
+  marked "No PCBs" is treated as potentially PCB-containing and flag it for proper disposal pricing.
 - **Fluorescent and HID lamps contain mercury.** Count them so universal waste recycling can
   be priced.
 
