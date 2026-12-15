@@ -1,0 +1,99 @@
+{
+ "vid": "LT1-C06-L04",
+ "title": "Identifying PCB and DEHP Ballasts",
+ "course": "LT1-C06",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Close-up tabletop video. Matthew Berrett presents, wearing nitrile gloves and safety glasses whenever he handles a ballast. Props: a modern electronic ballast, a magnetic ballast labeled \"No PCBs\", an older magnetic ballast with a faded label, a prop ballast with fake black tar (no real PCB or leaking ballast on set), and an older HID fixture with a separate capacitor. Blur or avoid manufacturer names and logos on labels; keep the words \"No PCBs\" readable. No ballast is opened, cut or scraped on camera.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Tabletop with four ballasts in a row and an older HID fixture at the end. Matthew behind the table in gloves and glasses.",
+   "on_screen": "Identifying PCB and DEHP Ballasts",
+   "says": "This lesson is about reading a ballast before it leaves the fixture. PCBs, short for polychlorinated biphenyls, were used as insulating fluid in the small capacitors inside magnetic fluorescent and HID ballasts. They're linked to cancer and other health effects, and they stay in the environment for decades. Making them was banned in the U.S. in 1979, but many older buildings still have their original ballasts.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: Matthew lifts the electronic ballast; camera zooms on the label.",
+   "on_screen": "Electronic ballast: no PCBs. Not magnetic. Ask which container.",
+   "says": "Four ballasts. First, a modern electronic ballast. Lightweight, usually newer, and the label says electronic. No PCBs. It's not a magnetic ballast, so ask your supervisor which container it goes in.",
+   "seconds": 12
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: Matthew lifts the heavy magnetic ballast; zoom on \"No PCBs\".",
+   "on_screen": "Magnetic, labeled \"No PCBs\": non-PCB. Still recycled.",
+   "says": "Second, a magnetic ballast. Feel the weight. Magnetic ballasts are heavy, often several pounds, and they hum in service. Zoom in on the label. It says No PCBs. That's a non-PCB magnetic ballast. It still gets recycled, and you'll see why in a minute.",
+   "seconds": 18
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: the older ballast with a faded, unreadable label.",
+   "on_screen": "No \"No PCBs\" statement, unreadable, or pre-1979? Assume PCBs.",
+   "says": "Third, an older magnetic ballast with a faded label. I can't find a No PCBs statement. If that statement isn't there, if the label is unreadable, or if it was made before 1979, assume it contains PCBs. That's a suspect PCB ballast. Date codes vary by manufacturer. If you can't read one, don't guess.",
+   "seconds": 22
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up: prop ballast with black tar-like material at one end. Matthew does not touch it.",
+   "on_screen": "Oil, wet spots or tar = leaking. STOP. Hands off. Call your supervisor.",
+   "says": "Fourth, a ballast with black, tar-like material coming out of one end. Oily residue, wet spots or tar on any ballast means it's leaking. That's a stop. Hands off, keep people away, and call your supervisor. Lesson 5 covers the rest.",
+   "seconds": 16
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Older HID fixture, open, camera on its separate capacitor.",
+   "on_screen": "Old HID capacitor with no \"No PCBs\" marking: treat as suspect PCB",
+   "says": "And older HID fixtures often have a separate capacitor, like this one. If it has no No PCBs marking, treat it the same as a suspect PCB ballast.",
+   "seconds": 11
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew at the table, medium shot, the four ballasts in front of him.",
+   "on_screen": "When in doubt, treat it as PCB. Never cut, scrape or open a ballast.",
+   "says": "A few rules for reading labels. Look for the words No PCBs, or Contains no PCBs. If they're missing, that's your warning sign. Old T12 fixtures and older HID fixtures are the most likely places to find magnetic ballasts. And never scrape, cut or open a ballast to look inside. When in doubt, treat it as PCB. A non-PCB ballast in the PCB container costs a little more to recycle. A PCB ballast in the wrong place can contaminate everything around it.",
+   "seconds": 33
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew holds the \"No PCBs\" ballast again.",
+   "on_screen": "\"No PCBs\" may mean DEHP. Our rule: every removed magnetic ballast goes to the recycler.",
+   "says": "So why does a No PCBs ballast still get recycled? After the ban, many makers filled the capacitors with a different oil, often one called DEHP. Ballasts from about the 1980s into the early 1990s commonly have it. DEHP is regulated too. A big retrofit can pull hundreds of these at once, and throwing that much away can trigger federal reporting rules. You usually can't tell from the label. So our rule is simple: every removed magnetic ballast, PCB or not, goes to the recycler. Never the dumpster.",
+   "seconds": 35
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew pulls on nitrile gloves and safety glasses.",
+   "on_screen": "Gloves and glasses | Wash before eating | Burned-ballast smell? Air out, call your supervisor.",
+   "says": "Protect yourself. Nitrile gloves and safety glasses on when you handle any older magnetic ballast. Wash your hands before you eat, drink or smoke. And if you smell the sharp, acrid smell of a burned ballast, don't breathe the fumes. Let the area air out and call your supervisor before you handle it.",
+   "seconds": 21
+  },
+  {
+   "scene": 10,
+   "speaker": "Matthew Berrett",
+   "background": "B-roll of a 1970s office with old T12 troffers; then a cart with two labeled containers, a drum and absorbent. Matthew voice-over.",
+   "on_screen": "Job example: 40 old T12 troffers. Lockout > separate containers, drum, absorbent, cart > count, stop if leaking > gloves, glasses",
+   "says": "Here's a real job. Forty old T12 troffers in a 1970s office. Before you leave the shop, name the hazards: PCB exposure from suspect or leaking ballasts, sharp metal, lifting, work at height and electrical. Then the controls, in order. Lockout first. Bring separate, labeled containers for suspect PCB and No PCBs ballasts, a drum and absorbent in case one leaks, and a cart. Count each type, and stop if one leaks. Then gloves and glasses.",
+   "seconds": 30
+  },
+  {
+   "scene": 11,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "Read every label, and when in doubt, treat it as PCB. Now read the lesson and take the quiz.",
+   "seconds": 8
+  }
+ ]
+}

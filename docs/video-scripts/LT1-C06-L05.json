@@ -1,0 +1,83 @@
+{
+ "vid": "LT1-C06-L05",
+ "title": "Handling, Counting and Storing Ballasts",
+ "course": "LT1-C06",
+ "presenter": "Matthew Berrett",
+ "source": "lesson",
+ "target_seconds": 200,
+ "production_notes": "Filmed on a staged retrofit job and in the shop. Matthew Berrett presents; Dillon Jackson removes ballasts from locked-out troffers and Chris Munford tallies. Both wear nitrile gloves and safety glasses. Props: a cart with two labeled containers (\"No PCBs\" magnetic ballasts; suspect PCB ballasts, a lined drum), a work order with tally marks, absorbent, spare gloves, a pallet and tarp. The leaking ballast is a prop with fake tar; nobody touches it and no cleanup is shown. No real PCB material on set. No customer or vendor logos.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Matthew Berrett",
+   "background": "Staged retrofit job: open ceiling, ladder, a cart with two labeled containers. Medium shot of Matthew.",
+   "on_screen": "Our rule: every removed magnetic ballast is recycled, kept separate from suspect PCB ballasts, and counted.",
+   "says": "On every job where magnetic ballasts come out, our rule is: every removed magnetic ballast is recycled, kept separate from suspect PCB ballasts, and counted. That means three groups, and you never mix them.",
+   "seconds": 14
+  },
+  {
+   "scene": 2,
+   "speaker": "Matthew Berrett",
+   "background": "Graphic of three groups over shots of the two containers and the prop leaking ballast.",
+   "on_screen": "1 \"No PCBs\": non-PCB container | 2 Suspect PCB: separate drum | 3 Leaking: supervisor | Count all three",
+   "says": "Group one: magnetic ballasts labeled No PCBs. They go in the non-PCB container for the recycler. Group two: suspect PCB ballasts. No No PCBs statement, an unreadable label, or made before 1979, plus old HID capacitors. They go in a separate designated container, often a lined drum, for the PCB vendor. Group three: leaking ballasts. You don't handle those without your supervisor. Count all three on the work order, and describe any leaker.",
+   "seconds": 29
+  },
+  {
+   "scene": 3,
+   "speaker": "Matthew Berrett",
+   "background": "Dillon, gloved, brings a ballast down from a locked-out troffer, reads the label aloud and sets it in a container; Chris Munford makes a tally mark on the work order. Matthew voice-over.",
+   "on_screen": "Read the label first. Set it in. Tally it now.",
+   "says": "Watch this two-person crew. Gloves and glasses are on. As each ballast comes down, Dillon reads the label out loud before it goes anywhere. No PCBs: that container. No statement: the suspect PCB drum. He sets it in. He doesn't toss it. Ballasts are heavy, and a cracked case can leak. And Chris makes a tally mark on the work order right away. Counting from memory at the end of the day doesn't work on a big retrofit.",
+   "seconds": 31
+  },
+  {
+   "scene": 4,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew beside the cart, closing a container lid.",
+   "on_screen": "Closed and labeled. Never the trash. Heavy? Cart, pallet jack, get help.",
+   "says": "Keep containers closed when you're not adding to them, and labeled with what's inside. No ballast goes in the trash or the job-site dumpster, ever. These containers get heavy fast, often well over 50 pounds. Use a cart or pallet jack, get help, and don't overfill a container you can't move safely.",
+   "seconds": 21
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
+   "background": "Fixture 12: prop ballast with black tar. Dillon stops, keeps his hands off, moves a technician back from below the fixture, and calls on his phone. Matthew voice-over.",
+   "on_screen": "Leaking ballast = STOP WORK. Hands off. Keep people away. Call your supervisor.",
+   "says": "Now, fixture 12. Black tar running out of the ballast. This is a stop-work condition. Dillon stops. He doesn't touch the ballast or the leaked material. He keeps people away from the area below and around the fixture, and he doesn't wipe anything around. Then he calls the supervisor.",
+   "seconds": 20
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew.",
+   "on_screen": "Leaked material and anything it touched = PCB waste. Your supervisor directs the cleanup.",
+   "says": "Here's why. A leaking ballast, the leaked material, and anything it touched, like fixture parts, ceiling tiles, the floor, rags and gloves, are all managed as PCB waste under federal rules. They go in a separate approved, labeled container with absorbent, with special disposal paperwork. Your supervisor directs who does it and how. Note it on the work order and tell the site contact. Never try to clean a PCB spill with rags and cleaner. That spreads it.",
+   "seconds": 31
+  },
+  {
+   "scene": 7,
+   "speaker": "Matthew Berrett",
+   "background": "Matthew with the crew at the cart before the job starts, pointing to the containers, drum and absorbent.",
+   "on_screen": "Plan it first: who reads, who tallies, where containers and leak supplies sit",
+   "says": "Plan for this before the first fixture is opened. Decide who reads labels, who tallies, where each container sits, and where the drum, absorbent and extra gloves are. And have a plan for the rest of the crew, so nobody stands idle while the supervisor sets up the cleanup.",
+   "seconds": 20
+  },
+  {
+   "scene": 8,
+   "speaker": "Matthew Berrett",
+   "background": "Shop recycling area: closed, labeled ballast containers on a covered, stable pallet, the suspect PCB container set apart.",
+   "on_screen": "Suspect PCB kept apart | Covered, stable pallets | Counts to the office",
+   "says": "Back at the shop, suspect PCB containers stay apart from non-PCB containers, closed and labeled. Ballast containers go on covered, stable pallets like all recycling, with the groups on separate pallets or clearly separated, the way the vendor directs. Your trainer shows you how your office does it. Hand the counts to the office with the work order. The office and the vendor handle the paperwork, using your counts.",
+   "seconds": 28
+  },
+  {
+   "scene": 9,
+   "speaker": "Matthew Berrett",
+   "background": "Close-up on Matthew.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "Three groups, read before you place, tally as you go, and stop for a leaker. Now read the lesson and take the quiz.",
+   "seconds": 9
+  }
+ ]
+}

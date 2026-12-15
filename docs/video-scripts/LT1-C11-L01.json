@@ -4,81 +4,97 @@
  "course": "LT1-C11",
  "presenter": "Dillon Jackson",
  "source": "lesson",
- "target_seconds": 200,
+ "target_seconds": 240,
+ "production_notes": "Filmed at a workbench with an open tool bag and truck bin, then at a locked-out training troffer in a T-bar grid. Dillon Jackson presents and performs all demos on de-energized wire. Props: the LT1 kit, 12 AWG THHN and 18 AWG fixture wire, twist-on and push-in connectors (brands not visible), a nicked-wire sample, a 1,000 V insulated screwdriver next to an ordinary screwdriver, a cordless drill, battery and charger, a GFCI, a damaged extension cord (unplugged) and cutters, tool pouch and lanyard. The 277 V shock story is told, never re-enacted: show it as a diagram of the current path (hand, arm, grid), not an actor being shocked. For the right-way demo the troffer is locked out and absence of voltage has been verified; Dillon's arms stay clear of the grid and housing. Do not show a swollen battery being charged.",
  "scenes": [
   {
    "scene": 1,
    "speaker": "Dillon Jackson",
-   "background": "Open tool bag and an open truck bin on a workbench, tools laid out in rows. Dillon behind the bench, medium shot.",
+   "background": "Open tool bag and truck bin on a workbench, tools in rows. Dillon behind the bench, medium shot.",
    "on_screen": "Job Mindset: your tools",
-   "says": "Job Mindset for tools. The hazards are a slipping driver, a knife cut, a nicked wire that overheats later, a battery fire, and a tool dropped from height. Your top control is a locked-out circuit and inspected tools. Before you leave, check your kit is complete and in good shape, with spare blades, bits and a charged battery. A missing tool on site is how shortcuts start.",
-   "seconds": 27
+   "says": "Your tools on a lighting job. The hazards: a slipping driver, a knife cut, a nicked wire that overheats later, a battery fire, a tool dropped from height, and a wire you thought was dead. Your top controls are a locked-out, verified circuit and inspected tools.",
+   "seconds": 18
   },
   {
    "scene": 2,
    "speaker": "Dillon Jackson",
-   "background": "Dillon picks up each tool as he names it.",
-   "on_screen": "Screwdrivers - Nut drivers - Strippers - Pliers - Cutters - Knife - Tape - Light - Testers - Drill - LOTO kit",
-   "says": "The company issues your kit. You keep it clean, complete and safe. Screwdrivers and a multi-bit driver for covers and terminals. Nut drivers for ballast nuts. Wire strippers with AWG markings. Lineman's and needle-nose pliers. Diagonal cutters. A retractable utility knife. Tape measure, flashlight, your non-contact tester, your meter, a cordless drill, and your locks, tags and lockout devices.",
-   "seconds": 24
+   "background": "Dillon touches each tool as he names it.",
+   "on_screen": "LT1 kit = the base minimum. Buy more tools as you find the need.",
+   "says": "Here's the basic kit, the same list from Tool Fundamentals. Screwdrivers and an 11-in-1. Nut drivers for ballast nuts and hardware. Wire strippers with AWG markings. Lineman's and needle-nose pliers, and dikes. A retractable utility knife. Tape measure and flashlight. Your non-contact tester and your meter. A cordless drill, and your locks, tags and lockout devices. That list is the base minimum. Buy more tools as you find the need.",
+   "seconds": 28
   },
   {
    "scene": 3,
    "speaker": "Dillon Jackson",
-   "background": "Close-up: senior tech reads \"12 AWG THHN\" on a wire, places it in the 12 notch and strips it; repeats with 18 AWG fixture wire. Comparison shot of a nicked conductor. Dillon voice-over.",
-   "on_screen": "Match the notch to the wire size",
-   "says": "Wire strippers. Read the wire size on the insulation. This one's 12 AWG. Put it in the matching notch. Too small a notch nicks the copper, and that weak spot can break or overheat. Strip to the length the connector or device specifies, often about a half to five-eighths of an inch for twist-on connectors. Then inspect: no nicks, no stray strands, a clean cut.",
+   "background": "Close-up: Dillon reads \"12 AWG THHN\", strips it in the 12 notch, makes a twist-on splice and tug-tests each wire, then pushes wire into a push-in connector to the strip gauge. Dillon voice-over.",
+   "on_screen": "Match the notch. Strip to the marked length. Tug-test every wire.",
+   "says": "Wire strippers. Read the size on the insulation and use the matching notch. Too small a notch nicks the copper, and that weak spot can break or overheat. Strip to the length the connector calls for, often about a half to five-eighths of an inch for twist-on connectors, and to the strip gauge for push-ins. Inspect it: no nicks, no stray strands. Then tug-test every wire.",
    "seconds": 26
   },
   {
    "scene": 4,
    "speaker": "Dillon Jackson",
-   "background": "Close-up: tech makes a twist-on connector splice and tug-tests each wire, then pushes stripped wires fully into a push-in connector using the strip gauge, and tug-tests. Dillon voice-over.",
-   "on_screen": "Strip to the marked length. Tug-test every wire.",
-   "says": "Now a twist-on splice. Strip to length, twist the connector on until it's snug, and tug-test each wire. Then a push-in connector. Check the strip gauge on the connector, push each wire in all the way, and tug-test. No bare copper showing outside the connector.",
-   "seconds": 18
+   "background": "Training troffer in a T-bar grid. Dillon points to the grid, the housing, a junction box and a metal ladder rail; graphic highlights each.",
+   "on_screen": "Strip or cut: hands, wrists and arms OFF grounded metal",
+   "says": "Now the rule that keeps you alive. When you strip or cut a wire, no part of your hand, wrist or arm touches grounded metal. That's the ceiling grid, the fixture housing, a junction box, conduit, strut, a metal ladder or a lift rail. If the wire turns out to be live, grounded metal is what completes the path through your body.",
+   "seconds": 25
   },
   {
    "scene": 5,
    "speaker": "Dillon Jackson",
-   "background": "Dillon holding a screwdriver and a utility knife, close-up.",
-   "on_screen": "Never strip wire with a knife",
-   "says": "Use the correct screwdriver tip. A worn or wrong-size tip slips and strips screws. Push while you turn. Never use a screwdriver as a pry bar. With a utility knife, cut away from your body, retract the blade every time, and replace dull blades. And never strip wire with a knife. It damages the conductor and causes hand injuries.",
-   "seconds": 24
+   "background": "Diagram animation: a cutter on a wire inside a troffer, a forearm resting on the grid, the current path drawn from the wire through the hand and arm into the grid. Dillon voice-over.",
+   "on_screen": "Real example: 277 V, forearm on the grid",
+   "says": "A real example. A technician reached into a troffer to cut a wire he believed was dead. His forearm was resting on the metal grid. That wire was fed from a different circuit running through the fixture, at 277 volts. When the cutter bit in, the current went through his hand and arm into the grid. He was shocked at 277 volts, standing on a ladder. A shock like that can kill, from the current or from the fall.",
+   "seconds": 32
   },
   {
    "scene": 6,
    "speaker": "Dillon Jackson",
-   "background": "Dillon holds an ordinary plastic-handled screwdriver next to a 1,000 V insulated screwdriver with the double-triangle mark.",
-   "on_screen": "Plastic handles are NOT shock protection",
-   "says": "Important. Insulated tools rated 1,000 volts, with the double-triangle symbol, are for qualified people doing energized work. The plastic handle on an ordinary tool is for comfort, not shock protection. As an LT1, you never rely on a tool handle to protect you. The circuit is always locked out and verified dead.",
-   "seconds": 21
+   "background": "Right way, at the locked-out troffer: lock and tag on the panel, Dillon positioned with the work in front of him, pulls the wire out toward himself, cuts one conductor, arms clear of metal. Dillon voice-over.",
+   "on_screen": "1 Lock out, verify dead  2 Position first  3 Pull the wire out  4 One conductor at a time  5 Jewelry off",
+   "says": "Here's how you do it every time. Lock out and verify dead at the wire you'll cut, live-dead-live. Fixtures often have more than one circuit passing through. Position yourself first, so you don't need to brace on the grid. If you need support, hold the ladder. Pull the wire out toward you, away from the housing, so the jaws aren't touching metal. Cut one conductor at a time. Cutting two at once can short them through the jaws. Jewelry off, gloves dry.",
+   "seconds": 33
   },
   {
    "scene": 7,
    "speaker": "Dillon Jackson",
-   "background": "Tech inspects hand tools for cracked handles and worn tips, then a cordless drill, battery and charger for cracks and swelling; removes the battery before changing a bit. Dillon voice-over.",
-   "on_screen": "Damaged lithium battery? Out of service, away from flammables.",
-   "says": "Inspect before use. Cracked or loose handles, worn tips or jaws, loose rivets. Damaged tools get tagged and turned in. For your cordless drill, check the battery and charger for cracks, swelling or damage. A damaged lithium-ion battery can catch fire, so pull it from service and keep it away from flammables. Safety glasses on, clamp the workpiece, and take the battery off before changing bits.",
-   "seconds": 26
+   "background": "Dillon holds an ordinary plastic-handled screwdriver next to a 1,000 V insulated screwdriver with the double-triangle mark.",
+   "on_screen": "Plastic handles are NOT shock protection",
+   "says": "Plastic handles on strippers and cutters are for comfort, not shock protection. Insulated tools rated 1,000 volts, with the double-triangle mark, are for qualified people doing energized work. As an LT1, you never rely on a tool handle. Your protection is lockout, verification, and keeping your body out of the current's path.",
+   "seconds": 21
   },
   {
    "scene": 8,
    "speaker": "Dillon Jackson",
-   "background": "Tech on a ladder with a tool pouch, a lanyard on his driver, cones below. Dillon voice-over.",
-   "on_screen": "Tool lanyards over people. Nothing left on the ladder or grid.",
-   "says": "Before you drill into a wall or ceiling, check for hidden wiring, pipes and sprinklers. Corded tools need an intact ground pin or double insulation, and GFCI protection for temporary power. At height, use a pouch sized for your tools, tool lanyards when you're above people, and never leave tools on top of a ladder or on the ceiling grid.",
-   "seconds": 24
+   "background": "Dillon at the bench checks a cracked handle, a worn tip and an insulated tool with a nick, and tags them.",
+   "on_screen": "Never pry with a screwdriver | Never strip with a knife | Damaged tools: tagged and turned in",
+   "says": "Never pry with a screwdriver, and never strip wire with a knife. Inspect before use: cracked or loose handles, worn tips and jaws, loose rivets, and on insulated tools, any cut or nick that shows metal. Damaged tools get tagged and turned in.",
+   "seconds": 17
   },
   {
    "scene": 9,
    "speaker": "Dillon Jackson",
-   "background": "Dillon at the bench, close-up.",
+   "background": "Dillon inspects a cordless drill battery and charger, clamps a workpiece, removes the battery to change a bit.",
+   "on_screen": "Damaged lithium battery? Out of service, away from flammables.",
+   "says": "Power tools. Glasses on, plus hearing protection for saws and hammer drills. Check batteries and chargers for cracks or swelling. A damaged lithium battery can catch fire, so pull it from service and keep it away from flammables. Clamp the work, take the battery off before changing bits, and check for hidden wiring, pipes and sprinklers before you drill.",
+   "seconds": 24
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon plugs a corded tool into a GFCI, then cuts both ends off an unplugged damaged extension cord.",
+   "on_screen": "Damaged cord: both ends cut off, wire recycled. Never repaired.",
+   "says": "Corded tools need an intact ground pin or double insulation, and GFCI protection for temporary power. A damaged extension cord gets both ends cut off, and the wire is recycled as scrap copper. Cords are never repaired.",
+   "seconds": 15
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon on a ladder with a tool pouch and a lanyard on his driver, cones below; then back at the bench, close-up.",
    "on_screen": "Now read the lesson and take the quiz",
-   "says": "Know every tool, use it only for its job, inspect it, and lock out every time. Now read the lesson and take the quiz.",
-   "seconds": 10
+   "says": "At height, use a pouch sized for your tools, lanyards when you're above people or equipment, and never leave tools on a ladder top or the grid. Now read the lesson and take the quiz.",
+   "seconds": 14
   }
  ],
- "production_notes": "Dillon performs the stripping, splicing and inspection demos on de-energized wire at the bench; Dillon narrates. Use 18 AWG and 12 AWG THHN samples, twist-on and push-in connectors (brands not visible), a nicked-wire sample, a 1,000 V insulated screwdriver for comparison. Do not show a swollen battery being charged.",
  "old_vid": "LT1-C09-L01"
 }

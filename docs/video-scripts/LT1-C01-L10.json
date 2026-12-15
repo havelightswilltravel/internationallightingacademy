@@ -4,81 +4,121 @@
  "course": "LT1-C01",
  "presenter": "Matthew Berrett",
  "source": "lesson",
- "target_seconds": 243,
+ "target_seconds": 400,
+ "production_notes": "Day-in-the-life piece in chapters with title cards: The night before, At the shop, Store relamp, The attic, Parking lot after dark, End of day (order follows the lesson). Matthew narrates. Dillon Jackson plays the trainer; a brand-new technician (unnamed actor) is the ground person and helper. The trainer does every electrical check and runs the towable boom lift; the new tech never does. Fixtures are locked out and verified before work. The vermiculite is a harmless prop and is not disturbed. Wind and rain scene: film in calm conditions and add the effect, or film only within the lift's limits. No store or customer logos; the work orders are made-up props.",
  "scenes": [
   {
    "scene": 1,
    "speaker": "Matthew Berrett",
-   "background": "Shop floor at start time, trucks and a towable boom lift on a trailer behind. Medium shot of Matthew.",
+   "background": "Shop floor at start time, service trucks and a towable boom lift on a trailer behind. Medium shot.",
    "on_screen": "Putting It Together: A Professional's Day",
-   "says": "You've learned the pieces one at a time. On a real day, you do all of them at once, over and over. Let's follow one LT2 tech and a trainer through a day: an open-store relamp, an attic, and a parking lot pole after dark. The jobs are made up for teaching, but every situation is one our crews have faced. Watch how safety and planning come first in every chapter.",
-   "seconds": 28
+   "says": "You've learned the pieces one at a time. On a real day, you use all of them at once, over and over. Let's follow a new technician through one day in her first week with her trainer: an open-store relamp, an attic, and a parking-lot pole after dark. The jobs are made up for teaching, but every situation is one our crews have faced.",
+   "seconds": 26
   },
   {
    "scene": 2,
    "speaker": "Matthew Berrett",
-   "background": "Chapter title card, then a tech at a kitchen table reading work orders on a phone and texting questions.",
-   "on_screen": "The night before",
-   "says": "It starts the night before. She reads all three work orders and runs the movie for each one. Then she writes her questions. Can any store work be done before opening? How do we get into the attic, and how hot will it be? Who's operating the lift? Is there anything here I haven't been trained to do? She texts them, packs water and food, and rests. Fit for duty.",
-   "seconds": 28
+   "background": "Close-up on Matthew.",
+   "on_screen": "Your first weeks: you are the ground person and helper",
+   "says": "First, know your part. In your first weeks, your trainer does the electrical checks, operates any lift, and makes the calls on the job. You are the ground person and helper. You stage, carry, hold, barricade, box, count, watch and ask. That's real work, and doing it well is how you earn the next task.",
+   "seconds": 22
   },
   {
    "scene": 3,
    "speaker": "Matthew Berrett",
-   "background": "Chapter title card; tech does a vehicle walk-around, checks a trailer hitch and chains, loads work lights and a photocell cover.",
-   "on_screen": "At the shop",
-   "says": "At the shop, she's early and working at start time. Her trainer answers the questions. She does the vehicle walk-around and loads from her what-I-need list: ladders, lamps, ballasts, the lockout kit and meter, cones and tape, a walk board for the attic. The pole job is last, after dark, so the work lights and photocell cover go on the truck now, and the lift's battery or fuel gets checked now.",
-   "seconds": 28
+   "background": "Chapter card, then the new tech at a kitchen table reading work orders on a phone and texting questions; lunch and water bottle packed.",
+   "on_screen": "The night before",
+   "says": "It starts the night before. Her trainer asks her to run the movie for all three work orders. She can't picture every step yet, and that's fine. She writes down what she can't picture. Can any store work be done before opening? How do we get into the attic, and how hot will it be? Who runs the lift, and where do I stand? Is there anything here I shouldn't do yet? She texts the questions, packs water and food, and gets to bed. Fit for duty.",
+   "seconds": 35
   },
   {
    "scene": 4,
    "speaker": "Matthew Berrett",
-   "background": "Chapter title card; open retail store before opening, tech leads a brief at the end of aisle 1 while the trainer listens. Platform ladder, barricades, recycle boxes.",
-   "on_screen": "Store relamp: aisles 1-2 before opening | barricade aisle 3 | lockout and live-dead-live | platform ladder | No-PCB label? Treat as PCB",
-   "says": "Store relamp. She leads the pre-task brief. Public under the ladder: eliminate it by doing aisles one and two before opening, then barricade aisle three. Shock: lockout at the breaker and live-dead-live with gloves. Falls: a platform ladder and three points of contact. Any ballast without a No PCBs label is treated as PCB. And she says when they'd stop: a leaking ballast, work over customers, or anything they're not trained for.",
-   "seconds": 29
+   "background": "Chapter card; Dillon and the new tech do the vehicle walk-around, load from a list he reads out, and he shows her the trailer hitch, chains and lights.",
+   "on_screen": "At the shop",
+   "says": "At the shop, she's early and ready at start time. Her trainer answers her questions, and sets the rule: anything electrical, he does and she watches. She loads from the list he reads out: ladders, lamps, ballasts, the lockout kit and meter, cones and tape, work lights, recycle boxes, a walk board and a fan. He checks the trailer hitch, chains and lights, and shows her what to look for.",
+   "seconds": 28
   },
   {
    "scene": 5,
    "speaker": "Matthew Berrett",
-   "background": "Store aisle: tech staging the next ladder while the trainer relamps; both step back and look from the floor; employees unlocking the front doors.",
-   "on_screen": "No idle hands | step back | ask | keep pace | stay aware",
-   "says": "Watch the habits. While her trainer relamps fixture one, she has the next ladder set and lamps unboxed. They step back after the first fixture and catch a lamp that isn't seated. She asks about an unlabeled ballast to verify. She keeps up between fixtures but sets each ladder at a careful pace. At 9:55 she sees the doors being unlocked, calls it out, and they check the barricades.",
-   "seconds": 28
+   "background": "Close-up: work lights and a photocell cover going into the truck; Dillon checks the lift's fuel.",
+   "on_screen": "Pole job after dark? Work lights and lift fuel: check them now.",
+   "says": "He points out one thing. The pole job is last, after dark. So the work lights and photocell cover go on the truck now, and the lift's battery or fuel gets checked now, not at six o'clock in a parking lot. He points it out once. Next time, she's the one who says it.",
+   "seconds": 22
   },
   {
    "scene": 6,
    "speaker": "Matthew Berrett",
-   "background": "Chapter title card; attic with a walk board, fan and work light; flashlight reveals loose gray-brown pebble-like insulation around a housing. Then the tech on the phone in the truck.",
-   "on_screen": "The attic: Stop. Make it safe. Call. Inform. Suggest training.",
-   "says": "The attic. Halfway to the fixture, she finds the housing buried in loose, gray-brown insulation that looks like vermiculite, which can contain asbestos. She's not trained for it, so she stops and doesn't touch it. She backs out, closes the scuttle, keeps power locked out and calls her supervisor. The site contact is told the work's on hold, and she sends a training suggestion from the truck.",
-   "seconds": 27
+   "background": "Chapter card; open retail store before opening. Dillon leads a brief at the end of aisle 1 and asks the new tech questions. Platform ladder, barricades, recycle boxes.",
+   "on_screen": "Store: aisles 1-2 before opening - barricade aisle 3 - lockout, trainer verifies - platform ladder - no 'No PCBs' label = treat as PCB",
+   "says": "Job one, an open store. Her trainer leads the pre-task brief and asks her to name the hazards. She names the public and the ladder. He adds the ballasts. Public under the ladder: eliminate it by doing aisles one and two before opening, then barricade aisle three. Shock: lockout at the breaker, and he verifies live-dead-live while she watches. Falls: a platform ladder and three points of contact. A ballast without a No PCBs label is treated as PCB. And they'll stop for a leaking ballast, work over customers, or anything they aren't trained for. She can call a stop too.",
+   "seconds": 40
   },
   {
    "scene": 7,
    "speaker": "Matthew Berrett",
-   "background": "Chapter title card; parking lot at dusk, boom lift at a pole, cones, beacons, tech in hi-vis as ground person. Wind moving the trees, light rain.",
-   "on_screen": "Parking lot, after dark: photocell AND time clock",
-   "says": "Parking lot, after dark. Her trainer adds one thing she missed: the lot lights are on a contactor with a photocell and a time clock, so both matter for lockout and testing. She keeps the zone closed and the new fixture ready. Twenty minutes in, the wind picks up and light rain starts. She calls it out. They check the lift's limit, step back, and finish carefully.",
-   "seconds": 27
+   "background": "Store aisle: the new tech sets the next ladder and unboxes lamps while Dillon relamps; both step back and look from the floor; employees unlocking the front doors; she checks the aisle 3 barricade.",
+   "on_screen": "No idle hands - step back - ask - keep pace - stay aware",
+   "says": "Watch the habits. While he relamps fixture one, she has the next ladder set and the lamps unboxed. They step back after the first fixture and catch a lamp that isn't seated. She asks to confirm that an unlabeled ballast is treated as PCB. She keeps up between fixtures, but sets every ladder at a careful pace. At 9:55 she sees employees unlocking the front doors. She calls it out and checks the barricades.",
+   "seconds": 30
   },
   {
    "scene": 8,
    "speaker": "Matthew Berrett",
-   "background": "Chapter title card; truck being restocked, a damaged cord cut at both ends and thrown away; then the tech at home at night writing in a notebook.",
-   "on_screen": "End of day",
-   "says": "End of day. Recycle boxes labeled, PCB ballasts counted and separate, the truck restocked, a damaged cord cut at both ends, thrown away and reported, work orders done with photos and the attic hold. She asks her trainer what he'd have done differently, and writes down the time clock she missed. At home, thirty minutes of study and three questions for tomorrow. Your evolution is in your hands.",
-   "seconds": 27
+   "background": "Chapter card; office closet with a scuttle hole, ladder set below. Brief at the truck; walk board, fan and work light staged.",
+   "on_screen": "The attic: from below first? Fan, water, short trips. Walk board.",
+   "says": "Job two, the attic. The brief starts with elimination: can the housing be replaced from below? It can't, so they go now, while it's still morning. A fan, a work light, water and short work periods. A walk board across the joists. Lockout and live-dead-live at the fixture, by her trainer. Her job: stay on the ladder at the scuttle, hold the light, pass tools, and keep talking with him.",
+   "seconds": 28
   },
   {
    "scene": 9,
    "speaker": "Matthew Berrett",
-   "background": "Matthew back at the shop, medium shot.",
-   "on_screen": "LT2-S11 Lead a pre-task brief | LT2-S12 Forecast and keep the crew productive",
-   "says": "Every lesson in the rest of LT2 builds on this. You'll be evaluated on two skills from this course: leading a pre-task safety and planning brief while an evaluator listens, and forecasting and keeping the crew productive on a live job. Now read the lesson and take the quiz, then show your evaluator.",
-   "seconds": 21
+   "background": "Attic, seen past the new tech's flashlight from the scuttle: Dillon on the walk board; the beam shows a housing under loose gray-brown pebble-like insulation. Dillon freezes.",
+   "on_screen": "\"Stop. Is that vermiculite by the housing?\"",
+   "says": "As he starts across the walk board, her flashlight shows the housing sitting under loose, gray-brown, pebble-like insulation. It looks like vermiculite, which can contain asbestos. She calls it out. Stop. Is that vermiculite by the housing? He stops. He doesn't touch or move it.",
+   "seconds": 18
+  },
+  {
+   "scene": 10,
+   "speaker": "Matthew Berrett",
+   "background": "Dillon backs out along the walk board; the new tech closes the scuttle; Dillon on the phone; the new tech taps the feedback button in the training app in the truck.",
+   "on_screen": "Stop - make it safe - call - inform - suggest training",
+   "says": "Then the steps from Lesson 4. Make it safe: he backs out carefully and she closes the scuttle. Power stays locked out until the supervisor says otherwise. Call: he tells the supervisor what they found, that nothing was disturbed, and asks what to tell the site contact. The site contact hears the work is on hold. From the truck, she sends a training suggestion through the training app. She used her stop-work authority in her first week, and she was right.",
+   "seconds": 32
+  },
+  {
+   "scene": 11,
+   "speaker": "Matthew Berrett",
+   "background": "Chapter card; parking lot at dusk. Dillon operates the boom lift at a pole; the new tech in a hi-vis vest keeps the coned zone, truck parked as a shield, beacons on, new fixture unboxed on the tailgate.",
+   "on_screen": "Contactor: photocell AND time clock",
+   "says": "Job three, the parking lot after dark. She says the sequence back, and he adds what she missed: the lot lights are on a contactor with a photocell and a time clock, so both matter for lockout and testing. She keeps traffic and people out with cones, the truck as a shield, beacons and her vest. Nobody under the platform, including her. The new fixture is ready before the old head comes down.",
+   "seconds": 29
+  },
+  {
+   "scene": 12,
+   "speaker": "Matthew Berrett",
+   "background": "Trees moving, light rain; the new tech points up; the platform lowers; the two talk at the base, then finish with the platform lowered between steps.",
+   "on_screen": "Conditions changed? Step back and adjust the plan.",
+   "says": "Twenty minutes in, the wind picks up and light rain starts. She sees the trees moving and calls it out. He lowers the platform and checks the wind against the lift's limit. It's under, but the lot is slick. They talk it through. Only the final connections and test are left, so they finish carefully, platform lowered between steps, ready to stop if it gets worse. The light works, and she keeps the zone closed until everything is packed.",
+   "seconds": 32
+  },
+  {
+   "scene": 13,
+   "speaker": "Matthew Berrett",
+   "background": "Chapter card; shop: recycle boxes labeled, PCB ballasts counted; a damaged extension cord with both ends cut, the wire dropped in a scrap-copper bin; Dillon walking her through the work order.",
+   "on_screen": "Damaged cord: cut both ends, recycle the wire, report it. Other failed equipment: red tag.",
+   "says": "End of day. Recycle boxes labeled and loaded, PCB ballasts counted and kept separate. The truck is cleaned out and restocked. She finds a damaged extension cord. Both ends are cut off so nobody can use it, the wire goes in the scrap-copper recycling, and it's reported. Other failed equipment gets red-tagged. Her trainer completes the work orders and walks her through each section, then tells her what she missed: the time clock. She writes it down.",
+   "seconds": 31
+  },
+  {
+   "scene": 14,
+   "speaker": "Matthew Berrett",
+   "background": "The new tech at home that night, writing questions in a notebook; then Matthew at the shop, close-up.",
+   "on_screen": "Your evolution is in your hands",
+   "says": "At home, thirty minutes of study and three questions for tomorrow. Your evolution is in your hands. Later in the program, you'll be evaluated on leading a pre-task brief and on keeping a crew productive on a live job. It starts here. Now read the lesson and take the quiz.",
+   "seconds": 20
   }
  ],
- "production_notes": "Day-in-the-life piece cut into chapters with title cards: The night before, At the shop, Store relamp, Parking lot after dark, The attic, End of day (scene order follows the lesson: store, attic, then parking lot). Performers: one LT2 tech and a trainer; trainer operates the towable boom lift. Vermiculite in the attic scene must be a harmless prop; crew does not disturb it. Lesson file path is LT2-C13/10 (course code differs from vid LT2-C01).",
  "old_vid": "LT2-C01-L10"
 }
