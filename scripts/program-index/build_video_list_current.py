@@ -10,7 +10,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 ROOT = Path(__file__).resolve().parents[2]
 SCR = ROOT / 'docs' / 'video-scripts'
 man = json.loads((SCR / 'manifest.json').read_text())
-PRESENTERS = ['Kyle McClelland', 'Chris Munford', 'Danny Smith', 'Matthew Berrett', 'Senior technician (TBD)', 'Other']
+PRESENTERS = ['Kyle McClelland', 'Chris Munford', 'Danny Smith', 'Matthew Berrett', 'Dillon Jackson', 'Other']
 STATUSES = ['Script needed', 'Script needs update', 'Check script', 'Script drafted', 'Script approved', 'Recorded', 'Published']
 TODO = {'Script needed': 'Write the script (scene idea in column I)', 'Script needs update': 'Update the script to match the lesson',
         'Check script': 'Check the script against the lesson', 'Script drafted': ''}
@@ -51,8 +51,8 @@ ws['A2'] = ('One video per lesson, in course order. Presenter and status have dr
             'Status colors: red = write the script, orange = update it, yellow = check it, green = drafted.')
 ws['A2'].font = Font(name=F, size=10, italic=True)
 cols = ['#', 'Level', 'Course', 'Course title', 'Lesson', 'Lesson title', 'Minutes', 'Presenter', 'Scene and what to show',
-        'Script status', 'To do', 'Video length (min:sec)']
-header(ws, 4, cols, [5, 7, 10, 30, 7, 40, 8, 22, 60, 18, 34, 11])
+        'Script status', 'To do', 'Video length (min:sec)', 'Video seconds']
+header(ws, 4, cols, [5, 7, 10, 30, 7, 40, 8, 22, 60, 18, 34, 11, 9])
 r = 5
 for m in man:
     sc = scripts.get(m['vid'])
@@ -60,7 +60,7 @@ for m in man:
     todo = 'Trim to a short course intro, or drop it' if m['lesson'] == 'intro' else TODO.get(m['status'], '')
     put(ws, r, [m['n'], m['level'], m['course'], m['course_title'], m['lesson'] if m['lesson'] in ('intro',) else (int(m['lesson']) if str(m['lesson']).isdigit() else m['lesson']),
                 m['title'], m['minutes'], (sc or {}).get('presenter') or m['presenter'], m.get('outline') or '', m['status'], todo,
-                f"{secs // 60}:{secs % 60:02d}" if secs else None])
+                f"{secs // 60}:{secs % 60:02d}" if secs else None, secs or None])
     ws.cell(row=r, column=10).fill = PatternFill('solid', start_color=fills.get(m['status'], 'FFFFFF'))
     r += 1
 last = r - 1
@@ -69,7 +69,7 @@ ws.add_data_validation(dv); dv.add(f'H5:H{last}')
 dv2 = DataValidation(type='list', formula1='"' + ','.join(STATUSES) + '"', allow_blank=True)
 ws.add_data_validation(dv2); dv2.add(f'J5:J{last}')
 ws.freeze_panes = 'G5'
-ws.auto_filter.ref = f'A4:L{last}'
+ws.auto_filter.ref = f'A4:M{last}'
 
 st = wb.create_sheet('Scripts')
 st['A1'] = 'Video scripts'
@@ -100,14 +100,27 @@ for m in man:
     r += 1
 st.freeze_panes = 'A5'
 
-sm = wb.create_sheet('Summary')
-header(sm, 1, ['Presenter', 'Videos', 'Lesson minutes'], [26, 10, 16])
-for k, p in enumerate(PRESENTERS, start=2):
-    put(sm, k, [p, f"=COUNTIF('Video List'!H5:H{last},A{k})", f"=SUMIF('Video List'!H5:H{last},A{k},'Video List'!G5:G{last})"])
-k = len(PRESENTERS) + 2
-put(sm, k, ['Total', f'=SUM(B2:B{k - 1})', f'=SUM(C2:C{k - 1})'], bold=True)
-header(sm, k + 2, ['Script status', 'Videos', ''], [26, 10, 16])
-for j, s in enumerate(STATUSES, start=k + 3):
-    put(sm, j, [s, f"=COUNTIF('Video List'!J5:J{last},A{j})", None])
+sm = wb.create_sheet('Summary', 0)
+sm['A1'] = 'Video summary'
+sm['A1'].font = Font(name=F, size=16, bold=True)
+sm['A2'] = ('Counts and run times update from the Video List tab. Run time is the total of the scene seconds in each drafted script; '
+            'videos without a script yet are estimated at the average length of the drafted ones.')
+sm['A2'].font = Font(name=F, size=10, italic=True)
+header(sm, 4, ['Presenter', 'Videos', 'Scripts drafted', 'Scripted run time (h:mm:ss)', 'Not yet scripted', 'Estimated total run time (h:mm:ss)'], [26, 10, 14, 20, 14, 22])
+VL = "'Video List'"
+rng = lambda c: f"{VL}!{c}5:{c}{last}"
+first = 5
+for k, p in enumerate(PRESENTERS, start=first):
+    put(sm, k, [p, f'=COUNTIF({rng("H")},A{k})', f'=COUNTIFS({rng("H")},A{k},{rng("M")},">0")',
+                f'=SUMIF({rng("H")},A{k},{rng("M")})/86400', f'=B{k}-C{k}', f'=(D{k}*86400+E{k}*$B${first + len(PRESENTERS) + 3})/86400'])
+k = first + len(PRESENTERS)
+put(sm, k, ['Total', f'=SUM(B{first}:B{k - 1})', f'=SUM(C{first}:C{k - 1})', f'=SUM(D{first}:D{k - 1})', f'=SUM(E{first}:E{k - 1})', f'=SUM(F{first}:F{k - 1})'], bold=True)
+for r in range(first, k + 1):
+    for c in (4, 6):
+        sm.cell(row=r, column=c).number_format = '[h]:mm:ss'
+put(sm, k + 3, ['Average drafted video (seconds)', f'=ROUND(AVERAGEIF({rng("M")},">0"),0)'], bold=True)
+header(sm, k + 5, ['Script status', 'Videos', '', '', '', ''], [26, 10, 14, 20, 14, 22])
+for j, st in enumerate(STATUSES, start=k + 6):
+    put(sm, j, [st, f'=COUNTIF({rng("J")},A{j})'])
 wb.save(sys.argv[1])
 print('videos', len(man), 'scripts', len(scripts))
