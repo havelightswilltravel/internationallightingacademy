@@ -42,13 +42,21 @@
   {
    "scene": 5,
    "speaker": "Matthew Berrett",
+   "background": "A technician walks up to a red barricade he did not post, stops, reads the tag and calls the number on it.",
+   "on_screen": "Someone else's red barricade in your path? Stop, read the tag, call the owner.",
+   "says": "Here's a common one. Your route to the next aisle runs through someone else's red barricade. You don't duck under it, and you don't move it to get your lift through. You stop, read the tag, and call the person on it. They tell you when it's safe, or you find another route. That's exactly how you'd want people to treat yours.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Matthew Berrett",
    "background": "The customer's permit issuer hands Dillon a hot work permit and assigns a fire watch with an extinguisher.",
    "on_screen": "Hot work: welding, torch cutting, brazing, grinding, abrasive cutting of strut or rod. No permit, no work.",
    "says": "Some work needs the customer's written permit. No permit, no work. Hot work is anything that makes sparks, flame or heat that could start a fire: welding, torch cutting, brazing, grinding, even abrasive cutting of strut or threaded rod. The permit usually requires moving or covering combustibles, an extinguisher at hand, a fire watch during the work and for a set time after, and a check before it's closed.",
    "seconds": 28
   },
   {
-   "scene": 6,
+   "scene": 7,
    "speaker": "Matthew Berrett",
    "background": "A technician cuts strut with a cold-cut saw instead of an abrasive wheel; Matthew on camera after.",
    "on_screen": "Our rule: only very minor welding, only by people the supervisor deems qualified. Nothing structural is welded in house.",
@@ -56,7 +64,7 @@
    "seconds": 28
   },
   {
-   "scene": 7,
+   "scene": 8,
    "speaker": "Matthew Berrett",
    "background": "Exterior shot of a closed vault with a permit-required confined space sign.",
    "on_screen": "Confined space: customer's permit and training for your role. Not trained? Don't enter. Never go in after someone who collapses.",
@@ -64,7 +72,7 @@
    "seconds": 32
   },
   {
-   "scene": 8,
+   "scene": 9,
    "speaker": "Matthew Berrett",
    "background": "At the gate: a technician puts his phone in a locker and swaps his folding knife for a self-retracting safety knife.",
    "on_screen": "Approved knives only. Phones where the site allows.",
@@ -72,7 +80,7 @@
    "seconds": 19
   },
   {
-   "scene": 9,
+   "scene": 10,
    "speaker": "Matthew Berrett",
    "background": "Quick shots: a 'No photography' sign, a designated break area, a technician stepping back from a conveyor without touching it.",
    "on_screen": "No photos without approval. Food and smoking in designated areas only. Stay in your areas. Don't touch the process.",
@@ -80,7 +88,7 @@
    "seconds": 32
   },
   {
-   "scene": 10,
+   "scene": 11,
    "speaker": "Matthew Berrett",
    "background": "Matthew at the truck packing a safety knife, lunch and site PPE.",
    "on_screen": "Pack for the site's rules before day one",

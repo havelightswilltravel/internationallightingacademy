@@ -34,13 +34,21 @@
   {
    "scene": 4,
    "speaker": "Matthew Berrett",
+   "background": "Matthew on camera beside the approved fixture.",
+   "on_screen": "One approved fixture sets the standard for two hundred",
+   "says": "Think about what that approval saves. Say the customer wanted a different mounting height, or a different support method. Find that out after one fixture and you change one. Find it out after two hundred and you're redoing a week of lift work, at our cost, in front of the customer. The sample install also shows the crew exactly what done looks like.",
+   "seconds": 25
+  },
+  {
+   "scene": 5,
+   "speaker": "Matthew Berrett",
    "background": "Receiving dock: a technician counts pallets and cartons against a packing list.",
    "on_screen": "Know the receiving rules. Count against the packing list and the order.",
    "says": "Now deliveries. Material often shows up at the customer's dock by the pallet. Know the receiving rules: which dock, which hours, who signs, and who unloads. Count against the packing list and the order: fixtures, drivers, hardware, whips. And don't drive the customer's forklift unless you're trained and the site authorizes it.",
    "seconds": 21
   },
   {
-   "scene": 5,
+   "scene": 6,
    "speaker": "Matthew Berrett",
    "background": "The technician opens a crushed carton, finds a broken lens, photographs it (on-screen note: with the customer's photo permission) and calls it in.",
    "on_screen": "Damage or shortage? Photograph and report it the same day.",
@@ -48,7 +56,7 @@
    "seconds": 18
   },
   {
-   "scene": 6,
+   "scene": 7,
    "speaker": "Matthew Berrett",
    "background": "Staging area: new material labeled on one side, recycling pallets covered and wrapped on the other; an aisle and an electrical panel kept clear.",
    "on_screen": "Assigned area only. Keep aisles, lanes, exits, extinguishers and panels clear. Separate new, tools, and spent material.",
@@ -56,15 +64,15 @@
    "seconds": 21
   },
   {
-   "scene": 7,
+   "scene": 8,
    "speaker": "Matthew Berrett",
    "background": "Close-up: lamp boxes sealed; a ballast drum with a count sheet; a separate marked container for suspect PCB ballasts; pallets wrapped.",
    "on_screen": "Recycling: palletized, covered and stable. Ballasts counted; suspect PCB ballasts kept separate.",
-   "says": "Recycling follows our rules. Lamps are packed and recycled. Removed magnetic ballasts are counted and recycled, with suspect PCB ballasts kept separate. And all recycling is palletized, covered and stable. Clean the staging area at the end of every shift.",
-   "seconds": 16
+   "says": "Recycling follows our rules. Lamps are packed and recycled. Removed magnetic ballasts are counted and recycled, with suspect PCB ballasts kept separate. And all recycling is palletized, covered and stable. Clean the staging area at the end of every shift. A messy staging area on a plant floor is a trip hazard and a forklift hazard, and it's the first thing the customer sees.",
+   "seconds": 26
   },
   {
-   "scene": 8,
+   "scene": 9,
    "speaker": "Matthew Berrett",
    "background": "At the gate, Dillon signs a gate pass for the rented lift leaving the site; the guard checks a property pass.",
    "on_screen": "Rented lifts: register, control keys, gate passes\nCustomer property: nothing leaves without approval\nBadges and keys: never lend them",
@@ -72,7 +80,7 @@
    "seconds": 28
   },
   {
-   "scene": 9,
+   "scene": 10,
    "speaker": "Matthew Berrett",
    "background": "A technician counts tools on a sheet before leaving an area above a production line; tool lanyards visible.",
    "on_screen": "Count your tools before you leave each area. Lanyards over production equipment.",
