@@ -10,8 +10,9 @@ video_suggestion: >
 
 ## What Techs May and May Not Do
 
-> **Our rule:** Technicians may do minor maintenance: change lights (bulbs), check and fill engine oil, **check but not
-> fill** transmission fluid and hydraulic fluid, and a few other small non-engine repairs. Anything else goes to the shop.
+> **Our rule:** Technicians may do minor maintenance: replace a battery, change lights (bulbs), check and fill engine
+> oil, **check but not fill** transmission fluid and hydraulic fluid, and a few other minor things the supervisor
+> approves. Anything else goes to the shop.
 
 The OM makes this work by giving the shop a fast path: report it, get it in, get it back.
 

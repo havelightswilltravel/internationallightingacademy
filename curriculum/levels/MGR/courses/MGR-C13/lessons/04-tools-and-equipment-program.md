@@ -42,6 +42,12 @@ Some equipment protects lives directly. Give it extra attention:
 > **Safety check:** Walk your equipment cage. Is there anything red-tagged that has been sitting for more than a month?
 > Anything not red-tagged that should be? Decide today: repair, replace or dispose.
 
+## Welding
+
+> **Our rule:** Only very minor welding is done in house, and only by people the supervisor deems qualified. A tech who
+> is not qualified does not weld. **Nothing structural is ever welded in house**: structural welding goes to a certified
+> welder (each office keeps a vendor).
+
 ## Rent or Buy
 
 For equipment used rarely, renting may be cheaper and keeps maintenance off your books. For equipment used weekly, owning
@@ -53,3 +59,4 @@ usually wins. Use the annual vendor spend review to see what rentals are really 
 - Give extra attention to meters, lockout kits for every person, ladders, PPE and fall protection.
 - Do not let red-tagged equipment sit for months; decide.
 - Use the vendor spend review to decide what to rent and what to buy.
+- Only very minor welding in house, by qualified people; nothing structural.
