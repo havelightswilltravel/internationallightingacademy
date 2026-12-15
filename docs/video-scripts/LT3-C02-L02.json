@@ -1,0 +1,107 @@
+{
+ "vid": "LT3-C02-L02",
+ "title": "Finding Structure and Fishing Wire",
+ "course": "LT3-C02",
+ "presenter": "Dillon Jackson",
+ "source": "lesson",
+ "target_seconds": 320,
+ "production_notes": "Dillon Jackson presents and leads the demonstration with a second technician (unnamed) as his partner. Location: a finished training wall section under a drop ceiling (mock office), with the switch-leg circuit genuinely locked and tagged before any box is opened; the only meter use shown is the absence-of-voltage check after lockout. Props: magnetic and electronic stud finders, pencil, drywall saw, flashlight, inspection mirror or camera, fiberglass glow rods, steel fish tape, nylon fish tape, electrical tape, NM cable, a wood top plate visible from above, a steel nail plate, metal stud with a grommet. The steel fish tape cut shows the tape coiled on a bench well away from a closed panel; never open or film an energized panel for this. Glasses on whenever rods are handled. No customer logos. Lesson file: curriculum/levels/LT3/courses/LT3-C02/lessons/02-finding-structure-and-fishing-wire.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Dillon Jackson",
+   "background": "Mock office wall under a drop ceiling. Medium shot of Dillon holding a stud finder.",
+   "on_screen": "Finding Structure and Fishing Wire",
+   "says": "Today we add a switch leg down a finished office wall. Before you drill, cut or fish anything, you need to know what's behind that surface. Framing, wiring, pipes, ducts, sprinkler lines, fire blocking. Guessing is how techs drill into a water line or a live cable. So first we find what's there. Then we fish the wire, as a team, with a plan.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Close-ups: a magnetic finder sticking to a screw; an electronic finder calibrated flat on the wall, Dillon marking both edges in pencil.",
+   "on_screen": "Magnetic: finds the screws\nElectronic: finds edges; mark both, find the center\nDeep-scan AC alert: a hint only",
+   "says": "You've got three kinds of finders. A magnetic one finds the drywall screws in the framing. Cheap, reliable, a little slow. An electronic one senses density. Calibrate it flat on the wall, mark both edges, and the center is between them. A deep-scan finder can flag metal and live AC, but that's a hint only. It misses shielded wiring, deep wiring and cable in metal. Mark with pencil, not pen.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon on camera, close-up.",
+   "on_screen": "A quiet finder is not proof there is no wire",
+   "says": "Studs are usually sixteen inches on center, sometimes twenty-four. Never assume it. Doors, openings and fire blocks break the pattern. And here's the big one. A finder that doesn't beep is not proof there's no wire. Treat every cavity like it holds live wiring until you've looked.",
+   "seconds": 19
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon cuts a small inspection hole inside the switch outline, shines a flashlight in and checks with a mirror. Then he lifts a ceiling tile and looks above.",
+   "on_screen": "Inspection hole + flashlight and mirror\nLift a tile and look from above\nCheck the drawings",
+   "says": "So look. Cut a small inspection hole where your opening will go, and check with a flashlight and a mirror or an inspection camera before you cut the full opening. In a drop ceiling, lift the tile next to the work and look down. Check the drawings, too. Framing, ceiling types and sprinkler heads are on the architectural and fire protection sheets. Outlets and switches usually sit on a stud, and sprinkler heads mark the pipe runs above.",
+   "seconds": 31
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Cutaway of a wood stud with a bored hole, measured with a tape; then a steel nail plate; then a metal stud with a grommet.",
+   "on_screen": "Bored hole edge: at least 1-1/4 in from the framing edge, or a 1/16 in steel plate (NEC 300.4(A))\nMetal studs: listed bushing or grommet",
+   "says": "When you bore wood framing for cable, the code protects that cable from nails and screws. Keep the edge of the hole at least one and a quarter inches from the edge of the stud. If you can't, cover it with a steel plate at least a sixteenth of an inch thick. In metal studs, use the factory punch-outs and put in a listed bushing or grommet so the sharp edge doesn't cut the jacket.",
+   "seconds": 30
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon points at a joist above the ceiling.",
+   "on_screen": "Never notch or cut joists, beams or trusses without approval",
+   "says": "And never notch or cut joists, beams or trusses to make room for a fixture or cable without approval. Those members carry the building. If your fixture location lands on a joist, stop and ask your lead.",
+   "seconds": 15
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Table of fishing tools on screen while Dillon holds each one up.",
+   "on_screen": "Steel tape: conduit, away from energized parts\nNylon or fiberglass tape: near energized circuits\nGlow rods: open cavities\nFlex bits and magnets: finished walls",
+   "says": "Fishing means getting cable from one point to another through a closed wall, ceiling or raceway. A steel fish tape is stiff and great in conduit, but it conducts. Never use it in or near energized boxes, panels or fixtures. Near energized circuits, use nylon or fiberglass tape. Fiberglass glow rods work open cavities. Don't force them, keep the joints tight, and wear glasses for the splinters. Flex bits drill blind, so know what's behind that plate.",
+   "seconds": 31
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at a locked-out switch box: lock and tag on the breaker, then a live-dead-live check after lockout. He cuts the device opening and looks up into the cavity.",
+   "on_screen": "1. Lock out and verify\n2. Cut the opening, look up\n3. Find the top plate: fire blocking? insulation? cables?",
+   "says": "Here's the sequence from a drop ceiling. First, lock out any circuit in the boxes you'll open and verify absence of voltage live-dead-live. Cut the device opening and look up into the cavity. From above, find the top plate, and check for fire blocking, insulation and other cables. Then drill the top plate inside the edge distance, or use an existing opening. If you use a flex bit from below, you're drilling blind, so you need to know exactly what's above that plate before you start.",
+   "seconds": 34
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "The partner feeds glow rods down from the ceiling while Dillon guides them to the opening. Close-up: conductors stripped, hooked through the rod eye, twisted back and taped smooth.",
+   "on_screen": "Hook it, twist it, tape it smooth",
+   "says": "My partner feeds the rod down. I watch and guide it to the opening. Now hook the cable. Strip a few inches of conductor, bend it through the eye, twist it back on itself, and wrap the joint with tape so it's smooth and won't snag.",
+   "seconds": 18
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Both techs pull: Dillon counts, partner feeds without kinks. Then they leave tails at each end.",
+   "on_screen": "Pull on a count. Leave enough length. Support the cable.",
+   "says": "Pull steadily on a count. Ready, pull. The other person feeds without kinks. Leave enough length at each end for the terminations, then secure and support the cable. In conduit, use pulling lubricant on long runs or several bends. If it won't go, stop and find out why before you damage the insulation.",
+   "seconds": 21
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon and partner talk at the work location, rods, tape, cable and box staged on a cart.",
+   "on_screen": "Agree plan B with your lead before you cut a second hole",
+   "says": "Fishing is a two-person job done right. Decide who feeds and who pulls, and how you'll talk, by phone or radio across a building. Think about the worst case: fire blocking, insulation, a hidden obstruction. Agree your plan B with your lead, like surface raceway, a different route, or a new opening the customer approves, before you cut a second hole in a finished wall.",
+   "seconds": 26
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon on camera, close-up.",
+   "on_screen": "Read the lesson, then take the quiz",
+   "says": "Stage everything at the work location before you start, so nobody's digging in the truck mid-pull. While one person drills, the other cuts the opening or preps the box. Now read the lesson and take the quiz.",
+   "seconds": 15
+  }
+ ]
+}

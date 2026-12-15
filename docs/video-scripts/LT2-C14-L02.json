@@ -1,0 +1,91 @@
+{
+ "vid": "LT2-C14-L02",
+ "title": "Failed LED Drivers: Interior and Exterior Fixtures",
+ "course": "LT2-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Two segments plus a closing shot, per the lesson's video suggestion. Interior: office grid ceiling with a 2x4 lay-in troffer; Dillon Jackson performs the swap on a ladder, with lockout and live-dead-live shown. The supply-voltage reading in scene 2 is energized work: performed by a qualified technician in required PPE with a CAT-rated meter, and the qualified-persons line must appear on screen. Exterior: a 100 W wall pack at a back door (not an emergency unit) and the van's exterior driver bin; cones around the drop zone. Closing shot at a decorative post-top lantern. No brand names, customer signs or prices. Lesson file: curriculum/levels/LT2/courses/LT2-C14/lessons/02-failed-led-drivers-interior-and-exterior.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Office hallway beneath a dark 2x4 lay-in troffer. Medium shot.",
+   "on_screen": "Failed LED Drivers: Interior and Exterior Fixtures",
+   "says": "This lesson starts after you've proven the driver failed. If the supply, a sensor, a photocell or the wiring is the problem, a new driver or a new fixture won't fix it. So the first step is always to measure the supply at the fixture. A fixture with no input voltage doesn't have a driver problem.",
+   "seconds": 22
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon, in required PPE, measures input at the troffer's driver with a CAT-rated meter; Danny voice-over. Meter shows 277 V in, no output.",
+   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Here a qualified technician measures 277 volts at the driver input, and there's no output. Now we know it's the driver. Remember, this is a reading on an energized circuit. You take it only after your supervisor deems you qualified, wearing the required PPE.",
+   "seconds": 18
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny at the open van, holding a boxed lay-in fixture; can fixtures on the shelf behind.",
+   "on_screen": "Interior troffers (lay-in and surface-mount) and cans: replace the FIXTURE, not the driver",
+   "says": "Our rule for interior: for most fixtures, replace the fixture, not the driver. That covers 2 by 4 and 2 by 2 lay-in and surface-mount troffers, and can lights and downlights. That's why those fixtures are on your van. A new fixture usually costs about the same as a matching driver once you count the time to find and match it. It comes with new LEDs and a longer warranty, and it finishes the job today.",
+   "seconds": 30
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon locks out, verifies absence of voltage, swaps in the van fixture, sets the CCT switch, photographs the old label and the new fixture lit.",
+   "on_screen": "Set CCT to match the neighbors. Record the setting.",
+   "says": "Before I install it, I set the color temperature switch to match the fixtures around it, and I record that setting on the work order. Then I lock out, verify dead, swap it, and take my photos: the old label and the new fixture lit.",
+   "seconds": 18
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Montage: jewelry-store showroom troffer, hotel-lobby pendant, a high-bay, a vapor-tight.",
+   "on_screen": "Specialized, decorative, or any other interior fixture: gather info on driver AND fixture. The office decides.",
+   "says": "When doesn't the interior rule apply? A specialized setting, like high-end retail or a showroom, where the light is part of the brand. A decorative fixture, like a pendant or sconce. Any other interior fixture, like a high-bay, vapor-tight or strip. Or the van fixture doesn't fit or doesn't match the notes. In all of those, gather info on both the driver and the fixture, and the office decides.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Exterior back door of a building, 100 W wall pack overhead, cones set out.",
+   "on_screen": "Exterior wall packs and poles up to 150 W:\n1 Matching driver on the van? Install it.\n2 No match? Use the van fixture.\n3 Decorative or no replacement? Office decides.",
+   "says": "Exterior is different. Wall packs and pole fixtures up to 150 watts get replaced with the fixture on your vehicle, but we stock some exterior drivers. So check your van for a matching driver first. A match means every spec matches: output current, voltage range, wattage, input voltage, dimming, size and location rating. No match? Use the van fixture. Decorative, or nothing on the van that replaces it? Gather info, and the office decides.",
+   "seconds": 30
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon checks the driver bin, finds no match, then compares the van wall pack with the old one: mounting, label, no test switch.",
+   "on_screen": "Check: 150 W or less | mounting fits | not an emergency unit | measured voltage matches | photocell",
+   "says": "No matching driver here. Before I use the van wall pack, I check that it's really a replacement. It's under 150 watts. It fits this wall box. There's no test switch or battery label, so it's not an emergency unit. The measured voltage matches the new label. And I'll disconnect a redundant factory photocell unless I'm told to keep it, and note it.",
+   "seconds": 25
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny to camera, the wall pack and lift in the background.",
+   "on_screen": "Emergency unit + van fixture not emergency-rated = office decides\nOver 150 W = office decides",
+   "says": "Two traps. An exterior wall pack with a battery backup needs an emergency-rated replacement. If yours isn't, gather info. And over 150 watts, gather info. Our company has destroyed new fixtures by assuming the voltage, so always measure. 277 and 480 volts are common outdoors.",
+   "seconds": 18
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Parking lot, lift beside a pole; cones and caution tape around the drop zone.",
+   "on_screen": "Hazards: shock | battery back-feed | falls | dropped items | heavy heads | sharp edges",
+   "says": "Now the hazards of the swap. Shock: lock out and verify live-dead-live before you open anything. An emergency battery can back-feed the LEDs, so unplug it first. Falls: the right ladder or lift, inspected. People below: barricades and a clear drop zone. Heavy pole heads: a second person or a lift, not a ladder. Sharp sheet metal: cut-resistant gloves. Plan your next steps before you go up, so you're never at height without the part.",
+   "seconds": 30
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny beside a decorative post-top lantern, medium shot.",
+   "on_screen": "Not on my truck: photos of the driver and the fixture. The office decides.",
+   "says": "And this decorative lantern? Not on my truck. Photos and info on the driver and the fixture, and the office decides. Now read the lesson and take the quiz.",
+   "seconds": 12
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "vid": "LT2-C14-L03",
+ "title": "Failed HID Ballasts, Aging Fluorescent and Sign HO Lamps",
+ "course": "LT2-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Three segments per the lesson's video suggestion. Warehouse: Dillon Jackson on an inspected scissor lift with the drop zone barricaded, at a locked-out 250 W metal halide fixture; show lockout, live-dead-live, capacitor discharge as trained, corn-cob install and the conversion labels. Strip mall: a store manager (not named, back to camera or face blurred) and the service-order software screen with a generic, unbranded layout. Pylon sign: lift set up clear of overhead lines, sign circuit locked out. No customer storefronts or sign faces readable; no prices. The 1000 W line-voltage segment is a description only; if a meter reading is shown, it is taken by a qualified technician in required PPE and the qualified-persons line stays on screen. Lesson file: curriculum/levels/LT2/courses/LT2-C14/lessons/03-hid-fluorescent-and-sign-lamps.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Warehouse aisle under a row of metal halide high-bays. Medium shot.",
+   "on_screen": "Failed HID Ballasts, Aging Fluorescent and Sign HO Lamps",
+   "says": "This lesson covers three older technologies: HID with a failed ballast, aging fluorescent, and high-output fluorescent lamps in signs. In every case our company's answer moves the customer to LED. The question is how, and when you gather info instead.",
+   "seconds": 16
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a corn-cob lamp beside a removed metal halide ballast.",
+   "on_screen": "HID ballast failed, up to 400 W: install the LED ballast-bypass \"corn cob\" lamp from your vehicle",
+   "says": "Our rule: when an HID ballast fails in a fixture up to 400 watts, metal halide or high-pressure sodium, you install an LED ballast-bypass corn-cob lamp from your vehicle. You don't replace the ballast and the lamp. Metal halide ballasts are being phased out. The LED lamp uses less energy, lasts longer and takes the ballast out as a future failure.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon on the scissor lift at the locked-out fixture: verifies absence of voltage, discharges the capacitor, disconnects ballast, capacitor and ignitor, wires the socket per the instructions.",
+   "on_screen": "Lock out + verify | Capacitor can hold a charge: discharge as trained | Wire per instructions",
+   "says": "Ballast bypass means line voltage goes straight to the socket. So I lock out and verify dead live-dead-live. The capacitor can hold a charge, so I discharge it the way I was trained before I handle it. Then I take out the ballast, capacitor and ignitor and wire the socket exactly the way the lamp instructions say.",
+   "seconds": 23
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon checks the lamp fits the fixture and optic, sets CCT, and applies the line-voltage warning label inside the fixture. Close-up of the label.",
+   "on_screen": "Check fit and weight | Set CCT | LABEL: socket carries line voltage",
+   "says": "I check the lamp fits: body size, weight and length for this fixture, and that it's rated for an enclosed fixture and this burning position. I set the color temperature and record it. Then the labels. The next person must not screw an HID lamp into a line-voltage socket. The old ballast goes to recycling, counted and kept apart from any suspect PCB ballasts, and the old lamp is recycled too.",
+   "seconds": 28
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny to camera beside a large 1000 W sports-light fixture on a stand.",
+   "on_screen": "Over 400 W: gather fixture and ballast info, including MEASURED line voltage. The office decides.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Over 400 watts, like 750 and 1000 watt sports lights, it's a different job. The lamps are big and heavy, the fixtures are high and the circuits are often 480 volts. Gather info on the fixture and the ballast, and the office decides. That info must include line voltage measured with a meter by a qualified person. Never take it from the ballast label, the panel schedule or someone's word. And check the notes first: some customers don't allow bypass lamps.",
+   "seconds": 32
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Strip-mall store, ceiling of T8 fluorescent troffers. Danny walks the aisle.",
+   "on_screen": "Aging fluorescent: Type B LED tubes, for the most part",
+   "says": "Aging fluorescent is replaced with Type B LED tubes, for the most part. Group relamping isn't one of our options. How you handle a site depends on what's there. If the notes clearly say which product to use, use it. If the site already has a mix of LED and fluorescent, in most cases go ahead and replace the old technology with new.",
+   "seconds": 25
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon opens the service-order software on a tablet, finds no product note, speaks with a store manager (back to camera), then types the note.",
+   "on_screen": "No clear note? Ask the site manager and put a note in the software.\nExample note: \"Use Type B 4 ft LED tubes, 4000 K, single-ended, in all T8 fixtures. Per store manager, [date].\"",
+   "says": "There's no note here saying which product to use. So I ask the site manager, and I put a note in the software for future service: what product, who said so, and when. The next tech opens this order and knows the answer without asking again.",
+   "seconds": 18
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny to camera in the same store.",
+   "on_screen": "All old technology + no notes: ALWAYS ask if a sales rep may quote an upgrade (Lesson 4)",
+   "says": "If the whole site is old technology and there are no notes, you ask which product to use today, and you always ask if a sales rep may give them a quote for an upgrade. Lesson 4 shows you how. When you do the conversion, single-ended tubes need non-shunted sockets at the powered end. Test, never guess, and label the fixture. An emergency ballast, a dimming system or anything you weren't taught? Stop and ask your supervisor.",
+   "seconds": 31
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Pylon sign with a lift set up beside it, cones out; sign technician replacing HO lamps with Type B tubes.",
+   "on_screen": "HO fluorescent in signs: ALWAYS Type B LED tubes or an LED retrofit bar. Never new HO lamps.",
+   "says": "Signs have one rule with no exceptions. High-output fluorescent lamps in signs are always replaced with Type B LED tubes or an LED retrofit bar. We never put new HO lamps back in a sign. Sign cabinets are hard to reach, HO lamps fail in heat and cold, and LED saves the customer return trips.",
+   "seconds": 22
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny at the base of the lift, medium shot.",
+   "on_screen": "Sign work: approach distances | traffic control | lock out the sign | scope varies by state and city",
+   "says": "Sign work often means a lift near power lines and traffic. Keep your minimum approach distances, set up traffic control if you park in the street, and lock out the sign circuit before you open the cabinet. Some places need a sign license or a permit, so confirm with your supervisor. Now read the lesson and take the quiz.",
+   "seconds": 24
+  }
+ ]
+}

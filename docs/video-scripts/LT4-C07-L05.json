@@ -1,0 +1,99 @@
+{
+ "vid": "LT4-C07-L05",
+ "title": "Induction Lighting",
+ "course": "LT4-C07",
+ "presenter": "Dillon Jackson",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Location: a parking garage with a scissor lift, barricades and cones around the work area in the drive aisle. Dillon Jackson presents and performs. Fixtures are locked out and verified before opening; film the lockout. The dim pink fixture in scene 6 is filmed from the floor at a separate, intact fixture in normal operation; nobody touches the lamp cable while energized. Props: an external-coil induction lamp with ferrite rings, generator box with readable label (brand blurred), lamp box for recycling. Scene 8 meter reading is shown as a brief insert at a panel with Dillon in PPE. No customer logos.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Dillon Jackson",
+   "background": "Parking garage drive aisle at night, Dillon beside a barricaded scissor lift. Medium shot.",
+   "on_screen": "Induction Lighting",
+   "says": "Induction lighting was popular where changing lamps is hard: parking garages, high-bays, tunnels, area lights, canopies and some signs. A lot of these systems are still running, and as they reach the end of their life, you'll be called to fix them. Let's look at one.",
+   "seconds": 18
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Animated diagram: generator, cable, ferrite rings on a glass tube; arrows for high frequency, magnetic field, UV, visible light.",
+   "on_screen": "No electrodes: generator > coil on ferrite > mercury vapor > UV > phosphor > light",
+   "says": "An induction lamp is a gas-discharge lamp like fluorescent, but with no electrodes inside the glass. A generator turns line power into high-frequency power. That drives a coil on ferrite cores, usually rings clamped around the tube. The magnetic field excites mercury vapor, which makes ultraviolet light, and the phosphor turns that into visible light.",
+   "seconds": 22
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up of a lamp box showing a long rated life.",
+   "on_screen": "Rated for long life, but generators and lamps still fail",
+   "says": "With nothing inside to wear out, these lamps were rated for very long lives, often tens of thousands of hours on the product sheets. In practice, generators and lamps do fail, and the output fades with age.",
+   "seconds": 15
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon points up at six dark fixtures over the drive aisle; graphic lists the hazards.",
+   "on_screen": "Hazards: traffic | photocell may re-energize | high-frequency cable | mercury | heavy glass",
+   "says": "Here's the call: six high-bays out over a drive aisle. Before I go up, the hazards. Traffic under the lift. A photocell or time clock that could turn this circuit on, so dark doesn't mean dead. The high-frequency cable. Mercury in the lamps. And heavy glass overhead. Controls in order: can the aisle be closed, then barricades and a spotter, lockout and verification, then PPE.",
+   "seconds": 26
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the panel applying lock and tag, then verifying absence of voltage at the fixture with his meter after lockout.",
+   "on_screen": "Lock out and verify before opening the fixture",
+   "says": "So I lock out and verify before I open anything. Never touch or disconnect the cable between the generator and the lamp with the fixture energized, and never run a generator with the lamp disconnected unless the manufacturer says it's safe.",
+   "seconds": 16
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "On the lift, fixture open. Close-ups of the tube with two ferrite rings, the generator label, and the short cable. Cut to a second, energized fixture seen from the floor glowing dim and pinkish.",
+   "on_screen": "Dark: generator, power, cable | Dim or pink: aging lamp or generator",
+   "says": "Here's the tube with its two ferrite rings, the generator and the cable between them. Common symptoms: dark usually means a failed generator, no power or a damaged cable. Dim, uneven or pinkish, like that one, means a lamp near the end or a failing generator. You'll also see cold-weather starting trouble, cycling and even radio interference.",
+   "seconds": 23
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon photographing each label with his phone on the lift.",
+   "on_screen": "Lamp and generator are a matched set. Often discontinued.",
+   "says": "The lamp and generator are usually a matched set from one maker. Mixing brands, or a new lamp on an old generator, can shorten life or fail outright. Many products are discontinued and parts can be costly. So you won't usually pin it on the lamp or the generator in the field.",
+   "seconds": 21
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Insert: Dillon in PPE measuring line voltage at the panel with a CAT-rated meter.",
+   "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified. PPE and a CAT-rated meter verified live-dead-live.",
+   "says": "If the office asks for line voltage, that's a meter reading on an energized circuit. Only do it after your supervisor has deemed you qualified, in the required PPE, with a CAT-rated meter verified live-dead-live.",
+   "seconds": 14
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Back at the truck, Dillon enters the info on a tablet; checklist on screen.",
+   "on_screen": "Photos of every label | wattage and shape | generator model and voltage | height | count out | critical area?",
+   "says": "Induction isn't on our repair-or-replace list, so the rule is: gather full information and let the office decide. Photos of the fixture, lamp, generator and every label. Lamp wattage and shape, generator model and input voltage, mounting height, how many are out, and whether the area is critical. The usual replacement is long-life LED.",
+   "seconds": 22
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the truck, tablet in hand, with a helper carrying a large boxed lamp in the background.",
+   "on_screen": "Office options: matched set | listed LED retrofit kit | new LED fixture",
+   "says": "The office may choose a matched lamp and generator set, a listed LED retrofit kit, or a new LED fixture. Think ahead and ask what to bring in case it's replacement fixtures. Big induction lamps and generators are heavy for their size, so plan the lift and use a helper. And if the whole site is old technology with no notes in the software, ask the site manager whether a sales rep may quote an upgrade. Leave a clear note of the answer, and your supervisor flags it for sales.",
+   "seconds": 36
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon boxing a failed induction lamp and labeling it.",
+   "on_screen": "All lamps are recycled. Never crush them.",
+   "says": "Failed lamps contain mercury, so box and label them like fluorescent lamps for recycling, and never crush them. If a critical fixture can't be fixed today, ask the site manager about taking parts from a less critical spot, and never leave without a plan. Now read the lesson and take the quiz.",
+   "seconds": 21
+  }
+ ]
+}

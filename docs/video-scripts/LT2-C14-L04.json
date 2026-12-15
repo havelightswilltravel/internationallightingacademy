@@ -1,0 +1,67 @@
+{
+ "vid": "LT2-C14-L04",
+ "title": "Asking About an Upgrade, and Recording a Decline",
+ "course": "LT2-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 150,
+ "production_notes": "Small grocery store where every fixture is fluorescent. Dillon Jackson plays the technician; a store manager appears from behind or face blurred and is not named on screen. Software screens use a generic, unbranded layout; the note text on screen uses placeholders for the manager's name and date. Final shot: Danny Smith at an office desk reading the note and flagging the work order for sales. No prices, savings figures or incentive amounts shown or said. Lesson file: curriculum/levels/LT2/courses/LT2-C14/lessons/04-asking-about-an-upgrade-and-recording-a-decline.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Grocery store aisle under fluorescent fixtures. Medium shot.",
+   "on_screen": "All old technology + no notes = always ask",
+   "says": "Our rule: if a site is all old technology, fluorescent or HID, and the service-order software has no notes about it, always ask the site manager if a sales rep may give them a quote for an upgrade. You're not selling. You're asking permission for someone else to follow up.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny.",
+   "on_screen": "No prices. No savings. No product names. \"The sales rep can give you real numbers.\"",
+   "says": "Why every time? Old technology keeps failing and parts are disappearing. Utility incentives can lower the cost of an upgrade a lot, and many managers don't know that. But you never quote a price, promise savings or name a product. That's the sales rep's job.",
+   "seconds": 18
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon finishes a repair, then approaches the store manager at a quiet moment.",
+   "on_screen": "Pick a good moment. Keep it short. Then listen.",
+   "says": "Everything here is still fluorescent, and those parts keep getting harder to find. Would it be OK if one of our sales reps gave you a quote for an LED upgrade? Utility incentives can cover a good part of the cost.",
+   "seconds": 16
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Graphic of the three answers over footage of the manager politely declining.",
+   "on_screen": "Yes: note it with name, date, best contact\nNot now: record the decline\nCan't decide: get the decider's name if shared",
+   "says": "Then listen, and thank them whatever they say. If it's yes, write a clear note that they want a quote, with their name, the date and how to reach them. If they can't decide, get the name of the person who does, if they'll share it. If it's no, record the decline.",
+   "seconds": 21
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Back at the van, Dillon types into the service-order software; the finished note fills the screen.",
+   "on_screen": "Decline note: date | directions for future service | manager's name | sales follow-up in 3-6 months",
+   "says": "A decline note has the date, directions for future service, like replace failed tubes with Type B LED, 4000 K, and the name of the manager who declined. Then I add that sales should follow up in three to six months. I write the name exactly as they give it, and I ask how to spell it if I'm not sure. The manager is not a name.",
+   "seconds": 27
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Office desk: Danny reads the note on screen and flags the work order for sales.",
+   "on_screen": "You note it; your supervisor flags sales opportunities.\nQuotes Needed for an out-of-scope repair: you flag it yourself.",
+   "says": "Here's the part people get wrong. You don't flag the work order for sales. Note it; your supervisor flags sales opportunities. That's different from a repair that's beyond today's visit. For that, you flag Quotes Needed yourself, the way you learned in BuildOps.",
+   "seconds": 17
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny back in the store, to camera.",
+   "on_screen": "Read the notes first. A recent decline? Don't ask again; follow the directions.",
+   "says": "Keep it professional. Ask once. Don't push, and never criticize their lighting or the last company. If they ask for extra upgrade work today, write it down and pass it to your supervisor. And read the notes before you arrive. If a decline was recorded a few months ago, don't ask again. Follow the directions. Now read the lesson and take the quiz.",
+   "seconds": 25
+  }
+ ]
+}

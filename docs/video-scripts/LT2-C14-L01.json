@@ -1,0 +1,75 @@
+{
+ "vid": "LT2-C14-L01",
+ "title": "Why We Have a Decision Guide, and How to Use It",
+ "course": "LT2-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 160,
+ "production_notes": "Filmed at the back of an open service van in the shop yard. Danny Smith on camera; Dillon Jackson appears as the technician being shown the shelves. Props: boxed 2x4 and 2x2 lay-in fixtures, 6-inch can fixtures, a bin of exterior drivers, LED corn-cob lamps, Type B tubes, a phone showing a fixture label photo and a full-elevation photo, and the one-page decision flow table taped inside the van door (use the lesson's table text exactly). No customer logos, brand names or prices on any box or screen. Lesson file: curriculum/levels/LT2/courses/LT2-C14/lessons/01-why-we-have-a-decision-guide.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Shop yard, back of an open service van. Medium shot of Danny with Dillon Jackson beside him.",
+   "on_screen": "Repair or Replace: Our Decision Guide",
+   "says": "Every time you find a failed fixture, you face the same question. Do I repair it, replace it, or gather information and let the office decide? Years ago the answer was almost always repair it. That has changed. Drivers keep getting more expensive and harder to match. New LED fixtures keep getting cheaper and come with long warranties.",
+   "seconds": 23
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny gestures at the van shelves; slow pan across the stock.",
+   "on_screen": "Goal: finish on the first visit, and every tech gives the same answer",
+   "says": "So our company set rules for the most common cases. The goal is to finish the job on the first visit whenever we can, and to make sure every technician gives the customer the same answer. These are our company's rules. A company that licenses this program sets its own.",
+   "seconds": 20
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Close-ups as Danny names each answer; matching shelf items shown for the first three.",
+   "on_screen": "1 Repair\n2 Replace from the vehicle\n3 Convert to LED\n4 Gather info, the office decides",
+   "says": "There are four possible answers. Repair, like a matching exterior driver from your van. Replace from the vehicle, with the stocked fixture or lamp. Convert to LED, like Type B tubes. Or gather info, and the office decides. That fourth answer isn't a failure. It's how the office orders the right part, so the next visit finishes the job.",
+   "seconds": 24
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny holds up a phone showing a label photo, then a full-elevation photo.",
+   "on_screen": "Everything not on this truck starts with pictures like these",
+   "says": "Five rules apply to every decision. First, diagnose. A new fixture on a circuit with a bad photocell or a bad splice fails too. Second, read the service-order notes before you decide. If they already name a product for this site, follow them. Third, if you're not sure it matches, don't guess. Everything that's not on this truck starts with pictures like these.",
+   "seconds": 25
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny, direct to camera.",
+   "on_screen": "Critical fixture out? Never leave without a plan agreed with the site manager",
+   "says": "Fourth, critical fixtures come first. If you can't fix one, ask the site manager whether they want you to take parts, or a whole fixture, from a less critical spot, like a back room or a corner. Never leave the site with a critical fixture out unless you've discussed a plan with the site manager. Fifth, write it down. Every decision, approval and name goes on the work order.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny points to the decision flow table taped inside the van door.",
+   "on_screen": "The office decides = you send the info. No prices, no promises on site.",
+   "says": "This is the decision flow table. Lessons 2 through 5 teach each row. When a row says the office decides, you gather the information and send it in. You don't quote prices, promise a product or commit the customer to an upgrade on site.",
+   "seconds": 18
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon checks the day's work orders against the van shelves, ticking off lay-in fixtures, cans, drivers, corn-cob lamps and tubes.",
+   "on_screen": "Think ahead: is the stock on the van before you leave?",
+   "says": "The guide only works if the van is stocked. Before I leave the shop, I check the day's work orders against what's on here. A missing fixture turns a one-visit fix into a return trip.",
+   "seconds": 14
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny facing camera at the van door.",
+   "on_screen": "Same safety rules, whatever the answer. Scope varies by state and city.",
+   "says": "Whatever you decide, the safety rules don't change. Name the hazards, then choose controls starting with lockout and verifying absence of voltage, with PPE last. And scope varies by state and city, so confirm with your supervisor before you do this work in a new location. Now read the lesson and take the quiz.",
+   "seconds": 22
+  }
+ ]
+}

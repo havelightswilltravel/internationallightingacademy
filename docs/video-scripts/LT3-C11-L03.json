@@ -27,8 +27,8 @@
    "speaker": "Dillon Jackson",
    "background": "Close-up: warm cable bundle; PoE-rated jack.",
    "on_screen": "PoE port may be supplying power. Don't unplug without permission.",
-   "says": "Why it matters for us: one cable carries power, dimming and control. High-power bundles warm up, which is one reason Cat6A and smaller bundles get specified. Use plugs and jacks rated for PoE, because contacts can arc slightly when unplugged under load. System design and power budgets are in LT5-C08. At this level, terminate, test, and respect active PoE ports.",
-   "seconds": 24
+   "says": "Why it matters for us: one cable carries power, dimming and control. High-power bundles warm up, which is one reason Cat6A and smaller bundles get specified. Use plugs and jacks rated for PoE, because contacts can arc slightly when unplugged under load. System design and power budgets come later, in the Emerging Lighting Technology course. At this level, terminate, test, and respect active PoE ports.",
+   "seconds": 26
   },
   {
    "scene": 4,

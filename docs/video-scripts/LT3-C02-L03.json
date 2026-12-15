@@ -1,0 +1,107 @@
+{
+ "vid": "LT3-C02-L03",
+ "title": "Anchors, Toggles and Supporting Fixtures",
+ "course": "LT3-C02",
+ "presenter": "Dillon Jackson",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Dillon Jackson presents and demonstrates; a second technician (unnamed) helps with the wall pack. Locations: van tailgate with an anchor display board (no package brand names visible; use generic or relabeled packages with example load figures), a block wall at a training building's rear door, and a training drop ceiling. The wall pack circuit is genuinely locked and tagged; only the after-lockout absence-of-voltage check is shown. Drilling block uses a hammer drill with a dust shroud and vacuum; a printed JSA marked approved by the foreman is shown before drilling. Lift or properly set ladder with a second person, cones and a barricaded drop zone below, glasses and hard hats. Ceiling demo: lay-in fixture with listed grid clips and independent support wires to structure. Never show a fixture supported from pipe, duct or conduit except as a clearly labeled 'wrong' still image. Lesson file: curriculum/levels/LT3/courses/LT3-C02/lessons/03-anchors-toggles-and-supporting-fixtures.md.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Dillon Jackson",
+   "background": "Van tailgate with an anchor board laid out. Medium shot of Dillon.",
+   "on_screen": "Anchors, Toggles and Supporting Fixtures",
+   "says": "A wall pack that pulls out of a block wall, or a fixture that drops out of a ceiling, lands on whoever is underneath. So support is part of the safety plan, not an afterthought. The rule is simple. Match the anchor to the material and the load, and follow the fixture's installation instructions. When the instructions disagree with your plan, the instructions win.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon drills test holes into samples: wood, drywall, hollow block, solid concrete, steel with a magnet. Close-ups of dust and chips.",
+   "on_screen": "Know the material:\nWood chips: framing\nWhite dust: drywall or plaster\nGray dust + void: hollow block\nHard, gray, no void: solid concrete\nMagnet sticks: steel",
+   "says": "First, know what you're drilling into. Wood chips mean framing: use wood or lag screws into the member. White dust and a hollow sound means drywall or plaster. Gray dust and the bit breaks into a void means hollow block. Hard drilling, gray dust, no void is solid concrete. And if a magnet sticks, it's steel. Beam clamps or joist clips there. No drilling or welding structure without approval.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds up plastic expansion and self-drilling anchors, then spring and snap toggles.",
+   "on_screen": "Light items only: plastic and self-drilling anchors\nHollow walls and ceilings: toggles",
+   "says": "Now the anchors. Plastic expansion and self-drilling drywall anchors are for light items only, like labels and small brackets. Never for fixtures and never overhead. Spring toggles handle medium loads in hollow walls and ceilings, but if you take the item down, the wing falls into the wall. Snap or strap toggles take medium to heavier loads in drywall and hollow block.",
+   "seconds": 25
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holds up sleeve, wedge, concrete screw, drop-in anchor with threaded rod, and a beam clamp.",
+   "on_screen": "Sleeve: brick, block, concrete\nWedge: solid concrete only\nConcrete screw: removable, no reuse of the hole\nDrop-in + rod: overhead in concrete\nBeam clamp: steel, no drilling",
+   "says": "For masonry, a sleeve anchor works in brick, block and concrete, and it's our go-to for wall packs. A wedge anchor is for solid concrete only, never block or brick. Concrete screws are light to medium and removable, but don't reuse the hole. Drop-in anchors with threaded rod hang things overhead in concrete, and they need the correct setting tool. And a beam clamp hangs from steel without drilling, within its rating and flange size.",
+   "seconds": 30
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up on an anchor package's load table, then a fixture carton showing weight.",
+   "on_screen": "Use the allowable (working) load, not the ultimate load",
+   "says": "Read the load rating on the package or data sheet. Use the allowable, or working, load for your material, not the ultimate load where the anchor fails. If only the ultimate load is shown, a common practice is to use no more than a quarter of it. Ask your supervisor for our company's rule. Then check the fixture's weight, and allow for the whip pulling on it, wind outside, and vibration.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon drills a hole to depth with a depth stop, blows it out with a bulb, sets the anchor and tugs the bracket.",
+   "on_screen": "1. Right diameter and depth\n2. Clean the hole\n3. Edge distance and spacing\n4. Listed torque, no more\n5. Tug test",
+   "says": "Setting it right. Drill the diameter and depth the anchor calls for. A hole that's too big is the most common failure. Clean the hole with a blow-out bulb or vacuum, because dust cuts holding power. Keep the listed edge distance and spacing, or you'll crack the material. Tighten to the listed torque and no more. Then a tug test. It shouldn't move.",
+   "seconds": 25
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Rear door of a building. A 25 lb wall pack box on the ground, block wall above, cones being set. Dillon on camera.",
+   "on_screen": "Safety check: 25 lb wall pack, 14 ft up, block wall, store rear door. Name the hazards first.",
+   "says": "Here's a real one. A twenty-five pound wall pack, fourteen feet up on a block wall at a store's rear door. Before you touch it, name the hazards and controls in order. Falls: a lift, or a properly set ladder with a second person. People and vehicles below: cones and a barricaded drop zone. Shock: lock out and verify. A falling fixture: a helper or a fixture hook while you start the anchors. And glasses for overhead drilling.",
+   "seconds": 31
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "A printed JSA held up with an approval signature; then a hammer drill with a shroud and vacuum drilling block.",
+   "on_screen": "Our rule: any silica dust job needs a JSA approved by the foreman or safety supervisor before work starts",
+   "says": "And one more hazard. Drilling concrete, block or brick makes silica dust. Use a drill with dust extraction, a shroud and a vacuum, and keep your face out of the dust. Our company rule: any job involving silica dust needs a job safety analysis, a JSA, completed and approved by the foreman or safety supervisor before work starts. A dust mask is voluntary for ordinary nuisance dust. The JSA decides what silica work needs.",
+   "seconds": 30
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "The helper holds the wall pack while Dillon starts sleeve anchors into the solid web of the block; then sealing around the back box.",
+   "on_screen": "Solid material or framing. Every mounting hole. Seal the entries.",
+   "says": "On the wall, wall packs and floods go into solid material or framing, never a hollow cavity on plastic anchors. On block, aim for the solid web or grouted cells, or use anchors rated for hollow block. Use every mounting hole the fixture gives you. And seal around the back box and entries as the instructions say, so water doesn't run into the fixture.",
+   "seconds": 26
+  },
+  {
+   "scene": 10,
+   "speaker": "Dillon Jackson",
+   "background": "Training drop ceiling. Dillon fastens a lay-in fixture to the grid with listed clips, then shows independent support wires running to structure.",
+   "on_screen": "Lay-in fixtures: listed clips to the grid (NEC 410.36(B))\nIndependent support wires as the spec or local code requires\nOutlet boxes: up to 50 lb unless listed for more (NEC 314.27(A))",
+   "says": "In a suspended ceiling, lay-in fixtures fasten to the grid with bolts, screws, rivets, or listed clips made for that grid. Many specs, local codes and seismic areas also require independent support wires from the fixture to the structure above. Follow the spec and ask your lead if you're not sure. An outlet box can carry a fixture up to fifty pounds. Heavier needs a box listed for the weight, or support independent of the box.",
+   "seconds": 30
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Still image labeled WRONG: a fixture hung from sprinkler pipe. Then a pendant on chain with a closed rated quick link.",
+   "on_screen": "Never hang from sprinkler pipe, duct, conduit or ceiling-only wires",
+   "says": "Never hang a fixture from sprinkler pipe, ductwork, conduit, or grid wires meant only for the ceiling, or from another trade's supports. Wiring above the ceiling can't ride on the grid wires either, unless they're identified for it. For pendants and chain fixtures, hang from structure with hardware rated for the weight, and close the S-hooks or use rated quick links so the chain can't jump off.",
+   "seconds": 27
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon on camera at the finished wall pack, close-up.",
+   "on_screen": "Not sure it will hold? Don't leave it. Call your lead.",
+   "says": "If you're not sure a fixture or bracket is secure, don't leave it. Stop, call your lead, and talk through the right support. Coming back tomorrow with the right anchor costs a lot less than a fixture on the floor, or on a person. Now read the lesson and take the quiz.",
+   "seconds": 21
+  }
+ ]
+}
