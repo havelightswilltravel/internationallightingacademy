@@ -1,0 +1,83 @@
+{
+ "vid": "LT1-C12-L03",
+ "title": "Knowing Your Vehicle and Trailer Weights",
+ "course": "LT1-C12",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 240,
+ "production_notes": "Filmed in the yard and at a whiteboard. Danny Smith presents; Dillon Jackson points out labels on a pickup, a hitch, a trailer VIN plate and a scissor lift serial plate. Every number on the whiteboard is labeled \"Example figures only\". Closing shot at a public scale with the rig crossing it (scale signage blurred, no business names). Remove customer logos and vendor names.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Yard, pickup hitched to a scissor-lift trailer. Danny at the tailgate.",
+   "on_screen": "Knowing Your Vehicle and Trailer Weights",
+   "says": "Weight decides how fast you stop, how the truck steers, whether the hitch holds, and whether you're legal on the road. An overloaded rig can lose its brakes on a hill, blow a tire or push the truck around in a turn. A heavy trailer can also push you over a DOT weight threshold, and our company follows the federal standards everywhere.",
+   "seconds": 25
+  },
+  {
+   "scene": 2,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon opens the driver's door and points to the door-jamb label; close-ups of GVWR, front and rear GAWR, and tire pressures.",
+   "on_screen": "GVWR = most the truck may weigh fully loaded\nGAWR = most each axle may carry",
+   "says": "Start at the door jamb. This label gives the GVWR, the gross vehicle weight rating. That's the most the truck can weigh fully loaded, with people, tools, stock and the trailer's tongue weight pushing down on the hitch. Below it is the GAWR, the most each axle can carry, front and rear. Payload is the GVWR minus the empty weight.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Graphic over the owner's manual page and a registration card. Danny voice-over.",
+   "on_screen": "Towing capacity | GCWR (truck + loaded trailer) | Registered weight",
+   "says": "The owner's manual gives two more. Towing capacity is the heaviest trailer the truck is rated to pull. The GCWR, the gross combination weight rating, is the most the truck and the loaded trailer can weigh together. And your registration shows the weight the truck is registered for. All of those have to stay above what you actually weigh.",
+   "seconds": 24
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Close-ups: the receiver label, the stamping on a ball, the ball mount rating, the coupler stamping, the safety chain tag, and the trailer VIN plate.",
+   "on_screen": "The lowest rating in the chain wins",
+   "says": "Now the hitch. The receiver has a rating. So does the ball mount, the ball, the coupler and the safety chains. The trailer's own VIN plate gives its GVWR. Here's the rule. The lowest rating in the chain wins. If the ball is rated for less than the trailer weighs, the ball is your limit, no matter what the truck can pull.",
+   "seconds": 25
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny at a whiteboard with a trailer sketch, axle marked. Board labeled \"Example figures only\".",
+   "on_screen": "Tongue weight: about 10-15% of loaded trailer weight\nExample figures only",
+   "says": "Tongue weight is the downward push of the trailer on the hitch. For a bumper-pull trailer, aim for about ten to fifteen percent of the loaded trailer weight. Example figures only: a loaded utility trailer at four thousand pounds should put about four hundred to six hundred pounds on the hitch. And the truck's GVWR has to cover that tongue weight too.",
+   "seconds": 25
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Animation: a trailer with the load too far back begins to sway; then one loaded too far forward pushes the truck's rear down and lifts the front.",
+   "on_screen": "Too little = sway | Too much = poor steering and braking\nHeavy items over or slightly ahead of the axles, centered",
+   "says": "Too little tongue weight, with the load too far back, makes the trailer sway, and that sway can become violent and uncontrollable. Too much overloads the truck's rear axle and lifts the front wheels, so you lose steering and braking. Load the heaviest items over or slightly ahead of the trailer axles, centered side to side.",
+   "seconds": 22
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard adding up a column: truck, crew, tools, stock, tongue weight; then truck plus loaded trailer. Board labeled \"Example figures only\".",
+   "on_screen": "Add it up: truck + crew + tools + stock + tongue weight under GVWR\nTruck + loaded trailer under GCWR and registered weight\nExample figures only",
+   "says": "So let's add it up, with example figures only. Start with the truck. Add the crew, the tools, the stock and that tongue weight. That total has to stay under the truck's GVWR, and each axle under its GAWR. Then add the whole loaded trailer to the truck. That total stays under the GCWR and under the registered weight. If any one number comes out over, the rig doesn't go until you fix the load or change the truck.",
+   "seconds": 32
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at a scissor lift on its trailer, pointing to the serial plate weight, then the trailer VIN plate.",
+   "on_screen": "Lift weight is on its serial plate",
+   "says": "Lifts are heavy for their size. The weight is on the lift's serial plate, and it's usually more than it looks. Before you tow one, know the lift's weight, the trailer's weight and GVWR, and the truck's towing capacity. Never assume a truck can pull a trailer just because the hitch fits. A smaller pickup might hook right up to a lift trailer and still be over its towing capacity before it leaves the yard. The hitch fitting tells you nothing about the weight.",
+   "seconds": 34
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Truck and trailer crossing a public scale, then Danny in the yard, close-up.",
+   "on_screen": "Not sure? Weigh it. Ask your supervisor.\nNow read the lesson and take the quiz.",
+   "says": "Not sure? Weigh it. Public scales, often at truck stops, give the total and sometimes the weight per axle. Your supervisor will tell you where to weigh, and you ask them before towing anything unusually heavy. Now read the lesson and take the quiz.",
+   "seconds": 18
+  }
+ ]
+}

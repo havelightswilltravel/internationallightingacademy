@@ -1,0 +1,99 @@
+{
+ "vid": "LT1-C12-L04",
+ "title": "Trailer Types and Trailer Brakes",
+ "course": "LT1-C12",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 280,
+ "production_notes": "Filmed in the yard along a row of the trailers we tow: a small utility trailer with no brakes, a flatbed, an enclosed trailer, a scissor-lift trailer with ramps, a boom-lift trailer and a pole trailer loaded with a light pole. No semi-style trailers in frame. Danny Smith presents as the supervisor walking the trainee through; Dillon Jackson demonstrates the breakaway test and the brake controller. The breakaway pin is put back immediately on camera. The gain test is filmed in an empty, level, dry lot at low speed. Remove customer logos and vendor names from trailers and controllers.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Yard, wide shot of the row of trailers. Danny walks along it toward camera.",
+   "on_screen": "Trailer Types and Trailer Brakes",
+   "says": "Our technicians tow all kinds of trailers. Utility, flatbed, enclosed, scissor-lift and boom-lift trailers, and pole trailers. What we don't tow is semi-style, tractor-trailer combinations. Let's walk the row. At each one, ask two questions: what's it carrying, and does it have brakes?",
+   "seconds": 17
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny at a small utility trailer, then a flatbed, then an enclosed trailer. Quick cuts.",
+   "on_screen": "Utility | Flatbed | Enclosed",
+   "says": "A utility trailer carries small loads, recycling and materials. It's often light enough to have no brakes, and it's easy to overload. A flatbed carries fixtures, poles, pallets and equipment, and nothing protects that load from wind, so it's secured on all sides. An enclosed trailer hides the load. The weight is easy to misjudge, and it's tall, so it catches wind.",
+   "seconds": 25
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny at a scissor-lift trailer with ramps, a boom-lift trailer with the boom stowed, and a pole trailer with a red flag on the pole's overhang.",
+   "on_screen": "Scissor-lift | Boom-lift (boom stowed) | Pole trailer (flag the overhang)",
+   "says": "A scissor-lift trailer carries a heavy, compact load, with ramps and tie-down points on the lift. A boom-lift trailer is very heavy, and the boom must be stowed and secured for travel. A pole trailer has a long overhang, so you flag or light the end and take extra care in turns. Some larger trailers use a gooseneck or pintle hitch. Your supervisor trains you on each hitch type before you use it.",
+   "seconds": 29
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny at the utility trailer, then at the flatbed. Close-up on Danny.",
+   "on_screen": "Brake rules depend on trailer weight and vary by state.\nCheck your state's rule. Ask your supervisor.",
+   "says": "Small, light trailers often have no brakes of their own. The truck does all the stopping. Heavier trailers have electric brakes, or on some, surge brakes. Whether a trailer must have brakes, and on which axles, depends on its weight, and the rule changes from state to state. Check your state's rule and ask your supervisor. Never assume a trailer is light enough without knowing its loaded weight.",
+   "seconds": 27
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the scissor-lift trailer tongue: close-ups of a 7-way plug beside a 4-way flat plug, the breakaway box, cable and battery, and the brake backing plate and wires behind a wheel.",
+   "on_screen": "Signs of electric brakes:\n7-way plug | Breakaway box, cable and battery | Wiring behind the wheels",
+   "says": "How do you tell if a trailer has electric brakes? Three signs. A seven-way plug instead of a four-way flat plug. A breakaway switch box on the tongue with a cable and a breakaway battery. And brake backing plates and wiring behind the wheels.",
+   "seconds": 18
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Truck cab. Close-up of the brake controller, its gain dial or plus and minus buttons, and the manual lever.",
+   "on_screen": "No brake controller, no braked trailer",
+   "says": "A braked trailer needs a brake controller in the truck. It powers the trailer brakes when you press the pedal, and this manual lever applies the trailer brakes alone. No brake controller, no braked trailer. The gain sets how hard the trailer brakes apply, and you set it every time you hook up, because it depends on how heavy the trailer and load are.",
+   "seconds": 26
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Empty, level, dry lot. Dillon drives slowly, squeezes the manual lever; inset of the controller display. Caption: about 20 to 25 mph.",
+   "on_screen": "Gain: firm, just short of lockup. Follow the controller manual and our guide.",
+   "says": "Follow the controller's manual and our company's setup guide. The general method: on a level, dry, empty lot at about twenty to twenty-five miles an hour, squeeze the manual lever all the way. Raise the gain until the trailer brakes are firm but just short of locking up. Then check with the pedal. The trailer should feel like it's helping you stop, not pushing you or jerking you.",
+   "seconds": 27
+  },
+  {
+   "scene": 8,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the hitch shows the breakaway cable clipped to the truck's frame loop, separate from the chains; then pulls the pin, tries to roll the trailer slowly, and puts the pin back at once.",
+   "on_screen": "Breakaway cable: attached to the truck separately\nTest, then put the pin back immediately",
+   "says": "If the trailer comes off the hitch, the breakaway switch applies the trailer brakes on its own, using the breakaway battery. The cable clips to the truck separately, not to the chains, the ball or the ball mount. Enough slack for turns, not dragging. To test the battery, I pull the pin and try to move the trailer slowly. The brakes hold. Now the pin goes right back in. A pin left out keeps the brakes on and drains the battery.",
+   "seconds": 32
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Close-up of safety chains crossed under the tongue and hooked with latching hooks, then a helper calls out each light.",
+   "on_screen": "Chains crossed under the tongue | Latching hooks | Check every light, every hookup",
+   "says": "Safety chains cross under the tongue to make a cradle that catches it if the coupler fails. They're rated for the trailer, hooked to the truck with closed or latching hooks, with slack to turn but not dragging. Then lights. Tail, brake, turns and markers, plus any extra lights and flags a long or wide load needs. Check them every hookup.",
+   "seconds": 24
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Empty lot. Animation of a trailer starting to sway behind a truck; inset of a hand easing the manual lever.",
+   "on_screen": "Sway: off the gas, wheel straight, trailer brakes gently with the manual lever. Don't slam the truck brakes.",
+   "says": "That manual lever has one more job. If a braked trailer starts to sway, take your foot off the gas, hold the wheel straight, and apply the trailer brakes gently with the lever. That pulls the trailer back in line behind you. Don't slam on the truck brakes. Lesson six covers sway in more detail.",
+   "seconds": 22
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny on the driver's side of the truck, close-up.",
+   "on_screen": "Now read the lesson and take the quiz.",
+   "says": "So, know what you're towing and whether it has brakes. Braked trailer, set the controller gain every hookup. Breakaway separate, battery charged, chains crossed. And if anything on that list is missing, the trailer doesn't move. Now read the lesson and take the quiz.",
+   "seconds": 18
+  }
+ ]
+}

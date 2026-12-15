@@ -1,0 +1,83 @@
+{
+ "vid": "LT1-C12-L02",
+ "title": "The Daily Boom Inspection on Lift Trucks",
+ "course": "LT1-C12",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 200,
+ "production_notes": "Filmed in the yard with a bucket truck on level ground, boom stowed, parking brake set, wheels chocked and cones out. Danny Smith presents; Dillon Jackson does the inspection on camera. No function test is filmed. Hydraulic tank shown with the sight glass only; nobody opens the fill cap. Staged defect: a frayed control cover. Generic annual inspection sticker with no vendor name. Remove customer and vendor logos.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Yard, bucket truck parked on level ground, cones out, boom stowed. Danny beside the truck.",
+   "on_screen": "The Daily Boom Inspection on Lift Trucks",
+   "says": "A lift truck is two machines. The truck gets your DVIR. The aerial device on its back gets its own daily inspection before anyone uses it. An outside certified repair facility does our boom maintenance and the annual safety inspection. Your daily check is what catches problems between those visits.",
+   "seconds": 20
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny.",
+   "on_screen": "Inspect at LT1. Operate only after training, model familiarization and authorization.",
+   "says": "At this level you'll often inspect the truck in the morning, ride as crew and drive it. You operate the lift only after you're trained, familiarized on that model and authorized. The function test, running the boom through each motion, is done only by someone trained and authorized on that lift.",
+   "seconds": 20
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon sets the parking brake and places wheel chocks; wide shot of the stowed boom.",
+   "on_screen": "Boom stowed | Level ground | Parking brake set | Chocked",
+   "says": "Start with the boom stowed, the truck on level ground and the parking brake set. On trucks over fifteen thousand pounds, chock the wheels too. Then I go area by area.",
+   "seconds": 12
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Close-ups: battery terminals and hold-down; Dillon kneeling to look under the truck; wiping a clean rag under a hose fitting; looking at the hydraulic sight glass without touching the cap.",
+   "on_screen": "Hydraulic fluid: check it, do not fill it",
+   "says": "Battery: terminals clean and tight, hold-down in place, no cracks or leaks. Then leaks and hoses. I look under the truck and along the boom for drips, wet fittings or puddles. Hoses not cracked, rubbed, bulging or kinked. Here's the hydraulic sight glass. It's in range. I check it. I don't fill it. Low fluid gets reported to my supervisor and the shop.",
+   "seconds": 25
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon presses and releases the ground control emergency stop, then climbs the steps to the deck and inspects the basket door latch and the lanyard anchor.",
+   "on_screen": "Ground and platform controls | E-stop | Basket door latched | Anchor point",
+   "says": "Wiring isn't cut, crushed or loose. Ground controls: labels readable, the emergency stop works, controls spring back to neutral. Same at the platform controls, with the covers in place. The basket has no cracks, the door latches closed, the liner's in, and the anchor point for my lanyard is intact. Steps and grab handles are tight, with no oil or ice.",
+   "seconds": 24
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Close-ups: outrigger pads and pins with keepers, then the annual inspection sticker, capacity placard and manual in its holder.",
+   "on_screen": "Outriggers and pins | Current annual sticker | Placards | Manual",
+   "says": "Outrigger pads present, pins and keepers in place. Then the stickers. A current annual inspection sticker, the capacity and warning placards readable, and the manual in its holder.",
+   "seconds": 11
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon kneels by a hose fitting with a rag showing a drip of fluid (staged with a non-hazardous prop fluid), then points back to the sight glass.",
+   "on_screen": "Low hydraulic fluid usually means a leak",
+   "says": "Here's why I never top it off. Low hydraulic fluid usually means there's a leak somewhere. If I fill it, I hide the problem, and the lift could fail or drift with someone in the basket. So when the level's low or I find a wet fitting, I wipe it, take a photo, and report it. The shop finds the leak and fills it. My job is to find it and say so.",
+   "seconds": 29
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Dillon finds the frayed control cover, photographs it, hangs a red tag on the controls and calls on his phone. Danny voice-over.",
+   "on_screen": "Affects safe operation? Red tag it. Tell your supervisor.",
+   "says": "Now he's found a frayed control cover. Anything that affects safe operation, like a leak, a sticking control, an emergency stop that doesn't work, or an expired annual sticker, means the lift is red tagged and not used. Tell your supervisor right away and record it in the fleet app with your DVIR. And never fix hydraulics, controls or the boom yourself. That goes to the shop or the equipment vendor.",
+   "seconds": 28
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny by the truck, medium close-up.",
+   "on_screen": "Inspect early. Report early.\nNow read the lesson and take the quiz.",
+   "says": "Think ahead. Say today's job is a parking-lot pole relamp with this bucket truck. If you find a hydraulic leak at six thirty, the job changes. Your supervisor still has time to find another truck, a rental or a new date before the crew drives out, and to let the site manager know. Find it at noon on site, and those options are gone. Inspect early and report early. Now read the lesson and take the quiz.",
+   "seconds": 31
+  }
+ ]
+}
