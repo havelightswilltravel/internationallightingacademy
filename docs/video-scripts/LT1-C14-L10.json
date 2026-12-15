@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L10",
+ "title": "Building Voltage Systems: 120/240, 120/208 and 277/480 V",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Location: a commercial electrical room with a 120/208 V panel and a 277/480 V panel, all panel covers closed and latched for the whole shoot; a qualified electrician (unnamed, face or name not featured) stands with Danny. Animation: one sine wave, then three overlapping waves labeled A, B, C one-third of a cycle apart. Props: fixture, ballast and driver labels marked 120 V, 277 V and 120-277 V UNV; a handwritten panel schedule prop. Scene 11 meter reading: Dillon Jackson, deemed qualified by his supervisor, in the PPE required by the company electrical safety program, CAT-rated meter verified live-dead-live, at a fixture or receptacle-level test point, not inside a panel; no dead front is removed. Remove or blur all nameplate brand names and any customer logos. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/10-building-voltage-systems.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Commercial electrical room, two panelboards with covers closed. Danny in front of them, medium shot; a qualified electrician stands beside him.",
+   "on_screen": "Building Voltage Systems: 120/240, 120/208 and 277/480 V",
+   "says": "Welcome to the electrical room. The panels stay closed today. We are here to read them, not open them. The utility feeds a building through a transformer, on a pole, on a pad outside, or in a vault. How that transformer is wired decides which voltages you will find inside. From the service, power goes to panelboards, and from each panel, branch circuits run out to the fixtures. At this level your job is simple: recognize the common systems, know which voltages are present, and match fixtures and parts to the circuit.",
+   "seconds": 37
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Animation: one sine wave labeled single-phase, then three overlapping sine waves labeled A, B and C. Danny voice-over.",
+   "on_screen": "Single-phase: one wave\nThree-phase: three waves, one-third of a cycle apart (A, B, C)",
+   "says": "First, single-phase and three-phase. Single-phase power has one AC sine wave. Homes and small shops usually have it. Three-phase power has three sine waves on three separate hot conductors, each peaking at a different moment, one-third of a cycle apart. Think of three people pedaling one bicycle, each pushing at a different point in the turn. The power is smoother and steadier. That is why commercial and industrial buildings use three-phase. The three hots are called phases, usually labeled A, B and C, sometimes L1, L2 and L3.",
+   "seconds": 35
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Animation: a troffer connected from phase A to neutral, then several circuits spread across A, B and C on a panel graphic.",
+   "on_screen": "A lighting fixture = one phase + the neutral",
+   "says": "A lighting fixture is a single-phase load. In a three-phase building, each 120 volt or 277 volt fixture connects between one phase and the neutral. The circuits are spread across phases A, B and C, so the load is shared evenly. On the panel, the breakers step down the bus A, B, C, A, B, C. So two breakers side by side are on different phases. Keep that in mind when you read a panel schedule, or when a supervisor talks about which phase a circuit is on. It also explains why two circuits in one junction box can be on different phases, a point that matters in the next lesson.",
+   "seconds": 44
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Graphic table over footage of a small shop service, then an office panel nameplate, then a warehouse panel nameplate.",
+   "on_screen": "120/240 V single-phase: 120 V hot-neutral, 240 V hot-hot\n120/208 V three-phase wye: 120 V phase-neutral, 208 V phase-phase\n277/480 V three-phase wye: 277 V phase-neutral, 480 V phase-phase",
+   "says": "There are three systems you will see most. 120/240 volt single-phase is in homes, small shops and small buildings. You get 120 volts hot to neutral and 240 volts hot to hot. 120/208 volt three-phase wye is in offices, schools, retail and apartments: 120 volts phase to neutral and 208 phase to phase. And 277/480 volt three-phase wye is in larger commercial and industrial buildings, warehouses, big-box stores and parking lots: 277 volts phase to neutral and 480 phase to phase. Wye means the transformer coils connect like the letter Y, with the neutral at the center.",
+   "seconds": 39
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny at a whiteboard writing: 240 = 2 x 120; 208 = 120 x 1.732; 480 = 277 x 1.732.",
+   "on_screen": "240 V = 2 x 120 V (single-phase)\n208 V = 120 V x 1.732\n480 V = 277 V x 1.732\n1.732 = square root of 3",
+   "says": "Here is how the numbers relate. On single-phase, 240 is two times 120, because the two hots sit on opposite halves of the transformer winding. On three-phase, it is not two times. 120 times 1.732 is about 208. 277 times 1.732 is about 480. That 1.732 is the square root of 3. It comes from the waves being one-third of a cycle apart. Two phases never peak at the same moment, so the voltage between them is 1.732 times the phase-to-neutral voltage, not double.",
+   "seconds": 34
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a fixture whip with two hot conductors and a ground, no neutral, next to a two-pole breaker on a training board (de-energized).",
+   "on_screen": "Hot to hot: two hots, no neutral, two-pole breaker. Lock out both.",
+   "says": "Now, what does that mean at a fixture? Connected from one phase to the neutral, you get 120 on a 120/208 system, or 277 on a 277/480 system. Connected hot to hot, with no neutral, you get 208 or 480. A hot-to-hot fixture has two hot conductors. Both wires are hot. A two-pole breaker feeds it, and both conductors must be locked out before you work on it.",
+   "seconds": 27
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny holding an orange-taped conductor (training prop). Inset graphic of a high-leg delta panel.",
+   "on_screen": "High-leg delta: high leg about 208 V to neutral, marked orange\n347/600 V: common in Canada",
+   "says": "You may also run into other systems. In some older buildings and small commercial services there is a 120/240 volt three-phase high-leg delta. One phase, the high leg, measures about 208 volts to the neutral instead of 120. The NEC requires it to be marked orange. Put a 120 volt fixture on it and the fixture is destroyed instantly. In Canada you will see 347/600 volt systems with 347 volt fixtures. And some 240 and 480 volt delta systems have no neutral at all. They serve motors and equipment.",
+   "seconds": 36
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Close-up on Danny, direct to camera, electrical room behind him.",
+   "on_screen": "277 V is more than twice 120 V. A 277/480 V panel also has 480 V between phases.",
+   "says": "A safety point. 277 volts is not just a little more than 120. It is more than twice the voltage, with more than twice the shock current through the same body resistance. In commercial buildings, assume lighting circuits may be 277 until a meter says otherwise. And remember that a 277/480 volt panel also has 480 volts between phases.",
+   "seconds": 24
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Graphic table: nominal voltage and the normal range, with a meter-display graphic reading 118 V.",
+   "on_screen": "Normal range, about +/- 5%:\n120 V: 114-126 V\n208 V: 198-218 V\n277 V: 263-291 V\n480 V: 456-504 V",
+   "says": "The numbers 120, 208 and 277 are nominal, meaning named values. The real voltage moves a few percent with load and the utility supply. ANSI C84.1 sets the normal range at about plus or minus five percent. So 116 or 124 volts on a 120 volt circuit is normal. 277 runs about 263 to 291. You may also hear older names like 110, 220 or 460 for the same systems. A reading far outside the normal range is a problem to report.",
+   "seconds": 33
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Close-ups of three labels in Danny's hand: a 120 V ballast, a 277 V ballast, and a 120-277 V UNV driver; brand names blurred.",
+   "on_screen": "120 V = 120 only | 277 V = 277 only | 120-277 V UNV = any voltage 120 to 277",
+   "says": "Every ballast, driver and fixture label lists its input voltage. 120 volt means 120 only. 277 volt means 277 only. 120 to 277, marked universal or UNV, works on any voltage in that range, so it covers 120, 208, 240 and 277 volt circuits. Put a 120 volt-only ballast or driver on 277 and it is destroyed, often right away, sometimes with smoke or a pop. Put a 277 volt-only ballast on 120 and the lamps usually will not start.",
+   "seconds": 32
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny holds a handwritten panel schedule reading 120 V. Cut to Dillon in PPE taking a reading with a CAT-rated meter at a fixture test point; display shows 277 V. Danny voice-over.",
+   "on_screen": "Our rule: always measure with a meter.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "That brings us to our rule. Always measure the circuit voltage with a meter. Never rely on the panel schedule, a label, a wire color or anyone's word, including a supervisor's. Watch. This schedule says 120 volts. Dillon is qualified, in PPE, with a meter he verified live-dead-live. He reads 277. Schedules get written years ago and never updated. Fixture labels say what a fixture was built for, not what it is connected to. And one building can have both 277/480 and 120/208 panels. If you are not qualified yet, a qualified person takes the reading while you watch and record it on the work order.",
+   "seconds": 42
+  },
+  {
+   "scene": 12,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon beside a dry-type step-down transformer (cover closed) in the electrical room, medium shot.",
+   "on_screen": "One building can have 277/480 V and 120/208 V panels, fed through a step-down transformer",
+   "says": "When I take a reading for a trainee, I say the number out loud and they write it down, with where I measured it: hot to neutral, at which fixture, on which circuit. In a lot of buildings, the big panel is 277/480 and this transformer steps it down to feed a 120/208 panel for receptacles and some lights. Same building, two systems. So the measured voltage on the work order is what decides the part. Not the building type, and not the last tech's notes.",
+   "seconds": 34
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Distribution center aisle with high-bay fixtures. Danny holds a tablet showing a work order reading: Replace ballast, 120 V, back office.",
+   "on_screen": "Work order: 120 V. Building: 277/480 V. Measure, bring UNV parts, correct the work order.",
+   "says": "Here is a real job. The work order says replace ballast, 120 volt, back office. You arrive and it is a large distribution center with 277/480 volt panels. That tells you the work order may be wrong. Before you choose a ballast, have the circuit measured by a qualified person. Carry universal-voltage parts when you can, so a wrong voltage does not cost a return trip. And correct the work order with the measured voltage, so the office orders the right parts next time.",
+   "seconds": 34
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Electrical room, Danny medium shot beside the closed panels.",
+   "on_screen": "Read the lesson and take the quiz",
+   "says": "So: know the three systems, know the 1.732, watch for the orange high leg, and always measure. Now read the lesson and take the quiz.",
+   "seconds": 10
+  }
+ ]
+}

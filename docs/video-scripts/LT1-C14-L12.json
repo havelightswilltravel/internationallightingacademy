@@ -1,0 +1,115 @@
+{
+ "vid": "LT1-C14-L12",
+ "title": "Opens, Shorts, Ground Faults, Breakers and Fuses",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Scene 2 open demo uses a low-voltage trainer (lamp, splice, small breaker). Scenes 4 and 8 are line-voltage demonstrations on a guarded training board fed through a 15 A breaker: performed only by Dillon Jackson, deemed qualified by his supervisor, in the PPE required by the company electrical safety program, board behind a clear guard, nobody else within reach; the overload uses plug-in heaters, the ground fault uses a commercial GFCI tester or a manufacturer test resistor on a GFCI-protected cord, never a bare wire or a person. The short circuit (scene 3) is animation only; never stage a real short. Props: cutaway thermal-magnetic breaker, cutaway time-delay fuse, fast-acting fuse, an in-line fuse holder from a pole base (removed from service), a tripped breaker on a closed training panel, a heat-browned splice removed from service. Scene 11: parking lot at dusk with a dark pole row, no customer logos; a site manager appears without a name. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/12-faults-breakers-and-fuses.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room, Danny beside a guarded training board and a low-voltage trainer. Medium shot. Graphic table builds beside him.",
+   "on_screen": "Open | Short circuit | Ground fault | Overload | High-resistance connection",
+   "says": "Almost every electrical problem you find on a lighting call is one of five types. An open, a short circuit, a ground fault, an overload, or a high-resistance connection. Learn them by name, because the name tells you what the current is doing. And what the current is doing tells you what you will see: a dark fixture, a tripped breaker, heat, or flicker.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Low-voltage trainer: Danny turns power off, lifts one splice, turns power back on. The lamp stays dark; the trainer's breaker stays on.",
+   "on_screen": "Open: path broken, zero current, breaker stays on",
+   "says": "First, an open. On this low-voltage trainer, power off, I disconnect one splice, power back on. The lamp is out, and the breaker stays on. The path is broken, so the current is zero. Nothing is overloaded, so nothing trips. On the job, an open looks like a fixture or a group that is dark with the breaker still on. It can be a lamp, a driver, a switch, a splice or a neutral.",
+   "seconds": 30
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Animation: hot touching neutral through a few feet of wire; Ohm's law math appears; then a cutaway shows copper melting. Never staged live.",
+   "on_screen": "Short: I = E / R = 120 V / 0.1 ohm = 1,200 A\n(limited in practice by wiring and transformer)",
+   "says": "A short circuit is the hot touching the neutral, or another hot, with almost no resistance between them. Ohm's law shows why it is so violent. A fixture might have hundreds of ohms. A short through a few feet of wire might be one-tenth of an ohm. 120 volts divided by 0.1 ohms is 1,200 amps. In practice the wiring and transformer limit it, but it is still hundreds or thousands of amps. That melts copper, throws molten metal and starts fires in a fraction of a second. The breaker trips instantly, and you may find scorch marks or hear a bang.",
+   "seconds": 41
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Guarded line-voltage training board fed through a 15 A breaker. Dillon in required PPE plugs heaters into the board one at a time; after a delay the breaker trips. Danny voice-over.",
+   "on_screen": "Overload: above the breaker rating, trips after a delay\nDemonstration on a guarded board by a qualified person.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "An overload is different. The wiring is fine, there is just too much load, like 24 amps on a 20 amp circuit. Dillon is qualified, and this board is guarded. He adds heaters one at a time. The lights stay on. Then, after a delay, the breaker trips. Short overloads, like the moment equipment starts, are normal, so a breaker gives them time. A sustained overload trips it in seconds or minutes. On lighting circuits, overloads usually come from someone adding fixtures or plugging in equipment. That is why you never add fixtures without approval.",
+   "seconds": 38
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a cutaway thermal-magnetic breaker in Danny's hand; he points to the bimetal strip, then the electromagnet.",
+   "on_screen": "Thermal (bimetal): overloads, slow\nMagnetic: shorts and large ground faults, instant\nBreakers protect WIRE, not people",
+   "says": "Inside a standard breaker are two trip mechanisms. The thermal part is a bimetal strip that bends when it heats. It handles overloads, slowly: the bigger the overload, the faster it trips. The magnetic part is an electromagnet. It handles shorts and large ground faults, instantly. Here is what people forget. A breaker is sized to protect the wire from overheating. It does not protect you. A current that can kill you is well under one amp, and that will never trip a 20 amp breaker.",
+   "seconds": 34
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Closed training panel with one breaker in the tripped position. Close-up on Danny.",
+   "on_screen": "Our rule: reset once. Trips again? Stop, find out why, report.\nCompany stance; your company decides its own: dead fronts and breaker swaps only under an electrician's supervision.",
+   "says": "Our rule: if you are authorized to reset a breaker, reset it once. If it trips again, the short, ground fault or overload is still there. Stop, find out why, and report it. Repeated resets can turn a fault into a fire or an arc flash. Breakers wear out too. One that is hot, buzzing, discolored or trips at low current may be failing, so report it. And at our company, a technician may remove a dead front or swap a breaker only under an electrician's supervision. That is our company stance; your company decides its own. Never on your own, and never main breakers or switchgear.",
+   "seconds": 43
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Close-ups: an in-line fuse holder from a pole base, a fast-acting fuse, and a cutaway time-delay fuse, each in Danny's hand.",
+   "on_screen": "Fast-acting: blows quickly | Time-delay: rides through inrush\nReplace only with the same type, voltage and amp rating",
+   "says": "A fuse has a metal link that melts when too much current flows, and it opens the circuit for good. You will find them in pole bases and handholes of parking-lot lights, inside some fixtures and ballasts, and in older buildings. Fast-acting fuses blow quickly on any overcurrent. Time-delay fuses ride through a brief inrush, like an HID ballast starting, and blow on a sustained overload or a short. Replace a fuse only with the same type, voltage rating and amp rating. Never a bigger fuse, never foil, never a bypass. A blown fuse is a symptom. Find out why it blew, and check that the new one holds.",
+   "seconds": 44
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Same guarded board, GFCI-protected cord. Dillon in PPE applies a commercial GFCI test device from hot to ground; the GFCI trips instantly. Danny voice-over.",
+   "on_screen": "GFCI trips at about 5 mA (designed for 4-6 mA)\nGFCIs protect PEOPLE. Breakers protect wire.\nDemonstration on a guarded board by a qualified person.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Now a ground fault. Dillon uses a test device to leak a little current from hot to ground on this GFCI-protected cord. It trips instantly. A GFCI compares the current going out on the hot with the current coming back on the neutral. If they differ by about five milliamps, maybe through a person, it trips within a fraction of a second. GFCIs protect people. Use them on corded tools and extension cords on job sites, as OSHA and our program require. And a GFCI that trips often on a lighting circuit may be telling you about moisture or a damaged cord.",
+   "seconds": 41
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard sketching fifty drivers on one circuit with a current spike at switch-on.",
+   "on_screen": "AFCI: detects arcing, mostly in dwelling units\nInrush: many drivers switched on together can trip a breaker",
+   "says": "Two more. An arc-fault interrupter, an AFCI, watches for the signature of arcing, like a damaged cord that sparks. They are required mainly in dwelling units, so you see them more in residential and multifamily work. Then there is inrush. LED drivers charge their capacitors the instant power hits. Each one draws a short spike many times its running current. One spike is harmless. Fifty drivers switched together can trip a breaker or weld relay contacts. If a circuit trips only at switch-on, mention inrush in your report.",
+   "seconds": 35
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a discolored, heat-browned wire nut and splice removed from service, in Danny's hand.",
+   "on_screen": "High-resistance connection: normal or lower current, heat in one spot",
+   "says": "The fifth type is the sneaky one: a high-resistance connection. A loose or corroded splice adds resistance right at one point. The current is normal or a little lower, so nothing trips. But that resistance turns into heat in one spot, and you get discoloration like this, flicker, dim lamps, or a fixture that works one day and not the next. When you find a splice like this, report it and let it be repaired properly. Heat damage does not get better on its own.",
+   "seconds": 34
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Graphic table over footage of a dark pole light in a lit row, then a flickering fixture.",
+   "on_screen": "Trips instantly: short or ground fault\nTrips after a while: overload or failing breaker\nTrips at switch-on only: inrush or a marginal fault\nGFCI trips in rain: moisture\nDark, breaker on: open\nOne pole dark: in-line fuse or that fixture\nFlicker, warm connections: high resistance",
+   "says": "Match the symptom to the cause. Trips instantly: a short or ground fault. Trips after the lights have been on a while: an overload or a failing breaker. Trips only at switch-on: inrush or a marginal fault. GFCI trips in wet weather: moisture in a fixture, box or cord. Fixture dark with the breaker on: an open. One pole dark while the rest are lit: a blown in-line fuse in that pole base, or a fault in that fixture. Flicker, dim lamps and warm connections: a high-resistance connection, a loose or corroded splice.",
+   "seconds": 37
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Parking lot at dusk, a row of dark poles. Danny with a site manager (back to camera) near the electrical room door.",
+   "on_screen": "Never leave a critical fixture out without a plan agreed with the site manager",
+   "says": "Here is a real call. A parking-lot circuit has a tripped breaker, and the site manager says just keep resetting it until it stays on. You don't. You reset once, it trips again, and that tells you a fault is still there. Stop, report it to your supervisor, and explain the hazard to the manager: fire and arc flash. If the dark lot is a security concern, that is a critical fixture problem. Never leave the site with it out unless you have discussed a plan with the site manager. Offer to move parts or a fixture from a less critical spot to restore light until the repair is done.",
+   "seconds": 44
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Training room, Danny medium shot beside the guarded board.",
+   "on_screen": "One reset, then stop and report.",
+   "says": "Remember: breakers and fuses protect wire, GFCIs protect people, and one reset, then stop and report. Now read the lesson and take the quiz.",
+   "seconds": 10
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L18",
+ "title": "Course Review",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Training board, de-energized, locked out and tagged for the whole shoot: breaker, home run, junction box, switch, three troffers in parallel (one with an emergency driver), and a two-circuit shared neutral; colored tape on hot (black), switch leg (red), neutral (white) and ground (green). Props: an LED driver with a readable label (brand covered), the printed formula sheet. Graphics: formula sheet and the nine rules. No energized work and no live readings are shown. No customer logos. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/18-course-review.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room, Danny beside the de-energized training board with lock and tag on its breaker. Medium shot.",
+   "on_screen": "Electrical Fundamentals I: Course Review",
+   "says": "This is the whole course on one board. It is locked out and verified dead, so we can point at everything. As we go, pause and explain each idea out loud, as if you were teaching a new co-worker. If you can't, that is the lesson to go back to before the quiz. We will go in course order, from why fundamentals matter all the way to reading a circuit like a troubleshooter.",
+   "seconds": 29
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny points to the breaker, then to the troffers. Graphic callouts.",
+   "on_screen": "Breakers protect wire, not people\nDe-energize first, PPE last\nA complete loop is needed",
+   "says": "We started with why this matters. Current through the body is what injures you, and a breaker does not protect people. So we de-energize first, and PPE is the last line of defense. Current is charge moving through a complete loop. Voltage is the push, current is the flow, resistance is the opposition. And voltage can be sitting there with no current flowing, waiting for you to complete the loop.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Graphic: the formula sheet appears beside the board; Danny taps each line.",
+   "on_screen": "E = I x R | P = E x I | I = P / E\n120 W / 120 V = 1 A | 277 W / 277 V = 1 A\nkWh = W x hours / 1,000\n20 A breaker x 0.80 = 16 A continuous",
+   "says": "Then the math. Ohm's law: E equals I times R. Power: P equals E times I, which gives the one you will use most, amps equal watts divided by volts. 120 watts at 120 volts is one amp. 277 watts at 277 volts is one amp. Energy: watts times hours divided by 1,000 gives kilowatt-hours. And a 20 amp lighting circuit carries 16 amps continuous, the 80 percent rule. That is 1,920 watts at 120 volts, about 4,430 at 277. Count fixtures down, never up. And a loose connection is just Ohm's law in a wire nut: current through extra resistance makes heat.",
+   "seconds": 41
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Graphic: numbers worth memorizing, over Danny at the board.",
+   "on_screen": "Peak: 120 V = about 170 V | 277 V = about 392 V\nNormal range: about +/- 5%\nGFCI: about 5 mA | 24/7 = 8,760 h/yr\n12 AWG copper: 1.9 ohms per 1,000 ft\n14/12/10 AWG: 15/20/30 A",
+   "says": "A few numbers worth memorizing. The peak of 120 volts is about 170. The peak of 277 is about 392. Normal service voltage runs about plus or minus 5 percent of nominal. A GFCI trips at about 5 milliamps. A fixture on 24/7 runs 8,760 hours a year. 12 AWG copper is about 1.9 ohms per 1,000 feet. And the common copper sizes: 14, 12 and 10 AWG with 15, 20 and 30 amp breakers. The smaller the AWG number, the larger the wire. Remember, the breaker is sized to protect the wire.",
+   "seconds": 37
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny points to the three troffers in a row.",
+   "on_screen": "Series: same current, one open stops all\nParallel: same voltage, currents add\nFixtures on a circuit = parallel",
+   "says": "Series and parallel. In series, the current is the same everywhere, and one open stops everything. In parallel, every branch gets the same voltage and the currents add. Fixtures on a branch circuit are in parallel, so one dark fixture with the rest lit means the problem is in that fixture's branch. That one idea solves a lot of calls.",
+   "seconds": 24
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the LED driver label in Danny's hand, then a whiteboard insert with 120/208 and 277/480.",
+   "on_screen": "60 Hz AC | Drivers make regulated DC\n120/240, 120/208, 277/480 V | x 1.732\nOrange high leg: about 208 V to neutral",
+   "says": "AC here is 60 hertz. Drivers turn it into regulated DC for the LEDs, ballasts start and limit lamps, and capacitors store charge. Building systems: 120/240 single-phase, 120/208 and 277/480 three-phase wye. Phase to phase is phase to neutral times 1.732. Watch for the orange high leg on a high-leg delta, about 208 volts to neutral. A universal-driver fixture draws less current at 277 than at 120, because it delivers the same watts.",
+   "seconds": 29
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny traces black, white and green tape, then points to the two-circuit shared neutral splice.",
+   "on_screen": "Neutral carries current and can be live\nGround carries current only in a fault\nShared neutral: lock out EVERY circuit that shares it",
+   "says": "Each wire's job. The hot brings current to the load. The neutral brings it back, and it can be at full voltage if it is opened under load. The ground carries current only during a fault, so the breaker trips. Neutral and ground are bonded only at the service. And this splice is a shared neutral. Turning off one breaker does not make it safe. Lock out every circuit that shares it, and verify every conductor.",
+   "seconds": 30
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny points from the breaker to the junction box, switch, switch leg and troffers; then to the emergency driver troffer.",
+   "on_screen": "Breaker -> home run -> boxes -> switch -> switch leg -> fixtures -> neutral back\nLine in, load out | Emergency driver = unswitched hot",
+   "says": "Faults and the path. Opens, shorts, ground faults, overloads and high-resistance connections. Reset a breaker once at most. GFCIs protect people, at about 5 milliamps. The path runs from the breaker, through the home run and boxes, to the switch, out the switch leg to the fixtures, and back on the neutral. Every control has a line side and a load side. And this troffer has an emergency driver, so it has an unswitched hot. The wall switch does not make it dead.",
+   "seconds": 33
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Graphic: VD = I x R round trip, then the driver label with violet and gray leads highlighted.",
+   "on_screen": "Voltage drop = I x R, round trip, about 3% recommended\nWire to the label of the part in your hand\nViolet and gray = dimming leads, not neutral",
+   "says": "Voltage drop is current times the resistance of the round trip, and about 3 percent is the recommendation. Larger wire or higher voltage helps. Wire to the label of the part in your hand. Shunted sockets for instant start, non-shunted for rapid and programmed start. On LED drivers, violet and gray are dimming leads, not neutral. And for troubleshooting: voltage appears across an open, and hot-to-ground voltage with no hot-to-neutral voltage means an open neutral.",
+   "seconds": 30
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Graphic: the nine rules build one by one over Danny on camera.",
+   "on_screen": "1. Lock it out, verify it dead\n2. Always measure with a meter\n3. Live readings: qualified persons only\n4. Never add fixtures or upsize a breaker or fuse\n5. Reset a breaker once at most",
+   "says": "Now the rules that never change. One: lock it out and verify it dead, live-dead-live, before you touch any conductor. Every source: switched and unswitched hots, every circuit sharing a neutral, and batteries. Two: always measure voltage with a meter. Never trust a panel schedule, a label, a wire color, or anyone's word, including a supervisor's. Three: live readings are for qualified persons only, after your supervisor deems you qualified. Four: never add fixtures to a circuit or upsize a breaker or fuse. Five: reset a breaker once at most.",
+   "seconds": 36
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Graphic: rules 6 to 9 build over Danny on camera.",
+   "on_screen": "6. Wire to the label\n7. Stop work for safety, no permission needed\n8. Never leave a critical fixture out without a plan with the site manager\n9. Not trained? Stop and call your supervisor",
+   "says": "Six: wire to the label of the new part. Seven: stop work for safety without asking permission. To call a job for efficiency or quality reasons, get your manager's buy-off first. Eight: never leave a critical fixture out without a plan discussed with the site manager. Nine: if you are not trained to do a task safely, stop, call your supervisor, and suggest new or revised training.",
+   "seconds": 27
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Graphic table of common mistakes over Danny at the board.",
+   "on_screen": "\"The switch is off, so it's dead.\" -> Lock out and verify\n\"The neutral is safe.\" -> It carries current\n\"It's labeled 120 V.\" -> Measure\n\"Gray is neutral.\" -> Not on a driver\nForgot the round trip | Forgot / 1,000 | Rounded fixtures up",
+   "says": "Watch for the common mistakes. The switch is off, so the fixture is dead: no, the line side is still hot, and there may be unswitched or shared feeds. The neutral is safe because it's grounded: no, it carries current. The ground rod will trip the breaker: no, earth is a poor conductor. It's labeled 120 volts: labels can be wrong, so measure. Gray is neutral: not on an LED driver. And on paper: forgetting the round trip, forgetting to divide by 1,000, and rounding fixture counts up.",
+   "seconds": 35
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny in a store ceiling area with one troffer row, pointing up; then back at the board.",
+   "on_screen": "Walk a real job: panel -> fixture -> back. Name each part and each control.",
+   "says": "Before the quiz, do this. Think of a real job you have been on. Walk its circuit from the panel to the fixture and back. Name each part, whether it was in series or parallel, which wires were hot, neutral and ground, and what protected you at each step, from elimination down to PPE. If you can't fill in a part, that is the lesson to review. Your evaluator may also ask you to work basic calculations and identify the parts and paths on a de-energized training board.",
+   "seconds": 35
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny at the training board, medium shot.",
+   "on_screen": "Lock it out. Always measure. Stop when unsure.",
+   "says": "Three rules to take with you: lock it out, always measure, and stop when you are unsure. Next you will practice the meter skills behind these readings in Tools and Basic Meter Use, and turn the lock-out-every-source rule into a procedure in Lockout/Tagout and Safe Relamping. Electrical Fundamentals II and Troubleshooting Methodology build on all of this. Now finish the self-check in the lesson and take the quiz.",
+   "seconds": 27
+  }
+ ]
+}

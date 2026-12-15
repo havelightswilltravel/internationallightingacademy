@@ -23,7 +23,7 @@ teaches how to operate the meter; this lesson teaches what the readings **mean**
 Follow current from the source and back (Lesson 13):
 
 1. **Panel and breaker:** the source and the protection.
-2. **Hot (ungrounded) conductor:** usually black, red or another color, never white, gray or green.
+2. **Hot (ungrounded) conductor:** usually black, red or another color. White or gray is used as a hot only when it is re-marked (for example, a white wire in a switch loop wrapped with black tape); green is never a current-carrying conductor.
    Carries current to the control.
 3. **Switch or control:** in series with the load. The wire leaving the switch toward the fixture is
    the **switch leg** (switched hot).

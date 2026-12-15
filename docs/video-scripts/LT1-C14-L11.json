@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L11",
+ "title": "Hot, Neutral and Ground: Each Wire's Job",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Training board 1 (de-energized, locked out, for scenes 1-6 and 11): breaker, switch, junction box and fixture with black hot, white neutral and green ground; colored tape. Training board 2 (scenes 8-9): two 120 V circuits on different phases sharing one neutral. The energized clamp demonstration is done only by Dillon Jackson, deemed qualified by his supervisor, in the PPE required by the company electrical safety program, with the board behind a clear guard and a CAT-rated clamp meter verified on a known source; nobody opens the shared neutral splice while energized, and the open-neutral danger is shown by animation only. The open shared neutral overvoltage (scene 10) is an animation, never staged live. Scene 12 socket is a loose, unwired medium-base socket. No customer logos. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/11-hot-neutral-and-ground.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Training room. Danny beside de-energized training board 1 with a lock and tag on its breaker. Medium shot.",
+   "on_screen": "Hot, Neutral and Ground: Each Wire's Job",
+   "says": "A typical 120 or 277 volt lighting circuit has three conductors: the hot, the neutral and the ground. Each one has a different job. And once you know the job, you know how that wire can hurt you. This board is locked out and verified dead, so we can trace it with our hands. Let's go wire by wire.",
+   "seconds": 24
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny wraps black tape along the hot from the breaker through the switch to the fixture.",
+   "on_screen": "Hot = ungrounded conductor\nBlack, red, blue (120/208 V) | Brown, orange, yellow (277/480 V)\nColors are a clue, not proof",
+   "says": "The hot, properly called the ungrounded conductor, brings current from the breaker to the load. By common convention it is black, red or blue on 120/208 volt systems, and brown, orange or yellow on 277/480. But colors are a clue, not proof. Always measure. Breakers, fuses and switches go in the hot, so turning them off removes voltage from the fixture.",
+   "seconds": 24
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a switch box where the switch has been wired in the white neutral (training prop, de-energized, labeled WRONG).",
+   "on_screen": "Switch in the neutral = fixture dark but still hot",
+   "says": "The NEC requires general-purpose switches to open the hot. But if someone wired a switch in the neutral instead, the fixture goes dark when the switch is off, and its socket and wires are still hot. So a lamp that is off is never proof the fixture is safe.",
+   "seconds": 20
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny wraps white tape along the neutral from the fixture back to the board's neutral bar.",
+   "on_screen": "Neutral = grounded conductor. It carries current too.",
+   "says": "Next, the neutral, the grounded conductor, white or gray. It is called grounded because it is tied to earth back at the service. That does not make it harmless. In a simple two-wire circuit, the neutral carries the same current as the hot. Current goes out on the hot and comes back on the neutral. Measured to ground, a healthy neutral is at or near zero volts, maybe a few volts under load. But if the neutral is opened while the load is on, the load side of that break can rise to full circuit voltage. So never open a neutral on a live circuit. If current is flowing, you become the connection that completes it.",
+   "seconds": 46
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny wraps green tape along the equipment ground from the fixture housing to the ground bar. Animation: a hot rubbing through insulation onto the housing, fault current flowing on the ground, breaker tripping.",
+   "on_screen": "Equipment ground: carries current only during a fault\nIt makes the fault big enough to trip the breaker",
+   "says": "The equipment grounding conductor, green, green with a yellow stripe, or bare, connects every metal housing, box and raceway back to the panel. Normally it carries nothing. Its job comes when something goes wrong. Say a hot rubs through its insulation and touches the fixture housing. Without a ground, that housing sits at full voltage, waiting for someone to touch it. With a good ground, the fault current has a low-resistance path back to the source. Current rises very high, very fast, and the breaker trips. The ground does not stop the fault. It makes the fault big enough to trip the breaker.",
+   "seconds": 41
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard; diagram of a service panel with a neutral-ground bond, and a subpanel with separate neutral and ground bars.",
+   "on_screen": "Neutral and ground bonded at the service only\nNever use the ground as a neutral",
+   "says": "Neutral and ground are bonded together in one place: at the service equipment, or at a building transformer. Nowhere else. Downstream, in subpanels and fixtures, they stay separate. Tie them together in a fixture and normal neutral current flows on the ground, the metal parts and the conduit. That can shock people, confuse readings and defeat GFCIs. And never use the ground wire as a neutral. A fixture that works with its white wire on the ground is a hazard, not a fix.",
+   "seconds": 33
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Parking lot pole base with a ground rod (de-energized handhole). Whiteboard insert: 120 V / 25 ohms = 4.8 A.",
+   "on_screen": "Ground rod alone: 120 V / 25 ohms = 4.8 A. Not enough to trip a 20 A breaker.",
+   "says": "Here is a common mistake. A ground rod is not what trips the breaker. Earth is a poor conductor. A ground rod's resistance is often tens of ohms. A 120 volt fault through 25 ohms of earth gives 120 divided by 25, about 4.8 amps. That will never trip a 20 amp breaker. That is why a pole light needs an equipment grounding conductor run back to the panel, not just a rod at the base.",
+   "seconds": 30
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Training board 2: two breakers on different phases, two black hots, one shared white neutral. Danny traces both returns with his finger (de-energized).",
+   "on_screen": "Multiwire branch circuit: two or three hots share one neutral",
+   "says": "Now the one that surprises people: the shared neutral. To save wire, some buildings run two or three hots on different phases that share one neutral. This is a multiwire branch circuit, and it is common in lighting. On three-phase, the currents partly cancel in the neutral. When the loads are unequal, the neutral carries the difference. And electronic drivers can add extra current, so the neutral may carry more than you expect. The NEC wants these hots disconnected together, with a multi-pole breaker or a handle tie. Older jobs may not comply, and handle ties get removed.",
+   "seconds": 39
+  },
+  {
+   "scene": 9,
+   "speaker": "Dillon Jackson",
+   "background": "Board 2 energized behind a clear guard. Dillon in required PPE turns off only circuit A; its fixture goes dark. He clamps the shared neutral; the clamp meter shows current. Dillon voice-over, recorded after the demonstration.",
+   "on_screen": "Breaker A off. Shared neutral still carries circuit B's current.\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Watch this. I turn off circuit A. Its fixture is dark. Now I clamp the shared neutral, and it still shows current. That is circuit B's return current, still flowing on the same white wire. If someone opened that splice now, they would interrupt circuit B, and the wire ends could show full circuit voltage between them. If your hands are the bridge, that current goes through you. A dark fixture on a dead hot does not mean a dead neutral.",
+   "seconds": 32
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Animation: 120/240 V shared neutral breaks; a 600 W load and a 120 W load shown in series across 240 V, with the math building on screen.",
+   "on_screen": "600 W = 24 ohms, 120 W = 120 ohms\n24 + 120 = 144 ohms\n240 V / 144 ohms = 1.67 A\n120 W load: 1.67 x 120 = about 200 V\n600 W load: 1.67 x 24 = about 40 V",
+   "says": "If a shared neutral breaks on a 120/240 volt single-phase system, the two loads end up in series across 240 volts. Take a 600 watt load, about 24 ohms, and a 120 watt load, 120 ohms. Total, 144 ohms. Current, 240 divided by 144, about 1.67 amps. The 120 watt load now sees 1.67 times 120, about 200 volts, when it should see 120. The 600 watt load sees only about 40. So the smaller load gets wrecked. Symptoms: some lights very bright and burning out, others dim, drivers failing on several circuits at once. Report it right away.",
+   "seconds": 40
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny on camera beside board 2, medium shot.",
+   "on_screen": "Shared neutral: lock out EVERY circuit that shares it. Verify every conductor. Not expected? Stop and call your supervisor.",
+   "says": "So here is the rule. When a neutral is shared, lock out every circuit that shares it, not just yours. Verify absence of voltage on every conductor, including the neutral, before you touch anything. If you open a box on a circuit you locked out and find two black wires, a red wire and one white neutral splice, think shared neutral. Stop and get your supervisor, as the Lockout/Tagout course teaches.",
+   "seconds": 28
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a loose medium-base socket: Danny points to the center contact, then the screw shell, then the brass and silver terminals.",
+   "on_screen": "Center contact = hot (brass or dark terminal)\nScrew shell = neutral (silver or white terminal)",
+   "says": "Last, polarity at the socket. On a medium-base screw socket, the center contact, the eye, connects to the hot, on the brass or dark terminal. The screw shell connects to the neutral, on the silver or white terminal. Wire it backward and the shell is hot, so anyone changing a lamp can touch hot metal threads. At this level, when live readings like neutral-to-ground voltage or a clamp on a shared neutral are taken, you watch, learn what the numbers mean, and record them.",
+   "seconds": 34
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Graphic summary table over Danny at training board 1, all three tape colors visible.",
+   "on_screen": "Hot: carries current, switched and protected\nNeutral: carries current, can shock you if opened under load or shared\nGround: current only in a fault, can shock you if broken during a fault",
+   "says": "Let's put the three side by side. The hot normally carries current, and it is the wire that is switched and protected. The neutral normally carries current too. It is never switched by itself, and it can shock you if it is opened under load or shared with another circuit. The ground carries current only during a fault, and it can shock you if it is broken while a fault is present. And neutral and ground meet in one place only, at the service. If any of that is fuzzy, that is the part of the lesson to read twice.",
+   "seconds": 40
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny at training board 1, medium shot.",
+   "on_screen": "Read the lesson and take the quiz",
+   "says": "The hot brings it, the neutral brings it back, and the ground waits for a fault. Treat every neutral as live. Now read the lesson and take the quiz.",
+   "seconds": 12
+  }
+ ]
+}

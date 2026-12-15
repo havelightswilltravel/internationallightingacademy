@@ -1,0 +1,115 @@
+{
+ "vid": "LT1-C14-L14",
+ "title": "Voltage Drop on Long Runs",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 400,
+ "production_notes": "Location: a large parking lot at night with a long row of poles on one circuit, dry weather only, cones and the required traffic control if the truck is parked in a drive lane; no customer logos or signage. Readings at the panel (scene 3) and at the last pole base (scene 4) are taken with the lights on only by Dillon Jackson, deemed qualified by his supervisor, in the PPE required by the company electrical safety program, with a CAT-rated meter verified on a known source before and after; Danny stays outside the approach boundary and records. Use example readings consistent with the lesson (for example 277 V at the panel and 269 V at the last pole). Panel reading location: a lighting panel the qualified person is authorized to open, or a first-fixture test point; no main breakers or switchgear. Whiteboard or clipboard math at the truck tailgate. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/14-voltage-drop-on-long-runs.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Parking lot at night, Danny by the electrical room door; a long row of poles stretches behind him. Medium shot.",
+   "on_screen": "Voltage Drop on Long Runs",
+   "says": "Wire has resistance, so wire uses up voltage. On a short run it is a volt or two and nobody notices. On a long run, a parking lot, a warehouse aisle or a long corridor, it can be big enough to make the last fixtures flicker, drop out or fail early. Tonight we measure it, then work it out on paper. You will use the same Ohm's law you already know, with one twist.",
+   "seconds": 30
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Danny walks from the electrical room toward the last pole, counting distance with a measuring wheel. Caption updates with feet.",
+   "on_screen": "VD = I x R (wire)\nCount the round trip: out on the hot, back on the neutral",
+   "says": "Ohm's law says the voltage used up in the wire is the current times the wire's resistance. Voltage drop equals I times R. And you count the wire twice. Current goes out on the hot and comes back on the neutral, and both have resistance. So a fixture 250 feet from the panel has 500 feet of wire in its circuit. Forgetting the round trip is the most common mistake on this math.",
+   "seconds": 29
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Electrical room. Dillon, in required PPE, reads voltage with the lights on; Danny records on a clipboard from outside the approach boundary. Danny voice-over.",
+   "on_screen": "Reading 1, at the panel, lights on: 277 V (example)\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Voltage drop is measured, not guessed. The lights must be on, because with no current flowing there is no drop. Dillon is qualified, in PPE, with a CAT-rated meter checked on a known source first. At the panel he reads 277 volts. I write it down. At your level, this is your job: watch, record, and know what the number means.",
+   "seconds": 24
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Last pole base, handhole open, lights on overhead. Dillon in PPE takes the reading; Danny records. Meter display close-up. Danny voice-over.",
+   "on_screen": "Reading 2, at the last pole, lights on: 269 V (example)\nDrop: 277 - 269 = 8 V\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Now the last pole, at about the same time. This is energized work, outdoors, at 277 volts, so the same PPE and the same meter check apply, and Dillon re-checks the meter on a known source when he is done. He reads 269. The difference is the voltage drop: 277 minus 269 is 8 volts. Is that a problem? Let's work it out at the truck.",
+   "seconds": 26
+  },
+  {
+   "scene": 5,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the pole base, handhole cover back on, PPE still on, speaking to camera.",
+   "on_screen": "Pole-base readings: energized, often 277 or 480 V, outdoors, sometimes wet",
+   "says": "Pole-base readings are some of the riskiest readings we take. It is energized work, often at 277 or 480 volts, outdoors, at night, and sometimes on wet ground. So it gets the full PPE, a meter verified before and after, and a plan. If the base is flooded or the wiring is damaged, I don't take the reading. I stop and call my supervisor. Trainees stay back, hold the light and write the numbers down.",
+   "seconds": 30
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Montage: an LED wall pack flickering, an HID lamp cycling, a fluorescent slow to start in the cold; then Danny at the tailgate.",
+   "on_screen": "Too much drop: LED drivers flicker or drop out, HID slow to start or cycling, fluorescent hard starting, last fixtures act different",
+   "says": "What does too much drop look like on the job? LED drivers flicker, drop out or fail early, especially near the bottom of their input range. HID lamps are slow to start, dim, or cycle on and off. Fluorescent lamps are slow or fail to start, especially in cold weather. The last fixtures on the run behave differently from the first ones. And the reading at the end of the run is much lower than at the panel, with the lights on. If you hear that pattern from a customer, think voltage drop.",
+   "seconds": 37
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Truck tailgate, Danny with a clipboard and the wire resistance table. Math builds on screen.",
+   "on_screen": "Example 1, 120 V, 12 AWG, 250 ft, 10 A:\n500 ft x 1.9 ohms/1,000 ft = 0.95 ohm\nVD = 10 A x 0.95 = 9.5 V\n120 - 9.5 = 110.5 V | 9.5 / 120 = 7.9%",
+   "says": "Start with a 120 volt example. 12 AWG copper, fixtures 250 feet out, drawing 10 amps total. Round trip, 500 feet. 12 AWG is about 1.9 ohms per 1,000 feet, so 500 feet is 0.95 ohms. Voltage drop, 10 amps times 0.95, is 9.5 volts. The fixtures get 120 minus 9.5, or 110.5 volts. As a percent, 9.5 divided by 120 is 7.9 percent.",
+   "seconds": 26
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Graphic table over Danny at the tailgate.",
+   "on_screen": "NEC recommendation: about 3% branch circuit, 5% feeder + branch\n120 V: 3% = 3.6 V | 277 V: 3% = 8.3 V",
+   "says": "How much is too much? An informational note in the NEC recommends no more than about 3 percent drop to the farthest outlet, and 5 percent for the feeder and branch together. It is a recommendation, but energy codes and project specs often make it mandatory. At 120 volts, 3 percent is only 3.6 volts. At 277, it is 8.3 volts. So our 7.9 percent example is far over the line. You won't size circuits at this level, but you need to spot the problem.",
+   "seconds": 34
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Same tailgate; Danny writes three columns: larger wire, higher voltage, less load.",
+   "on_screen": "10 AWG: 0.6 ohm x 10 A = 6 V (5%)\n8 AWG: 0.38 ohm x 10 A = 3.8 V (3.2%)\n277 V: 1,200 W / 277 = 4.3 A x 0.95 = 4.1 V (1.5%)",
+   "says": "Look at VD equals I times R. Lower the resistance or lower the current. Larger wire: on 10 AWG, about 1.2 ohms per 1,000 feet, the same run is 0.6 ohms, and the drop is 6 volts, 5 percent. On 8 AWG it is 3.8 volts, 3.2 percent. Higher voltage: the same 1,200 watts at 277 volts draws only about 4.3 amps. On the original 12 AWG, that is about 4.1 volts, just 1.5 percent. Higher voltage cuts the current and makes each volt a smaller percent. 277 helps twice. And less load: an LED retrofit that halves the current halves the drop.",
+   "seconds": 41
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny gestures back at the pole row; math on screen.",
+   "on_screen": "Example 2, this lot: 277 V, 10 AWG, 400 ft, 8 A\n800 ft x 1.2 ohms/1,000 ft = 0.96 ohm\n8 x 0.96 = about 7.7 V | 7.7 / 277 = about 2.8%",
+   "says": "Now this lot, simplified with all the load at the end. 277 volts, 10 AWG, 400 feet to the last pole, 8 amps. Round trip, 800 feet. Resistance, 1.2 times 0.8, is 0.96 ohms. Drop, 8 times 0.96, about 7.7 volts. Divided by 277, about 2.8 percent, just under 3. That is close to the 8 volts Dillon measured. Real poles are spread along the run, so the true drop is a bit smaller than this simple method says. The Electrical Fundamentals II course teaches the standard formula designers use, and it gives nearly the same answers.",
+   "seconds": 39
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a corroded splice kit removed from a pole base (training prop).",
+   "on_screen": "Low voltage on a SHORT run? Suspect a loose connection first.",
+   "says": "One more thing. A single loose or corroded splice acts like a long wire, except all the heat is in one spot. So if the voltage at a fixture is low but the run is short, suspect a bad connection in a junction box, pole base or splice kit before you blame the wire size.",
+   "seconds": 22
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Danny under the last three poles of the row, one flickering.",
+   "on_screen": "Think ahead: lift, handhole tools, splice kits, fuses, a qualified person for readings",
+   "says": "Here is a real call. The last three poles on a long row flicker and go out every night. Before you go, plan it. Bring the lift, handhole tools, splice kits and fuses. Line up a qualified person to read the panel and the last pole with the lights on. Check connections and fuses at the pole bases first. If the drop is a wire-size problem, report it so an electrician or designer can fix it. Put both readings, where they were taken, and that the lights were on, in your notes. Those two numbers are what the office needs to decide the fix.",
+   "seconds": 42
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Parking lot, Danny medium shot.",
+   "on_screen": "Read the lesson and take the quiz",
+   "says": "Current times wire resistance, round trip, under load. Now read the lesson and take the quiz.",
+   "seconds": 6
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "vid": "LT1-C14-L15",
+ "title": "Reading Simple Wiring Diagrams, Ballast and Driver Labels",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Bench shoot, nothing energized. Props (new, unboxed parts, brand names and logos blurred or covered): a two-lamp instant-start fluorescent ballast, a programmed-start ballast, a dimmable 0-10 V constant-current LED driver with a label like the lesson example (120-277 V input, 700 mA, 25-42 V DC, 40 W max, Class 2), an emergency LED driver with its battery connector disconnected, a shunted and a non-shunted lamp holder, a Type B LED tube with its kit label, a pen, and a whiteboard for the schematic. Overhead close-up camera for label reading. Scene 12 fixture is a de-energized training troffer with lock and tag shown on the training breaker. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/15-reading-wiring-diagrams-and-labels.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Bench with three parts laid out: an instant-start ballast, an LED driver and an emergency driver. Danny behind the bench, medium shot.",
+   "on_screen": "Reading Simple Wiring Diagrams, Ballast and Driver Labels",
+   "says": "Every ballast and driver comes with a label that tells you exactly how it must be connected. Wiring a replacement the way the old one was is how mistakes get copied. Wiring it to the label of the part in your hand is how it is done right. Today we read three real labels, and then a simple schematic.",
+   "seconds": 24
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Whiteboard with common symbols drawn one at a time as Danny names them.",
+   "on_screen": "AC source | Resistor | Lamp | Switch | Fuse | Breaker | Transformer | Capacitor | LED | Ground | Relay coil and contacts\nDot = connected | No dot = not connected",
+   "says": "A schematic is a simple drawing of a circuit, with symbols instead of pictures. Lines are wires. Where lines cross with a dot, they are connected. Without a dot, they are not. A circle with a sine wave is an AC source. A zigzag is a resistor. A circle with an X is a lamp. A line with a hinged break is a switch. Two parallel short lines are a capacitor. A triangle pointing at a bar is an LED. Three stacked lines getting shorter is ground. And a coil labeled with a letter goes with the contacts that have the same letter, a relay or contactor.",
+   "seconds": 43
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny sketches a switched circuit: AC source, breaker, switch, two lamps in parallel, return line. He numbers four questions beside it.",
+   "on_screen": "1. Where is the source?\n2. What is in series with everything?\n3. What is in parallel?\n4. Where does current return?",
+   "says": "Now a simple circuit. An AC source, a breaker, a switch, then two lamps side by side, each across the switch leg and the return line, and back to the source. Ask four questions. Where is the source? Start there. What is in series with everything? The breaker and the switch. If either opens, both lamps go out. What is in parallel? The two lamps. Where does current return? The line back to the source, the neutral. That four-question habit works on every diagram you will ever see.",
+   "seconds": 35
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Overhead close-up of the instant-start ballast label; Danny's pen moves section by section.",
+   "on_screen": "Input voltage: must match the MEASURED voltage\nLamp type and quantity: (2) F32T8\nStarting method | Ballast factor: 0.77 low, 0.88 normal, 1.18 high",
+   "says": "First label, a two-lamp electronic fluorescent ballast. Input voltage: 120, 277 or 120 to 277. It has to match the measured circuit voltage, not the work order. Frequency, 60 hertz here in North America. Input current and watts, for circuit loading. Lamp type and quantity, here two F32T8 lamps. The ballast is built for those lamps only. Starting method: instant, rapid or programmed start. And ballast factor, how much light the lamps make compared with rated. 0.88 is normal, 0.77 is low, 1.18 is high. There is also a sound rating, a minimum starting temperature, and Class P, meaning thermal protection.",
+   "seconds": 40
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Close-up: Danny traces each wire color on the label diagram with the pen, then holds up the matching leads on the ballast in his hand.",
+   "on_screen": "Black: line | White: neutral | Red, blue: lamp leads\nColors vary by manufacturer: follow the label\nCap and tuck unused leads as the label shows",
+   "says": "Now the diagram. Black is line, the hot input. White is neutral. Some 120 to 277 volt ballasts have one black lead for any voltage. Some older ones had separate leads for 120 and 277. Cap and tuck any unused lead exactly as the label shows. The lamp leads are often red, blue and yellow. On many instant-start ballasts, red goes to the lamp holders at one end, and blue to the other end, one lead per lamp. But colors and arrangements vary by manufacturer. So I match the label to the actual leads in my hand, every time.",
+   "seconds": 40
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up of a shunted lamp holder and a non-shunted lamp holder side by side; Danny points to the contacts.",
+   "on_screen": "Instant start = SHUNTED sockets\nRapid / programmed start = NON-SHUNTED sockets",
+   "says": "The sockets must match the starting method. Instant-start ballasts use shunted sockets, where the two contacts in each socket are connected together. Rapid-start and programmed-start ballasts need non-shunted sockets, with the contacts separate, so the lamp cathodes can be heated. Put a programmed-start ballast on shunted sockets and you short the cathode-heating circuit. The lamps won't start properly, or the ballast gets damaged.",
+   "seconds": 25
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Overhead close-up of the LED driver label; pen on each section.",
+   "on_screen": "Input: 120-277 V AC, 0.40 A max\nConstant current: 700 mA\nOutput: 25-42 V DC, 40 W max\nClass 2 | Dimming: 0-10 V",
+   "says": "Second label, a dimmable LED driver. Input, 120 to 277 volts AC, 0.40 amps max. Output type, constant current. That means it drives a set current, here 700 milliamps, and the voltage floats. Output voltage range, 25 to 42 volts DC. The LED board has to fall in that range. Output power, 40 watts max. Class 2 means the output is limited in voltage and power, which lowers shock and fire risk on the LED side. And dimming, 0 to 10 volts.",
+   "seconds": 33
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the driver leads: Danny holds up violet and gray leads next to the white neutral lead.",
+   "on_screen": "Violet = Dim + | Gray = Dim -\nGray on a driver is NOT a neutral",
+   "says": "Driver leads usually follow this pattern. Black, line. White, neutral. Green or a case screw, ground. Red, LED plus. Black or blue, LED minus. Violet, dim plus. Gray, sometimes pink, dim minus. Here is the trap. In building wiring, gray means neutral. On a 0 to 10 volt driver, the gray lead is a dimming lead. Connect the supply neutral or hot to a dimming lead and you destroy the driver, and you can energize the low-voltage control wiring. Read every lead on the label.",
+   "seconds": 34
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Danny with the LED driver and a troffer on the bench; checklist builds on screen.",
+   "on_screen": "Replacement driver must match: input range, output type, output current, output voltage range, wattage, dimming type, size and mounting\nInterior troffers and downlights: usually replace the fixture",
+   "says": "A replacement driver has to match seven things: an input range that covers the measured voltage, the output type, the output current, an output voltage range that covers the board, wattage at or above what the board needs, the dimming type, and the physical size and mounting. But remember our company guide. For most interior troffers and downlights with a failed driver, you replace the whole fixture with one from the vehicle. If the fixture is specialized or decorative, gather photos and label info on both the driver and the fixture, and let the office decide.",
+   "seconds": 38
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Overhead close-up of the emergency driver label, then the disconnected battery connector; then a Type B tube and its kit label.",
+   "on_screen": "Emergency: unswitched hot ahead of any switch; battery = its own energy source\nType B single-ended: line and neutral at one end, NON-SHUNTED sockets\nConverted fixture gets the kit label",
+   "says": "Third label, an emergency driver. It shows an unswitched hot lead, often a separate color like orange, that must connect ahead of any switch, plus a switched hot if used, the neutral, and the test switch and charging indicator. The battery connector often ships disconnected and is connected only after installation, as the instructions say. Treat the unit as its own energy source, and disconnect the battery before you work on it. Type B tubes wire straight to line voltage. Single-ended means line and neutral at one end, on non-shunted sockets. The fixture gets the kit label, and in some areas local rules limit who may do the conversion. Follow the stricter of company policy and local rules.",
+   "seconds": 47
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "De-energized training troffer, lock and tag visible on the training breaker. Danny photographs the old ballast label and wiring with a phone, then opens the new ballast box.",
+   "on_screen": "Before you wire: lock out and verify | read the new label | compare | photograph | wire to the NEW label | cap unused leads | tug test",
+   "says": "Before you wire anything: lock out and verify the circuit dead, live-dead-live. Read the new part's label completely, diagram included. Compare it with the old label and note any differences, like lead colors, sockets or voltage range. Photograph the old wiring and label if the site allows photos. Wire to the new part's label, not your memory of the old one. Cap unused leads separately, as the label directs. And tug test every connection before you close the fixture.",
+   "seconds": 32
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Danny holding an instant-start ballast removed from a fixture and a new programmed-start ballast from the truck.",
+   "on_screen": "Old: instant start | New: programmed start -> check the sockets first",
+   "says": "Here is a real job. A two-lamp fixture has a failed instant-start ballast, and the ballast on your truck is programmed-start. Before you open the ceiling, you know that fixture probably has shunted sockets, and your new ballast needs non-shunted ones. So bring non-shunted sockets, lamps and connectors, or a matching ballast. If you find the wrong sockets and don't have the right parts, don't force it. Call your supervisor. A ballast on the wrong sockets may light today and fail next week, and that is a return trip nobody wants.",
+   "seconds": 36
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny at the bench, medium shot.",
+   "on_screen": "Wire to the label of the part in your hand.",
+   "says": "Use the four questions on any diagram. Read the whole label, every time, and wire to the label of the part in your hand, not the part you took out. Now read the lesson and take the quiz.",
+   "seconds": 15
+  }
+ ]
+}

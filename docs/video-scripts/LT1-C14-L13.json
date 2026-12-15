@@ -1,0 +1,115 @@
+{
+ "vid": "LT1-C14-L13",
+ "title": "From Panel to Switch to Fixture: How a Lighting Circuit Flows",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Walk-through location: an office or classroom building with an accessible ceiling; the panelboard stays closed and latched. Above-ceiling shots are filmed on a locked-out, verified circuit from a properly set ladder; junction box covers are removed only on that circuit. All hands-on handling of parts is on a de-energized training board with breaker, junction box, single-pole switch, a three-way switch pair, an occupancy sensor, a contactor and time clock (line and load terminals labeled), three troffers, one with an emergency driver. No live readings are shown in this video. Scene 12 lockout: lock and tag on a training breaker; Dillon Jackson performs the absence-of-voltage check live-dead-live. No customer logos. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/13-panel-to-switch-to-fixture.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Building corridor, Danny in front of a closed panelboard, medium shot.",
+   "on_screen": "From Panel to Switch to Fixture",
+   "says": "Every lighting call gets easier when you can picture the whole circuit, from the panel to the last fixture and back. So today we follow one ordinary commercial lighting circuit, stop by stop. At each stop I will hold up the matching part on our training board, which is de-energized. You will hear these names in every troubleshooting procedure we use, so learn them as we go.",
+   "seconds": 27
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Closed panelboard, close-up of the panel schedule on the door; insert graphic of the inside: phase buses A, B, C, neutral bar, ground bar.",
+   "on_screen": "Stop 1: Panelboard and breaker\nSchedule on the door = a starting point only",
+   "says": "Stop one, the panelboard. Each branch-circuit breaker connects to one phase bus, A, B or C on a three-phase panel, and feeds one circuit. The neutral bar collects all the neutrals, and the ground bar collects all the equipment grounds. The panel schedule on the door is supposed to say what each breaker feeds. Treat it as a starting point only. Schedules are often wrong.",
+   "seconds": 26
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Camera follows conduit from the panel up into the ceiling; then a locked-out junction box above the ceiling with its cover off.",
+   "on_screen": "Stop 2: Home run (hot, neutral, ground)\nStop 3: Junction boxes, accessible and covered",
+   "says": "Stop two, the home run. That is the wire from the panel to the first box. It carries the hot from the breaker, the neutral from the neutral bar, and the ground, either a wire or, in some installations, the metal conduit itself. Stop three, junction boxes. Above the ceiling, the circuit is spliced here to branch off to switches and fixtures. Boxes must stay accessible and must have covers. And one box may hold splices for more than one circuit, which is how a shared neutral or a second circuit can surprise you.",
+   "seconds": 38
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Training board: Danny points to the single-pole switch, the line terminal, then the load terminal and the switch leg running up to the first troffer.",
+   "on_screen": "Stop 4: The switch, in series with the hot\nLine = power in | Load = switch leg out\nOff switch: line side still hot",
+   "says": "Stop four, the switch. A single-pole switch is wired in series with the hot. The line side gets the hot from the panel. The load side sends the switched hot, called the switch leg, up to the fixtures. The neutral does not go through the switch. It runs straight to the fixtures, though newer codes often want a neutral in the switch box for electronic controls. Here is the safety point. With the switch off, the switch leg and fixtures have no voltage to neutral, but the line side of the switch is still hot, and so is everything upstream.",
+   "seconds": 40
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Training board: a switch loop cable where the white conductor is re-marked with black tape.",
+   "on_screen": "Switch loop: the white wire may be a HOT (should be re-marked)",
+   "says": "Sometimes the power goes to the fixture box first, and a two-wire cable runs down to the switch and back. That is a switch loop. In that cable, the white wire may be used as a hot. It should be re-marked with black or colored tape, but don't count on it. This is one of the most common places to find a white wire that is not a neutral.",
+   "seconds": 28
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Training board: the three-way switch pair. Danny traces the hot to the first common, the two travelers, and the switch leg leaving the second common.",
+   "on_screen": "Three-way: common + two travelers\nHot in at one common, switch leg out the other",
+   "says": "To control lights from two places, you use two three-way switches. Each one has a common terminal and two traveler terminals. The travelers run between the two switches. The hot comes in on the common of the first switch, and the switch leg leaves from the common of the second. Flip either switch and you change which traveler carries the current. If one three-way fails, the lights may work from only one location, or only in certain switch positions.",
+   "seconds": 32
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Ceiling with a row of troffers; insert of the training board troffers with matching tape on hot, neutral and ground at each one.",
+   "on_screen": "Stop 5: Fixtures, daisy-chained in parallel\nStop 6: Back on the neutral; ground runs alongside",
+   "says": "Stop five, the fixtures. The switch leg and the neutral reach the first fixture, and from there the circuit is daisy-chained to the next ones. Each fixture is in parallel: hot lead to the switch leg, neutral to neutral, ground to ground. Inside, the supply goes to the ballast or driver, then to the lamps or LED boards. Stop six, back to the source. Current returns on the neutral, through the boxes, to the neutral bar and the transformer. The equipment ground runs alongside the whole way, carrying nothing unless there is a fault.",
+   "seconds": 38
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Graphic table over the training board.",
+   "on_screen": "Series with everything: breaker, home run, splices, neutral return\nSeries with its fixtures: switch\nParallel: each fixture",
+   "says": "Put it in one picture. The breaker, the home run, the splices and the neutral return are in series with everything downstream. If one fails, everything after it goes dark. The switch is in series with its own fixtures. Each fixture is in parallel with the others, so one failed lamp, driver, socket or whip takes out only that fixture. And a loose neutral splice is in series with everything, which makes it one of the most dangerous failures on the path.",
+   "seconds": 33
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Training board: Danny points to an occupancy sensor, then a contactor; animation shows the time clock energizing the contactor coil, which closes the load contacts to a parking lot.",
+   "on_screen": "Contactor: small coil circuit switches a large load circuit\nLights out? Check the coil circuit AND the load circuit",
+   "says": "Most commercial lighting has more than a wall switch. Occupancy sensors, photocells, time clocks, relays and contactors. Each is still a device that opens or closes the path, and each has a line side and a load side. The contactor matters most for troubleshooting. It is a heavy-duty relay with two separate circuits. A small control current, through a time clock or photocell, energizes the coil. The coil closes contacts that carry the lighting load, like a whole parking lot. If the lights are out, the problem may be in either circuit. And a device wired with line and load reversed may not work, or may stay energized when off.",
+   "seconds": 44
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Training board troffer with an emergency driver; Danny points to two hot leads, one marked switched and one unswitched.",
+   "on_screen": "Emergency driver = unswitched hot. One fixture, two hots.",
+   "says": "Now the one that catches people. An emergency driver or ballast needs an unswitched hot from the same circuit as the normal lighting. That way it senses a real outage, not someone turning off the switch, and it charges its battery. Night lights and egress lights may also be on unswitched circuits. So one fixture can have two hots, a switched one and an unswitched one. Turning off the wall switch does not make that fixture dead. A fixture can be fed by a switched hot, an unswitched hot, a second circuit, an emergency circuit, or its own battery. Identify every source, lock out every breaker involved, and verify every conductor.",
+   "seconds": 44
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Training board with a lock and tag on the breaker. Dillon, in PPE, verifies absence of voltage at the troffer live-dead-live on a proving unit. Danny voice-over.",
+   "on_screen": "Finding the breaker: schedule (clue) > ask site contact > circuit tracer > off, lock out, verify > update records",
+   "says": "To find which breaker feeds a fixture: check the panel schedule, as a clue. Ask the site contact, who may know what was changed. With the right equipment and authorization, use a circuit tracer, following its instructions. Then turn off the suspected breaker, confirm the fixture goes dark, and lock it out. Dillon verifies absence of voltage at the fixture, live-dead-live, because a dark fixture alone does not prove the circuit is dead. Last, update the schedule or note it on the work order, as our company directs.",
+   "seconds": 35
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Classroom with six troffers and a three-way switch at each door; one troffer has an emergency test button. Danny standing under it.",
+   "on_screen": "Think ahead: three-way switching + emergency driver = more than one hot",
+   "says": "Here is a real job. You are sent to replace six troffers in a classroom on a three-way switch, and one troffer has an emergency driver. Before you leave the shop, picture the circuit. There may be travelers, a switch leg, and an unswitched hot for the emergency driver, possibly from more than one breaker. Plan to lock out every one and verify at each fixture. Bring a matching emergency driver or fixture. And tell the site contact before the room goes dark, and for how long. The emergency driver has its own battery, so treat it as its own energy source and disconnect the battery as its label directs before you work on it.",
+   "seconds": 46
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny at the training board, medium shot.",
+   "on_screen": "Read the lesson and take the quiz",
+   "says": "Panel, home run, boxes, switch, fixtures, and back on the neutral. Picture the path before you touch it. On your next call, sketch it on paper before you climb. Now read the lesson and take the quiz.",
+   "seconds": 15
+  }
+ ]
+}

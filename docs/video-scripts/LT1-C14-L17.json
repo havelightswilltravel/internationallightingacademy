@@ -1,0 +1,123 @@
+{
+ "vid": "LT1-C14-L17",
+ "title": "Practice Problems",
+ "course": "LT1-C14",
+ "presenter": "Danny Smith",
+ "source": "lesson",
+ "target_seconds": 480,
+ "production_notes": "Location: shop break table. Danny leads; two new technicians (unnamed, non-speaking, shown working on calculators and notebooks; release forms on file) sit with him. Props: calculators, notebooks, the printed formula sheet from the lesson, the answer key. Overhead insert shots of the notebook math; on-screen math must match the lesson's answer key exactly. No energized work is shown. Theory lesson, no Job Mindset opener. Lesson file: curriculum/levels/LT1/courses/LT1-C14/lessons/17-practice-problems.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Danny Smith",
+   "background": "Shop break table. Danny seated with two new technicians, calculators and notebooks out. Medium shot.",
+   "on_screen": "Practice Problems",
+   "says": "This lesson is practice. Today these two are working problems from each section, out loud, and I will check them against the key. Work every problem on paper with a calculator before you look at the answers. Being able to do these without help is what your evaluator will look for. So don't just watch. Pause the video, work each one yourself, then see if you got the same answer.",
+   "seconds": 28
+  },
+  {
+   "scene": 2,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the formula sheet, then Danny writing the five steps on a notepad.",
+   "on_screen": "1. What do you know? (with units)\n2. What are you looking for?\n3. Pick the formula\n4. Calculate\n5. Does it make sense?",
+   "says": "Use the same five steps every time. Write down what you know, with units. Write down what you are looking for. Pick the formula from the sheet. Calculate. Then ask yourself, does this answer make sense? That last step catches most mistakes. If 50 watts somehow comes out to 40 amps, something went wrong. If you miss a problem, go back to the lesson listed in that section, reread it, and try again.",
+   "seconds": 29
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert of a technician's notebook: C1, C2 and C3 worked.",
+   "on_screen": "C1: 120 W / 120 V = 1 A\nC2: 277 W / 277 V = 1 A\nC3: 1,440 W / 120 V = 12 A",
+   "says": "Section C, power and amperage. This is the one you will use most: amps equal watts divided by volts. A 120 watt load on 120 volts: 120 divided by 120, one amp. A 277 watt load on 277 volts, also one amp. 1,440 watts of lighting on 120 volts: 1,440 divided by 120, 12 amps. Memorize that first one. 120 watts at 120 volts is one amp, and you can sanity-check a lot of numbers from it.",
+   "seconds": 31
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Technician working C4 and C5 on a calculator; Danny points at both answers.",
+   "on_screen": "C4: 50 W / 277 V = about 0.18 A\nC5: 50 W / 120 V = about 0.42 A\nSame watts, lower voltage, more current",
+   "says": "Now a 50 watt LED troffer on 277 volts. 50 divided by 277, about 0.18 amps. The same troffer, with a universal driver, on 120 volts: 50 divided by 120, about 0.42 amps. Why is it higher? The driver delivers the same 50 watts either way. Power equals volts times amps, so at the lower voltage it needs more current. Don't fall into thinking higher voltage always means more current. That's only true for a fixed resistance.",
+   "seconds": 31
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: C8 worked, with 25.6 crossed to 25.",
+   "on_screen": "C8: 20 A x 0.80 = 16 A | 16 A x 120 V = 1,920 W\n1,920 / 75 = 25.6 -> 25 fixtures (always round DOWN)\nC9: 16 A x 277 V = 4,432 W | 4,432 / 150 = about 29.5 -> 29 wall packs",
+   "says": "Next, how many 75 watt fixtures can go on a 20 amp, 120 volt circuit using the 80 percent rule? Usable continuous current is 20 times 0.80, 16 amps. 16 amps times 120 volts is 1,920 watts. 1,920 divided by 75 is 25.6. And here is a rule: fixture counts always round down. 25 fixtures. Round up to 26 and you are over the limit. Try it at 277 volts with 150 watt wall packs. 20 times 0.80 times 277 is 4,432 watts. Divided by 150, about 29.5. Round down: 29 wall packs.",
+   "seconds": 37
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: C10 worked; a burned-out incandescent lamp on the table as a prop.",
+   "on_screen": "C10: R = 120 x 120 / 100 W = 144 ohms\nOn 277 V: 277 / 144 = about 1.9 A (normal: about 0.83 A)\nFilament burns out almost instantly",
+   "says": "Here's one that ties it together. A 100 watt, 120 volt incandescent lamp. Hot resistance: volts squared over watts, 120 times 120 divided by 100, 144 ohms. Now someone puts it on 277 volts. Current: 277 divided by 144, about 1.9 amps. Normal is 100 divided by 120, about 0.83 amps. More than double, and the filament burns out almost instantly. A lamp is a fixed resistance, so unlike a driver, more voltage means more current. That's why matching the measured voltage matters.",
+   "seconds": 33
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: D1 and D6 worked side by side.",
+   "on_screen": "D1: 10 + 20 + 30 = 60 ohms | 120 / 60 = 2 A | 20 V, 40 V, 60 V\nD6: 12 + 60 = 72 ohms | 240 / 72 = about 3.33 A\n240 W load: about 200 V | 1,200 W load: about 40 V",
+   "says": "Section D, series and parallel. Ten, twenty and thirty ohms in series on 120 volts. Total, 60 ohms. Current, 120 divided by 60, 2 amps. Voltage across each: 20, 40 and 60, and they add back up to 120. Check that every time. Then the open shared neutral on 120/240. A 1,200 watt load, 12 ohms, and a 240 watt load, 60 ohms, end up in series across 240. Total, 72 ohms. Current, about 3.33 amps. The small load gets about 200 volts, the big one about 40. The small load is likely destroyed.",
+   "seconds": 38
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: B6 worked.",
+   "on_screen": "B6: 12 A x 0.25 ohm = 3 V\n12 x 12 x 0.25 = 36 W of heat in one splice",
+   "says": "Section B, Ohm's law. A loose splice has a quarter of an ohm and carries 12 amps. Voltage across it: 12 times 0.25, 3 volts. Heat: I squared times R, 12 times 12 times 0.25, 36 watts. Picture a 36 watt heater inside a wire nut, above a ceiling. That is why loose connections burn.",
+   "seconds": 22
+  },
+  {
+   "scene": 9,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: E3 worked; the technician's first answer is 18,450,000 kWh, circled. Danny taps it.",
+   "on_screen": "E3: 30 x 150 W = 4,500 W\n4,500 W x 4,100 h = 18,450,000 Wh\n/ 1,000 = 18,450 kWh",
+   "says": "Section E, energy. Thirty 150 watt wall packs run dusk to dawn, 4,100 hours a year. He got 4,500 watts, times 4,100 hours, and wrote 18 million 450 thousand kilowatt-hours. Stop. Does that make sense? Watts times hours gives watt-hours. You have to divide by 1,000 to get kilowatt-hours. The right answer is 18,450 kilowatt-hours. Forgetting the divide by 1,000 is one of the two mistakes I see most.",
+   "seconds": 28
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: G1 worked twice, first with 200 ft (crossed out), then with 400 ft.",
+   "on_screen": "G1 wrong: 200 ft -> 0.38 ohm -> 3.0 V\nG1 right: 400 ft round trip x 1.9 ohms/1,000 ft = 0.76 ohm\n8 A x 0.76 = about 6.1 V | 6.1 / 120 = about 5.1% (over 3%)",
+   "says": "And here is the other one. G1: a 120 volt circuit on 12 AWG copper, 200 feet one way, 8 amps. She used 200 feet and got about 3 volts. Looks fine. But current goes out on the hot and back on the neutral, so the wire is 400 feet. 400 feet at 1.9 ohms per 1,000 is 0.76 ohms. Times 8 amps, about 6.1 volts. That is about 5.1 percent, over the 3 percent recommendation. Forgetting the round trip cut her answer in half and hid a real problem.",
+   "seconds": 36
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: G2 worked.",
+   "on_screen": "G2: 120 V x 8 A = 960 W | 960 W / 277 V = about 3.5 A\n3.47 A x 0.76 ohm = about 2.6 V | 2.6 / 277 = about 0.95%",
+   "says": "G2 runs the same lighting watts at 277 volts. First find the watts: 120 times 8 is 960. At 277 volts, 960 divided by 277 is about 3.5 amps. Same wire, 0.76 ohms. Drop, about 2.6 volts, and 2.6 divided by 277 is under one percent. Higher voltage, less current, and each volt is a smaller share. That is why site lighting runs at 277 or 480.",
+   "seconds": 27
+  },
+  {
+   "scene": 12,
+   "speaker": "Danny Smith",
+   "background": "Overhead insert: F4 worked, then Danny holds up a printed panel schedule and a fixture label.",
+   "on_screen": "F4: 268 V on a 277 V circuit: normal range about 263-291 V -> yes\nH5: schedule says 120, label says 277 -> unknown until measured\nF3: 120 x 1.732 = about 208 V | F7: 277 x 1.414 = about 392 V peak\nQualified persons only: check live voltage only after your supervisor deems you qualified.",
+   "says": "Section F. A qualified person reads 268 volts on a circuit labeled 277. Normal? The normal range is about 263 to 291, so yes. And a scenario from Section H: the panel schedule says 120, the fixture label says 277. What is the circuit voltage? Unknown until measured. Neither one tells you. A qualified person measures it with a meter. Two quick ones from the same section: 120 times 1.732 is about 208, the phase-to-phase voltage on a 120/208 system. And the peak of a 277 volt circuit is 277 times 1.414, about 392 volts.",
+   "seconds": 38
+  },
+  {
+   "scene": 13,
+   "speaker": "Danny Smith",
+   "background": "Danny at the table with the two technicians, close-up on Danny.",
+   "on_screen": "H3: hot-ground 277 V, hot-neutral 0 V -> open neutral\nH4: full voltage across a switch that is on -> switch failed open\nH6: two blacks, a red, one white splice -> shared neutral\nH7: GFCI trips on rainy nights -> moisture\nH8: programmed-start, both lamps dark -> try a known-good pair",
+   "says": "Most scenario answers come from a few ideas. A qualified person reads 277 hot to ground, zero hot to neutral: the neutral is open. Report it. Full voltage across a switch that is on: the switch has failed open, because voltage appears across an open. Two black wires, a red and one white splice in a locked-out box: suspect a shared neutral. Your breaker being off doesn't make that neutral safe. Stop, lock out every circuit that shares it, verify every conductor, and call your supervisor. A parking-lot GFCI that trips only on rainy nights: moisture leaking current to ground. And a two-lamp programmed-start fixture with both lamps dark: those ballasts often run the lamps in series, so try a known-good pair before you condemn the ballast.",
+   "seconds": 51
+  },
+  {
+   "scene": 14,
+   "speaker": "Danny Smith",
+   "background": "Danny standing at the shop training board, medium shot.",
+   "on_screen": "Read the lesson, work every problem, then take the quiz",
+   "says": "Pick the three problems you found hardest, write one sentence on where you would meet each one on a real job, and bring the list to your trainer. Now read the lesson, work every problem, and take the quiz.",
+   "seconds": 16
+  }
+ ]
+}
