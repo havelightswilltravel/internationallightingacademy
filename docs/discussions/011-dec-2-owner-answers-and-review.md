@@ -60,8 +60,9 @@ the need, or their evolution will suffer.
 - Techs tow all kinds of trailers: flatbed, enclosed, utility, scissor and boom lift trailers, pole trailers. Not semi-style trailers.
 - Some trailers are small enough not to need trailer brakes; teach the distinction (brakes, breakaway, brake controller).
 - The supervisor is present for the driving test and decides pass or fail.
-- Techs may do minor maintenance: change lights (bulbs), check and fill engine oil, **check but not fill** transmission
-  fluid and hydraulic fluid, and a few other small non-engine repairs. Anything else goes to the shop.
+- Techs may do minor maintenance: replace a battery, replace bulbs (lights), check and fill engine oil, **check but not fill**
+  transmission fluid and hydraulic fluid, and a few other minor things the supervisor approves. That is about it;
+  anything else goes to the shop (updated Dec 15).
 - End-of-day clean-out: all trash, materials, tools and equipment are removed from the vehicle unless it is a multi-day job.
 - Defensive driving is part of the vehicles course (reviewer request).
 - Traveling techs talk with their supervisor every day.

@@ -13,18 +13,29 @@ video_suggestion: >
 
 ## Minor Maintenance You May Do
 
-Our company allows technicians to do a short list of minor maintenance. Everything else goes to the
-shop. Doing more than you are allowed can void warranties, hide a bigger problem or cause a breakdown
+Our company allows technicians to do a short list of minor maintenance: **replace a battery, replace
+bulbs and fill engine oil**, plus a few other minor things your supervisor approves. That is about it.
+Everything else goes to the shop. Doing more than you are allowed can void warranties, hide a bigger problem or cause a breakdown
 on the road.
 
 | Task | You may | Notes |
 |---|---|---|
-| **Bulbs** (headlights, turn signals, tail, brake, marker, trailer lights) | Change them | Use the correct bulb number; check the light works afterward |
+| **Battery** | Replace it | Same group size and rating as the old one; the old battery goes to recycling |
+| **Bulbs** (headlights, turn signals, tail, brake, marker, trailer lights) | Replace them | Use the correct bulb number; check the light works afterward |
 | **Engine oil** | **Check and fill** | Level ground, engine off and settled; use the oil type on the cap or in the manual |
 | **Transmission fluid** | **Check only. Do not fill** | Report low fluid to your supervisor and the shop |
 | **Hydraulic fluid** (lifts, booms, liftgates) | **Check only. Do not fill** | Report low fluid; low hydraulic fluid usually means a leak |
-| **A few other small non-engine repairs** | Only those your supervisor approves | For example, wiper blades, washer fluid or tire pressure; ask your supervisor for our company's list, including whether you may replace a battery |
+| **A few other minor things** | Only those your supervisor approves | Ask before you start; if your supervisor has not approved it, it goes to the shop |
 | **Anything else** | **No: to the shop** | Brakes, steering, engine, hydraulics, electrical faults, tires and wheels, body damage, hitch and trailer repairs |
+
+### Replacing a Battery
+1. Park, engine off, keys out. Wear safety glasses and gloves; keep sparks and flames away.
+2. Disconnect the **negative (-) cable first**, then the positive (+). Keep tools from touching both
+   terminals or the body and a terminal at once.
+3. Lift the old battery out with your legs, keeping it upright. Set the new one in and secure the
+   hold-down.
+4. Connect the **positive (+) first, negative (-) last**, tighten, and check the vehicle starts.
+5. Bring the old battery to the shop for recycling, and note the change for your supervisor.
 
 ### Changing a Bulb
 1. Park, engine off, lights off. Let a recently used bulb cool.
@@ -79,8 +90,8 @@ locked, and the cab is still cleaned out.
 > leave so the shop can see it first thing. Planning the shop's morning is part of thinking ahead.
 
 ## Key Takeaways
-- You may change bulbs and check and fill engine oil; check but never fill transmission and hydraulic fluid.
-- Other small non-engine repairs only with your supervisor's approval; everything else goes to the shop.
+- You may replace a battery, replace bulbs, and check and fill engine oil; check but never fill transmission and hydraulic fluid.
+- A few other minor things only with your supervisor's approval; that is about it. Everything else goes to the shop.
 - End of every day, everything comes out of the vehicle (trash, materials, tools, equipment) unless it is a multi-day job.
 - Turn in the stock sheet to your supervisor at day's end, following the current procedure.
 - Traveling out of town, talk with your supervisor every day.

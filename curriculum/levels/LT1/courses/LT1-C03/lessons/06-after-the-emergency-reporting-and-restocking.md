@@ -58,8 +58,9 @@ anyone else on site. Stick to facts and let your supervisor handle the rest.
   Clean surfaces with a disinfectant (or a fresh bleach solution if that is what is available). Ask your
   supervisor how our company disposes of anything heavily soaked with blood; the customer may also have
   its own procedure.
-- **Sharps** (broken glass, a lamp shard with blood on it): do not pick up with your hands. Use a dustpan,
-  tongs or pliers.
+- **Broken glass or lamp shards with blood on them:** do not pick them up with your hands. With gloves on,
+  sweep them into a dustpan and bag them with the other waste. If there is a lot of blood, or the site has
+  its own procedure, leave it to the site and tell your supervisor.
 - **Wash your hands** when you are done.
 
 ## Secure the Site and the Equipment

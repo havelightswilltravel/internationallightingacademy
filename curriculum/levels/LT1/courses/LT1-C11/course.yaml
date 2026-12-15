@@ -230,14 +230,15 @@ quiz:
     q: Your insulated screwdriver fails the company hand-tool inspection. What is the company rule?
     choices:
     - Tape the cracked insulation and keep using it until a new one arrives
-    - Stop using it, sign it off with your supervisor, and repair or replace it within 30 days
+    - Red tag it, stop using it, sign it off with your supervisor, and (if it is yours) repair or replace it within 30 days
     - Use it only on circuits under 150 V
     - Keep it for non-electrical work without telling anyone
     answer: 1
     explanation: >-
-      Company policy is that a failed tool is never used again. It is signed off with your supervisor
-      and must be repaired or replaced within 30 days, and the replacement is shown to the supervisor.
-      Failed PPE is replaced immediately.
+      Company policy is that a failed tool is red tagged and never used again. It is signed off with
+      your supervisor. If you own it, you repair or replace it within 30 days and show the replacement
+      to your supervisor; if the company owns it, the company replaces it. Failed PPE is replaced
+      immediately.
   - id: LT1-C11-Q17
     type: single
     q: According to the company's meter-first rule, what is Step 1 when troubleshooting a dark LED fixture?

@@ -34,12 +34,15 @@ This is the most important control, and it costs nothing.
 
 ## If You Find a Needle or Sharps
 
-1. **Do not touch it with your hands**, and never try to recap, bend or break a needle.
-2. **Keep people away.** Put a cone over it or mark the spot.
-3. **Tell the site contact.** Many sites (stores, schools, cities) have staff and a procedure for picking up sharps.
-4. **Call your supervisor.** Ask your supervisor whether our vehicles carry a puncture-resistant **sharps container
-   and tongs**, and whether you are trained to use them. If you are not trained and equipped, do not pick it up.
-5. If you must work in the area after it is cleared, look again; where there is one needle, there are often more.
+> **Our rule:** We do not train on sharps; this program teaches basic first aid only. **Never pick up needles or
+> other sharps**, with your hands or with a tool.
+
+1. **Do not touch it**, and never try to recap, bend or break a needle.
+2. **Keep people away.** Mark or barricade the area if needed (a cone over it, cones and caution tape around it).
+3. **Tell the site manager.** The site deals with it.
+4. **Tell your supervisor.**
+5. If you must work in the area after the site has cleared it, look again; where there is one needle, there are
+   often more.
 
 ## Blood, Human Waste and Other Body Fluids
 
@@ -57,18 +60,17 @@ Time matters. Medicines that prevent some infections work best when started **wi
 2. **Report it to your supervisor immediately**, the same day, even if it seems minor.
 3. **Get medical evaluation right away**, as your supervisor directs (our company's designated occupational clinic, or
    the emergency room if after hours).
-4. If it is safe and someone else can do it, the needle can be left where it is for site staff to collect; do not go
-   back for it with bare hands.
+4. Leave the needle where it is; never go back to pick it up. Keep people away from it and tell the site manager.
 5. Complete the company incident form.
 
 > **Safety check:** Your next work order is three pole lights in a large shopping-center lot. Name the hazards in the
 > hand holes and around the pole bases: needles, broken glass, insects, and traffic. Choose controls in order: can the
 > site's maintenance staff clear the area first (elimination)? What tools let you look and open without your fingers
-> (engineering)? What work practices apply (look before you reach, never reach blind, report and do not handle
-> sharps)? What PPE is left (cut-resistant gloves, safety glasses, high-visibility vest)?
+> (engineering)? What work practices apply (look before you reach, never reach blind, never pick up
+> sharps, report them)? What PPE is left (cut-resistant gloves, safety glasses, high-visibility vest)?
 
 ## Key Takeaways
 - Hand holes, sign cabinets, landscape fixtures and ceilings above restrooms often hide needles and sharps.
 - Look before you reach: flashlight, mirror, and open covers with a tool; no glove reliably stops a needle.
-- Do not touch needles; mark them, keep people away, tell the site contact and your supervisor.
+- Never pick up needles or other sharps; keep people away, mark or barricade the area if needed, and tell the site manager and your supervisor.
 - If you are stuck or splashed: wash right away, report immediately, and get medical evaluation within hours.

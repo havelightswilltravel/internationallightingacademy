@@ -27,9 +27,9 @@ inspect your own tools before each use (Lesson 1).
 
 Our company rules:
 
-- **A tool that fails inspection is not used again - period.** It is signed off with your
-  supervisor, and you have **30 days to repair or replace it** and show the replacement to your
-  supervisor.
+- **A tool that fails inspection is red tagged and not used again - period.** It is signed off
+  with your supervisor. If it is your tool, you have **30 days to repair or replace it** and show
+  the replacement to your supervisor; if the company owns it, the company replaces it.
 - **Failed PPE is replaced immediately.** You do not go to work without it.
 - **Tools you bring from home must meet OSHA and ANSI requirements**, the same as company tools.
 - **Gloves are not disposable.** Keep them dry and with your tools, not stuffed in a door
@@ -105,7 +105,7 @@ LED fixture?"** The answer is: **put your meter across the hot and the neutral.*
 
 ## Key Takeaways
 
-- Failed tools are not used again; repair or replace them within 30 days. Failed PPE is replaced immediately.
+- Failed tools are red tagged and not used again; repair or replace your own within 30 days (the company replaces its own tools). Failed PPE is replaced immediately.
 - Keep gloves dry and with your tools; use them until they are worn out.
 - Power tools: off and stopped before setting down; unplugged before changing bits; guards on; air under 30 psi.
 - No modifications to company equipment without the manufacturer's written approval.

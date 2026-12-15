@@ -263,12 +263,15 @@ quiz:
     - Check and fill engine oil
     - Fill low transmission fluid
     - Replace worn trailer brake pads
+    - Replace a dead vehicle battery
     answer:
     - 0
     - 1
+    - 4
     explanation: >-
-      Techs may change bulbs, check and fill engine oil, check (not fill) transmission and hydraulic fluid,
-      and do a few other small non-engine repairs the supervisor approves. Everything else goes to the shop.
+      Techs may replace a battery, replace bulbs, check and fill engine oil, check (not fill) transmission
+      and hydraulic fluid, and do a few other minor things the supervisor approves. That is about it;
+      everything else goes to the shop.
     ref: Our company policy
   - id: LT1-C12-Q18
     type: single

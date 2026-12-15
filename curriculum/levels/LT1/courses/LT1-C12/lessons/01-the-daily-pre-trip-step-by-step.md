@@ -4,8 +4,8 @@ minutes: 45
 video:
 video_suggestion: >
   Early morning in the yard. A technician walks a service van with a hitched utility trailer
-  in the same order every day: paperwork first (license, medical card, registration, inspection
-  sticker, logs open in the app), then a clockwise walk-around from the driver's door, touching
+  in the same order every day: paperwork first (license, registration and insurance, inspection
+  sticker, registered weight), then a clockwise walk-around from the driver's door, touching
   each item: tires with a gauge, lug nuts, lights with the four-way flashers and a coworker
   pressing the brake, mirrors, glass, wipers, fluids under the hood, triangles and extinguisher.
   Inside the cab: horn, dash warning lights, brakes and steering. The tech records one defect
@@ -23,18 +23,19 @@ a hurry.
 Our company rules, from the Orientation course, still apply:
 - **Every vehicle and every trailer gets a DVIR every shift**, in the company fleet app.
 - **Defects are reported to your supervisor before the vehicle is used.**
-- Nobody drives a company vehicle until trained on the DVIR and the electronic logs.
+- Nobody drives a company vehicle until trained on the DVIR.
 
-## Step 1: Paperwork and Logs (in the Cab)
+## Step 1: Paperwork (in the Cab)
 
 | Check | What you are looking for |
 |---|---|
 | **Driver's license** | On you, valid, the right class for the vehicle |
-| **Medical card** | On you if your vehicle requires one; ask your supervisor which do |
-| **Logs** | Logged in to the electronic log; on duty |
 | **Registration and insurance** | In the vehicle, current, for the vehicle and the trailer |
 | **Inspection sticker / paperwork** | Current where your state or DOT rules require it |
 | **Registered weight** | **Greater than the actual weight** of the truck, load and any trailer (Lesson 3) |
+
+Your medical card is your own responsibility, not part of the daily check: if the vehicle you drive
+requires one, keep it current.
 
 ## Step 2: Inside the Cab
 
@@ -84,7 +85,7 @@ start so you can check them on the way around; check brake lights with a coworke
 
 ## Key Takeaways
 - Inspect in the same order every day so differences stand out.
-- Paperwork first: license, medical card if required, logs, registration, inspection sticker, registered weight.
+- Paperwork first: license, registration and insurance, inspection sticker, registered weight.
 - Cab checks: no dash warning lights, horn, brakes, steering, glass, wipers, mirrors, triangles, extinguisher.
 - Walk-around: lights, fluids, tires and lug nuts, body, load secured and covered, trailer.
 - Record every DVIR in the app and report defects to your supervisor before you drive.

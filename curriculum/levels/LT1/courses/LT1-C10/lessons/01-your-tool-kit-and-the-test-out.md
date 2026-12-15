@@ -36,8 +36,8 @@ Use course:
 | Safety | Personal lock, tags and lockout devices |
 | Carrying | Tool bag or pouch, tool lanyards for work at height |
 
-Ask your supervisor which tools the company issues and which you supply yourself, and get a
-current copy of the list.
+**Technicians own their own tools.** Some more specialized tools are provided by the company;
+your supervisor can tell you which ones. Get a current copy of the list.
 
 > **Our rule:** The LT1 tool list is the **base minimum**, not the finish line. Technicians are
 > expected to **invest in themselves and buy more tools as they come across the need.** A tech
@@ -55,9 +55,10 @@ Good ways to grow your kit:
 ## Taking Care of Your Tools
 
 - **Inspect before each use:** cracked handles, worn tips, loose rivets, damaged insulation,
-  frayed cords, swollen batteries. A tool that fails inspection is taken out of use and red
-  tagged; our company gives you 30 days to repair or replace it and show the replacement to your
-  supervisor.
+  frayed cords, swollen batteries. A tool that fails inspection is red tagged, and **a red-tagged
+  tool is not used.** It must be repaired or replaced: if it is your tool, you have 30 days to
+  repair or replace it and show the replacement to your supervisor; if the company owns it, the
+  company replaces it.
 - **Keep them clean and dry.** Wipe off dirt and moisture at the end of the day.
 - **Everything has a place.** You should be able to find any tool in your bag in the dark. A tech
   who digs for five minutes for a nut driver is wasting the customer's time.
@@ -86,6 +87,6 @@ You can skip this course if you can show you already have the skills.
 ## Key Takeaways
 - This course starts from zero; the test-out lets experienced people skip it.
 - The LT1 tool list is the base minimum; invest in yourself and buy tools as you find the need.
-- Inspect tools before each use; failed tools are red tagged and repaired or replaced within 30 days.
+- Inspect tools before each use; a red-tagged tool is not used. Your own tool: repair or replace it within 30 days. Company tool: the company replaces it.
 - Keep tools clean, organized and counted at the end of every job.
 - To test out, ask your supervisor to schedule a hands-on check with an evaluator.

@@ -20,8 +20,8 @@
    "speaker": "Dillon Jackson",
    "background": "Dillon touches each tool as he names it.",
    "on_screen": "LT1 kit = the base minimum. Buy more tools as you find the need.",
-   "says": "Here's the basic kit, the same list from Tool Fundamentals. Screwdrivers and an 11-in-1. Nut drivers for ballast nuts and hardware. Wire strippers with AWG markings. Lineman's and needle-nose pliers, and dikes. A retractable utility knife. Tape measure and flashlight. Your non-contact tester and your meter. A cordless drill, and your locks, tags and lockout devices. That list is the base minimum. Buy more tools as you find the need.",
-   "seconds": 28
+   "says": "Here's the basic kit, the same list from Tool Fundamentals. You own your tools; the company provides some specialized ones. Screwdrivers and an 11-in-1. Nut drivers. Wire strippers with AWG markings. Lineman's and needle-nose pliers, and dikes. A retractable utility knife. Tape measure and flashlight. Your non-contact tester and meter. A cordless drill, your locks, tags and lockout devices, and a tool bag with lanyards. That list is the base minimum. Buy more as you find the need.",
+   "seconds": 31
   },
   {
    "scene": 3,
@@ -67,9 +67,9 @@
    "scene": 8,
    "speaker": "Dillon Jackson",
    "background": "Dillon at the bench checks a cracked handle, a worn tip and an insulated tool with a nick, and tags them.",
-   "on_screen": "Never pry with a screwdriver | Never strip with a knife | Damaged tools: tagged and turned in",
-   "says": "Never pry with a screwdriver, and never strip wire with a knife. Inspect before use: cracked or loose handles, worn tips and jaws, loose rivets, and on insulated tools, any cut or nick that shows metal. Damaged tools get tagged and turned in.",
-   "seconds": 17
+   "on_screen": "Never pry with a screwdriver | Never strip with a knife | Red-tagged tool: not used",
+   "says": "Never pry with a screwdriver, and never strip wire with a knife. Inspect before use: loose handles, worn tips and jaws, loose rivets, and on insulated tools, any nick that shows metal. A damaged tool gets red-tagged and is not used. Your own tool, repair or replace it within 30 days. A company tool, the company replaces.",
+   "seconds": 23
   },
   {
    "scene": 9,

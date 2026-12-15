@@ -26,9 +26,9 @@
    "scene": 3,
    "speaker": "Dillon Jackson",
    "background": "Close-up: supervisor picks up a screwdriver with cracked handle insulation and a pair of torn gloves from the laid-out tools, then signs a form with the tech.",
-   "on_screen": "Failed tool: never used again. 30 days to repair or replace. Failed PPE: replaced immediately.",
-   "says": "Here's how we do it. A tool that fails inspection is not used again, period. It gets signed off with your supervisor, and you have thirty days to repair or replace it and show the replacement. Failed PPE is replaced immediately. You don't go to work without it. And a cracked insulated tool has failed, even if it still turns screws. Don't tape it and keep using it.",
-   "seconds": 27
+   "on_screen": "Failed tool: red tag, never used again. Yours: 30 days to repair or replace. Company's: company replaces. Failed PPE: replaced immediately.",
+   "says": "Here's how we do it. A tool that fails inspection is red-tagged and not used again, period. It gets signed off with your supervisor. If it's your tool, you have thirty days to repair or replace it and show the replacement. If the company owns it, the company replaces it. Failed PPE is replaced immediately. You don't go to work without it. And a cracked insulated tool has failed, even if it still turns screws. Don't tape it and keep using it.",
+   "seconds": 33
   },
   {
    "scene": 4,

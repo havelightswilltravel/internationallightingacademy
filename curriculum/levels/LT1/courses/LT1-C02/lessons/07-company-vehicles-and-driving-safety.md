@@ -24,16 +24,15 @@ the monthly safety meetings.
 - **Every vehicle and every trailer gets a pre-trip driver vehicle inspection report (DVIR)
   every shift**, completed in the company app. It takes about five minutes. **Defects are
   reported to your supervisor before the vehicle is used.** Nobody drives a company vehicle until
-  they have been trained on the DVIR and the electronic logs.
-- **On you or in the truck:** driver's license, medical card if required, registration and
-  insurance, inspection paperwork.
+  they have been trained on the DVIR.
+- **On you or in the truck:** driver's license, registration and insurance, inspection paperwork.
+  If the vehicle you drive requires a medical card, keeping it current is your responsibility.
 - **The walk-around:** horn; windshield (no cracks in the driver's view), wipers and fluid;
   mirrors; **no warning lights on the dash**; service and parking brakes; steering; headlights,
   tail, brake and marker lights and reflectors; seat belts; three reflective triangles; fire
   extinguisher mounted, charged and current; tires, wheels and rims; loads secured or covered;
   **registered weight greater than actual weight**, including any trailer.
 - **Going out of town?** Inspect the vehicle **days ahead** so there is time to fix defects.
-- **Log in and out** of the electronic log every shift, and set yourself off duty at day's end.
 
 ### DOT rules and why we follow them anyway
 

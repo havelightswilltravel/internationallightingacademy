@@ -11,8 +11,9 @@ video_suggestion: >
 
 ## The Basic Lighting Tool Kit
 
-Every LT1 should carry and know how to use the following tools. The company issues the kit;
-you are responsible for keeping it clean, complete, and in safe condition.
+Every LT1 should carry and know how to use the following tools. Technicians own their own
+tools; some more specialized tools are provided by the company. Either way, you are responsible
+for keeping your kit clean, complete, and in safe condition.
 
 | Tool | Typical use on lighting jobs |
 |---|---|
@@ -30,6 +31,8 @@ you are responsible for keeping it clean, complete, and in safe condition.
 | Digital multimeter | Voltage verification (Lessons 3–4) |
 | Cordless drill/driver with bits | Mounting fixtures and brackets |
 | Personal locks, tags, lockout devices | LOTO (LT1-C09) |
+| Tool bag or pouch | Carrying and organizing the kit |
+| Tool lanyards | Securing tools when working at height |
 
 ## Using Hand Tools Correctly
 
@@ -94,7 +97,9 @@ Before use, check for:
 - Insulated tools: cuts, nicks, or exposed metal in the insulation (remove from service).
 - Rust or dirt that affects function.
 
-Damaged tools are tagged and turned in for replacement.
+A damaged tool is red tagged, and **a red-tagged tool is not used.** It must be repaired or
+replaced: if you own it, you have 30 days to repair or replace it; if the company owns it, the
+company replaces it.
 
 ## Power Tools
 
@@ -133,5 +138,5 @@ band saws for strut and threaded rod.
 - Match the stripper notch to the wire size; nicked conductors are a failure point.
 - Plastic handles are not shock protection. Lock out and verify every time.
 - When you strip or cut, keep your hands and arms off grounded metal such as the grid and fixture housing.
-- Inspect hand tools, power tools, batteries, and cords before use; tag out damaged tools, and cut both ends off a damaged cord and recycle the wire.
+- Inspect hand tools, power tools, batteries, and cords before use; red tag damaged tools and do not use them (your tool: repair or replace within 30 days; company tool: the company replaces it), and cut both ends off a damaged cord and recycle the wire.
 - Use GFCI protection for corded tools and temporary power, and secure tools at height.
