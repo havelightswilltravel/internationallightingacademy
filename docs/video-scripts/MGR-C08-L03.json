@@ -1,0 +1,115 @@
+{
+ "vid": "MGR-C08-L03",
+ "title": "Reviewing and Scoring Technician Work Orders",
+ "course": "MGR-C08",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Danny Smith plays the reviewer at the BuildOps web screen with a printed scoring checklist beside him (the lesson suggestion has a female reviewer; our cast uses Danny). Dillon Jackson plays the technician on the phone for the critical miss. Use three practice work orders with practice data only: no customer names, logos or real prices. Kyle McClelland presents.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Office, Kyle beside a desk where a printed scoring checklist sits next to a monitor, medium shot.",
+   "on_screen": "Reviewing and Scoring Technician Work Orders",
+   "says": "Reviewing work orders is where the OM turns standards into habits. Feedback a month later teaches nothing, so review within a day or two. A common practice is to review every work order for technicians who haven't signed off yet. After sign-off, review a regular sample for each tech every week, plus every work order that was flagged, disputed or called back. The goal isn't to catch people. It's to coach them while the job is still fresh.",
+   "seconds": 31
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of the checklist with critical items in bold.",
+   "on_screen": "Critical: every part logged | correct item | quantity and unit | Inventory Items or Field Order, never both | field order details | signature | Finish answer and flag",
+   "says": "Use one checklist for practice and real work orders. Some items are standard, like timestamps, task notes, forms, the right asset, photos, the summary and internal notes. Others are critical. Every part used is logged. The right item with matching specs. The right quantity and unit. Truck parts in Inventory Items and purchased parts on a field order, never both. The signature handled correctly. And the right Finish answer, with the right flag and a clear note to dispatch.",
+   "seconds": 32
+  },
+  {
+   "scene": 3,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic of the pass rule.",
+   "on_screen": "Pass = all critical items correct + no more than 2 standard misses\nSign-off = 6 of 7 practice work orders pass\nRetrain on any critical miss before the next work order",
+   "says": "A pass means every critical item is correct and there are no more than two standard misses. Sign-off is six of seven practice work orders passing, and the supervisor scores those seven and makes the sign-off call. Any critical miss means retraining before the next work order. Now let's watch Danny review three.",
+   "seconds": 21
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny at the monitor, first work order open, thinking out loud.",
+   "on_screen": "Work order 1: pass",
+   "says": "Travel and Work taps line up with the times on site. Before photo shows the dark fixture, after photo shows the new driver label. The driver in Inventory Items matches the label. The summary says what he found, what he did and the result. Signature last. Finish answer yes, no flag needed. That's a clean pass.",
+   "seconds": 22
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Second work order open; close-up of a summary that reads only \"fixed lights.\"",
+   "on_screen": "Work order 2: standard miss",
+   "says": "This one says fixed lights. That's it. Which lights? What was wrong? What did he replace? The parts are logged right, so it's a standard miss, not a critical one. It still passes, but I'll tell him what a good summary looks like: what you found, what you did and the result, written for the customer.",
+   "seconds": 22
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Third work order open; close-up of Inventory Items showing wire quantity 1 and a summary saying about 12 feet of wire was run.",
+   "on_screen": "Work order 3: critical miss (quantity and unit)",
+   "says": "Here's the one that matters. Wire is logged as one. The unit is feet, and his own summary says he ran about twelve feet. That's a critical miss. Eleven feet never got billed and never got restocked. This one fails, and he retrains before his next practice work order. I'll also check whether the item list is part of the problem, in case the wire item shows a unit that's confusing techs.",
+   "seconds": 29
+  },
+  {
+   "scene": 7,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic: the five quick parts checks.",
+   "on_screen": "1. Photos and summary match logged parts?\n2. Specs match?\n3. Unit right?\n4. \"No Inventory Item Used\" when parts were used?\n5. Catch-all described?",
+   "says": "Parts are where most work orders go wrong, and they drive the bill and the job cost. Check five things fast. Do the photos and summary describe parts that are actually logged? Do the specs match, like lamp wattage, base and color temperature, or driver current, wattage and dimming? Is the unit right, wire in feet and lamps each? Was No Inventory Item Used tapped when parts were clearly used? And is a catch-all item fully described, like LED corn lamp, 150 watt, E39, 5000 K, 120 to 277 volt?",
+   "seconds": 36
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny on the phone with Dillon; split screen with Dillon at the shop. Danny's screen shows the wire line.",
+   "on_screen": "Be specific. Show the line. Explain the consequence.",
+   "says": "Hey, got a minute? Pull up your work order from yesterday. Look at the wire line. You've got one, and the unit is feet. Your summary says you ran about twelve. Fix it to twelve feet. That eleven feet never got billed and never got restocked. Let's do fifteen minutes on units tomorrow morning, before your next practice work order. And by the way, your photos on that job were exactly what we want.",
+   "seconds": 30
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Recognize good work too",
+   "says": "Notice how that call went. Specific, with the exact line. The consequence, in plain words. A fix and a time to retrain. And something he did well. Recognize good work as much as you correct mistakes. People repeat what gets noticed.",
+   "seconds": 16
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at the whiteboard listing a few of the common mistakes.",
+   "on_screen": "Common misses: late Travel or Work taps | no before photos | wrong specs | wrong unit | catch-all with no description | asset-type header checked | signature before the report is complete | \"Yes\" when work is not done",
+   "says": "Learn the fifteen most common mistakes in the lesson well enough to spot them in seconds. A few you'll see every week: late Travel or Work taps, no before photos, wrong specs, the wrong unit, a catch-all with no description, a whole asset-type header checked, a signature before the report is complete, and yes, completed when the work isn't done. Once you know them, a review takes a couple of minutes, not twenty.",
+   "seconds": 29
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny at the monitor, scrolling a field order with a blurry receipt photo.",
+   "on_screen": "Think ahead: why does the same miss keep happening?",
+   "says": "Here's one I see a lot. A tech keeps logging purchased parts in Inventory Items instead of on a field order. Before I lecture anybody, I ask how he's buying the parts. Maybe the app needs signal to create the field order, and the supply house counter he uses has none, so he never gets a PO number. Then the fix is a dispatcher habit, like creating the PO before he gets there, not a lecture.",
+   "seconds": 30
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, close-up.",
+   "on_screen": "Same mistake across several techs = a setup or training problem",
+   "says": "Track patterns. If several techs make the same mistake, the problem is training or setup, not the techs. Fix the item list, the required sections or the training. And one more thing. Internal notes are where techs leave sales opportunities, like an upgrade quote the site manager wants. The tech doesn't flag those for sales. The supervisor reviews the note and flags the work order for sales.",
+   "seconds": 27
+  },
+  {
+   "scene": 13,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "Review fast, use one checklist, retrain on every critical miss, and fix the system when the same miss keeps showing up. Now read the lesson and take the quiz.",
+   "seconds": 12
+  }
+ ]
+}

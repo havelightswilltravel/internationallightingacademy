@@ -1,0 +1,107 @@
+{
+ "vid": "MGR-C09-L03",
+ "title": "From PHO to Specifics Sheet and Kickoff",
+ "course": "MGR-C09",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 320,
+ "production_notes": "Shop setting the week before kickoff. Danny Smith plays the operations manager; Dillon Jackson plays the crew leader. Props: a printed project specifics sheet (practice project, no customer names or logos; production rate labeled as an example), a load list, the kickoff checklist, staged material on carts. Chris Munford plays the sales rep on the phone (voice and split-screen only). Kyle McClelland presents.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Shop, Kyle beside a workbench with a printed specifics sheet, a load list and a checklist, medium shot.",
+   "on_screen": "From PHO to Specifics Sheet and Kickoff",
+   "says": "The hand-off produces information. Your job as the OM is to turn it into tools the crew can use. The project specifics sheet, filled in from the PHO. The schedule, with crew, shifts, lifts and delivery dates. Purchasing and equipment orders. The load, using the load list for the project size and job type. And the kickoff checklist the crew leader follows from leaving the shop to close-out. Our techs learn to read these in the Project Readiness course. The OM writes them.",
+   "seconds": 33
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of the top line of the specifics sheet.",
+   "on_screen": "\"Tech: read me before you leave the shop.\"",
+   "says": "Every project has a specifics sheet, and it starts with one line: Tech, read me before you leave the shop. Each section maps to something from the hand-off. Scope and the sample install come from the contract and survey. Hours, access and security come from the schedule promises and site conditions. Tools and equipment come from the lift and access checks. Material delivery, staging and counts come from the material plan.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny and Dillon at the workbench, going line by line down the sheet.",
+   "on_screen": "Line by line, the week before kickoff",
+   "says": "Let's go line by line. Night shifts, ten to six. Site contact is the facility manager, and here's the after-hours number. Lift parking and staging are at the east dock. Recycling is palletized, covered and stable, at the north wall. The emergency fixtures in the stairwells have battery packs, so check those after install. If a section is blank, the crew finds out on site, and that's what we're trying to avoid.",
+   "seconds": 29
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the production line on the sheet with an Example figures only callout.",
+   "on_screen": "Example figures only: bid at 3 fixture replacements per tech per hour",
+   "says": "Production expectation. This was bid at three fixture replacements per tech per hour. That's an example rate for this video. That rate covers all paid time, including setup, travel and paperwork. You'll report against it on the daily recap, and I'll track daily production right in BuildOps. If a project's complex enough, we build a production dashboard for it instead. Hours still go in the time app. I'll tell you at the kickoff which one this project uses, and exactly what to enter each shift.",
+   "seconds": 34
+  },
+  {
+   "scene": 5,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle voice-over as Danny and Dillon check carts and a lift against the load list.",
+   "on_screen": "A blank section = an open PHO item",
+   "says": "Then they check the load against the load list and the kickoff checklist. Here's the rule of thumb. If you can't fill in a section of the specifics sheet, you have an open PHO item. Get the answer before kickoff, not on the first night. And check that every lift on the load is inspected, and that every person on the crew is authorized on it.",
+   "seconds": 26
+  },
+  {
+   "scene": 6,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon holding the sheet, asking.",
+   "on_screen": "Two questions the OM cannot answer",
+   "says": "Two things I don't see. Does the customer want the old fixtures left anywhere for their inspection before recycling? And who approves the sample install if the facility manager isn't there on night one?",
+   "seconds": 14
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny on the phone; split screen with Chris Munford in the sales office.",
+   "on_screen": "Call the sales rep right then",
+   "says": "Good questions. I don't know. Let's find out right now.",
+   "seconds": 4
+  },
+  {
+   "scene": 8,
+   "speaker": "Chris Munford",
+   "background": "Chris Munford on the phone, split screen.",
+   "on_screen": "Answers go on the sheet",
+   "says": "They don't need the old fixtures. Recycle them. On the sample, the night security supervisor can approve it if the facility manager isn't there. I'll send you that in writing in an email right now.",
+   "seconds": 14
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Choose the crew leader; check every crew member's training and authorizations",
+   "says": "Notice what he did. He didn't guess, and he didn't send the crew to find out. He called right then, and both answers go on the specifics sheet before kickoff, so the whole crew has them. Now staffing. The crew leader owns paperwork, communication and quality checks on site. Choose someone who's run this job type before, or pair a newer lead with a strong crew. Make sure everyone has the training and authorizations the job needs: lift operation, lockout, any site safety orientation. Techs are taught to stop and call when they lack the training to do a task safely. Don't put them in that position on purpose.",
+   "seconds": 44
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Shop floor before the first shift: the crew huddles around Dillon and the specifics sheet. Kyle voice-over.",
+   "on_screen": "Kickoff: sheet and survey | hazards and controls, any JSA | production and tracking | first night plan | sample | recap and call-in",
+   "says": "Then hold a short kickoff with the crew before the first shift. Walk through the specifics sheet and the survey. Name the hazards and controls, including any JSA. Confirm the production expectation, how it's tracked, and what to do if you fall behind. Confirm the first night: start area, staging, and who meets the site contact. Confirm the sample install and who approves it. And confirm the daily recap and morning call-in, plus the daily supervisor call for out-of-town crews. Every crew member should leave that meeting knowing the plan, the hazards and the target.",
+   "seconds": 38
+  },
+  {
+   "scene": 11,
+   "speaker": "Danny Smith",
+   "background": "Danny to Dillon at the end of the kickoff.",
+   "on_screen": "Think ahead: \"What is the worst thing that could happen on the first night?\"",
+   "says": "Last question. What's the worst thing that could happen on the first night? A dead lift battery? Then we send a spare. The contact doesn't show? Here's a backup number. Short on sockets? We pack extra. A spare battery and a backup phone number cost almost nothing. A lost first night costs a lot.",
+   "seconds": 22
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "Turn every hand-off item into a line on the sheet, fill every blank before kickoff, and plan for the worst first night. Every blank you fill in the shop is an hour the crew doesn't lose on site. Now read the lesson and take the quiz.",
+   "seconds": 18
+  }
+ ]
+}

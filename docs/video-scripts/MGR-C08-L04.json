@@ -1,0 +1,115 @@
+{
+ "vid": "MGR-C08-L04",
+ "title": "Flags and the Dispatch Response",
+ "course": "MGR-C08",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Dispatch desk at 3 p.m. with the BuildOps flag list showing five practice flags (practice data only, no customer names, logos or real prices; NTE amounts shown as example figures). Danny Smith plays the operations manager; a dispatcher sits beside him, unnamed, and does not speak. Insert shots: a red-tagged boom lift in the shop, a property instructions screen being edited. Kyle McClelland presents.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Dispatch area, Kyle standing behind the desk, medium shot.",
+   "on_screen": "Flags and the Dispatch Response",
+   "says": "When a tech taps Finish, the app asks: were you able to complete the work assigned on this visit? That question is about this visit, not the whole job. Yes, finish without a note, means nothing for dispatch. Yes, finish with a note, means the work was done but something needs office action, and that creates a flag. No means the tech picks a flag reason and writes notes for the dispatcher.",
+   "seconds": 29
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of the flag icon on a phone, then the flag list on the web.",
+   "on_screen": "A flag = a request for help from the office",
+   "says": "Techs can also flag mid-visit, one issue per flag. Here's how to think about it. A flag is a request for help from the office. An unanswered flag means a customer is waiting and a tech's work is stuck. It's 3 p.m., and Danny's screen shows five new flags. Let's work through them.",
+   "seconds": 21
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny at the dispatch screen opening the first flag; photos and a Recommendation are attached.",
+   "on_screen": "Quotes Needed -> sales, with the recommendation and photos",
+   "says": "First one, Quotes Needed. The tech found work outside today's scope and filled out a Recommendation with photos. That goes to a sales rep today with everything attached. And I track it until it's quoted, so the customer isn't waiting on a quote nobody's writing.",
+   "seconds": 18
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Second flag open; Danny types a purchase note.",
+   "on_screen": "Parts Needed -> purchasing; set the date; schedule the return",
+   "says": "Parts Needed. The right part wasn't on the truck or at the supply house. Purchasing orders it, we set the expected date, and we schedule the return visit now, not when the box shows up. Then I ask one more question. Is this a part we keep running out of? If so, it belongs on the trucks or in the shop stock.",
+   "seconds": 25
+  },
+  {
+   "scene": 5,
+   "speaker": "Kyle McClelland",
+   "background": "Insert: a boom lift in the shop with a red tag hanging on its controls. Then Danny on the phone.",
+   "on_screen": "Equipment Failure -> red tag stays on; repair, swap or rental; reschedule",
+   "says": "Third, Equipment Failure. The tech's boom failed and he couldn't reach the fixtures. The red tag stays on, and nobody uses it just this once. The OM arranges the repair, a swap or a rental, and reschedules the visit. Here, Danny moves tomorrow's job to the other boom and books the repair.",
+   "seconds": 21
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Fourth flag open; Danny picks up the phone to call the customer.",
+   "on_screen": "NTE Exceeded -> customer approval before more work",
+   "says": "NTE Exceeded. The repair will cost more than the not-to-exceed amount the customer approved. So no more work until the customer approves a higher NTE. I'm calling them now, with the tech's notes and photos in front of me, so I can explain exactly why.",
+   "seconds": 18
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Fifth flag open; Danny edits the property instructions screen while talking.",
+   "on_screen": "Unable to access -> call the customer, fix property instructions, reschedule",
+   "says": "Last one, Unable to Access. The gate was locked and nobody answered. I'll call the site contact, get the new gate code, and put it in the property instructions, so this doesn't happen to the next tech. Then reschedule. Weather and personal flags work the same way. Reschedule, and check the forecast before the next try.",
+   "seconds": 22
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera; graphic of the sales-note rule.",
+   "on_screen": "Our rule: techs leave a clear note on upgrade opportunities and declines. The supervisor flags the work order for sales.",
+   "says": "Now our company rule on sales follow-up. On an all-old-technology site with no product notes, techs ask the site manager whether a sales rep may quote an upgrade. If the manager agrees, or declines, the tech leaves a clear note. For a decline, that's the date, directions for future service and the manager's name. Techs don't flag those for sales. The supervisor reviews the note and flags the work order for sales, with a follow-up in three to six months on a decline. Your job is to make sure that follow-up actually lands on a sales rep's calendar.",
+   "seconds": 39
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera at the dispatch desk.",
+   "on_screen": "Every flag has an owner",
+   "says": "Here's the owner list in short. Quotes Needed goes to sales. Parts Needed goes to purchasing and the OM. Equipment Failure goes to the OM. Unable to Access and Weather or Personal go to dispatch. NTE Exceeded goes to the office and sales. And Other gets read and routed by dispatch or the OM. Whoever owns it, somebody looks at every flag every business day.",
+   "seconds": 26
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at the whiteboard, writing as he speaks. On-screen callout: Example figures only.",
+   "on_screen": "Example figures only: route new flags by the end of the next business day",
+   "says": "Our company hasn't published a flag response time, so ask leadership before you set one. A common practice is to clear new flags at least once every business day, and same day for a critical fixture, a safety issue or an NTE stop. For example, an office might aim to route every new flag by the end of the next business day. Write down who owns each flag type, so none sit unowned. And spread the load, so no single person is the only one who ever clears flags.",
+   "seconds": 36
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "B-roll: a report of flags grouped by type and property.",
+   "on_screen": "Flags are data",
+   "says": "Flags are some of the best data you have. Lots of Parts Needed for the same part? Stock it. Lots of Unable to Access at one property? Rewrite the property instructions. Lots of NTE Exceeded for one customer? Talk to sales about realistic NTEs. Lots of equipment failures? Look at fleet age. And a tech who never flags anything? Check whether they're answering yes when the work wasn't done. Look at your flags by type every week, and you'll see your next fix before anyone complains.",
+   "seconds": 34
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, close-up.",
+   "on_screen": "Watch for: \"Yes\" with work undone | \"No\" when assigned work was done | work past the NTE without approval",
+   "says": "Watch for three wrong answers. Yes, when the visit's work isn't done, with no flag. The job disappears and the customer waits. No, when the assigned work was done but extra work was found. The right path is yes, finish with a note, Quotes Needed, with a Recommendation. And extra work done past the NTE without approval. Coach that right away. It's a billing problem and a trust problem.",
+   "seconds": 28
+  },
+  {
+   "scene": 13,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "And when a Parts Needed flag involves a critical fixture, check the internal notes for the plan the tech agreed with the site manager. No plan recorded? Call the tech before the end of the day. Now read the lesson and take the quiz.",
+   "seconds": 18
+  }
+ ]
+}

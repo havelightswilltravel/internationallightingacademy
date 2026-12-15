@@ -1,0 +1,107 @@
+{
+ "vid": "MGR-C10-L02",
+ "title": "Dispatching for First-Trip Completion",
+ "course": "MGR-C10",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "A dispatcher's preparation of tomorrow's visits, played on screen with practice data only (no customer names, logos or real prices). Danny Smith plays the operations manager working beside an unnamed, non-speaking dispatcher; Kyle McClelland narrates the dispatcher's steps. Next-day field shots: Dillon Jackson as the technician at a parking lot pole (bucket truck or boom set up with outriggers and cones; fixture locked out before any work), at a lay-in troffer (de-energized), and at a sign (de-energized). Shop shots: a labeled special-parts bin and the parts-return shelf.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Dispatch desk late afternoon, Kyle standing behind the desk, medium shot.",
+   "on_screen": "Dispatching for First-Trip Completion",
+   "says": "Every return trip costs travel time, a second setup, a waiting customer and a slot on tomorrow's board. A visit that's finished on the first trip is cheaper, faster, and it makes customers happier. And here's the key point of this lesson: most first-trip failures are set up in the office, before the tech ever leaves the shop. Let's watch a dispatcher prepare tomorrow's visits.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic of the pre-check over the dispatch screen.",
+   "on_screen": "Pre-check: last install | customer report | likely part | on the truck? | equipment | access | people | NTE and PO | critical fixtures",
+   "says": "So before a visit goes out, the dispatcher runs a pre-check, and the OM joins for anything unusual. What was installed last time? What did the customer report, and is it clear? Which part is likely needed? Is it on the truck? What equipment does the height need? How does the tech get in? One tech or two, and are they trained? What's the NTE or the customer PO? And is the site waiting on a critical fixture?",
+   "seconds": 31
+  },
+  {
+   "scene": 3,
+   "speaker": "Kyle McClelland",
+   "background": "Screen recording: View Past Jobs on a parking lot property shows LED corn lamps installed on the poles last visit. The dispatcher types a note.",
+   "on_screen": "Visit 1, parking lot: View Past Jobs shows 150 W LED corn lamps",
+   "says": "First visit, a parking lot with poles out. The dispatcher opens View Past Jobs and sees the last tech installed 150 watt LED corn lamps, a ballast-bypass lamp, on these poles. So she adds a note: likely another corn lamp, same model, check the truck. That one line saves the tech a trip to the supply house. And she checks that the tech going out is set up for pole work: the right lift or bucket truck, and a second person if the job needs one.",
+   "seconds": 34
+  },
+  {
+   "scene": 4,
+   "speaker": "Kyle McClelland",
+   "background": "Screen recording: a troffer call; the truck stock list shows the lay-in fixture in stock.",
+   "on_screen": "Visit 2, troffer: is the lay-in fixture on the truck?",
+   "says": "Second visit, a troffer out in an office. Under our repair-or-replace guide, a failed LED driver in a standard lay-in troffer means we replace the fixture, not the driver, using the fixture stocked on the vehicle, unless it's a specialized or decorative setting. So the dispatcher checks the tech's truck stock. The lay-in fixture is there. Good to go.",
+   "seconds": 24
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny at the shop shelf pulling a boxed 12 V power supply and placing it in a labeled job bin.",
+   "on_screen": "Visit 3, sign: 12 V power supply in last visit's catch-all",
+   "says": "Third one's a sign. Last visit's work order has a 12 volt power supply on the catch-all item, with a full description. We don't stock it on the trucks, so I'm pulling one from the shop, putting it in bin 9, and the note says exactly that. The tech won't have to guess. I also write the bin number on the visit, so whoever loads the truck in the morning sees it.",
+   "seconds": 29
+  },
+  {
+   "scene": 6,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic: the repair-or-replace guide as dispatch sees it.",
+   "on_screen": "Interior troffers and cans: fixture on the vehicle | Exterior up to 150 W: stocked driver, else fixture | HID up to 400 W: LED ballast-bypass lamp | Fluorescent: Type B LED | Sign HO: Type B or LED retrofit bar | Everything else: office decides",
+   "says": "Because our guide tells techs what to replace on their own, dispatch can predict the parts. Interior troffers and cans with a failed driver get the fixture on the vehicle. Exterior wall packs and poles up to 150 watts get a stocked driver if there's a match, otherwise the fixture. HID up to 400 watts gets an LED ballast-bypass lamp. Aging fluorescent gets Type B LED tubes, and sign HO lamps always get Type B or an LED retrofit bar.",
+   "seconds": 32
+  },
+  {
+   "scene": 7,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Office decides = plan for a return visit",
+   "says": "Everything else, like decorative, discontinued, costly or delicate fixtures and larger HID, means the tech gathers information and photos and the office decides. When you see that coming, expect a return visit and plan for it. Put a slot on the board for it, and tell the customer up front so they're not surprised. A return visit you planned for is a lot better than one that surprises everyone.",
+   "seconds": 28
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of a short dispatch note on screen.",
+   "on_screen": "A good dispatch note: what is wrong | what it likely needs | what is already loaded",
+   "says": "A good dispatch note answers the tech's first three questions before they ask. What's wrong. What we think it needs. And what's already on the truck or in the shop. Short and specific beats long and vague. If the customer's report is vague, ask questions when they call: how many fixtures, which area, indoors or out? For example: north lot, poles three and four dark, likely corn lamps, two on your truck.",
+   "seconds": 29
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Shop: a technician placing unused special parts on the parts-return shelf and tagging one back to its shelf.",
+   "on_screen": "Special parts: return shelf, or tag back, or keep only if going back tomorrow with a note",
+   "says": "When special parts are pulled for a job, our techs return the unused ones to the parts-return shelf, or tag them back to the shelf they came from if they're still needed. They keep them on the truck only if they're certain they're going back the next day, with a note to the dispatcher. Dispatch should always know which trucks are holding special parts for which jobs. A special part sitting in the wrong truck is as good as a part we don't have.",
+   "seconds": 34
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Truck at the end of the day; a technician unloading tools and trash.",
+   "on_screen": "End of day: everything out of the vehicle unless it is a multi-day job",
+   "says": "One more note for the dispatch notes. At the end of each day, all trash, materials, tools and equipment come out of the vehicle unless it's a multi-day job. So when a job is multi-day, say so in the notes, so the crew knows what can stay loaded. It keeps trucks clean and makes it obvious what was used.",
+   "seconds": 24
+  },
+  {
+   "scene": 11,
+   "speaker": "Dillon Jackson",
+   "background": "Next day montage: Dillon finishing each of the three visits. Pole fixture work is done with the bucket truck set up on outriggers, cones out and the circuit locked out; troffer and sign shown de-energized.",
+   "on_screen": "Three visits, three first-trip completions",
+   "says": "The parking lot was another corn lamp, just like the note said. The troffer swap took twenty minutes because the fixture was on the truck. And the sign power supply was in bin 9. Three calls, three first trips, and I was home on time. No supply-house runs, no second trips, and three customers who got their lights back the same day.",
+   "seconds": 25
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Think ahead: if the tech finds the worst likely cause, can they still fix it on this trip?",
+   "says": "For every visit on tomorrow's board, ask one question. If the tech finds the worst likely cause, can they still fix it on this trip? If not, what one change would make it possible: a part, a lift or a second person? The answer usually lives in the office, before the truck ever leaves. Now read the lesson and take the quiz.",
+   "seconds": 25
+  }
+ ]
+}

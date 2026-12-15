@@ -1,0 +1,123 @@
+{
+ "vid": "MGR-C07-L04",
+ "title": "Numbers That Show How Operations Is Running",
+ "course": "MGR-C07",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 320,
+ "production_notes": "Danny Smith plays the operations manager at a whiteboard scorecard; Kyle McClelland presents. The lesson suggestion has a female OM; our cast uses Danny. Whiteboard shows six example measures with made-up numbers and a visible \"Example figures only\" label. BuildOps web screen with practice work orders only, no customer names. Shop stock list printed as a prop.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Office with a whiteboard behind Kyle, medium shot.",
+   "on_screen": "Numbers That Show How Operations Is Running",
+   "says": "You can't be on every job. Numbers let you see the whole operation, spot trends early and test whether a change worked. The trick is to pick a small set, track them the same way every week, and look for trends, not single bad days. One note before we start. Every number in this video is an example. Your leadership sets the real targets.",
+   "seconds": 26
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Pan across the whiteboard scorecard, six rows with example values.",
+   "on_screen": "Example figures only\nInjuries and near misses | First-trip completion | Callbacks | Work order review pass rate | Production vs. bid | Billable hours share",
+   "says": "Our company has not set an official operations scorecard. A common practice is six to ten measures like these. Injuries and near misses reported. First-trip completion, meaning visits finished on the first trip. Callbacks for the same problem. How many work orders pass your review. Production compared with the bid. And the share of paid hours that are billable. Some offices add backlog, old open flags and equipment down days.",
+   "seconds": 28
+  },
+  {
+   "scene": 3,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at the whiteboard pointing to the near-miss row.",
+   "on_screen": "Rising near-miss reports can be a good sign",
+   "says": "Read each number for what it really tells you. First-trip completion points at truck stock, dispatch notes and parts planning. Callbacks point at workmanship and diagnosis. Your review pass rate points at paperwork and billing accuracy. Billable share points at scheduling, travel and idle time. And near-miss reports going up is often good news. It usually means people are speaking up.",
+   "seconds": 24
+  },
+  {
+   "scene": 4,
+   "speaker": "Danny Smith",
+   "background": "Danny at the whiteboard, pointing to the first-trip completion row with three weeks of falling example numbers.",
+   "on_screen": "First-trip completion: down three weeks in a row (example)",
+   "says": "This is the one I'm worried about. First-trip completion has slid three weeks running. One bad week, I'd watch it. Three weeks is a trend.",
+   "seconds": 10
+  },
+  {
+   "scene": 5,
+   "speaker": "Kyle McClelland",
+   "background": "Danny sits at the computer and filters flagged work orders. Kyle voice-over.",
+   "on_screen": "Read the work orders behind the number",
+   "says": "Here's the most important habit in this lesson. A number doesn't tell you what to fix. The work orders behind it do. A falling first-trip rate is really a list of flagged visits. So read them. Read them one by one, and look for what they have in common: the same part, the same property, the same dispatcher, or the same type of call.",
+   "seconds": 26
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Close-up of the screen: several Parts Needed flags. Danny reads them aloud.",
+   "on_screen": "Parts Needed, Parts Needed, Parts Needed",
+   "says": "Parts Needed. Parts Needed again. Same driver on every one. It's not the techs. We just don't carry this driver on the trucks.",
+   "seconds": 9
+  },
+  {
+   "scene": 7,
+   "speaker": "Kyle McClelland",
+   "background": "Danny adds the driver to a printed stock list with a marker.",
+   "on_screen": "The fix is usually specific",
+   "says": "And there's the fix. Add that driver to the stock list. The fix is usually that specific: a part to stock, a note to add, a dispatcher habit to change. Then watch the number over the next few weeks to see whether the change worked.",
+   "seconds": 18
+  },
+  {
+   "scene": 8,
+   "speaker": "Danny Smith",
+   "background": "Danny on the phone at his desk.",
+   "on_screen": "Fix the cause, not the techs",
+   "says": "I'll also tell the dispatchers. Until the trucks are restocked, any call on that type of fixture gets the driver pulled from the shop before the tech rolls. And I'll look at the last month of field orders, because if techs have been buying that driver at the counter, that's more proof it belongs on the trucks.",
+   "seconds": 23
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle at the whiteboard, drawing two columns: Lagging and Leading.",
+   "on_screen": "Lagging: injuries, callbacks\nLeading: lift inspections done, field visits, work orders reviewed",
+   "says": "Know the difference between lagging and leading measures. Injuries and callbacks are lagging. They tell you something already went wrong. Lift inspections done, field visits made and work orders reviewed are leading. They predict how things will go. Watch both kinds, but the leading ones are where you can still change the outcome.",
+   "seconds": 21
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, close-up.",
+   "on_screen": "Pair every speed measure with a quality or safety measure",
+   "says": "Don't let a number become the goal. If you reward speed alone, someone may skip lockout or the paperwork to hit it. Pair every speed measure with a quality or safety measure. And if your office goes months with zero near misses reported, don't celebrate yet. Ask your crews whether they feel safe reporting. Silence is often a warning.",
+   "seconds": 24
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic of a project recap: example bid rate 4 kits per tech-hour, actual 3. B-roll of a crew waiting at a single scissor lift and carrying cartons from a far dock.",
+   "on_screen": "Example figures only: bid 4 kits per tech-hour, actual 3",
+   "says": "One more example. A retrofit was bid at four kits per tech per hour, an example rate. After two nights the crew is averaging three. The supervisor tracks that daily production directly in BuildOps, or on a production dashboard built for the project when it's complex enough to need one. The recaps show waiting on the one lift and an hour a night hauling material from a far dock.",
+   "seconds": 28
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Add a lift | Stage closer | Change the start area | Adjust the schedule",
+   "says": "Your options: add a second lift, stage material closer, change the start area, or adjust the schedule and tell the customer. Then write down the cause so the next hand-off for this site includes it. Never close the gap by cutting a safety step. If the only way to hit the number is to skip lockout, a lift inspection or rest, the number is wrong, and you tell sales and leadership.",
+   "seconds": 28
+  },
+  {
+   "scene": 13,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Feed what you learn back into the system",
+   "says": "Whatever you learn from the numbers, feed it back into the system. Into the stock list. Into the dispatch notes. Into the next project hand-off. That's how a number turns into a better week for the people in the field. A number that you track but never act on is just homework.",
+   "seconds": 21
+  },
+  {
+   "scene": 14,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "Small set of numbers, tracked the same way every week. Read the work orders and recaps behind them before you decide anything. Balance speed with quality and safety. Now read the lesson and take the quiz.",
+   "seconds": 14
+  }
+ ]
+}

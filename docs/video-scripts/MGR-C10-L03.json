@@ -1,0 +1,115 @@
+{
+ "vid": "MGR-C10-L03",
+ "title": "Production and Billable Hours",
+ "course": "MGR-C10",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "Time-lapse of two crews doing the same 100-fixture retrofit in a warehouse (no customer branding). Both crews use inspected lifts with all safety steps followed; Crew A's lost time comes only from waiting, hauling and sorting, never from unsafe shortcuts. Crew B has two lifts, a cart line, pre-staged kits and a runner. On-screen fixtures-per-hour counter labeled Example figures only. Danny Smith plays the operations manager; technicians appear unnamed. Kyle McClelland presents.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Warehouse, Kyle standing on the floor with lifts behind him (parked and lowered), medium shot.",
+   "on_screen": "Production and Billable Hours",
+   "says": "Two numbers every OM watches. Production is how much work gets done per tech-hour, like fixtures, kits or poles, compared with what the job was bid at. Billable hours share is the hours we can bill a customer compared with all the hours we pay for. Neither number is the goal by itself. The goal is safe, correct work done efficiently. These two numbers just show where time is being lost.",
+   "seconds": 28
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic labeled Example figures only: 40 paid hours, 30 billable = 75 percent.",
+   "on_screen": "Example figures only: 30 billable of 40 paid hours = 75 percent",
+   "says": "Here's an example. A tech is paid for forty hours in a week, and thirty of them are billable. The billable share is seventy-five percent. Those are example numbers. The other ten hours went to travel between jobs, shop time, waiting, training and paperwork that wasn't billed. Some of that is normal. A lot of it is fixable.",
+   "seconds": 23
+  },
+  {
+   "scene": 3,
+   "speaker": "Kyle McClelland",
+   "background": "Split screen time-lapse: Crew A and Crew B start the same 100-fixture retrofit. A counter on each side shows fixtures per hour, labeled Example figures only.",
+   "on_screen": "Crew A vs. Crew B: same job, same fixtures",
+   "says": "Now watch two crews do the same hundred-fixture retrofit. Same building, same fixtures, same number of people. Keep an eye on the counter in each corner. On paper, these two crews should finish at the same time. The only difference is how each crew was set up before the first shift.",
+   "seconds": 20
+  },
+  {
+   "scene": 4,
+   "speaker": "Kyle McClelland",
+   "background": "Crew A time-lapse: two technicians waiting at one scissor lift, one walking to a far dock for each carton, parts sorted on the floor.",
+   "on_screen": "Crew A: one lift, far staging, sorting on the floor",
+   "says": "Crew A has one lift, so somebody's always waiting for it. Every carton comes from a dock at the far end of the building. And parts get sorted on the floor as they go. They're working hard the whole time. They're just not getting much done. Every one of those delays is real time the customer can't be billed for, and it adds up night after night.",
+   "seconds": 27
+  },
+  {
+   "scene": 5,
+   "speaker": "Kyle McClelland",
+   "background": "Crew B time-lapse: two lifts working, a cart line feeding pre-staged kits, a runner moving material.",
+   "on_screen": "Crew B: two lifts, a cart line, pre-staged kits, a runner",
+   "says": "Crew B has two lifts, so nobody waits. Material comes down a cart line, with kits staged before the shift. A runner keeps the lifts supplied. And look at the counter. Crew B isn't working harder. They were set up better. The same people, on a better setup, finish sooner and go home less tired.",
+   "seconds": 22
+  },
+  {
+   "scene": 6,
+   "speaker": "Danny Smith",
+   "background": "Danny on the warehouse floor, talking to camera.",
+   "on_screen": "Idle hands are usually a planning problem",
+   "says": "Our Job Mindset includes no idle hands. When you're waiting on something, there's always useful work: staging, cleaning, prepping the next area, updating the work order. But when a whole crew keeps waiting, that's usually a planning problem, not a work-ethic problem. My job is to give them a plan with a next step and fix what's causing the waiting. When I walk a slow job, I look for who's waiting and what they're waiting for.",
+   "seconds": 30
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny walking Crew A's area with the crew, pointing to the far dock and the single lift.",
+   "on_screen": "Fix the setup, not the people",
+   "says": "So for the next building, here's what changes. A second lift, booked at the hand-off, not on night two. Material delivered to the area we're working, not the far dock. Kits staged before the shift starts, so nobody's sorting parts on the floor. And on a job this size, a runner. None of that asks anyone to work harder. It just takes the waiting out of the day.",
+   "seconds": 27
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic table of lost time and fixes.",
+   "on_screen": "Waiting on a lift | Hauling material | Supply-house runs | Return trips | Drive time | Morning shop time | Paperwork at the end",
+   "says": "Here's where time usually goes. Waiting for a lift or a second person: add equipment, and schedule pairs together. Hauling material: plan staging at the hand-off and kickoff. Supply-house runs: better truck stock and the dispatch pre-check. Return trips: confirm with the customer the day before. Drive time: group service calls by area. Morning shop time: load for tomorrow at the end of today. Paperwork at the end: work the Report while doing the job.",
+   "seconds": 30
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "B-roll: a new boom setting up quickly beside an older one.",
+   "on_screen": "New equipment can raise billable hours",
+   "says": "New equipment can raise billable hours too. Our company has seen that new booms can make the workflow more efficient: faster setup, better reach and less repositioning. So when you make the case for replacing a lift or a vehicle, include the time it saves, not only the repair costs it avoids. The Fleet, Lifts and Equipment course covers those decisions. Time saved on every setup adds up over a year of jobs.",
+   "seconds": 29
+  },
+  {
+   "scene": 10,
+   "speaker": "Danny Smith",
+   "background": "Danny at a laptop showing a project in BuildOps with daily production entries; a second view shows a simple project production dashboard.",
+   "on_screen": "Project production: tracked daily in BuildOps, or a project production dashboard for complex projects",
+   "says": "On projects, the bid assumed a production rate. The crew knows it, because it's on the specifics sheet, and they report against it on the daily recap. I track daily production directly in BuildOps. If the project's complex enough to need it, we build a production dashboard for that project. We decide which one at kickoff, and I tell the crew exactly what to enter each shift. Hours still go in the separate time app.",
+   "seconds": 30
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Behind? 1. Ask why  2. Change the strategy  3. Write down the reasons",
+   "says": "Two shifts behind is a pattern, not bad luck. When a crew falls behind, step back and ask why. Lifts, staging, survey errors, a slow area, or a new crew member? Then change the strategy: the sequence, the staging, the crew mix or the equipment. And write down the reasons, so they feed the next bid. Then tell the customer early if the schedule has to change.",
+   "seconds": 27
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, close-up.",
+   "on_screen": "Safety check: never close a production gap by cutting a safety step",
+   "says": "And here's the line you never cross. Never fix a production gap by skipping lockout, lift inspections, barricades or rest. If the only way to hit the number is to cut a safety step, the number is wrong. Tell sales and leadership. Every safety step stays in the plan, and the plan works around them. Better setup, not more pressure, is how you raise both numbers.",
+   "seconds": 26
+  },
+  {
+   "scene": 13,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "Watch production and billable share, but treat them as clues, not goals. Find the waiting, the hauling and the return trips, and fix the setup. Remember, the number is never worth a safety step. Now read the lesson and take the quiz.",
+   "seconds": 17
+  }
+ ]
+}

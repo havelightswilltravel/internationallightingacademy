@@ -1,0 +1,115 @@
+{
+ "vid": "MGR-C11-L01",
+ "title": "The Purchasing Process: Buying Right",
+ "course": "MGR-C11",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 320,
+ "production_notes": "Follow one special-order LED driver from flag to return visit. Danny Smith plays the operations manager; a purchasing coordinator appears unnamed and non-speaking (Kyle narrates the coordinator's steps). Dillon Jackson plays the technician who sent the label photo. Use practice data only in BuildOps: no customer names, no real vendor names (show the supplier as \"Supplier A\"), no real prices or part numbers. Shop receiving bench with a box, a printed PO and a labeled job bin. Kyle McClelland presents.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Shop receiving bench, Kyle beside a stack of boxes, medium shot.",
+   "on_screen": "The Purchasing Process: Buying Right",
+   "says": "This course is for operations managers and for purchasing staff. Purchasing decides a large share of what our company spends, and a wrong part bought quickly costs more than the right part bought carefully. In this lesson we'll follow one special-order LED driver all the way from a flag in the field to the return visit.",
+   "seconds": 22
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic: two columns, Job purchases and Stock purchases.",
+   "on_screen": "Job purchases: PO tied to the job | Stock purchases: stock PO, kept at min/max",
+   "says": "First, know the two kinds of purchases. Job purchases are material for a specific job or project. They go on a PO tied to the job, so the cost lands on it, or on a field order when a tech buys at a counter. Stock purchases keep shop and truck stock at their min and max, on a stock PO. Mixing them causes trouble. Job material bought as stock never gets costed to the job, and stock bought on a job inflates that job's cost.",
+   "seconds": 34
+  },
+  {
+   "scene": 3,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at a decorative exterior fixture in a parking area (circuit locked out, fixture open on a bench at ground level), taking a close-up photo of the driver label.",
+   "on_screen": "Step 1: a Parts Needed flag with the label photo",
+   "says": "This is a decorative fixture, so under our guide the office decides. I took clear photos of the driver label and the fixture label, wrote down everything on both, and finished the visit with a Parts Needed flag and a note for dispatch. I also noted whether the fixture is critical to the site. It isn't, so the site manager agreed we come back when the part is in.",
+   "seconds": 28
+  },
+  {
+   "scene": 4,
+   "speaker": "Kyle McClelland",
+   "background": "Screen recording: the purchasing coordinator zooms in on the label photo and types the specs into a note.",
+   "on_screen": "Define exactly what is needed: current | wattage | input voltage | dimming",
+   "says": "Step one for purchasing is defining exactly what's needed. The coordinator reads the specs from the tech's label photo. For a driver, that's output current, wattage, input voltage and dimming type. For lamps it's type, wattage, base, voltage and color temperature. For ballasts it's lamp count, voltage and start type. For fixtures it's the model, mounting and options. Exact specs are the whole game.",
+   "seconds": 26
+  },
+  {
+   "scene": 5,
+   "speaker": "Kyle McClelland",
+   "background": "The coordinator checks shop stock on screen, then walks to the parts-return shelf.",
+   "on_screen": "Step 2: check what we already have: shop stock | trucks | parts-return shelf",
+   "says": "Step two, check what we already have. Shop stock, the trucks, and the parts-return shelf, where techs put special parts they didn't use. Buying a part we already own is money twice. Here, nothing matches, so it's a special order. If the part had been on the return shelf, it would go into the job bin today and the return visit could be tomorrow.",
+   "seconds": 26
+  },
+  {
+   "scene": 6,
+   "speaker": "Kyle McClelland",
+   "background": "Screen recording: a purchase order created in BuildOps, tied to the job, supplier shown as Supplier A.",
+   "on_screen": "Step 3: choose the source | Step 4: create the PO, tied to the job",
+   "says": "Step three is choosing the source: availability, lead time, price and returns. The next lesson covers suppliers. Step four, create the PO in the service software, tied to the job, because this is a job purchase. That's how the cost lands on the right job.",
+   "seconds": 18
+  },
+  {
+   "scene": 7,
+   "speaker": "Danny Smith",
+   "background": "Danny on the phone with the supplier, the PO on his screen.",
+   "on_screen": "Step 5: confirm quantity, ship date and ship-to",
+   "says": "Calling to confirm PO for one driver. Can you confirm the quantity is one, the ship date is Thursday, and it's shipping to our shop, not the job site? Great. And send me the confirmation in writing, please.",
+   "seconds": 15
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Confirm before you schedule",
+   "says": "Step five is confirming the order. Quantity, ship date, and where it ships: the shop, the site, or will-call. Don't schedule the return visit off a guess. Schedule it off a confirmed date. If the ship date slips, dispatch needs to know the same day, so the customer hears it from us.",
+   "seconds": 21
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Receiving bench: the box is opened, the driver label compared to the PO and to the tech's original label photo on a tablet.",
+   "on_screen": "Step 6: receive and check: open | count | compare specs | photograph damage | report shortages the same day",
+   "says": "Step six, receive and check. The box gets opened, not just signed for. Count it against the PO. Compare the specs on the new label to the PO and to the tech's original photo. Photograph any damage, and report shortages the same day. A wrong driver is a safety problem too. The wrong input voltage can fail or overheat. If the label on the box doesn't match, it doesn't go on a truck. It goes back.",
+   "seconds": 30
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "The driver goes into a labeled job bin on the shop shelf; the dispatcher's screen shows the return visit scheduled.",
+   "on_screen": "Step 7: put it where the job will find it | Step 8: close the PO",
+   "says": "Step seven, put it where the job will find it. A labeled job bin, staged for the project, or on the truck. Dispatch schedules the return and notes the bin number in the visit. Step eight, close the PO when everything is received and the invoice matches.",
+   "seconds": 19
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Screen recording of a tech's field order: vendor, ship to, PO type, full receipt photo and line items.",
+   "on_screen": "Field orders: vendor | ship to | PO type | full receipt photo | line items",
+   "says": "When techs buy at a supply house, the purchase goes on a field order in the app: vendor, ship to, PO type, a full receipt photo with totals, and line items. Purchasing reviews field orders regularly, for accuracy and for patterns. If techs buy the same part at the counter again and again, it probably belongs in stock.",
+   "seconds": 23
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, shop.",
+   "on_screen": "Projects: confirm lead times at the PHO, count material on arrival",
+   "says": "On projects, lead times can drive the schedule. At the hand-off, purchasing confirms lead times before anyone promises a start date. When material arrives, at the shop or the site, it's counted against the order, and anything missing or damaged is photographed and reported right away. Ask yourself: what's the longest-lead item on your next project, and what happens if it's two weeks late?",
+   "seconds": 26
+  },
+  {
+   "scene": 13,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Approval limits: ask leadership for our rule",
+   "says": "Our company's purchasing approval limits aren't set in this program, so ask leadership for our rule. A common practice is a dollar limit above which a second person approves, keeping the person who orders separate from the person who approves invoices when staff size allows, and reviewing open POs weekly. Now read the lesson and take the quiz.",
+   "seconds": 23
+  }
+ ]
+}

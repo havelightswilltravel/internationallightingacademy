@@ -1,0 +1,123 @@
+{
+ "vid": "MGR-C08-L05",
+ "title": "Parts, Truck Stock and Billing Accuracy",
+ "course": "MGR-C08",
+ "presenter": "Kyle McClelland",
+ "source": "lesson",
+ "target_seconds": 360,
+ "production_notes": "End of day at the shop. Danny Smith plays the operations manager; Dillon Jackson plays the technician. Props: a paper daily stock sheet, a phone or tablet showing Inventory Items on three practice work orders (practice data only, no customer names, logos or real prices), and labeled truck bins with a few empty spots. One empty bin matches a driver that was installed but not logged. Kyle McClelland presents.",
+ "scenes": [
+  {
+   "scene": 1,
+   "speaker": "Kyle McClelland",
+   "background": "Shop, Kyle beside an open service truck with labeled parts bins, medium shot.",
+   "on_screen": "Parts, Truck Stock and Billing Accuracy",
+   "says": "At the end of every day, three records describe what left this truck. The Inventory Items on each work order. The daily stock sheet the tech turns in to the supervisor. And the truck itself, meaning what's now missing from the bins. If those three don't match, a part was either not billed, not restocked, or both.",
+   "seconds": 23
+  },
+  {
+   "scene": 2,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic: three overlapping circles labeled Inventory Items, Stock sheet, Truck bins.",
+   "on_screen": "Inventory Items = stock sheet = truck bins",
+   "says": "Today the stock sheet is on paper, turned in to the supervisor at the end of the day, and the tech who uses the vehicle next usually pulls the parts used and restocks the truck. That step is being digitized, so follow the current procedure in your office. Either way, the three records must match. The OM's job is to make checking them a habit.",
+   "seconds": 26
+  },
+  {
+   "scene": 3,
+   "speaker": "Danny Smith",
+   "background": "Danny and Dillon at a workbench with the paper stock sheet, a tablet and the truck bins behind them.",
+   "on_screen": "Side by side: stock sheet, work orders, bins",
+   "says": "Let's go through today. Your stock sheet shows two lay-in troffers, four Type B tubes and three drivers. Your three work orders show two troffers, four tubes and two drivers. And the bins? Three drivers gone. So one driver went somewhere.",
+   "seconds": 16
+  },
+  {
+   "scene": 4,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon scrolling his work orders on the tablet.",
+   "on_screen": "Found it",
+   "says": "It's the second call. The wall pack. I swapped the driver, took the after photo, and I never added it in Inventory Items. The summary even says I replaced the driver.",
+   "seconds": 12
+  },
+  {
+   "scene": 5,
+   "speaker": "Danny Smith",
+   "background": "Danny pointing at the tablet as Dillon edits the work order.",
+   "on_screen": "Fix the work order, the restock list and the bill",
+   "says": "Okay. Add it now with the right item, the right quantity, the right unit. I'll make sure the bill gets corrected, and it goes on the restock list so the next tech has a full bin. Before you finish a visit, open the Visit dropdown in Inventory Items and compare it to your after photos. That would have caught it.",
+   "seconds": 24
+  },
+  {
+   "scene": 6,
+   "speaker": "Kyle McClelland",
+   "background": "Graphic table of where each part is logged.",
+   "on_screen": "Truck or assigned warehouse -> Inventory Items\nBought at a supply house -> Field Order with full receipt photo\nCustomer stock on site -> note only\nPre-loaded on a task -> Add Items to Visit Report",
+   "says": "Know where each part gets logged. From the truck or the assigned warehouse, it goes in Inventory Items. Bought at a supply house for this job, it goes on a field order in Purchase Orders, with a full receipt photo and line items. Customer stock already on site goes nowhere in inventory. Just note it in the summary or internal notes. Pre-loaded on a maintenance task, use Add Items to Visit Report. And never both. A part on a field order and in Inventory Items gets billed or costed twice.",
+   "seconds": 36
+  },
+  {
+   "scene": 7,
+   "speaker": "Dillon Jackson",
+   "background": "Dillon at the truck, holding up a driver box next to the matching bin label.",
+   "on_screen": "Same names on the stock sheet, the work order and the bin",
+   "says": "What helps me is when the bin label, the stock sheet and the item in the app all use the same name. Then at the end of the day I just walk the bins with my phone open. Empty spot, find it on a work order. If I can't find it, I know I missed one before I ever turn in the sheet.",
+   "seconds": 25
+  },
+  {
+   "scene": 8,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of the item list on the phone with blue on-truck numbers, then a catch-all item with a full description.",
+   "on_screen": "Blue numbers wrong? Tell the office. Same catch-all again and again? Add a real item.",
+   "says": "Sometimes the system is wrong. The blue numbers in the item list show what the system thinks is on the truck. Techs are told to tell the office when it's wrong, and somebody in the office has to own fixing it, or techs stop reporting. If the same catch-all description shows up again and again, add a real item to the list. And field orders need signal to create. If techs at one supply house keep buying without a PO, find out why.",
+   "seconds": 33
+  },
+  {
+   "scene": 9,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of the parts-return shelf in the shop, then the item list on screen.",
+   "on_screen": "Fix wrong counts and repeated catch-alls at the source",
+   "says": "Treat every mismatch as a clue. One missed driver is a coaching moment. The same driver missed by three techs is a setup problem. Maybe the item name in the app doesn't match the bin. Maybe the pre-loaded list on that maintenance task is wrong. Maybe the restock step got skipped. Fix it at the source, and the mismatches stop.",
+   "seconds": 24
+  },
+  {
+   "scene": 10,
+   "speaker": "Kyle McClelland",
+   "background": "Screen recording of property notes in the service software being updated by Danny.",
+   "on_screen": "Record office decisions so nobody starts over",
+   "says": "When the office decides something under our repair-or-replace guide, record it in the service software so the next visit goes straight to the fix. Which product to use at this site, like the Type B LED tube for the remaining fluorescent fixtures. Whether the customer accepted or declined an upgrade, with the date and the manager's name. Which fixtures are critical, and any agreed plan. And special parts kept in the shop for this customer.",
+   "seconds": 30
+  },
+  {
+   "scene": 11,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera.",
+   "on_screen": "Our rule: no clear product note on aging fluorescent? Ask the site manager and add a note.",
+   "says": "Our rule: if the service software has no note that clearly says which product to use on aging fluorescent, the tech asks the site manager and puts a note in the software for future service. The OM checks that those notes are clear enough that the next tech doesn't have to ask again.",
+   "seconds": 21
+  },
+  {
+   "scene": 12,
+   "speaker": "Kyle McClelland",
+   "background": "Close-up of a driver label showing input voltage, beside a labeled truck bin.",
+   "on_screen": "Wrong-spec parts are a safety problem",
+   "says": "Wrong parts aren't only a billing problem. They're a safety problem. A ballast or driver with the wrong input voltage can fail violently or overheat. When your reviews show wrong-spec parts, retrain on part selection, make sure the truck bins are labeled, and stop the practice before it reaches a fixture.",
+   "seconds": 20
+  },
+  {
+   "scene": 13,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle walking along the truck bins, tracking shot.",
+   "on_screen": "Billing errors usually come from habits, not dishonesty",
+   "says": "Billing errors usually come from habits, not dishonesty. Make the stock sheet and the work order use the same item names. When you review, compare the after photo of the new part label with the logged item. And when a tech gets it right for weeks in a row, say so out loud. A short check at the end of the day saves a lost charge, an empty bin and a return trip.",
+   "seconds": 29
+  },
+  {
+   "scene": 14,
+   "speaker": "Kyle McClelland",
+   "background": "Kyle on camera, medium shot.",
+   "on_screen": "Now read the lesson and take the quiz",
+   "says": "Three records, one answer. Inventory Items, the stock sheet and the truck must match, every day. Now read the lesson and take the quiz.",
+   "seconds": 10
+  }
+ ]
+}
