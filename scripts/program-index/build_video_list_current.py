@@ -165,7 +165,8 @@ if SHOTS.exists():
     sl['A1'].font = Font(name=F, size=16, bold=True)
     sl['A2'] = ('Each shot has one number. Name your file by that number (for example 12.jpg or 12.mp4; a photo set can be 12-1.jpg, 12-2.jpg ...). '
                 'Upload it to OneDrive, then put the file name and the OneDrive link in the yellow columns and set Done. '
-                'Shots needed for LT1 come first (Priority = LT1); many are also reused in later levels. Who = Claude means I make it (diagrams).')
+                'Shots needed for LT1 come first (Priority = LT1); many are also reused in later levels. Who = Claude means I make it: a diagram set is a group of '
+                'images named by shot number and part, for example 148-1.png, 148-2.png; the Scene Shots tab says which one each scene uses.')
     sl['A2'].font = Font(name=F, size=10, italic=True)
     header(sl, 4, ['Shot #', 'Priority', 'Type', 'Group', 'What it is', 'What to capture', 'Where', 'Who', 'Clip length (sec)',
                    'Safety while filming', 'Number of videos', 'Used in videos', 'Your file name', 'OneDrive link', 'Done?', 'Notes'],
@@ -184,6 +185,8 @@ if SHOTS.exists():
     sl.freeze_panes = 'C5'
     sl.auto_filter.ref = f'A4:P{slast}'
     # Scene by scene
+    PJ = ROOT / 'docs' / 'video-assets' / 'diagrams' / 'parts.json'
+    dpart = {(q['shot'], q['part']): q['id'] for q in json.loads(PJ.read_text())} if PJ.exists() else {}
     ss = wb.create_sheet('Scene Shots', 3)
     ss['A1'] = 'Scene by scene: what HeyGen shows'
     ss['A1'].font = Font(name=F, size=16, bold=True)
@@ -196,7 +199,7 @@ if SHOTS.exists():
     for x in sh['scenes']:
         sc = scripts[x['vid']]
         scene = next((y for y in sc['scenes'] if y['scene'] == x['scene']), {})
-        shots = '; '.join(f"{i['num']}" + (f" ({i['part']})" if i.get('part') else '') for i in x.get('shots', []))
+        shots = '; '.join((dpart.get((i['num'], i.get('part') or '')) or f"{i['num']}") + (f" ({i['part']})" if i.get('part') else '') for i in x.get('shots', []))
         put(ss, r, [x['vid'], x['scene'], scene.get('speaker') or sc.get('presenter'), x['show'], x.get('backdrop'), shots or None, x.get('stock') or None,
                     scene.get('on_screen'), scene.get('says'), scene.get('seconds')])
         r += 1
