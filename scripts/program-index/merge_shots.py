@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge per-chunk shot tagging files into docs/video-scripts/shots.json with simple shot numbers.
-Usage: python3 merge_shots.py <chunk_dir> [merges.json]
+Usage: python3 merge_shots.py scripts/program-index/shot-sources scripts/program-index/shot-sources/merges.json
 chunk_dir holds <CHUNK>.json files ({items, scenes}); merges.json maps duplicate item keys to the key kept,
 and may give replacement text: {"map": {dup: keep}, "items": {keep: {title, capture, ...}}}.
 Numbering: the five avatar backdrops are 1-5, then shots used in LT1 (by place, then group), then all others."""

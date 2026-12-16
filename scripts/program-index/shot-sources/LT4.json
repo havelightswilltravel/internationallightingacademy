@@ -1,0 +1,8039 @@
+{
+ "items": [
+  {
+   "key": "LT4-1",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Lead-tech Job Mindset graphics: model, coach, check",
+   "capture": "Graphic set (about 3 frames): the five Job Mindset habits in a column with 'Do it yourself' and 'Coach it' headings; model / coach / check callouts; lead's next-three-steps card.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-2",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Dimming diagrams: phase-cut waveforms, 0-10V, DALI, DMX, compatibility",
+   "capture": "Animated set: sine wave with forward- and reverse-phase cuts; 0-10V driver sourcing / dimmer sinking current with 10 V to 1 V readout; zone split at a junction box; DMX channel map (A 1-3, B 4-6); dimming-type clue table; complaint/first-check table.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-3",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Sensor, photocell and Class 2 wiring diagrams",
+   "capture": "Set: occupancy / vacancy / partial-on mode table; PIR zones vs ultrasonic waves wrapping a stall partition; sensor coverage pattern over office floor plan (major vs minor motion); north compass for photocell; photocell + clock contacts in series to contactor coil; Class 2 vs Class 1 table; sensor/pack troubleshooting flowchart.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-4",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Contactor, HOA switch and lighting relay panel diagrams",
+   "capture": "Set: electrically held vs mechanically held contactor animation on loss of control power; control path (fuse, HOA, photocell, clock, coil) vs power path; HOA three positions and three outcomes; coil voltage table 24/120/277 V with sources; coil-reading meaning table; nameplate checklist; red X over line-voltage toggle on relay panel input; electrician write-up list.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-5",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Networked lighting controls and BACnet diagrams",
+   "capture": "Set: wired bus path from wallstation to room controller and luminaires; red X over Cat5e bus plugged into a network switch; wireless mesh hop across a floor plan; LLLC per-fixture sensing patches; commissioning checklist; BACnet device / object / property graphic; 16-level priority array with BMS write level highlighted; SOO-to-setting split-screen template.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-6",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Refrigerated display case lighting and lockout diagrams",
+   "capture": "Set: lock-and-tag-the-breaker-not-the-controller graphic; remote ballast replacement checklist (lamp type, count, remote distance, cold rating); cutaway of a case wall showing foam insulation, harness and nearby refrigerant line.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-7",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Neon, cold-cathode and induction lighting diagrams",
+   "capture": "Set: gas ionizing between electrodes; high-voltage strike then transformer current limit (e.g. 30 mA); series glass units going dark when one breaks; SGFP leakage through a cracked boot to letter can; red X illustration of the screwdriver-arc practice (drawn, never filmed); who-does-what table; induction lamp diagram (generator, cable, ferrite rings, HF field, UV, visible light); induction call hazard list.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-8",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "LED sign power and tape light diagrams",
+   "capture": "Set: branch circuit, sign disconnect with clock/photocell, Class 2 supply, parallel module string; one module dark vs broken connector darkening the rest; red X over two Class 2 outputs tied together; input/secondary/end-of-run test table; output-zero test flow; tape supply sizing worked example (80 percent rule); center-feed current flow; voltage-drop fix list.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-9",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Energy code, LPD and controls-compliance graphics",
+   "capture": "Set (whiteboard-style, replaces filmed whiteboard): two rule types; ASHRAE 90.1 / IECC / Title 24 boxes; model code to state adoption to local amendment to plan reviewer arrow; prescriptive vs performance; generic compliance-report fixture list; LPD formula card; building-area vs space-by-space outline on a plan; worked LPD example and before/after table; functional-testing checklist; incentive program-type cards; savings formula.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-10",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Utility incentive and field-survey math graphics",
+   "capture": "Set (whiteboard-style): power plant and building peak-demand sketch; map pin with four program labels; program types table; common requirements checklist; example payback math with every figure labeled Example; floor plan sketch for survey; watts x hours / 1000 kWh math; 40-troffer worked example; ask-the-upgrade-question flow.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-11",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Sales conversation and lead hand-off graphics",
+   "capture": "Set: 'You can say / You do not say' split screen; company upgrade rules card; Yes / Declined / Not the decision maker table; never-promise list; repair-or-replace guide vs upgrade-conversation graphic.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-12",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Root-cause analysis and troubleshooting method graphics",
+   "capture": "Set (whiteboard-style): symptom / direct / contributing / root cause ladder; RCA trigger list; problem-statement what-where-when-how many-how often; six-bone fishbone; hypothesis/test pairs; five whys; illustrative before/after service-history chart; firmware / clock / metal-shelving-blocking-wireless graphic; map-log-isolate-prove-document step list; 1-4 self-rating sheet; procedure skeleton sequence.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-13",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Electrical safety program, boundaries and PPE graphics",
+   "capture": "Set: OSHA / NFPA 70E / company program stacked labels; retraining interval table; arc illustration; approach boundary distances; PPE category table; glove class table (00 to 4, colors, voltages); energized-work justifications plus under-50 V note; LT1-LT5 scope table.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-14",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Large tools, silica, tugger, welding and rigging graphics",
+   "capture": "Set: dock-wall drilling hazard list; animated lungs with silica; red X over rotary hammer on a ladder; hierarchy-of-controls pyramid; rope snap-back animation with safe standing position; MIG welding animation; welding hazards/controls table; structural-items checklist; rule cards; pole + arms + heads weight total (example figures); red X over ratchet strap hooked to a boom; pole tip-up with 20-ft overhead-line clearance ring.",
+   "location": "Any",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-15",
+   "type": "Video clip",
+   "group": "Office and people",
+   "title": "Lead tech coaching a newer tech from start to debrief",
+   "capture": "One continuous 3-4 min clip, Dillon (lead) with a newer tech: tailgate review of two printed work orders at dawn; newer tech names hazards first, lead adds two items; same coaching moment at a closed lighting-control panel; helper idle by truck, lead points to three next tasks; end-of-day cab debrief; cab referral form and 1-4 rating sheet filled in together.",
+   "location": "Truck",
+   "who": "Matthew + Dillon",
+   "seconds": 220,
+   "safety": "PPE worn; panel dead front closed."
+  },
+  {
+   "key": "LT4-16",
+   "type": "Video clip",
+   "group": "Boom truck",
+   "title": "Boom truck pole install: brief, rig, tip-up, set, release, wire",
+   "capture": "One continuous 4-6 min clip of a 25-ft steel pole install: lot with finished anchor base, outriggers on pads, pole on trailer; pre-lift talk and cone circle wider than pole height; hazard brief at overhead line; sling choked high, tag line on butt, slow tip-up; staged 'stop' with raised hand and pole lowered to cribbing; hold above bolts, align slots flat-palmed, nuts hand-tight, level two faces; sling released from boom bucket; LOTO and hand-hole wiring. Extra wide angles for later.",
+   "location": "Lift yard",
+   "who": "Matthew + Dillon",
+   "seconds": 330,
+   "safety": "Trained/certified operator; nobody under the load; tag line outside cones; harness tied off in boom bucket; 20-ft overhead line clearance; Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in."
+  },
+  {
+   "key": "LT4-17",
+   "type": "Photo set",
+   "group": "Rigging and lifting",
+   "title": "Boom truck and pole rigging gear close-ups",
+   "capture": "Photo set, about 12 shots: boom truck load chart plate; outriggers fully extended on pads; 2-in twisted-eye web sling with readable tag; edge protector on square pole corner; screw-pin anchor shackle with WLL on bow, pin through sling eye; ratchet strap tags; pole on trailer with flag on overhang; tape across anchor bolt pattern vs base-plate drawing; nut run down by hand; conduit stub-up with pulled wire.",
+   "location": "Lift yard",
+   "who": "Dillon",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-18",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Phase-dimmer training bench: compatible vs wrong dimmer on LED",
+   "capture": "2 min clip at a bench board with two wall-box dimmers each feeding identical LED downlights: wide; slider moved on wrong dimmer (flicker, drop-out) vs compatible (smooth); close-ups of two-wire dimmer vs dimmer with neutral lead; LED downlight glowing faintly while 'off'; spec sheet with incandescent vs LED rating highlighted; both dimmed smoothly at end.",
+   "location": "Shop",
+   "who": "Danny",
+   "seconds": 120,
+   "safety": ""
+  },
+  {
+   "key": "LT4-19",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Wall dimmer replacement in a single-gang box under LOTO",
+   "capture": "90 s clip: lock and tag at breaker; live-dead-live test; remove wall plate to show wire colors; identify line, load, neutral, ground; land with listed connectors; reinstall, restore power, test full to minimum.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 90,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in."
+  },
+  {
+   "key": "LT4-20",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "0-10V dimming training ceiling: wiring, readings, open and short",
+   "capture": "3 min clip, training ceiling with three LED troffers, wall dimmer, power pack: wide; wall control/relay/pack close-up; LOTO at panel, open troffer, point to violet and gray; driver label Class 1/Class 2 close-up; energized DC reading violet-gray as slider moves (10 V to 1 V, meter inset); pair opened (full bright) vs shorted (minimum); disconnect pair at control under LOTO and re-measure at fixture; junction box with twisted pair and a staple through a cable; dimmed evenly at end.",
+   "location": "Shop",
+   "who": "Danny",
+   "seconds": 180,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter."
+  },
+  {
+   "key": "LT4-21",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "DALI and DMX demo benches: addressing, bus checks, terminator",
+   "capture": "3 min clip. DALI board (bus PSU, controller, four drivers with LED loads): bus daisy-chain labeled DA+/DA-; address four drivers with controller or laptop, group two, recall a scene; five-conductor cable into fixture; DC bus voltage at controller and far driver. DMX bench: controller, two RGB fixtures daisy-chained, terminator; address switches close-up; pull terminator (random flicker), reinstall (steady).",
+   "location": "Shop",
+   "who": "Danny",
+   "seconds": 180,
+   "safety": "Breaker lock and tag visible when touching line-voltage parts."
+  },
+  {
+   "key": "LT4-22",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Dimming flicker call in a conference room: diagnose, trim, swap",
+   "capture": "2-3 min clip in a generic conference room: downlights shimmering at low end, one dropping out then popping on; tech checks a compatibility chart on phone next to dimmer model; dimmer adjustment mode, slider bottom, raise trim slowly, cycle off/on; LOTO and swap a driver between two troffers; customer (actor) watches smooth dimming while tech explains.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 160,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-23",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Occupancy sensors: types, placement, install, walk test, callbacks",
+   "capture": "3-4 min clip in a private office and restroom: wall-box PIR by door; PIR lens zones close-up; ceiling dual-tech sensor; ceiling sensor near HVAC diffuser and doorway; daylight sensor over glossy floor, window blinds; power pack through junction-box knockout with Class 2 leads outside, Class 2 label close-up; neutral in wall box; test mode walk test, LED, desk hand motions; time-delay dial; work order entry; lights shut off on seated typist; private office lights off after timeout.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 220,
+   "safety": "Ladder at correct angle/locked spreaders, three points of contact, PPE worn. Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-24",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Sensor troubleshooting on training wall and ceiling power pack",
+   "capture": "3 min clip, staged faults: wall-switch PIR faceplate off showing dials; fault 1 under LOTO, neutral not connected; fault 2 qualified reading hot-neutral then switch leg (meter zero) while waving; replace sensor under LOTO, new label close-up (voltage, load, neutral); ceiling pack line reading then DC red-black (0 VDC); known-good sensor on test lead; disconnect sensors one at a time; record on work order.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter. Ladder at correct angle/locked spreaders, three points of contact, PPE worn."
+  },
+  {
+   "key": "LT4-25",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Photocell and time-clock training board: wiring, tests, programming",
+   "capture": "3 min clip, board with stem-mount photocell, astronomical clock, contactor, test lamp: photocell three leads close-up; cover with test cap, wait out delay, lamp comes on; program astronomical clock (date, zone, DST, location, events); mechanical tripper clock marked with pencil and spun through trippers; qualified reading hot-neutral at clock then load with bypass ON; new LED wall pack with factory button photocell.",
+   "location": "Shop",
+   "who": "Danny",
+   "seconds": 180,
+   "safety": "Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter."
+  },
+  {
+   "key": "LT4-26",
+   "type": "Video clip",
+   "group": "Exterior fixtures and poles",
+   "title": "Exterior photocell checks and parking-lot lights at dusk",
+   "capture": "2 min clip: photocell on building wall facing north away from wall packs and sign; tech fits shield/sleeve over photocell near a new wall pack and rotates it north; lot at dusk after upgrade, photocell covered and fixtures come on; LED area lights with integral motion sensors.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 120,
+   "safety": "Lift or ladder shown with compliant practice. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-27",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Lighting contactor and HOA close-ups, de-energized bench and panel",
+   "capture": "3 min clip + stills: contactor panel closed with lock/tag on feeder; new vs worn contactor on bench; cover and arc chutes off: coil, armature, contacts, L/T markings, aux block; clean vs pitted contacts, discolored insulation, burned terminal, welded contacts; wall enclosure with two labeled feeds; EH and MH nameplates; coil voltage label; NO/NC markings; HOA with pilot light; brittle insulation and melted wire nut (prop); phone photographing nameplate.",
+   "location": "Shop",
+   "who": "Danny",
+   "seconds": 180,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in."
+  },
+  {
+   "key": "LT4-28",
+   "type": "Video clip",
+   "group": "Meters and testing",
+   "title": "Energized contactor diagnostics by qualified trainer, plus field enclosure",
+   "capture": "3 min clip. Field: dusk lot, lights dark, outdoor NEMA 3R enclosure; talk with site manager (actor); inspect closed enclosure (HOA, pilot, rust, water stains); explain to manager by van; close and latch. Training panel energized: trainer in arc-rated PPE proves meter, measures L1-L3, HOA to HAND, coil A1-A2, T1-T3 with one pole zero; HOA OFF with lamps staying on. Step overlays added in HeyGen.",
+   "location": "Shop",
+   "who": "Danny",
+   "seconds": 180,
+   "safety": "Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-29",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Contactor replacement procedure from photos to HAND-OFF-AUTO test",
+   "capture": "90 s clip: photograph and label all wiring; lock out load and control breakers; test every terminal; swap contactor; torque terminals; restore and test HAND, OFF, AUTO; leave in AUTO.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 90,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in."
+  },
+  {
+   "key": "LT4-30",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Lighting relay panel walk-through and remote-service call",
+   "capture": "2 min clip: relay panel open, locked out, tag visible; pan across Class 2/line-voltage barrier, latching relays, relay cards, processor, overrides, bypass switch; LV wall switch at input terminals; bypass switch close-up and work order reading 'Bypass active'; tech on phone at panel while service commands a zone, relay clicks, lights stay off, tech writes it up.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 120,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Phone segment: panel closed or trim on."
+  },
+  {
+   "key": "LT4-31",
+   "type": "Screen recording",
+   "group": "Software and screens",
+   "title": "Controls software screens: NLC, BMS, logs, voltage trend",
+   "capture": "Screen recordings on a demo system or vendor demo: monitoring-service zone schedule; BMS page with HVAC + lighting; NLC points list; device discovery count; device names (L2-210-LUM-03, one factory default in red); sensor settings (mode, timeout, trims, fades, schedule); 'Configuration exported'; event log with 2:00 a.m. and 6:00 a.m. ON events; logged voltage trend with sag event and 105-135 V swing.",
+   "location": "Office/desk",
+   "who": "Kyle",
+   "seconds": 150,
+   "safety": "Use a demo or test job only; no real customer data on screen."
+  },
+  {
+   "key": "LT4-32",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "NLC demo board: components, wired and wireless presses, interactions",
+   "capture": "3 min clip of training controls board (gateway, wired/wireless sensors, wired and battery wallstations, 0-10V drivers, two luminaires with integrated controllers): close-up of each part; wired press and lights respond; RJ-45 bus cable in room controller; wireless press; troffer integrated sensor; schedule fires ON with nobody present; slider low end with two fixtures popcorning; wallstation press that does nothing; lock and tag on breaker.",
+   "location": "Shop",
+   "who": "Danny",
+   "seconds": 180,
+   "safety": "Lock and tag on breaker when opening luminaires."
+  },
+  {
+   "key": "LT4-33",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Office controls walk-through: commissioning, daylight zones, code checks",
+   "capture": "4-5 min clip in a generic office building: lobby; floor tape marking primary/secondary sidelit bands; tablet discovery; identify (troffer blinks), name, group; night high-end trim with illuminance meter at desk; daytime window rows dimming; private office ON/raise/lower/timeout off; L-shaped room, conference sensor seeing hallway; exit-path luminaire with UL 924 label; corridor/stair step-down; restroom; panel room clock or NLC screen; occupied office at business hours; record with a fail circled.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 280,
+   "safety": "Ladder at correct angle/locked spreaders, three points of contact, PPE worn. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-34",
+   "type": "Video clip",
+   "group": "Office and people",
+   "title": "Zoning a reflected ceiling plan at the conference table",
+   "capture": "60 s clip: printed generic RCP of an open office with colored markers; overhead shot as Dillon colors control (blue), occupancy (green), daylight (yellow) zones; printed SOO read aloud.",
+   "location": "Office/desk",
+   "who": "Dillon",
+   "seconds": 60,
+   "safety": "No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-35",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "BMS integration day: point-to-point testing with BMS tech",
+   "capture": "90 s clip: two laptops side by side (NLC software, BMS front end); lighting tech and BMS tech (actor) compare discovered points; BMS commands zone ON, cut to lights coming on; person walks in and occupancy point flips; both review a printed network sheet (demo IPs).",
+   "location": "Office/desk",
+   "who": "Matthew + Dillon",
+   "seconds": 90,
+   "safety": "Use a demo or test job only; no real customer data on screen."
+  },
+  {
+   "key": "LT4-36",
+   "type": "Video clip",
+   "group": "Interior fixtures",
+   "title": "Grocery refrigerated cases tour: types, light locations, defrost",
+   "capture": "3 min clip in a grocery store before opening: reach-in freezer lineup with mullion lights; open multideck dairy with canopy light; island/coffin case; curved-glass deli case with switch and raceway; case controller showing DEF, lights off, frost melting; door opening with fog; marking lineup on a printed site map; photographing case data plate on end panel.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "No customer names, logos or addresses in frame. Store permission; no shoppers' faces."
+  },
+  {
+   "key": "LT4-37",
+   "type": "Video clip",
+   "group": "Interior fixtures",
+   "title": "Case lighting outage repair under lockout, start to lit lineup",
+   "capture": "4 min clip at a reach-in/multideck case: dark lineup with tool cart; switch and controller check; lock and tag case lighting breaker, live-dead-live; open canopy/raceway and name parts; tube guard over product; known-good lamp swap, sockets with flashlight; remote ballast in canopy and door-frame header with label; qualified input reading; replace with matching cold-rated remote ballast; lineup lights; harness continuity, crushed wire at hinge; strobing LED stick labeled; panel check with manager (actor).",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 240,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter. Cover food; No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-38",
+   "type": "Photo set",
+   "group": "Ballasts and drivers",
+   "title": "Case lighting parts on the bench: labels, LED kits",
+   "capture": "Photo set, about 10 shots: ballast and LED driver labels with minimum starting temperatures; two remote ballast labels side by side; corroded socket with green copper; door-mullion LED strip kit next to fluorescent lamps it replaces; single- vs double-sided strips; sealed plug connector; 12 V LED sticks with jumpers and plug-in driver; plug tip and receptacle.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-39",
+   "type": "Video clip",
+   "group": "Customer and job site",
+   "title": "Working in an open grocery store: check-in, work area, cleanup",
+   "capture": "2-3 min clip during open hours (actors): check-in at service desk with manager; cones and cart at dairy case, aisle passable, staff moving product; clean cover draped over product; shopper asks for an item behind work area; tech tells manager which breaker, lock and tag on panel, wet floor visible; cleanup of debris/old lamps; service order with photos shown on tablet; clean aisle.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 160,
+   "safety": "No customer names, logos or addresses in frame. Ladder/cart barricaded."
+  },
+  {
+   "key": "LT4-40",
+   "type": "Video clip",
+   "group": "Signs",
+   "title": "Neon sign bench: parts, failures, labels, hardware, measurements",
+   "capture": "4 min clip at sign shop bench, locked out: exposed-neon display and cutaway channel letter; electrode close-up; red neon vs phosphor tubes unlit then lit behind barrier; name parts (glass, electrode, boot, PK housing, GTO, supports, tie wire, transformer); cracked boot, burned GTO, blackened electrode, broken support; transformer label, SGFP marking, test switch; magnetic NST vs electronic supply; GTO-15 jacket; seating boot and PK; broken unit with tape and caliper; two transformer labels; boot replacement; display lit, presenter well back.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 240,
+   "safety": "Bench disconnect locked out for all hands-on shots; energized only behind barrier with nobody within reach."
+  },
+  {
+   "key": "LT4-41",
+   "type": "Video clip",
+   "group": "Signs",
+   "title": "Neon channel-letter sign field troubleshooting with lift",
+   "capture": "4 min clip, strip-mall at dusk, dark channel-letter neon sign, crew with lift: sign disconnect within sight; observe through binoculars, drain holes, check clock/photocell; qualified primary reading; lock and tag sign disconnect, live-dead-live, wait and discharge; inspect first glass unit, boots, GTO with flashlight; booted GTO-rated bypass jumper over half, both behind barrier, re-energize remotely; lock out, remove jumpers, cut out GTO burn; sign lit, crew back.",
+   "location": "Job site",
+   "who": "Matthew + Dillon",
+   "seconds": 240,
+   "safety": "Harness tied off in boom / guardrails on scissor lift; Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-42",
+   "type": "Video clip",
+   "group": "Signs",
+   "title": "LED neon flex and channel-letter LED retrofit on the bench",
+   "capture": "90 s clip: flexible LED neon lit next to glass neon; sealed cut end; completed retrofit letter with NST and GTO removed, Class 2 LED supply in enclosure, modules inside; retrofit marking label applied; Dillon writing service order beside the letter; letter lit.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 90,
+   "safety": ""
+  },
+  {
+   "key": "LT4-43",
+   "type": "Video clip",
+   "group": "Lamps",
+   "title": "Induction high-bay call in a parking garage, lockout to recycling",
+   "capture": "3 min clip: garage drive aisle with barricaded scissor lift; six dark fixtures; lamp box showing rated life; lock and tag at panel, verify at fixture; on lift, fixture open: tube with ferrite rings, generator label, short cable; photographing labels; energized fixture glowing dim pink from floor; qualified line reading at panel; tablet at truck; helper carrying boxed lamp; boxing and labeling failed lamp. Extra scissor-lift setup angles useful later.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "Guardrails on scissor lift, barricades for traffic; Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter."
+  },
+  {
+   "key": "LT4-44",
+   "type": "Video clip",
+   "group": "Signs",
+   "title": "LED sign bench: components, labels, power-supply tests, connectors",
+   "capture": "4 min clip, bench channel letter and sign cabinet locked out: name modules, supply, connectors, wire, tape/straps, flex, enclosure; corroded connector, module hanging by leads; supply and module labels zoomed; supply input terminals; qualified input reading; output disconnected (0 V) vs connected back-probe (24 V); IDC, gel-filled, soldered heat-shrink connectors; reversed polarity fixed; cleaning can with isopropyl; old module next to bluer new one; photographing supply label.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 240,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter."
+  },
+  {
+   "key": "LT4-45",
+   "type": "Video clip",
+   "group": "Signs",
+   "title": "LED channel-letter sign field repair at a storefront",
+   "capture": "4 min clip, storefront at dusk with two letters dark, lift parked, cones below: talk with manager (actor); check clock, photocell, sign disconnect; qualified supply input reading; back-probe first module; lock out, live-dead-live; open letter from lift; remake corroded connector with gel-filled one; swap known-good module; clear drain hole; water line and fogged face; screw module, close up, sign lights, far-module reading; drive-up OPEN sign with LED out; cones picked up.",
+   "location": "Job site",
+   "who": "Matthew + Dillon",
+   "seconds": 240,
+   "safety": "Harness tied off in boom bucket; barricade below; Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-46",
+   "type": "Video clip",
+   "group": "Interior fixtures",
+   "title": "LED tape light cove install, voltage-drop test and RGBW faults",
+   "capture": "3 min clip, ceiling cove with ladder: reel showing cut marks and pads; silicone outdoor tape; install fed from center; DC volts at feed and far end; long run with dim pinkish end; RGBW tape with controller and amplifier, common and channels; red showing green past connector, lock out, swap wires, colors correct; finished evenly lit cove.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "Ladder at correct angle/locked spreaders, three points of contact, PPE worn. Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in."
+  },
+  {
+   "key": "LT4-47",
+   "type": "Photo set",
+   "group": "Lamps",
+   "title": "Lamp, driver, spec-sheet and carton labels for energy and incentives",
+   "capture": "Photo set, about 12 shots: F32T8 tube markings close-up; spec sheet input-watts line highlighted; fluorescent lamp box; LED troffer driver with wattage selector switch; two LED tubes with spec sheets, one with listing mark; stack of 40 W troffer cartons; carton labels checked against printed approval list; training luminaire on plug-in power meter.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT4-48",
+   "type": "Video clip",
+   "group": "Customer and job site",
+   "title": "Field survey walk-through: counts, labels, questions, ladder safety",
+   "capture": "3 min clip in a generic office: room-by-room counting on clipboard; lock and tag at panel, verify at troffer, photograph ballast label; on ladder photographing fixture and ballast labels, then after photo of new troffer label; asking site manager (back to camera) about hours; wall toggle switches and dead sensor; caution sign set and ladder checked; tablet in truck cab.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "Ladder at correct angle/locked spreaders, three points of contact, PPE worn. Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-49",
+   "type": "Video clip",
+   "group": "Customer and job site",
+   "title": "Upgrade-question role-plays with managers, plus lead notes",
+   "capture": "4 min clip, actors, generic sites: after relamp asking store manager (yes); a second manager declines, tech thanks and types; office manager asks 'How much would the utility pay?'; property manager asks cost; medical office troffers tested while waiting-room fluorescents flicker; typing lead note in truck; supervisor at office desk reads note and flags work order.",
+   "location": "Job site",
+   "who": "Matthew + Dillon",
+   "seconds": 240,
+   "safety": "No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-50",
+   "type": "Video clip",
+   "group": "Customer and job site",
+   "title": "Site walk clues: aging fixtures, failures, hazards, product checks",
+   "capture": "3 min b-roll: yellowed T12 strips in back hallway being photographed; wall pack burning at noon; pole head cracked lens with water; storefront next to an LED-lit store; dim lot corner; leaning pole coned and taped, tech on phone and with manager; stacked fixture boxes and recycling pallet; unpacking boxes, label not matching order sheet, photographed, phone call.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "No customer names, logos or addresses in frame. Hi-vis vest in lot traffic."
+  },
+  {
+   "key": "LT4-51",
+   "type": "Video clip",
+   "group": "Meters and testing",
+   "title": "Intermittent-fault tools: recording meter, thermal imager, LoZ, tug test",
+   "capture": "3 min clip: packing recording meter, thermal imager, LoZ meter, PPE bag, LOTO kit into truck; electrician supervising, lock, live-dead-live, clamps and leads installed, dead front closed, re-energized; qualified scan through IR window showing hot lug; heat-discolored wire nut, hot driver, corroded pole base b-roll; locked-out troffer tug test of wire nuts; high-Z vs LoZ reading on switch leg; clamp-on logger in hand at closed panel.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "Panel dead front stays closed on camera unless an electrician supervises. Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter."
+  },
+  {
+   "key": "LT4-52",
+   "type": "Video clip",
+   "group": "Customer and job site",
+   "title": "Case-study b-roll: flicker floor, neutral splice, wet-weather trips",
+   "capture": "2 min b-roll: office floor occupants pointing at flickering troffers, installer with three drivers; lock out three breakers, verify, open junction box with heat-discolored neutral splice (prop); parking lot after rain; panel with tripped breaker; insulation-resistance tester display dry vs wet readings; excavated conduit joint and nicked insulation (photo from a past job if available).",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 120,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-53",
+   "type": "Video clip",
+   "group": "Exterior fixtures and poles",
+   "title": "Ride-along catches: pulse-start socket and emergency troffer",
+   "capture": "90 s clip: at a pole, newer tech starts to put meter on energized pulse-start socket and lead stops him; clipboard of corrections; office corridor emergency troffer, unplug battery connector before opening; test button lights it, wall switch does not.",
+   "location": "Job site",
+   "who": "Matthew + Dillon",
+   "seconds": 90,
+   "safety": "Stop shown before contact; no energized socket testing on camera. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-54",
+   "type": "Video clip",
+   "group": "Office and people",
+   "title": "Electrical safety program: binder, records, audit, host employer",
+   "capture": "2 min clip: shop office desk with safety program binder (contents, checklist page) and training-record form; two techs at a 208Y/120 V panel, one gesturing to a photo of 480 V switchgear; annual field audit with senior tech in PPE verifying voltage while Matthew watches with clipboard; facility hallway talk with contact (back to camera).",
+   "location": "Office/desk",
+   "who": "Matthew",
+   "seconds": 120,
+   "safety": "Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter. Panel dead front stays closed on camera unless an electrician supervises. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-55",
+   "type": "Video clip",
+   "group": "PPE",
+   "title": "Approach and arc-flash boundaries taped on the shop floor",
+   "capture": "2 min clip at a 480 V panelboard (closed) with colored floor tape: wide; Matthew walks each line; kneels at restricted line with rated gloves, leather protectors and meter; third line farther out; door closed and latched vs cover removed (electrician present); helper 4 ft from switchboard, barricade tape moved outward; Matthew outside tape.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 120,
+   "safety": "Panel dead front stays closed on camera unless an electrician supervises."
+  },
+  {
+   "key": "LT4-56",
+   "type": "Photo set",
+   "group": "Panels and breakers",
+   "title": "Electrical room equipment and arc-flash labels",
+   "capture": "Photo set, about 10 shots plus a slow 20 s pan: arc-flash label with incident energy and working distance; label with PPE category; 480Y/277 V panelboard label under 4 cal/cm2; switchboard label above 4 cal/cm2; medium-voltage switchgear lineup; generator transfer switch label; single-line drawing and panel tags; wide electrical room.",
+   "location": "Job site",
+   "who": "Matthew",
+   "seconds": 20,
+   "safety": "Panel dead front stays closed on camera unless an electrician supervises. No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-57",
+   "type": "Video clip",
+   "group": "Lockout/tagout",
+   "title": "Electrically safe work condition on a 480 V feeder",
+   "capture": "3 min clip, electrical room with 480 V lighting panel and feeder disconnect, crew of two with LOTO kit, meter, PPE: check single-line and tags; interrupt load, open disconnect, view open blades; lock and tag; test meter on known source, each phase-phase and phase-ground, known source again; job briefing circle; barricade tape at arc-flash boundary with attendant.",
+   "location": "Job site",
+   "who": "Matthew + Dillon",
+   "seconds": 180,
+   "safety": "Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in. Any live-voltage reading done only by a supervisor-deemed qualified person in the required PPE (rated gloves, arc-rated clothing, face protection), CAT-rated meter. Electrician supervises."
+  },
+  {
+   "key": "LT4-58",
+   "type": "Video clip",
+   "group": "Lockout/tagout",
+   "title": "Energized electrical work permit filled out part by part",
+   "capture": "60 s clip with close-ups of the company EEWP (blank sample): supervisor fills Part I, Matthew reads and returns it; Dillon ticks Part II checks; Part III signature lines; foreman with day-of checklist; also at an electrical room table.",
+   "location": "Truck",
+   "who": "Matthew + Dillon",
+   "seconds": 60,
+   "safety": "Sample form, no real job or customer."
+  },
+  {
+   "key": "LT4-59",
+   "type": "Video clip",
+   "group": "PPE",
+   "title": "Shock and arc-flash PPE, insulated tools and meter checks",
+   "capture": "3 min clip at a shop bench: glove bag, gloves, protectors, AR Cat 2 kit, hood, insulated tools, meter, proving unit; glove cuff class labels and ASTM D120/test date; roll and inflate air test; don AR shirt, pants, glasses, ear inserts, Class E hard hat, hood; 1,000 V screwdriver with double triangle; meter CAT ratings, lead inspection; proving-unit live-dead-live; Cat 1 and Cat 2 kits with face shield and balaclava; AR garment labels; AED cabinet in hallway.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "PPE fully worn and in test date."
+  },
+  {
+   "key": "LT4-60",
+   "type": "Video clip",
+   "group": "Controls",
+   "title": "Above-ceiling low-voltage control wiring and a seven-error mock-up",
+   "capture": "3 min clip: office with ceiling tiles removed, ladder; control cable on J-hooks from structure clear of grid wires, ducts, sprinkler pipe, labeled; stripping small stranded wire into rated connector and labeling; training mock-up ceiling with seven deliberate errors (wide hold, then each error); tech at ladder filling as-built sketch and panel directory on tablet.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 180,
+   "safety": "Ladder at correct angle/locked spreaders, three points of contact, PPE worn. Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in."
+  },
+  {
+   "key": "LT4-61",
+   "type": "Video clip",
+   "group": "Tools and tool bag",
+   "title": "Rotary hammer: inspection, silica controls, drilling a dock wall",
+   "capture": "4 min clip: tool cage (rotary hammer, wire tugger, knockout punch, band saw); reading manual, cord inspection, red tag on damaged tool; hammer drill vs SDS-plus, bit click, mode selector; drawings, post-tensioned stamp, scan; JSA reviewed and signed with Danny; fit shroud and HEPA extractor; side handle, depth rod, extractor on, drill, bit catch and clutch slip; drilling from lift platform below shoulder; clean holes; clean wall vs dusty prop wall; finished bracket.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 240,
+   "safety": "Respirator/eye/hearing PPE per JSA; guardrails on lift; "
+  },
+  {
+   "key": "LT4-62",
+   "type": "Video clip",
+   "group": "Tools and tool bag",
+   "title": "Wire tugger pull from setup to labeled conductor ends",
+   "capture": "4 min clip at parking-lot hand hole, two techs: puller on stand; capstan with three wraps, tailing hands, foot switch; equipment on tarp; crossed wrap (puller off); lock and tag, verify in hand hole; truck checklist and reel stands; feed end staggered taped conductors, mesh grip, swivel, bushings; far end puller on conduit adapter; radio check, lube, hands back; tailing from the side; stop on kink; cut, tape, label ends; coiled rope.",
+   "location": "Job site",
+   "who": "Matthew + Dillon",
+   "seconds": 240,
+   "safety": "Stand out of rope line; Lockout shown with lock, tag and live-dead-live absence-of-voltage test before hands go in."
+  },
+  {
+   "key": "LT4-63",
+   "type": "Video clip",
+   "group": "Welding",
+   "title": "Minor non-structural tack weld with hot-work permit and fire watch",
+   "capture": "2 min clip in shop welding area: hot-work permit; cardboard moved, behind-wall check, extinguisher placed, screen up, cylinder chained; auto-darkening helmet set; FR jacket, gloves, helmet, short tack on small bracket behind screen; passer-by waved back; fire watch afterward.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 120,
+   "safety": "Supervisor-deemed qualified only; non-structural part only."
+  },
+  {
+   "key": "LT4-64",
+   "type": "Photo set",
+   "group": "Welding",
+   "title": "Structural damage examples and certified-welder work, no-weld items",
+   "capture": "Photo set, about 8 shots (plus optional 20 s clip): cracked pole base plate (printed photos on table and in field, barricaded, measured); red tag on damaged ladder and lift guardrail; loose wall-pack bracket 14 ft up; certified welder at pole base behind screens, back to camera, protected disconnected wiring.",
+   "location": "Job site",
+   "who": "Dillon",
+   "seconds": 0,
+   "safety": "No customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT4-65",
+   "type": "Screen recording",
+   "group": "Software and screens",
+   "title": "Service-order, survey and lead-note screens in the service software",
+   "capture": "Screen recordings on a demo job: service order fields highlighted one at a time; 'checked and found' text; parts section/parts form; nameplate photo landing on tablet; survey table with made-up rows; weak note 'Lights are old. Needs LED.' deleted then a full recommendation typed; lead hand-off fields filling in; service history for pole heads.",
+   "location": "Office/desk",
+   "who": "Kyle",
+   "seconds": 150,
+   "safety": "Use a demo or test job only; no real customer data on screen."
+  },
+  {
+   "key": "LT4-66",
+   "type": "Screen recording",
+   "group": "Software and screens",
+   "title": "DLC Qualified Products List search for a troffer model",
+   "capture": "60 s screen recording of the public DLC QPL search: open page, search by manufacturer and model, highlight model match, wattage, efficacy and listing status; save listing.",
+   "location": "Office/desk",
+   "who": "Kyle",
+   "seconds": 60,
+   "safety": ""
+  }
+ ],
+ "scenes": [
+  {
+   "vid": "LT4-C01-INTRO",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-LIFT",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-INTRO",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "coaching at control panel"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-INTRO",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "stop call, pole set on blocking"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-INTRO",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-LIFT",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-1",
+     "part": "five habits do it / coach it"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "tailgate brief, newer tech names hazards"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "lead adds two items"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "hazard brief, overhead line, barricades"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "idle helper given three tasks"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "stop call, pole lowered to cribbing"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "cab debrief"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C01-L01",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-18",
+     "part": "bench wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-2",
+     "part": "sine wave cut"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-2",
+     "part": "forward vs reverse waveforms"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-18",
+     "part": "wrong vs compatible dimmer"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-18",
+     "part": "two-wire vs neutral dimmer, glow when off"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-18",
+     "part": "spec sheet LED rating"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-19",
+     "part": "full replacement"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L01",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-18",
+     "part": "both dimmed smoothly"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "training ceiling wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-2",
+     "part": "0-10V current animation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "wall control, relay, pack"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "LOTO, violet and gray leads"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "driver Class 1/2 label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "energized DC reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "open vs short"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "disconnect pair at control"
+    },
+    {
+     "key": "LT4-2",
+     "part": "zone split"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "junction box, stapled cable"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L02",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-20",
+     "part": "dimmed evenly"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "DALI board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "bus PSU DA+/DA-"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "address, group, scene"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "five-conductor cable"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "bus voltage readings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "DMX bench"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "DMX address switches"
+    },
+    {
+     "key": "LT4-2",
+     "part": "DMX channel map"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-21",
+     "part": "terminator pulled"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L03",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-22",
+     "part": "conference room flicker"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-19",
+     "part": "wall plate off, wire colors"
+    },
+    {
+     "key": "LT4-2",
+     "part": "clue table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-22",
+     "part": "phone compatibility chart"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-22",
+     "part": "low-end shimmer and drop-out"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-22",
+     "part": "trim adjustment"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-2",
+     "part": "complaint table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-22",
+     "part": "LOTO driver swap"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-22",
+     "part": "customer explanation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C02-L04",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "office doorway with wall PIR"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-3",
+     "part": "mode table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "PIR lens, dual-tech"
+    },
+    {
+     "key": "LT4-3",
+     "part": "IR vs ultrasonic"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-3",
+     "part": "coverage diagram"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "restroom sensor near diffuser"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "pack through knockout, neutral"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "walk test, desk motions"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "time delay, work order, explain vacancy"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "lights off on seated worker"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L01",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "photocell leads"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-26",
+     "part": "photocell facing north"
+    },
+    {
+     "key": "LT4-3",
+     "part": "compass"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "cap test with delay"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "astronomical clock programming"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-3",
+     "part": "photocell and clock in series"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "mechanical tripper"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "qualified line and load reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-26",
+     "part": "shield fitted, rotated north"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "button photocell on wall pack"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-26",
+     "part": "dusk lot, cover photocell"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L02",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-25",
+     "part": "test lamp on"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "panel with lock and tag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "terminal close-ups"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-4",
+     "part": "EH vs MH"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "nameplate"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "HOA close-up"
+    },
+    {
+     "key": "LT4-4",
+     "part": "control path"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-4",
+     "part": "control vs power path"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "energized coil, line, load"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "HOA OFF lamps stay on"
+    },
+    {
+     "key": "LT4-27",
+     "part": "welded contacts"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-29",
+     "part": "full procedure"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L03",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-60",
+     "part": "office ceiling open, ladder"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "Class 2 label on pack"
+    },
+    {
+     "key": "LT4-3",
+     "part": "Class 2 vs Class 1 table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-60",
+     "part": "J-hook route"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "pack through knockout"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-60",
+     "part": "strip and terminate"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-60",
+     "part": "mock-up wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-60",
+     "part": "each error"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-60",
+     "part": "as-built on tablet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L04",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "training wall wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "settings dials"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "fault 1 neutral"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "fault 2 readings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "replace, label close-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "pack line and DC output"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-3",
+     "part": "sensor flowchart"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "known-good sensor, disconnect one at a time"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-24",
+     "part": "record on work order"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C03-L05",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "new vs worn on bench"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "cover off, internals"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "clean vs pitted contacts"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "wall enclosure two feeds"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "EH and MH nameplates"
+    },
+    {
+     "key": "LT4-4",
+     "part": "EH vs MH"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "coil label"
+    },
+    {
+     "key": "LT4-4",
+     "part": "coil voltage table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "NO/NC markings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L01",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "phone photo of nameplate"
+    },
+    {
+     "key": "LT4-4",
+     "part": "nameplate checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-30",
+     "part": "relay panel open, locked out"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "HOA with pilot light"
+    },
+    {
+     "key": "LT4-4",
+     "part": "three positions"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-4",
+     "part": "HOA outcomes"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-30",
+     "part": "relay panel pan"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-30",
+     "part": "LV wall switch inputs"
+    },
+    {
+     "key": "LT4-4",
+     "part": "red X toggle"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-30",
+     "part": "bypass switch, work order"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "monitoring zone schedule"
+    },
+    {
+     "key": "LT4-30",
+     "part": "tech on phone"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-30",
+     "part": "relay click, write-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L02",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "NEMA 3R enclosure at dusk"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "site manager, enclosure inspection"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "prove meter, line side"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "HAND, coil A1-A2"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-4",
+     "part": "coil reading table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "load side one pole zero"
+    },
+    {
+     "key": "LT4-27",
+     "part": "burned terminal"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 7,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "brittle insulation, melted wire nut"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "nameplate"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L03",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "close and latch enclosure"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-27",
+     "part": "phone photo of nameplate"
+    },
+    {
+     "key": "LT4-65",
+     "part": "photo on tablet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": "BG-TRUCK",
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "catalog number on tablet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-4",
+     "part": "write-up list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 5,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "service order fields"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "checked and found"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-28",
+     "part": "manager by van, latch enclosure"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C04-L04",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "demo board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "component close-ups"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "wired press"
+    },
+    {
+     "key": "LT4-5",
+     "part": "bus path"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "RJ-45 bus cable"
+    },
+    {
+     "key": "LT4-5",
+     "part": "red X network switch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "wireless press"
+    },
+    {
+     "key": "LT4-5",
+     "part": "mesh hop"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [],
+   "stock": "metal ceiling concrete wall warehouse racks"
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "troffer integrated sensor"
+    },
+    {
+     "key": "LT4-5",
+     "part": "LLLC graphic"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L01",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "lock and tag on breaker"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-34",
+     "part": "RCP on table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-34",
+     "part": "color-coding overhead"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "floor tape daylight bands"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-34",
+     "part": "printed SOO"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "sensor settings"
+    },
+    {
+     "key": "LT4-5",
+     "part": "SOO split screen"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "L-shaped room, conference sensor"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "exit luminaire UL 924 label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "device names"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "office with tablet, meter, ladder"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-5",
+     "part": "commissioning checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "discovery count"
+    },
+    {
+     "key": "LT4-33",
+     "part": "tablet in hand"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "identify, name, group"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "sensor settings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "high-end trim with meter"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "window rows dimming"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "private office functional test"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "record with fail circled"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L03",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "configuration exported"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-35",
+     "part": "two laptops"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "BMS page HVAC and lighting"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-5",
+     "part": "BACnet objects"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "points list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-35",
+     "part": "points compared after discovery"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-35",
+     "part": "command ON, occupancy flip"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-5",
+     "part": "priority array"
+    },
+    {
+     "key": "LT4-32",
+     "part": "wallstation press does nothing"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-35",
+     "part": "network sheet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C05-L04",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "freezer lineup"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "reach-in and multideck lights"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "island and deli cases"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "DEF display, frost"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "marking site map"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "case controller"
+    },
+    {
+     "key": "LT4-6",
+     "part": "lock the breaker graphic"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-38",
+     "part": "driver and ballast temperature labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "door fog"
+    },
+    {
+     "key": "LT4-38",
+     "part": "corroded socket"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L01",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "lineup lit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "locked-out case"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "open canopy, components"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "tube guard over product"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "remote ballast locations and label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-38",
+     "part": "two ballast labels"
+    },
+    {
+     "key": "LT4-6",
+     "part": "remote ballast checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-38",
+     "part": "mullion LED kit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-38",
+     "part": "12 V sticks and plug-in driver"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "case data plate photo"
+    },
+    {
+     "key": "LT4-65",
+     "part": "parts form"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "dark lineup, tool cart"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "switch and controller check"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "LOTO, lamp swap, sockets"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "header open, qualified reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "replace remote ballast, lineup lights"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "continuity, crushed wire"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-6",
+     "part": "case wall cutaway"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "panel with manager"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "strobing LED stick labeled"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L03",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-37",
+     "part": "lit lineup"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "aisle during open hours"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "service desk check-in"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "cones and cart"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "cover over product"
+    },
+    {
+     "key": "LT4-37",
+     "part": "tube guard"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 5,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "shopper asks for item"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "lockout notice, wet floor"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-36",
+     "part": "case controller"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "cleanup, service order"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C06-L04",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-39",
+     "part": "clean aisle"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "display and cutaway letter"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "electrode close-up"
+    },
+    {
+     "key": "LT4-7",
+     "part": "ionization"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "tube colors"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-7",
+     "part": "strike and current limit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-7",
+     "part": "series string"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "part names"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "failure close-ups"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "transformer label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L01",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "display lit, presenter behind barrier"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "locked-out bench sign"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "magnetic vs electronic supply"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "SGFP label"
+    },
+    {
+     "key": "LT4-7",
+     "part": "leak animation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "test switch, instructions"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-7",
+     "part": "screwdriver red X illustration"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "GTO-15 jacket, burn spot"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "boot and PK seating"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "sign disconnect within sight"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "dark sign, crew with lift"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "observe, drain holes, clock"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "primary reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "lockout and test"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "inspect glass and boots"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "bypass jumper half-split"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "remove jumpers, cut GTO"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L03",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-41",
+     "part": "sign lit, crew back"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-42",
+     "part": "bench mid-retrofit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-7",
+     "part": "who-does-what table"
+    },
+    {
+     "key": "LT4-40",
+     "part": "boot replacement"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "two transformer labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-40",
+     "part": "broken unit measured and photographed"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-42",
+     "part": "LED neon vs glass"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-42",
+     "part": "finished retrofit and label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-42",
+     "part": "service order beside letter"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L04",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-42",
+     "part": "retrofit letter lit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "garage aisle, barricaded lift"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-7",
+     "part": "induction diagram"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "lamp box rated life"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "six dark fixtures"
+    },
+    {
+     "key": "LT4-7",
+     "part": "hazard list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "LOTO and verify"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "fixture open, energized fixture"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "photographing labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "qualified line reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "tablet at truck"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "helper with boxed lamp"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C07-L05",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-43",
+     "part": "boxing failed lamp"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "open letter and cabinet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-8",
+     "part": "sign power path"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-8",
+     "part": "parallel module failure"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "component names"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "corroded connector, hanging module"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "supply label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "module label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-8",
+     "part": "Class 2 outputs"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L01",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "supply input terminals, lock and tag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "bench letter and meter"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-8",
+     "part": "test table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "input reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "0 V vs 24 V"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-8",
+     "part": "test flow"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 6,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "connector close-ups"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "polarity fix, cleaning can"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "water line, drain hole"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "cove with ladder"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "cut marks, silicone tape"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-8",
+     "part": "sizing example"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "center-feed install"
+    },
+    {
+     "key": "LT4-8",
+     "part": "current flow"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "feed vs far-end readings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "dim pinkish end"
+    },
+    {
+     "key": "LT4-8",
+     "part": "fix list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "RGBW controller and amplifier"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "wrong color fixed"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L03",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-46",
+     "part": "finished cove"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "storefront, lift and cones"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "manager talk, controls check"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "line and secondary checks"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "lockout, remake connector"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "module swap, drain hole"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "close up, sign lights, far reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "old vs new module color"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-44",
+     "part": "supply label photo"
+    },
+    {
+     "key": "LT4-65",
+     "part": "parts section"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "drive-up OPEN sign"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C08-L04",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-45",
+     "part": "sign lit, cones picked up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "two rule types"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "three codes"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "adoption arrow"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "prescriptive vs performance"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "compliance report fixture list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "troffer, sensor, daylight zone"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L01",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "summary board"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "LPD formula"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "spec sheet input watts, lamp box"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "driver selector switch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "building vs space method"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "worked example"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "before/after table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "40 W troffer cartons"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "luminaire on power meter"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L02",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "lobby"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "private office timeout"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "window rows dim"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "corridor step-down"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "restroom, panel room"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-26",
+     "part": "area lights with motion sensors, cover photocell"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "testing checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-48",
+     "part": "old toggle switches"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L03",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-66",
+     "part": "QPL search page"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-66",
+     "part": "model search, highlights"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "program type cards"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-48",
+     "part": "ladder label photos before/after"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "carton labels vs approval list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-9",
+     "part": "savings formula"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C09-L04",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "power plant and building"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "map pin labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "program types"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "two LED tubes, spec sheets"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "listing mark"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "requirements checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "example math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "fixture boxes, recycling pallet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L01",
+   "scene": 12,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "plan sketch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-48",
+     "part": "room-by-room count"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-47",
+     "part": "lamp markings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-48",
+     "part": "LOTO, verify, ballast label photo"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 6,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-48",
+     "part": "manager questions, switches, sensor"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "watts x hours"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "worked example"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-48",
+     "part": "tablet in truck cab"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "survey table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-48",
+     "part": "caution sign, ladder check"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L02",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "store after hours"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-10",
+     "part": "ask flow"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "relamp then ask"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "declines, opens tablet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 5,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-11",
+     "part": "can say / do not say"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 7,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "store"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "office manager asks amount"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "typing in truck"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "unpacking boxes"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "mismatched label, phone"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "crew staging lift"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C10-L03",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "walking the lot"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "T12 hallway photos"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "wall pack at noon"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "cracked pole head, storefronts"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "pole service history"
+    },
+    {
+     "key": "LT4-50",
+     "part": "dim lot corner"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "leaning pole coned, phone, manager"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-11",
+     "part": "repair-or-replace vs upgrade"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": "BG-TRUCK",
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "service history"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 11,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L01",
+   "scene": 12,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "weak note deleted"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "recommendation typed"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-11",
+     "part": "upgrade rules"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 6,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "role-play one"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "manager nods, tech records"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "manager declines"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-11",
+     "part": "three answers table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 11,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 12,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L02",
+   "scene": 14,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-65",
+     "part": "lead fields fill in"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 3,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "supervisor flags work order"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "property manager asks cost"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": "BG-TRUCK",
+   "items": [
+    {
+     "key": "LT4-11",
+     "part": "never-promise list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 7,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-50",
+     "part": "leaning pole, phone"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "medical office troffers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-49",
+     "part": "lead note in truck"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C11-L03",
+   "scene": 12,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "cause ladder"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "RCA triggers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "problem statement"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "fishbone"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "hypothesis/test pairs"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 7,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "five whys"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "service history chart"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-51",
+     "part": "logger at closed panel"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L01",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 1,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-51",
+     "part": "packing tools into truck"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-51",
+     "part": "usual suspects b-roll"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-51",
+     "part": "recording meter install"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "voltage trend with sag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-51",
+     "part": "IR window scan"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "NLC event log"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-51",
+     "part": "tug test at troffer"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L02",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 1,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "training controls board"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "board"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "schedule fires ON"
+    },
+    {
+     "key": "LT4-31",
+     "part": "event log"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "low-end popcorn"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "sensor by diffuser, glossy floor, blinds"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-51",
+     "part": "high-Z vs LoZ, LOTO"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "firmware and wireless graphic"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "step list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L03",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-32",
+     "part": "board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-52",
+     "part": "flickering east side"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-31",
+     "part": "voltage swing log"
+    },
+    {
+     "key": "LT4-52",
+     "part": "neutral splice under LOTO"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-52",
+     "part": "lot after rain, tripped breaker, IR tester"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-52",
+     "part": "excavated conduit joint"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-23",
+     "part": "sensor beside diffuser"
+    }
+   ],
+   "stock": "empty classroom at night lights on; warehouse high bays"
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L04",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 1,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "dawn work-order review"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-TRUCK",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "1-4 rating sheet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": "BG-TRUCK",
+   "items": [
+    {
+     "key": "LT4-12",
+     "part": "procedure skeleton"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-53",
+     "part": "stop at pulse-start socket"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-53",
+     "part": "clipboard corrections"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-53",
+     "part": "unplug battery first"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-53",
+     "part": "test button vs wall switch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "referral form in cab"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-15",
+     "part": "rating sheet in cab"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C12-L05",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-54",
+     "part": "binder and records"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-13",
+     "part": "three documents"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-54",
+     "part": "208 V panel, 480 V photo"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-54",
+     "part": "checklist page"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-54",
+     "part": "training record"
+    },
+    {
+     "key": "LT4-13",
+     "part": "retraining table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-54",
+     "part": "binder contents"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-54",
+     "part": "field audit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-54",
+     "part": "facility contact"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L01",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 1,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-55",
+     "part": "tape lines wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-55",
+     "part": "walking tape lines"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-55",
+     "part": "gloves and meter at restricted line"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-13",
+     "part": "arc illustration"
+    },
+    {
+     "key": "LT4-55",
+     "part": "third tape line"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-56",
+     "part": "incident energy label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-56",
+     "part": "PPE category label"
+    },
+    {
+     "key": "LT4-13",
+     "part": "category table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-56",
+     "part": "example label lines"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-55",
+     "part": "door closed vs cover off"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-55",
+     "part": "helper, tape moved out"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L02",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-55",
+     "part": "outside tape"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 1,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-57",
+     "part": "electrical room crew"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-57",
+     "part": "single-line and tags"
+    },
+    {
+     "key": "LT4-56",
+     "part": "transfer switch label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-57",
+     "part": "open disconnect, view blades"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-57",
+     "part": "lock, tag, test"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-13",
+     "part": "justifications"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-58",
+     "part": "EEWP form at table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-57",
+     "part": "barricade and attendant"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-57",
+     "part": "job briefing circle"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L03",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "bench layout"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "glove class labels"
+    },
+    {
+     "key": "LT4-13",
+     "part": "glove class table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "roll and inflate"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "donning AR kit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "1,000 V screwdriver"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "meter CAT ratings, leads"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "proving unit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "AED cabinet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L04",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 3,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-33",
+     "part": "occupied office"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-58",
+     "part": "Part I"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-58",
+     "part": "Part II"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-58",
+     "part": "Part III, day-of checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-57",
+     "part": "briefing, barricade tape"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L05",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 1,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-56",
+     "part": "electrical room wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-13",
+     "part": "scope table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-56",
+     "part": "panelboard label under 4 cal"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-56",
+     "part": "switchboard label, MV lineup"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "Cat 1 and Cat 2 kits"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "AR garment labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-59",
+     "part": "glove cuff label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [],
+   "stock": "utility pad-mount transformer behind traffic cones"
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C13-L06",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-56",
+     "part": "electrical room wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-INTRO",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-INTRO",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "drilling with shroud, JSA signed"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-INTRO",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-63",
+     "part": "screen, extinguisher, bracket"
+    },
+    {
+     "key": "LT4-64",
+     "part": "pole base"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-INTRO",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-LIFT",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "tool cage"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "manual, cord, red tag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "hammer drill vs SDS-plus"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "hazard list"
+    },
+    {
+     "key": "LT4-61",
+     "part": "dock wall"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "drawings, PT stamp, scan"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "lungs animation"
+    }
+   ],
+   "stock": "concrete dust in sunlight"
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "JSA review"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "shroud and HEPA hose"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "drilling, clutch slip"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "lift platform drilling"
+    },
+    {
+     "key": "LT4-14",
+     "part": "ladder red X"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "clean holes, clean vs dusty wall"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "hierarchy pyramid"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [],
+   "stock": "warehouse forklift traffic"
+  },
+  {
+   "vid": "LT4-C14-L01",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-61",
+     "part": "finished bracket"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "puller at hand hole"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "capstan wraps, foot switch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 3,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "equipment on tarp"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "rope snap-back"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "crossed wrap"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "LOTO, verify in hand hole"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "truck checklist, reel stands"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 9,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "feed and far-end setup"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "radio, lube"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "tailing, stop on kink"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 13,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "cut, tape, label ends"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L02",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-62",
+     "part": "coiled rope"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": "BG-OFFICE",
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "rule cards"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-64",
+     "part": "cracked base plate photos"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "structural checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-64",
+     "part": "red tags ladder and guardrail"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-64",
+     "part": "barricaded cracked pole"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "MIG animation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": "BG-SHOP",
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "hazards table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-63",
+     "part": "helmet setting"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-63",
+     "part": "hot-work prep"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-63",
+     "part": "tack weld, fire watch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-64",
+     "part": "loose bracket 14 ft"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 13,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-64",
+     "part": "certified welder at pole base"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L03",
+   "scene": 14,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 1,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "base, outriggers, pole on trailer"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-17",
+     "part": "load chart plate"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-17",
+     "part": "bolt pattern, nut, stub-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 4,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-14",
+     "part": "weight total"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-17",
+     "part": "web sling tag, edge protector"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-17",
+     "part": "shackle"
+    },
+    {
+     "key": "LT4-14",
+     "part": "red X strap on boom"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-17",
+     "part": "trailer straps and flag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-17",
+     "part": "outriggers on pads"
+    },
+    {
+     "key": "LT4-14",
+     "part": "clearance ring"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "pre-lift talk, cone circle"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "choke, tag line, tip-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "landing on bolts, level"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 13,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "sling release from bucket"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT4-C14-L04",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT4-16",
+     "part": "hand-hole wiring, pole standing"
+    }
+   ],
+   "stock": ""
+  }
+ ]
+}

@@ -1,0 +1,3784 @@
+{
+ "items": [
+  {
+   "key": "LT1c-1",
+   "type": "Photo",
+   "group": "Wiring and connectors",
+   "title": "Lighting-circuit training board photo set, de-energized and locked out",
+   "capture": "About 20 shots, de-energized board: wide; lock and tag on breaker; home run, junction box, single-pole switch with LINE/LOAD terminals, three-way pair (commons and travelers), occupancy sensor, contactor and time clock, three troffers (one with emergency driver, switched and unswitched hots), shared-neutral splice, two-pole breaker with hot-hot whip; colored tape black hot, red switch leg, white neutral, green ground; white wire re-marked black on switch loop; a switch wired in the neutral labeled WRONG.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": "Board or fixture de-energized, lock and tag visible on its breaker, absence of voltage verified live-dead-live before filming. Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-2",
+   "type": "Video clip",
+   "group": "Wiring and connectors",
+   "title": "Training board walkthrough: lock out, tape and trace the whole circuit",
+   "capture": "One continuous clip, de-energized board: apply lock and tag to breaker; wrap black tape along hot breaker-switch-fixture, red on switch leg, white neutral back to neutral bar, green ground housing to ground bar; finger traces both returns of the shared neutral; point in order breaker, home run, junction box, switch line then load, switch leg, each troffer, neutral back; point to sensor, contactor, emergency driver's two hots; remove a fuse. Static tripod wide plus close-ups.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 180,
+   "safety": "Board or fixture de-energized, lock and tag visible on its breaker, absence of voltage verified live-dead-live before filming."
+  },
+  {
+   "key": "LT1c-3",
+   "type": "Video clip",
+   "group": "Meters and testing",
+   "title": "Low-voltage battery trainer: switch, opens, series and parallel lamps",
+   "capture": "One clip on a low-voltage battery trainer (safe to handle): close switch lamp lights, open it goes out, lift one wire lamp stays dark; trainer breaker stays on with an open splice; DMM volts across lit lamp, then battery out and lamp ohms; series side 3 lamps lit, power off pull one, power on all dark; parallel side same test, two stay lit; power off, ohms across each side, display close-ups; tape arrows OUT and BACK.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 180,
+   "safety": "Low-voltage battery trainer only; show power removed before each lamp is pulled or resistance is measured."
+  },
+  {
+   "key": "LT1c-4",
+   "type": "Video clip",
+   "group": "Meters and testing",
+   "title": "Guarded line-voltage board demonstrations by qualified person",
+   "capture": "One session, Dillon in PPE, board guarded, segments: prove meter on known source; GFCI TEST button, lamp out; add plug-in heaters until the 15 A breaker trips; GFCI tester hot-to-ground trips GFCI; clamp on line splitter, one conductor then whole cord; shared neutral: breaker A off, neutral still reads; meter across closed then open switch; hot-neutral at good socket; neutral-ground lights on; clamp switch leg; LED troffer driver input present LEDs dark. Display close-ups. Matthew records outside boundary.",
+   "location": "Shop",
+   "who": "Matthew + Dillon",
+   "seconds": 300,
+   "safety": "Live-voltage work only by Dillon, deemed qualified by his supervisor, in the PPE our electrical safety program requires; CAT-rated meter proven on a known source before and after; board behind a clear guard or test point only, no dead front removed; everyone else outside the approach boundary. Never stage a short, open a neutral live, or use a person or bare wire as the fault."
+  },
+  {
+   "key": "LT1c-5",
+   "type": "Video clip",
+   "group": "Other",
+   "title": "Water tank and hose analogy demonstration",
+   "capture": "Bench prop clip: clear water tank on adjustable stand, hose stream; raise tank higher, stream stronger; water into a bucket; swap wide nozzle for narrow, flow drops; hold capped hose end. Side angle plus close-up of stream. Also film a short split-screen-friendly wide.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 90,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-6",
+   "type": "Video clip",
+   "group": "Other",
+   "title": "Marble tube push demonstration, normal and slow motion",
+   "capture": "Clear tube packed end to end with marbles; push one in the left end, one pops out the right end. Film at normal speed and high-frame-rate slow motion, tight side angle.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 20,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-7",
+   "type": "Photo",
+   "group": "Wiring and connectors",
+   "title": "Wire and conductor photo set: gauges, insulation printing, colors",
+   "capture": "About 15 shots on a plain bench: row of 18, 14, 12, 10, 8 AWG copper plus aluminum; copper beside larger aluminum; AL/CU and CO/ALR terminal markings; each piece in a wire gauge; extreme close-up THHN/THWN-2 600 V printing; 12 and 14 AWG spools; colors fanned out (black, red, blue, brown, orange, yellow, white, gray, green, bare); fixture whip with fixture label 'use supply wires rated 90°C'; orange-taped conductor; copper wire with plastic insulation strip; wires bundled with tape.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": "Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-8",
+   "type": "Video clip",
+   "group": "Wiring and connectors",
+   "title": "Damaged wire handling: strip, nicks, cracked insulation, cords, red tag",
+   "capture": "One clip: hands strip a stranded conductor cleanly with stripper set to correct gauge; close-up of a nicked conductor with cut strands; bend cracked brittle insulation; cut both ends off a damaged extension cord and drop wire in recycling bin; hang red tag on a failed charger. Close hand-level angle.",
+   "location": "Shop",
+   "who": "Dillon",
+   "seconds": 75,
+   "safety": "Nothing energized; cord unplugged."
+  },
+  {
+   "key": "LT1c-9",
+   "type": "Photo",
+   "group": "Wiring and connectors",
+   "title": "Failed and heat-damaged parts photo set, removed from service",
+   "capture": "About 12 shots held in hand and on bench: browned brittle lamp socket; melted connector; melted splice beside 18 AWG fixture wire; heat-browned wire nut and splice; corroded splice kit from pole base; heat-damaged fixture whip; opened thermal protector; non-IC fixture with insulation packed around it (training prop); burned-out incandescent lamp. Close-ups showing discoloration.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": "Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-10",
+   "type": "Photo",
+   "group": "Panels and breakers",
+   "title": "Breakers and fuses photo set, loose and cutaway",
+   "capture": "About 12 shots: loose 15, 20, 30 A single-pole breakers (handle markings close-up) beside 14, 12, 10 AWG; two-pole breaker; cutaway thermal-magnetic breaker (bimetal strip, electromagnet); fast-acting fuse; cutaway time-delay fuse; in-line fuse holder from a pole base; closed training panel with one breaker tripped. Later levels reuse for panel work.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": "Loose parts only; training panel dead front closed. Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-11",
+   "type": "Photo",
+   "group": "Ballasts and drivers",
+   "title": "Ballast and driver labels and leads photo set",
+   "capture": "About 30 overhead shots: universal 120-277 V LED driver label; 120 V-only driver; 120 V and 277 V ballast labels; constant-current and constant-voltage driver labels; 0-10 V dimmable 700 mA driver label and violet/gray leads beside white; 4-lamp T8 ballast label; 2-lamp instant-start ballast label and leads; programmed-start ballast new from box; magnetic metal halide ballast with capacitor (terminals, hands clear); electronic fluorescent ballast; emergency driver with battery connector disconnected and label; scrap driver case open (de-energized, discharged); landscape transformer.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": "Scrap driver discharged by a qualified person before filming; hands off capacitor terminals. Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-12",
+   "type": "Photo",
+   "group": "Lamps",
+   "title": "Lamps, sockets and lamp holders photo set",
+   "capture": "About 14 shots: 100 W 120 V incandescent; 12 V landscape lamp; LED board in packaging and held by edges; LED board showing series strings; Type B LED tube with kit label; shunted and non-shunted lamp holders side by side, contacts visible; loose medium-base socket (center contact, screw shell, brass and silver terminals); holiday light string; battery lantern with door open (+/- marks) beside unplugged table lamp.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": "Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-13",
+   "type": "Video clip",
+   "group": "Meters and testing",
+   "title": "DMM bench tests on de-energized parts",
+   "capture": "Meter close-up clip: dial turned from V~ to V DC (not connected); probes on cold 100 W lamp reading about 10 ohms, lift probes to OL; good fuse near 0 ohms, blown fuse OL; switch on near 0, off OL. Display and probes both in frame.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 60,
+   "safety": "Parts out of circuit; CAT-rated meter."
+  },
+  {
+   "key": "LT1c-14",
+   "type": "Video clip",
+   "group": "Interior fixtures",
+   "title": "Locked-out training troffer: open, inspect, document, replace parts",
+   "capture": "One clip on a training troffer: lock and tag on supply; open lens; close-up browned brittle socket then removed socket in hand; two-lamp fluorescent with series-wired ballast label; LED board strings; photograph old ballast label and wiring with phone; open new ballast box. Later levels can reuse for relamp/reballast.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 120,
+   "safety": "Board or fixture de-energized, lock and tag visible on its breaker, absence of voltage verified live-dead-live before filming."
+  },
+  {
+   "key": "LT1c-15",
+   "type": "Video clip",
+   "group": "Interior fixtures",
+   "title": "Ceiling fixture rows: office, store aisle, classroom, warehouse",
+   "capture": "Clip set filmed from the floor: office ceiling troffer row lit, slow pan; same row with one dark, then whole row dark (switched); store aisle with alternating dark and lit fixtures; classroom with six troffers, three-way switch at each door, emergency test button; warehouse aisle with high-bays; technician points up at a row.",
+   "location": "Job site",
+   "who": "Matthew",
+   "seconds": 120,
+   "safety": "Filmed from floor, no lift or ladder work. Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-16",
+   "type": "Video clip",
+   "group": "Exterior fixtures and poles",
+   "title": "Parking-lot poles at dusk and night: MH vs LED, rows, failures",
+   "capture": "Clip set: old metal halide pole beside new LED pole (wide and up-angles); a long pole row as lights come on; a row of dark poles; one dark pole in a lit row; one flickering pole; walking from electrical room door to last pole with a measuring wheel; pole base with handhole and ground rod (cover closed). Dry weather.",
+   "location": "Job site",
+   "who": "Matthew",
+   "seconds": 180,
+   "safety": "Ground-level only; cones and traffic control if truck in a drive lane. Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-17",
+   "type": "Video clip",
+   "group": "Meters and testing",
+   "title": "Field voltage readings: panel, last pole base, fixture test point",
+   "capture": "Dillon in PPE with CAT-rated meter, lights on: reading at authorized lighting panel or first-fixture test point (277 V example), Matthew records outside boundary; last pole handhole open, reading (269 V example), display close-up; handhole cover back on; fixture test point reading 277 V while panel schedule prop says 120 V; warehouse: lowering probes and stepping back from ladder.",
+   "location": "Job site",
+   "who": "Matthew + Dillon",
+   "seconds": 150,
+   "safety": "Live-voltage work only by Dillon, deemed qualified by his supervisor, in the PPE our electrical safety program requires; CAT-rated meter proven on a known source before and after; board behind a clear guard or test point only, no dead front removed; everyone else outside the approach boundary. Outdoors dry weather only; no main breakers or switchgear."
+  },
+  {
+   "key": "LT1c-18",
+   "type": "Video clip",
+   "group": "Panels and breakers",
+   "title": "Electrical room and ceiling path: closed panels, schedule, conduit",
+   "capture": "Clip: electrical room with 120/208 and 277/480 panels, covers closed and latched; nameplate close-ups (brands blurred); panel schedule on door; small shop single-phase service; dry-type step-down transformer cover closed; follow conduit from panel up into ceiling; from a properly set ladder, locked-out junction box above ceiling with cover off.",
+   "location": "Job site",
+   "who": "Matthew",
+   "seconds": 120,
+   "safety": "Dead fronts stay closed; above-ceiling box only on a locked-out, verified circuit; ladder set correctly with three points of contact. Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-19",
+   "type": "Video clip",
+   "group": "Lamps",
+   "title": "Symptom montage: flicker, HID cycling, cold-start, strobe effect",
+   "capture": "Short shots: LED wall pack flickering; HID lamp cycling off and restriking; fluorescent slow to start in the cold; slow-motion spinning shop fan under old magnetic lighting appearing slowed. 5-10 s each.",
+   "location": "Any",
+   "who": "Matthew",
+   "seconds": 60,
+   "safety": "Ground level only."
+  },
+  {
+   "key": "LT1c-20",
+   "type": "Photo",
+   "group": "Controls",
+   "title": "Lighting controls photo set: switches, sensors, photocell, contactor",
+   "capture": "About 8 shots: single-pole switch with LINE/LOAD marks; three-way switch commons/travelers; occupancy sensor; photocell with LINE/LOAD markings; contactor with coil and load terminals labeled; time clock. Bench, brands covered. Later controls courses reuse.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": "Blank or cover all brand names and logos; no customer names, logos or addresses in frame."
+  },
+  {
+   "key": "LT1c-21",
+   "type": "Video clip",
+   "group": "Office and people",
+   "title": "People scenes: site manager talk, trainee at board, practice table",
+   "capture": "Clip set: technician talking with a site manager (back to camera) in a parking lot and near electrical room door, writing on a tablet (demo work order, no customer data); trainee working problems at a whiteboard; two new technicians at shop break table with calculators and notebooks; hand writing in a notebook; holding a work order and universal driver at the truck.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 90,
+   "safety": "Release forms for anyone on camera; no customer names or data."
+  },
+  {
+   "key": "LT1c-22",
+   "type": "Photo",
+   "group": "PPE",
+   "title": "Work gloves and spray bottle for wet-skin point",
+   "capture": "2 shots on a plain bench: a pair of work gloves beside a spray bottle of water, then a gloved hand next to wet skin droplets for the wet-skin resistance point.",
+   "location": "Shop",
+   "who": "Matthew",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-23",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Body current effects table and current-path graphic",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-24",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Hierarchy of controls poster and LT1 electrical rules",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-25",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Electrical units and metric prefixes chart",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-26",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Atom, free electron, AC and current direction animations",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-27",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Circuit basics: loop, open, short, ground fault, arc",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-28",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Ohm's law circle, five steps and worked examples",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-29",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Power formula, amp examples and 80 percent rule",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-30",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Energy and kilowatt-hour calculations and hours table",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-31",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Series and parallel circuit diagrams and fault table",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-32",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "AC sine wave, RMS, transformers and three-phase animations",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-33",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Driver internals, output types, symbols and label reading",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-34",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Building voltage systems tables and normal ranges",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-35",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Hot, neutral, ground: bonding, faults and shared neutrals",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-36",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Faults, breaker mechanisms and symptom-cause table",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-37",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Lighting circuit path, controls and finding the breaker",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-38",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Voltage drop math and recommendation tables",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-39",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Troubleshooting voltage readings and open-neutral graphic",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-40",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Practice problem notebook pages, worked to answer key",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-41",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Course review: formula sheet, key numbers, nine rules",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  },
+  {
+   "key": "LT1c-42",
+   "type": "Diagram",
+   "group": "Diagrams",
+   "title": "Wire gauge, resistance, ampacity and color code tables",
+   "capture": "Claude builds as a clean graphic or short animation matching the script's on-screen text and numbers exactly for the LT1-C14 scenes that reference it; one file per scene part, plain company colors, no brand names.",
+   "location": "Office/desk",
+   "who": "Claude",
+   "seconds": 0,
+   "safety": ""
+  }
+ ],
+ "scenes": [
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 2,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "universal driver label 120-277 V"
+    },
+    {
+     "key": "LT1c-18",
+     "part": "closed panel door"
+    },
+    {
+     "key": "LT1c-15",
+     "part": "dark row, one lit"
+    },
+    {
+     "key": "LT1c-9",
+     "part": "browned socket"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-23",
+     "part": "four injury types list"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-23",
+     "part": "body-current table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-10",
+     "part": "20 A breaker handle close-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "GFCI TEST button, lamp goes out"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-24",
+     "part": "hierarchy of controls poster"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-25",
+     "part": "units and prefixes"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L01",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-24",
+     "part": "poster close-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-26",
+     "part": "spinning atom"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-26",
+     "part": "nucleus and electrons"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-26",
+     "part": "copper atom loose electron"
+    },
+    {
+     "key": "LT1c-7",
+     "part": "copper wire with plastic insulation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "copper wire close-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-25",
+     "part": "1 amp = 1 coulomb per second"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-6",
+     "part": "push in, pop out, slow motion"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-26",
+     "part": "AC electrons back and forth, saw blade"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "close switch, open, lift wire"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "OUT/BACK tape arrows"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-9",
+     "part": "melted connector"
+    },
+    {
+     "key": "LT1c-27",
+     "part": "energy table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-26",
+     "part": "conventional vs electron flow"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "clamp on line splitter: one conductor, then whole cord"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-12",
+     "part": "LED board in packaging, held by edges"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L02",
+   "scene": 14,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-5",
+     "part": "wide of tank and hose"
+    },
+    {
+     "key": "LT1c-3",
+     "part": "trainer wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "close-up board parts"
+    },
+    {
+     "key": "LT1c-27",
+     "part": "source-load-control loop"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "lift wire, lamp dark"
+    },
+    {
+     "key": "LT1c-27",
+     "part": "hot touching grounded housing"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-5",
+     "part": "raise tank, stronger stream"
+    },
+    {
+     "key": "LT1c-3",
+     "part": "trainer split screen"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-5",
+     "part": "water into bucket"
+    },
+    {
+     "key": "LT1c-3",
+     "part": "close switch, lamp lights"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-5",
+     "part": "nozzle swap"
+    },
+    {
+     "key": "LT1c-7",
+     "part": "12 and 14 AWG spools"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 7,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-27",
+     "part": "voltage-current-resistance table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "DMM volts across lamp, then ohms with battery out"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-5",
+     "part": "capped hose end"
+    },
+    {
+     "key": "LT1c-27",
+     "part": "arc across damp surface"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 10,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-22",
+     "part": "gloves and spray bottle"
+    },
+    {
+     "key": "LT1c-23",
+     "part": "body current path"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-14",
+     "part": "browned socket close-up and removal"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-14",
+     "part": "lock and tag on supply"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L03",
+   "scene": 14,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "row of AWG pieces"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "copper vs aluminum, AL/CU CO/ALR"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 3,
+   "show": "Avatar",
+   "backdrop": "BG-SHOP",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-8",
+     "part": "clean strip, nicked conductor"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "pieces in wire gauge"
+    },
+    {
+     "key": "LT1c-42",
+     "part": "AWG size uses"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-42",
+     "part": "resistance per 1,000 ft table"
+    },
+    {
+     "key": "LT1c-7",
+     "part": "row of wire pieces"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "THHN/THWN-2 printing close-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "fixture whip and 90°C label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-8",
+     "part": "cracked insulation, cut cord, recycle, red tag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "taped wire bundle"
+    }
+   ],
+   "stock": "hot attic interior"
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-10",
+     "part": "15, 20, 30 A breakers"
+    },
+    {
+     "key": "LT1c-7",
+     "part": "14, 12, 10 AWG"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-9",
+     "part": "melted splice beside 18 AWG"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "wire colors fanned out"
+    },
+    {
+     "key": "LT1c-42",
+     "part": "color code"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L04",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-9",
+     "part": "heat-damaged whip"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 1,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-28",
+     "part": "Ohm's law circle"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-28",
+     "part": "five steps"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-28",
+     "part": "heater and lamp examples"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-13",
+     "part": "cold lamp about 10 ohms"
+    },
+    {
+     "key": "LT1c-28",
+     "part": "inrush math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-13",
+     "part": "10 ohms to OL"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 7,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-28",
+     "part": "shock table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 8,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-28",
+     "part": "voltage drop sketch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-9",
+     "part": "browned splice"
+    },
+    {
+     "key": "LT1c-28",
+     "part": "bad splice heat math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-12",
+     "part": "12 V landscape lamp"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "LED driver and magnetic ballast labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 13,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-21",
+     "part": "trainee at whiteboard"
+    },
+    {
+     "key": "LT1c-28",
+     "part": "your-turn answers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L05",
+   "scene": 14,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "universal driver in hand"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-29",
+     "part": "power circle"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-29",
+     "part": "120 V examples"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-29",
+     "part": "277 and 208 V examples"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "universal driver label close-up"
+    },
+    {
+     "key": "LT1c-29",
+     "part": "40 W math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-12",
+     "part": "100 W incandescent"
+    },
+    {
+     "key": "LT1c-29",
+     "part": "277 V failure math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 7,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "120 V-only driver label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-29",
+     "part": "P=I²R and P=E²/R"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "4-lamp T8 and metal halide ballast labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-10",
+     "part": "20 A breaker"
+    },
+    {
+     "key": "LT1c-29",
+     "part": "80 percent rule"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-29",
+     "part": "fixture count"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-29",
+     "part": "try-it answers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L06",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-21",
+     "part": "work order and universal driver at truck"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "MH pole beside LED pole"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-30",
+     "part": "kWh formula on clipboard"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-30",
+     "part": "100 W x 12 h calculation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "pole row"
+    },
+    {
+     "key": "LT1c-30",
+     "part": "50 fixtures calc"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "row as lights come on"
+    },
+    {
+     "key": "LT1c-30",
+     "part": "yearly hours table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-30",
+     "part": "cost example"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "up at MH then LED"
+    },
+    {
+     "key": "LT1c-30",
+     "part": "savings calc"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "under LED pole"
+    },
+    {
+     "key": "LT1c-30",
+     "part": "dollar savings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-20",
+     "part": "occupancy sensor"
+    },
+    {
+     "key": "LT1c-30",
+     "part": "fewer watts, fewer hours"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-30",
+     "part": "common mistakes"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-30",
+     "part": "lifetime years"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-21",
+     "part": "site manager talk, tablet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L07",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "series and parallel sides lit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "series side trace"
+    },
+    {
+     "key": "LT1c-31",
+     "part": "series math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-31",
+     "part": "20 and 100 ohm series"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "series: pull lamp, all dark"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-20",
+     "part": "switch"
+    },
+    {
+     "key": "LT1c-10",
+     "part": "fuse"
+    },
+    {
+     "key": "LT1c-11",
+     "part": "two-lamp ballast label"
+    },
+    {
+     "key": "LT1c-12",
+     "part": "holiday string, LED board"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "parallel side trace"
+    },
+    {
+     "key": "LT1c-31",
+     "part": "parallel math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 7,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-31",
+     "part": "parallel resistance"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "ohms across each side"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "parallel: pull lamp, two stay lit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "office row lit pan"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-14",
+     "part": "series ballast label, LED strings"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "office row"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 13,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "one dark, whole row dark"
+    },
+    {
+     "key": "LT1c-31",
+     "part": "symptom table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L08",
+   "scene": 14,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "store aisle alternating dark"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-12",
+     "part": "battery lantern and table lamp"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-12",
+     "part": "lantern battery door +/-"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-32",
+     "part": "60 Hz sine wave"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-32",
+     "part": "utility and transformers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-32",
+     "part": "RMS and peak"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-13",
+     "part": "dial V~ to V DC"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-19",
+     "part": "fan strobe slow motion"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "scrap driver case open"
+    },
+    {
+     "key": "LT1c-33",
+     "part": "driver block labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "CC and CV driver labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "electronic fluorescent and magnetic HID ballasts"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "landscape transformer"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "HID capacitor close-up"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "emergency driver and battery connector"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L09",
+   "scene": 14,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "closed panels in electrical room"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-32",
+     "part": "single and three-phase waves"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-32",
+     "part": "fixture on phase A, circuits on A, B, C"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "shop service and panel nameplates"
+    },
+    {
+     "key": "LT1c-34",
+     "part": "three systems table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-34",
+     "part": "1.732 relationships"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "hot-hot whip and two-pole breaker"
+    },
+    {
+     "key": "LT1c-10",
+     "part": "two-pole breaker"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 7,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-7",
+     "part": "orange-taped conductor"
+    },
+    {
+     "key": "LT1c-34",
+     "part": "high-leg delta panel inset"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "electrical room behind"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-34",
+     "part": "normal range table and meter display"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "120 V, 277 V, UNV labels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-21",
+     "part": "panel schedule prop"
+    },
+    {
+     "key": "LT1c-17",
+     "part": "fixture test point reads 277 V"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "step-down transformer"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "warehouse high-bays"
+    },
+    {
+     "key": "LT1c-21",
+     "part": "tablet work order"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L10",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "closed panels"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "board 1 with lock and tag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "black tape along hot"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "switch in neutral labeled WRONG"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "white tape along neutral"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "green tape on ground"
+    },
+    {
+     "key": "LT1c-35",
+     "part": "fault current animation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-35",
+     "part": "service bond vs subpanel"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "pole base and ground rod"
+    },
+    {
+     "key": "LT1c-35",
+     "part": "ground rod math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "trace both shared-neutral returns"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "breaker A off, clamp shared neutral"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-35",
+     "part": "open shared neutral math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "board 2 shared neutral"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-12",
+     "part": "medium-base socket contacts and terminals"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-35",
+     "part": "summary table"
+    },
+    {
+     "key": "LT1c-1",
+     "part": "board 1 tape colors"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L11",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "board 1 wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-36",
+     "part": "five fault types"
+    },
+    {
+     "key": "LT1c-4",
+     "part": "guarded board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-3",
+     "part": "open splice, breaker stays on"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-36",
+     "part": "short animation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "heater overload, breaker trips"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-10",
+     "part": "cutaway breaker bimetal and magnet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-10",
+     "part": "tripped breaker on training panel"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-10",
+     "part": "pole fuse holder, fast and time-delay fuses"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "GFCI tester trips"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-36",
+     "part": "inrush sketch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-9",
+     "part": "heat-browned wire nut"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "dark pole, flickering pole"
+    },
+    {
+     "key": "LT1c-36",
+     "part": "symptom table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "dark pole row"
+    },
+    {
+     "key": "LT1c-21",
+     "part": "site manager talk"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L12",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "guarded board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "closed panel in corridor"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "schedule on door"
+    },
+    {
+     "key": "LT1c-37",
+     "part": "panel internals"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-18",
+     "part": "conduit to ceiling, junction box"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "switch line, load, switch leg"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "switch loop re-marked white"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "three-way trace"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "office troffer row"
+    },
+    {
+     "key": "LT1c-1",
+     "part": "troffer tape at each fixture"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-37",
+     "part": "series-parallel summary"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-20",
+     "part": "occupancy sensor, contactor"
+    },
+    {
+     "key": "LT1c-37",
+     "part": "contactor animation"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "emergency driver two hots"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "absence-of-voltage at troffer"
+    },
+    {
+     "key": "LT1c-37",
+     "part": "finding the breaker flow"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "classroom three-way and emergency button"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L13",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "pole row at night"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "measuring wheel walk"
+    },
+    {
+     "key": "LT1c-38",
+     "part": "VD = I x R"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-17",
+     "part": "panel reading, lights on"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-17",
+     "part": "last pole reading"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-17",
+     "part": "cover back on"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-19",
+     "part": "flicker, HID cycling, cold start"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 7,
+   "show": "Avatar",
+   "backdrop": "BG-TRUCK",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 8,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-38",
+     "part": "recommendation table"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-38",
+     "part": "three fixes columns"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "pole row"
+    },
+    {
+     "key": "LT1c-38",
+     "part": "this lot math"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-9",
+     "part": "corroded pole splice kit"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-16",
+     "part": "flickering last poles"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L14",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-JOBSITE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "ballast, LED driver and emergency driver laid out"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-33",
+     "part": "schematic symbols"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-33",
+     "part": "simple circuit and four questions"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "instant-start label sections"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "instant-start label diagram and leads"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-12",
+     "part": "shunted and non-shunted holders"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "0-10 V driver label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "violet and gray leads"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "LED driver"
+    },
+    {
+     "key": "LT1c-33",
+     "part": "replacement checklist"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "emergency driver label and connector"
+    },
+    {
+     "key": "LT1c-12",
+     "part": "Type B tube and kit label"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-14",
+     "part": "phone photo of old label, new ballast box"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "old instant-start and new programmed-start"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L15",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 2,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "tape hot, switch leg, neutral, ground"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-20",
+     "part": "switch and photocell LINE/LOAD"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "prove meter on known source"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "across closed and open switch"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "hot-neutral at good socket"
+    },
+    {
+     "key": "LT1c-39",
+     "part": "open-neutral graphic"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-4",
+     "part": "neutral-ground and clamp switch leg"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-13",
+     "part": "fuse and switch continuity"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-9",
+     "part": "thermal protector and non-IC fixture"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "row with one dark"
+    },
+    {
+     "key": "LT1c-4",
+     "part": "driver input, LEDs dark"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-17",
+     "part": "warehouse, co-worker lowers probes"
+    },
+    {
+     "key": "LT1c-39",
+     "part": "277 V hot-ground, 0 V hot-neutral"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 12,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L16",
+   "scene": 13,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-21",
+     "part": "break table with two technicians"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "five steps"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 3,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "C1 to C3"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 4,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-21",
+     "part": "technician on calculator"
+    },
+    {
+     "key": "LT1c-40",
+     "part": "C4, C5"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 5,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "C8, C9"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 6,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "C10"
+    },
+    {
+     "key": "LT1c-9",
+     "part": "burned-out incandescent"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "D1, D6"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "B6"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 9,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "E3 circled"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 10,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "G1 wrong then right"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 11,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "G2"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 12,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-40",
+     "part": "F4, H5, F3, F7"
+    },
+    {
+     "key": "LT1c-21",
+     "part": "panel schedule prop"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 13,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-21",
+     "part": "break table"
+    },
+    {
+     "key": "LT1c-40",
+     "part": "H3-H8 answers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L17",
+   "scene": 14,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "board wide"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 1,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "board with lock and tag"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 2,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "breaker and troffers"
+    },
+    {
+     "key": "LT1c-41",
+     "part": "callouts"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 3,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-41",
+     "part": "formula sheet"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 4,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-41",
+     "part": "key numbers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 5,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-1",
+     "part": "three troffers"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 6,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-11",
+     "part": "LED driver label"
+    },
+    {
+     "key": "LT1c-34",
+     "part": "voltage systems"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 7,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "trace tape and shared neutral"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 8,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-2",
+     "part": "path breaker to troffers, emergency driver"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 9,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-41",
+     "part": "VD and violet/gray leads"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 10,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-41",
+     "part": "rules 1-5"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 11,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-41",
+     "part": "rules 6-9"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 12,
+   "show": "Avatar + asset",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-41",
+     "part": "common mistakes"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 13,
+   "show": "Asset, voice-over",
+   "backdrop": null,
+   "items": [
+    {
+     "key": "LT1c-15",
+     "part": "tech pointing up at a troffer row"
+    }
+   ],
+   "stock": ""
+  },
+  {
+   "vid": "LT1-C14-L18",
+   "scene": 14,
+   "show": "Avatar",
+   "backdrop": "BG-OFFICE",
+   "items": [],
+   "stock": ""
+  }
+ ]
+}

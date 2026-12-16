@@ -1,0 +1,547 @@
+{
+ "map": {
+  "LT1a-3": "LT1a-2",
+  "LT5-4": "LT1a-2",
+  "LT2-6": "LT1a-17",
+  "LT2-9": "LT1a-10",
+  "MGR-3": "LT1a-9",
+  "LT2-1": "LT1a-6",
+  "LT2-2": "LT1a-6",
+  "LT4-17": "LT3-101",
+  "LT3-78": "LT1a-11",
+  "MGR-2": "LT1a-12",
+  "LT2-51": "LT1c-16",
+  "LT3-74": "LT1c-16",
+  "LT5-10": "LT1c-16",
+  "LT4-26": "LT1c-16",
+  "LT3-82": "LT1b-3",
+  "LT3-84": "LT1b-3",
+  "LT3-77": "LT1b-4",
+  "LT3-75": "LT2-44",
+  "LT1b-25": "LT1a-20",
+  "LT2-14": "LT1a-20",
+  "LT3-2": "LT1a-20",
+  "LT5-31": "LT1a-20",
+  "LT1b-16": "LT1a-20",
+  "LT3-88": "LT1b-19",
+  "LT2-20": "LT1b-42",
+  "LT2-21": "LT1c-13",
+  "LT3-20": "LT2-19",
+  "LT5-36": "LT2-16",
+  "LT3-19": "LT2-15",
+  "LT3-24": "LT1a-22",
+  "LT4-55": "LT1a-22",
+  "LT2-23": "LT1a-23",
+  "LT3-40": "LT1a-23",
+  "LT1c-22": "LT1a-23",
+  "LT4-59": "LT1a-25",
+  "LT3-23": "LT1a-21",
+  "LT4-56": "LT1a-21",
+  "LT5-37": "LT1a-21",
+  "LT3-22": "LT1c-10",
+  "LT3-32": "LT1c-18",
+  "LT1b-72": "LT1a-49",
+  "LT2-24": "LT1a-49",
+  "LT2-25": "LT1a-49",
+  "LT2-26": "LT1a-49",
+  "LT2-27": "LT1a-49",
+  "LT1c-12": "LT1b-22",
+  "LT4-47": "LT2-42",
+  "LT5-17": "LT2-42",
+  "LT3-35": "LT2-42",
+  "LT1c-11": "LT1b-24",
+  "MGR-25": "LT1b-24",
+  "LT2-30": "LT1b-24",
+  "LT2-31": "LT1b-24",
+  "LT2-32": "LT1b-24",
+  "LT5-43": "LT1b-24",
+  "LT5-42": "LT1c-9",
+  "LT3-17": "LT1c-9",
+  "LT3-28": "LT2-60",
+  "LT2-59": "LT1b-75",
+  "LT3-93": "LT1b-75",
+  "MGR-24": "LT1b-75",
+  "LT5-44": "LT1a-50",
+  "LT1b-45": "LT1a-14",
+  "MGR-17": "LT1a-14",
+  "MGR-19": "LT1a-13",
+  "LT3-42": "LT1b-76",
+  "MGR-16": "LT1b-76",
+  "MGR-18": "LT1b-50",
+  "MGR-13": "LT1b-57",
+  "LT3-4": "LT1b-26",
+  "LT4-61": "LT1b-39",
+  "LT2-66": "LT1a-5",
+  "LT1b-37": "LT1a-5",
+  "MGR-31": "LT1b-69",
+  "LT3-31": "LT2-53",
+  "LT4-65": "LT2-53",
+  "MGR-34": "LT1a-55",
+  "LT4-31": "LT3-66",
+  "LT5-8": "LT3-66",
+  "MGR-12": "MGR-6",
+  "LT3-71": "LT2-69",
+  "LT5-27": "LT2-69",
+  "LT1c-20": "LT1b-73",
+  "LT5-40": "LT4-20",
+  "LT5-34": "LT4-33",
+  "LT4-29": "LT4-27",
+  "LT5-14": "LT1c-15",
+  "LT2-43": "LT1c-15",
+  "LT5-54": "LT1a-7",
+  "LT1b-5": "LT1a-44",
+  "LT3-54": "LT3-27",
+  "LT4-46": "LT2-73",
+  "LT2-50": "LT1b-63",
+  "MGR-35": "LT1b-63",
+  "LT5-3": "LT3-89",
+  "LT3-87": "LT1b-59",
+  "LT1b-11": "LT1a-45",
+  "LT1b-12": "LT1a-45",
+  "LT1b-10": "LT1a-45",
+  "LT5-28": "LT4-48",
+  "LT4-49": "LT3-96",
+  "LT1b-29": "LT1a-41",
+  "MGR-28": "LT1a-15",
+  "LT3-41": "LT1a-29",
+  "LT5-15": "LT3-33",
+  "LT3-37": "LT1c-7",
+  "LT1b-36": "LT1b-54",
+  "LT1b-51": "LT1b-49",
+  "LT1c-1": "LT1c-2",
+  "LT3-53": "LT3-50"
+ },
+ "items": {
+  "LT1a-2": {
+   "title": "Ladder session: stepladder and extension ladder inspect, set up, climb, work",
+   "capture": "One session at the shop and a one-story exterior wall. Stepladder: rack release, balance-point lift, level carry, checklist inspection (feet, rails, rivets, spreaders, duty-rating label), open and lock, 6-ft under 10-ft ceiling, climb with pouch, belt buckle between rails, troffer door supported, read ballast label with flashlight, kit handed up, down and to next troffer, back on rack. Extension ladder: inspect rung locks, rope, pulley, feet; two-person 32-ft carry with calls (out shop door); look up for lines; walk it up with helper footing; tape 12 ft up/3 ft out; both locks; 3 ft above landing; rope tie-off; wall-pack position. End: damaged stepladder (cracked rail, missing foot) tagged out.",
+   "safety": "Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle. No overhead lines within 10 ft of the ladder path. No customer names, logos, addresses or plates in frame.",
+   "seconds": 360
+  },
+  "LT1a-17": {
+   "title": "Harness and lanyard inspection, donning and fit check",
+   "capture": "Tailgate or bench: lay harness out; run webbing through hands; close-ups of stitching, D-ring, buckles, labels, impact indicator, relief steps; lanyard snap hooks and shock-pack label beside a short restraint lanyard. Two volunteers don harnesses; trainer checks back D-ring between shoulder blades, chest strap mid-chest, flat hand under leg strap. Repeat fit over a winter parka. One still of the harness held to camera; self-retracting lifeline if we own one.",
+   "safety": "Fit check by a competent trainer.",
+   "seconds": 150
+  },
+  "LT1a-10": {
+   "title": "Scissor lift in a store aisle: cones, spotter, travel, floors",
+   "capture": "Generic store, closed or after hours, staff as shoppers: aisle coned and taped around the lift base, toe boards visible, minimal tools on platform; spotter in vest keeps a 'shopper' with cart outside the cones while tech works overhead; platform fully lowered, tech says 'moving', drives slowly facing travel; Matthew talks with a store-manager actor at the zone edge; tech photographs a scuffed door frame and shows the manager; plywood over tile, slab scissor rolled across, spotter guiding through a single door.",
+   "safety": "Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines. Only staff as the public; nobody inside the cones. No customer names, logos, addresses or plates in frame.",
+   "seconds": 150
+  },
+  "LT1a-9": {
+   "title": "Two crews compared on the same lift retrofit, split-screen",
+   "capture": "Warehouse retrofit set, locked framing for split-screen and steady wides for time-lapse. Crew A: lift comes down after every fixture, two techs waiting at one lift, ground person idle, unopened cartons, walking to truck or far dock per carton, parts on floor, phones out. Crew B: two lifts working, ground person pre-assembling kits on a cart line, next three fixtures staged, runner moving material, barricade moved ahead, crew reading printed specifics sheet, 'site manager' greets crew lead. Also Dillon beside a lowered scissor at a doorway too narrow for it.",
+   "safety": "Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines. Barricade the aisle under the lift. No customer names, logos, addresses or plates in frame.",
+   "seconds": 180
+  },
+  "LT1a-6": {
+   "title": "Lift yard walk-around and stills: every lift type, decals, controls",
+   "capture": "Stationary, nobody operating. Slow walk-around plus stills of slab and rough-terrain scissors, mast lift, articulating and towable boom, bucket/lift truck with outriggers down and cones: lineup wide and each machine at 3/4 view. Close-ups: toe boards, gate, guardrails, entry chain clip, anchor points, ground and platform controls, data plate, capacity, wind, slope and indoor-only decals, annual inspection tag, manual box and wind-rating page, tilt-alarm decal, emergency lowering, pothole guards, tires, fuel/battery gauge, red Out of Service tag on controls. Optional in-use stills: scissor in aisle, boom at a wall pack, mast lift through a door.",
+   "safety": "Lifts parked and lowered for the walk-around; trained operator for any in-use stills. Rent any type we do not own. No customer names, logos, addresses or plates in frame.",
+   "seconds": 150,
+   "type": "Video clip"
+  },
+  "LT3-101": {
+   "title": "Boom truck, jib and pole rigging gear photo set",
+   "capture": "About 20 photos in the lift yard: boom truck with rated material-handling jib, jib stowed, load chart plate, winch line, outriggers fully extended on pads, controls; aerial boom-lift platform (red X: not for lifting loads); twisted-eye web sling with readable tag; edge protector on a square pole corner; screw-pin shackle with WLL, pin through sling eye; ratchet strap tags; pole on trailer with flag; tape across anchor bolt pattern vs base-plate drawing; nut run down by hand; conduit stub-up with pulled wire.",
+   "safety": "Equipment stowed for close-ups.",
+   "seconds": 0
+  },
+  "LT1a-11": {
+   "title": "Bucket truck daytime pole job: setup, work, lower, rotation",
+   "capture": "Morning parking lot under tall poles: cones around a fall zone wider than reach, outriggers down, van nearby; harness tied off, raise to pole head, work, lower under control, key out at break; ground person spotting; rotation with one tech down and another going up. Wide, medium, ground and platform angles for later bucket- and boom-truck courses. Also a lift inside a plant aisle.",
+   "safety": "Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines. No customer names, logos, addresses or plates in frame.",
+   "seconds": 180
+  },
+  "LT1a-12": {
+   "title": "Night parking-lot pole head replacement with bucket truck, whole job",
+   "capture": "Dusk to dark at a failed pole head: Dillon reads dispatch notes in parked cab; truck as shield, cones, beacons, work lights, hi-vis; trainer and new tech talk through job; flashlight walk for lines, trees, curbs, soft ground, panel; work order on tailgate; check-in; lockout at panel with tag and voltage test; lift inspection; outriggers on pads, tied off; old head lowered in platform; new head mounted, sealed; photocell covered, light on; ground person hands up parts; wind and rain, platform lowered; teardown; photos; phone check-in. Short daytime version and canopy fixture from a lift.",
+   "safety": "Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines. Lockout on the actual lot circuit with lock, tag and absence-of-voltage test; no live work. No customer names, logos, addresses or plates in frame.",
+   "seconds": 270
+  },
+  "LT1c-16": {
+   "title": "Parking lot at dusk and night: HID vs LED, fixture tour, photocells",
+   "capture": "One dusk-to-night session at a generic lot (plus one morning after rain). Old MH pole beside new LED (wide, up-angles); HID strikes dim and warms while LED snaps on; row coming on, dark row, one dark and one flickering pole, far-end poles dim; split view HID hot spots vs even LED; tech in hi-vis points out wall pack, shoebox, flood, canopy, forward-throw vs symmetric; unshielded wall pack vs full cutoff at driver's eye level; poles with houses behind fence; photocell faced north, shield fitted, covered so fixtures come on; integral motion sensors; Danny with meter at bright and dark points; walk with measuring wheel to last pole; handhole base closed. Slow pans for overlays.",
+   "safety": "Ground level only, hi-vis, cones and traffic control if a truck is in a drive lane. Blank brand names. No customer names, logos, addresses or plates in frame.",
+   "seconds": 360
+  },
+  "LT1b-3": {
+   "title": "Parking-lot and street work zone setup around truck and lift",
+   "capture": "Dusk and daytime: high or drone shot of crew arriving; truck parked between traffic and crew as shield with amber lights; cones and caution tape around truck, lift and wide drop zone with clear lane; ground person watches traffic and signals a driver; staged hazards (car near lift, pedestrian near ladder, cord); store-entrance platform ladder in barricade with Work Overhead sign; lunch break: lift lowered and keyed off, ladder locked in truck; shoppers passing at a distance. Street version: advance warning sign, cone taper, truck buffer with beacons, tech in Class 3 setting last cone, Matthew on phone with permit.",
+   "safety": "Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines. Everyone in hi-vis; cones set before work; traffic control and city permit for the street shot. No faces of the public. No customer names, logos, addresses or plates in frame.",
+   "seconds": 240
+  },
+  "LT1b-4": {
+   "title": "Pole base and hand-hole inspection, look before you reach",
+   "capture": "Parking lot, de-energized pole, cones and hi-vis: non-contact tester near pole and cover before touching; step back and sight for lean; binoculars on arm and luminaire; vehicle crease; base close-ups (bolts, nuts, plate, welds, concrete); remove hand-hole cover with screwdriver; flashlight, mirror and phone camera look inside before reaching; finds capped syringe prop, steps back, cone over it, caution tape, phone call; wasp nest in a hand hole; missing cover barricaded; photograph defect next to pole ID tag. Wide of three poles in a large lot.",
+   "safety": "Pole de-energized; syringe is a capped training prop with no needle, never handled; gloves and glasses on. No customer names, logos, addresses or plates in frame.",
+   "seconds": 150
+  },
+  "LT2-44": {
+   "title": "Exterior fixture types, settings and parts photo set",
+   "capture": "About 26 photos, no branding. Types in place: wall pack lit and dark, flood on knuckle at a sign, shoebox on a pole, canopy, bollards, step lights, soffit cans, decorative cylinders with one dark, post-top lantern, 100 W wall pack over back door with cones, dock-door light, area light with SPD. Parts: 277-480 V wet-location label, opened driver compartment on ground (driver, SPD, photocontrol receptacle), 3-pin and 7-pin receptacles, box of photocontrols and caps, wall pack emergency label, open HID head, LED ballast-bypass lamp.",
+   "safety": "No customer names, logos, addresses or plates in frame.",
+   "seconds": 0
+  },
+  "LT1a-20": {
+   "title": "Lockout and live-dead-live: panel to fixture, one take for all levels",
+   "capture": "One continuous take at the shop training wall, qualified supervisor present. Read work order, panel schedule and fixture labels; talk with site contact; switch off; qualified person opens breaker standing aside; clamp-on breaker lockout, personal lock and filled tag (close-up), group hasp beside other locks, handle-tied breakers; try switch; open disconnect, view blades; rubber gloves on; meter inspection, COM/V, prove on proving unit; open troffer without touching conductors; test H-N, H-G, N-G (and phase pairs); re-prove; NCV shown as secondary only. Extra takes: second breaker found; simulated 277 V reading, step down and call; short versions at can, wall pack, sensor, power pack; lock removal and restore, lights on.",
+   "safety": "Lock, tag and live-dead-live shown every time; known-source and live readings only by a supervisor-deemed qualified person in required PPE; dead front stays closed unless an electrician supervises. Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle.",
+   "seconds": 360
+  },
+  "LT1b-19": {
+   "title": "Group lockout with lockbox: crew, customer, shift change, removal",
+   "capture": "Warehouse or plant lighting panel, crew of four: lead (or customer electrician with red locks) opens and locks breakers, keys into group lockbox, verifies, writes it up; company lock then each personal lock and tag on the box; tech tests at his spot; try control, lights stay off; new aisle added; shift change (incoming lock on before outgoing off); end of day remove in order (personal, company, customer); supervisor walks area; forgotten lock: phone call and removal record. Close-up of full lockbox; office floor wide with three locks.",
+   "safety": "Lock, tag and live-dead-live absence-of-voltage test shown before hands go in; panel dead front stays closed unless an electrician supervises. Breaker operated by a qualified person standing aside. No customer names, logos, addresses or plates in frame.",
+   "seconds": 210
+  },
+  "LT1b-42": {
+   "title": "DMM basics and pre-use check: dial, jacks, CAT, inspect, prove",
+   "capture": "Bench with DMM, leads, tip covers, lead holder: finger across dial functions; black in COM, red in V; red in A jack with meter disconnected (red X); fuse check in amps jack on ohms; CAT markings on meter and leads; inspect case, screws, display, battery, run fingers along leads, guards, snap tip covers on; prove on proving unit, measure, prove again; display reading a few volts; tech at de-energized training panel standing aside using lead holder; same check on a known live source at the truck.",
+   "safety": "No energized measurements except the known-source check by a qualified person; training panel de-energized.",
+   "seconds": 150
+  },
+  "LT1c-13": {
+   "title": "DMM functions on parts and a training board: ohms, continuity, ghost voltage",
+   "capture": "Display and probes both in frame. Dial V~ to V DC (not connected); cold 100 W lamp about 10 ohms, lift probes OL; good fuse near 0, blown fuse OL; switch on near 0, off OL; leads shorted; ohms across a disconnected ballast winding and filament; continuity beep across shunted socket vs non-shunted and a loose socket. On the guarded training board: open switch leg reads about 50 V high-Z then 0 V on LoZ; MIN/MAX at supply while a fixture bank switches on.",
+   "safety": "Parts out of circuit; ohms and continuity only on locked-out isolated parts; training board built by a licensed electrician; CAT-rated meter.",
+   "seconds": 150
+  },
+  "LT2-19": {
+   "title": "Meters, leads and testers photo set: ratings and what's wrong",
+   "capture": "About 22 photos on a plain bench, each alone plus a group shot: three DMMs, leads and proving unit; CAT and voltage markings on meters and leads; CAT II 1000 V beside CAT III 600 V; true-RMS and LoZ markings; clamp meter jaws, dial, tactile barrier; non-contact tester (red X); three-light plug-in tester; IR thermometer; thermal camera; breaker finder and circuit tracer; insulation tester; wiremap cable tester. Bad examples: cracked leads, missing probe guards, CAT II meter in front of a closed 480 V panel.",
+   "safety": "",
+   "seconds": 0
+  },
+  "LT2-16": {
+   "title": "Qualified energized measurements at a lighting panel",
+   "capture": "480Y/277 lighting panel, Danny outside approach boundary, qualified tech in arc-rated PPE per label standing aside, CAT III/IV true-RMS meter, display close-ups: A-B, B-C, C-A, each to N, N-G; clamp one hot centered, hot and neutral together near zero; clamp each phase then neutral; analyzer waveform and 3rd harmonic; true-RMS vs average-responding on the neutral side by side; L-N at breaker with lights on; voltage at panel for voltage drop; inrush capture compared with spec sheet. Danny interviews facility contact about morning trips.",
+   "safety": "Live readings only by a supervisor-deemed qualified person in arc-rated PPE and rated gloves with a CAT III/IV meter; others outside the approach boundary. Dead front removed only with a licensed electrician supervising.",
+   "seconds": 210
+  },
+  "LT2-15": {
+   "title": "Qualified tech live voltage readings at fixtures and devices",
+   "capture": "Dillon in arc-rated PPE and rated gloves, CAT III meter, trainee outside taped boundary writing readings; display close-up each time: receptacle before lockout; guarded training setup; troffer driver input 277 V with no output; can socket with switch on; ballast input leads only; wall pack driver in/out; low-voltage transformer primary then 12 V secondary; bug-eye line voltage; pole handhole L-N 277, L-L 480, L-G; 120-277 V label beside meter showing 480 V; H-N/H-G/N-G at loaded fixture; farthest fixture on a run; clamp inrush at a junction box.",
+   "safety": "Live readings only by a supervisor-deemed qualified person in arc-rated PPE and rated gloves with a CAT III/IV meter; others outside the approach boundary.",
+   "seconds": 210
+  },
+  "LT1a-22": {
+   "title": "Closed panel: approach boundaries, arc-flash label, operating a breaker",
+   "capture": "Closed 480 V panelboard with colored floor tape, dead front on. Qualified electrician stretches tape from panel to the 3 ft 6 in line; points through arc-flash label; Matthew walks each boundary line, kneels at restricted line with rated gloves and meter; helper 4 ft from switchboard, barricade tape moved out. Operating: stand aside, left hand on handle, face away, operate one breaker and a reset; disconnect operated from the side; tracer receiver across handles; back of hand near handle; thermal scan from outside with screen close-up; nameplate watts on clipboard; staff flipping warehouse breakers. Door latched vs cover removed (electrician present).",
+   "safety": "Panel dead front stays closed unless a qualified electrician supervises; qualified person in required PPE.",
+   "seconds": 210
+  },
+  "LT1a-23": {
+   "title": "PPE photo set: basic kit, damaged PPE, arc-rated and hi-vis",
+   "capture": "About 35 photos plus one 5 s clip. Basic: PPE tub; overhead layout of Class E hard hat, Z87 glasses, cut gloves, EH boots, ANSI 107 vest; damaged set red-tagged (cracked/chalky shell, scratched glasses, torn glove); soaked glove beside dry; work gloves beside spray bottle and wet-skin droplets; sun kit. Energized work: arc-rated shirt/coat, face shield or hood, category kit with label, Class 00/0 gloves with protectors, glove class label, insulated tools, ring and watch off, tech fully dressed at panel. Hi-vis: Class 2, Class 3 with sleeves, dirty torn vest; hard hat with site sticker; clip of headlights sweeping vest striping at night.",
+   "safety": "",
+   "seconds": 5
+  },
+  "LT1a-25": {
+   "title": "Rubber gloves, arc-flash PPE, insulated tools and meter checks",
+   "capture": "Bench or tailgate: glove bag, cotton liner, rubber glove, leather protector laid out in order; cuff class label and ASTM D120/test date; qualified tech rolls cuff to trap air and checks for leaks; glove stored cuffs down. Don AR shirt, pants, glasses, ear inserts, Class E hard hat, hood; Cat 1 and Cat 2 kits with face shield and balaclava; AR garment labels; 1,000 V screwdriver with double triangle; meter CAT ratings and lead inspection; proving-unit live-dead-live; AED cabinet in hallway.",
+   "safety": "Trained, authorized technician only; no energized equipment except proving unit; PPE in test date.",
+   "seconds": 210
+  },
+  "LT1a-21": {
+   "title": "Electrical rooms and closed lighting panels photo set: labels, tape, hardware",
+   "capture": "About 40 photos plus a slow 20 s pan, dead fronts on. Closed panelboard with floor tape at 3 ft and 3 ft 6 in; arc-flash labels (incident energy, working distance, PPE category; one under and one above 4 cal/cm2); 480Y/277 and DANGER labels; directories (labeled, faded handwritten, EM LTG); lock and tag on a breaker; Class C extinguisher; closed room door; contactor enclosure and time clock; transformer nameplate; switchgear lineup, transfer switch label, single-line drawing; handle-tied breakers (locked out); good vs poor SPD install; defects: unlabeled old panel, browned paint, scorched door edge, open slot. Danny with clamp meter.",
+   "safety": "Dead front stays closed unless an electrician supervises; anything opened is locked out with live-dead-live shown. No customer names, logos, addresses or plates in frame.",
+   "seconds": 20
+  },
+  "LT1c-10": {
+   "title": "Breakers and fuses photo set: types, markings, cutaways",
+   "capture": "About 22 photos on a table: loose 15/20/30 A single-pole breakers beside 14/12/10 AWG; 2- and 3-pole with handle ties; 120/240 V breaker; standard, GFCI, AFCI, dual-function; amp, voltage, poles, kAIC, SWD and HID markings; cutaway thermal-magnetic breaker (bimetal, coil); fuse beside breaker; fast-acting and cutaway time-delay fuses; in-line pole-base fuse holder; three single-poles sharing a neutral with no tie (training sample); tripped GFCI breaker; closed training panel with one breaker tripped.",
+   "safety": "Loose parts only; training panel dead front closed. Blur brand names.",
+   "seconds": 0
+  },
+  "LT1c-18": {
+   "title": "Electrical room walk-through: what we may operate, ceiling path",
+   "capture": "Generic building electrical room, all doors closed: 120/208 and 277/480 panels latched, nameplates (brands blurred), schedule on door, contactor cabinet, emergency inverter, switchboard, fused main disconnect, dry-type transformer, medium-voltage lineup with arc-flash labels. Matthew walks Dillon through, stopping at each; floor-tape boundary; ladders and carts moved out of working space; tech photographs a label and calls supervisor; manager points at a panel, tech sniffs the air. Follow conduit up into ceiling; from a set ladder, locked-out junction box cover off. Small shop single-phase service.",
+   "safety": "Dead fronts and doors closed; above-ceiling box only on a locked-out verified circuit. Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle. No customer names, logos, addresses or plates in frame.",
+   "seconds": 210
+  },
+  "LT1a-49": {
+   "title": "Lamp types photo session: every family, bases, codes, LED replacements",
+   "capture": "About 60 photos on dark backdrop, labels readable, brands cropped, each held up plus groups. Incandescent/halogen tray (A19, BR30, PAR38/30 necks, R20, T3, T4, G9, bi-pin capsule in sleeve). Fluorescent: 4- and 8-ft T8, T12, T5/T5HO with tape, U-bend, CFL bases, green-cap low-mercury, F32T8/841 macro, blackened ends, failed T8 among look-alikes. HID: MV, MH, HPS with arc-tube macros, MH400/U, LU150/55, E/O and enclosed markings. LED: Type B tube beside T8, corn E39 and E26 in two sizes beside MH, CCT switch at 4000 K. Labeled base board E12-E39 with gauge, G13, G5, Fa8, R17d, G24q, GU24, GU10, GU5.3, R7s. Closed lamp box.",
+   "safety": "Halogen only cool and in sleeve; gloves and glasses with HID lamps.",
+   "seconds": 0
+  },
+  "LT1b-22": {
+   "title": "Lamps, sockets and lamp holders close-ups photo set",
+   "capture": "About 20 photos: old T8 markings next to ballast label with hands pointing; cracked burned tombstone; brittle fixture wiring; lamp not fully seated beside a seated one; T8 beside Type B tube with kit label; converted fixture 'modified' label; shunted and non-shunted holders side by side, contacts visible; loose medium-base socket (center contact, screw shell, terminals); 100 W 120 V incandescent; 12 V landscape lamp; LED board in packaging and held by edges, series strings; holiday string; battery lantern open beside unplugged table lamp.",
+   "safety": "Blur brand names. No customer names, logos, addresses or plates in frame.",
+   "seconds": 0
+  },
+  "LT2-42": {
+   "title": "Retrofit products, cartons, listing and spec labels photo set",
+   "capture": "About 40 photos, mock or brand-neutral labels: table of Type A, B single- and double-ended, C kit, troffer kit, mogul HID replacement, screw-in LED, integrated fixture, each with box; UL type and 1598C marks, DLC mark, modification, line-voltage and retrofit label sheets; Lighting Facts and fluorescent lamp boxes; F32T8 markings; spec sheet input watts highlighted; driver wattage selector; dimmer and switch packaging LED ratings; Class 2 and sign component listing labels; carton stacks and pallets, carton label 120 V segment checked against approval list and schedule; submittals binder, Division 26 manual, instructions unfolded; luminaire on plug-in power meter; rep sample at desk.",
+   "safety": "",
+   "seconds": 0
+  },
+  "LT1b-24": {
+   "title": "Ballast and driver labels photo session: fluorescent, HID, LED",
+   "capture": "About 80 overhead and in-hand photos plus a 40 s handling clip, labels readable, brands cropped. Fluorescent: old vs new T8 labels side by side, 2- and 4-lamp, instant vs programmed start, almost-right ballast beside right one, magnetic T12 heavy vs electronic light, 'No PCBs' and unlabeled old magnetic, troffer with channel cover off, refrigerated-case ballast. HID: pulse-start kit, core-and-coil, multi-tap leads capped, capacitor, ignitor, opened high-bay. LED: universal vs 120 V-only, CC 700/1050 mA and CV 24 V, 0-10 V leads, DIP and NFC, plug-in, emergency driver, board label, scorched and failed drivers, scrap case open. Driver label beside truck bin and as a work-order photo; TLED Type A/B/C.",
+   "safety": "Unlabeled magnetic ballasts handled with gloves as possible PCBs; capacitors discharged and verified 0 V by a qualified person; hands off terminals.",
+   "seconds": 40
+  },
+  "LT1c-9": {
+   "title": "Failed and heat-damaged parts and devices photo set",
+   "capture": "About 30 photos in hand and on bench plus a 40 s sorting clip: browned socket, melted connector and splice, heat-browned wire nut, corroded pole splice kit, heat-damaged whip, opened thermal protector, non-IC can packed in insulation (prop), burned lamp; bulged-capacitor and surge-damaged drivers; yellowed and ammonia-crazed lenses beside new; dirty high-bay optic; cracked and stuck-on sensors; relay with welded contacts; discolored neutral lug (prop); devices with burned backstab, melted face, loose screws, charred insulation, scorched break-room duplex. Danny sorts recoverable vs non-recoverable.",
+   "safety": "Removed parts only. Blur brand names.",
+   "seconds": 40
+  },
+  "LT2-60": {
+   "title": "Wiring, whip and above-ceiling splice defects photo set",
+   "capture": "About 20 photos on training samples: ceiling grid mock-up with seismic ties and MC supported off the tile; whip with neutral to driver white and green to housing screw; junction box with several circuits; splice hanging in ceiling space then same splice in a covered box; loose neutral splice; pinched whip; whip pulled out of connector; missing compartment cover; tape-only splice; open box; sloppy unsupported whip; burnt socket; loose LED connector; three bad splices on bench (nicked conductor, exposed copper, loose connector).",
+   "safety": "All boxes de-energized and locked out.",
+   "seconds": 0
+  },
+  "LT1b-75": {
+   "title": "Recycling area photo set: lamps, ballasts, batteries, pallets",
+   "capture": "About 30 photos: recycling area wide; marked bins side by side (magnetic ballast, lamp box, scrap copper with cut cord, battery bin with chemistry and weight); labeled lamp containers and capacity label; old tubes in kit boxes taped both ends 'OLD/USED LAMPS FOR RECYCLE'; sealed lamp boxes; ballast drum with count sheet; separate suspect-PCB container kept apart; sorting removed lamps; broken lamp wrapped and kit; leaking ballast set apart by gloved tech; shrink-wrapped labeled pallet photographed for record; dolly; cluttered shelf before; close-out checklist ticked.",
+   "safety": "Gloves for broken lamps and suspect-PCB or leaking ballasts; containers closed.",
+   "seconds": 0
+  },
+  "LT1a-50": {
+   "title": "Lamp packing, waste staging and palletizing for recycling",
+   "capture": "Dillon removes a lamp whole from a locked-out troffer into original box; swaps a crushed box; separate boxes for tubes, U-bends, CFLs, HID; writes 'Universal Waste - Lamps' and start date (close-up); counts on work order; straps box flat in van. Shop staging: lead walks new crew member along boxes, PCB-ballast drum, exit-sign batteries with taped terminals, container log updated; heavy boxes on pallet bottom, tarp, push test; Danny rebuilds a leaning pallet; pallet jack; closeout folder with shipping papers and recycling certificate handed to facility manager.",
+   "safety": "Lock, tag and live-dead-live absence-of-voltage test shown before hands go in; panel dead front stays closed unless an electrician supervises. Gloves; no leaking ballast handled bare-handed.",
+   "seconds": 240
+  },
+  "LT1a-14": {
+   "title": "Full DVIR pre-trip on van and trailer, hitch check, red tag",
+   "capture": "Early morning, engine off and cool for hood checks. Cab paperwork (blur cards); start: dash, horn, brakes, wipers, mirrors, belt; DVIR open on phone; triangles, extinguisher gauge, first-aid kit; headlights and four-ways with helper on brake; hood: dipstick, coolant, washer, belts; clockwise walk: tires, gauge, door-jamb label, tread, lugs with rust streak, under truck for leaks, ladder rack straps. Hitch: coupler latched and pinned, chains crossed, breakaway clipped separately, 7-way plug, lights, brake controller gain. Cracked marker lens photographed and logged; trailer with damaged chain red-tagged, key handed to supervisor. Fit-for-duty pause; loading from list, ladders tied both ends.",
+   "safety": "Engine off and wheels chocked during inspection; personal details on cards blurred.",
+   "seconds": 300
+  },
+  "LT1a-13": {
+   "title": "Driving, backing, roadside safety and road test b-roll",
+   "capture": "Closed roads, private lot or quiet road, professional driver: cab view with phone mounted and silenced; dash-cam 3-second gap; slow pass beside stopped traffic; truck and lift trailer making a wide careful turn; highway drive; spotter in hi-vis backing the bucket truck near a light pole; triangles placed facing traffic, vest on; road test start with supervisor and clipboard, new tech at wheel; truck and trailer loaded at shop before a trip; winter cab with fuel at half and winter kit bag.",
+   "safety": "Phone never handled while driving; seat belts; spotter in hi-vis; triangles only in a closed lot.",
+   "seconds": 150
+  },
+  "LT1b-76": {
+   "title": "Service van photo set: exterior, bins, kits, parts sources",
+   "capture": "About 26 photos, level and close angles: truck wide with doors open; slow-pan stills of secured labeled bins (single-pole and 3-way switches side by side, bagged sockets, tape); printed pull sheet inside door; paper stock sheet in hand; mounted first-aid kit opened, extinguisher, lock kit, rigging bag, cone storage; safety knife, lunch and site PPE packed; loose lamp box before and strapped after; swept empty floor; locked van; supply-house bag with receipt (amounts blurred); customer spare-parts shelf with no identifying labels.",
+   "safety": "No customer names, logos, addresses or plates in frame. No faces of the public.",
+   "seconds": 0
+  },
+  "LT1b-50": {
+   "title": "Fleet and trailer row walk: trucks, lifts, trailer types",
+   "capture": "Yard: slow pan of fleet lined up; older and newer bucket truck side by side; newer truck backup camera and dash close-ups; newer boom stowed with control close-ups, nobody in bucket; walk along the trailer row, then each 5-8 s plus a still: small utility (no brakes), flatbed, enclosed, scissor-lift trailer with ramps, boom-lift trailer, pole trailer with red flag; lift trailer hitched to pickup showing chains and brake controller; new boom setting up quickly beside an older one.",
+   "safety": "Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines.",
+   "seconds": 120
+  },
+  "LT1b-57": {
+   "title": "End-of-day van clean-out, stock sheet, restock and counts",
+   "capture": "End of day: vans backing in; Dillon carries out trash, leftovers and tools; red-tags a damaged tool; cuts both ends off a damaged cord into copper bin; sweeps cargo area and cab; fills paper stock sheet at tailgate from three work orders and hands it to Danny; workbench with sheet, tablet and bins, finds and edits the work order; driver box held beside bin label; fuels the van. Next morning: pull from labeled shelves, load and strap bins; Danny spot-counts a bin against tablet; cycle count of 10 items in shop and two vans.",
+   "safety": "Loads strapped; lift with legs, boxes under 50 lb.",
+   "seconds": 210
+  },
+  "LT1b-26": {
+   "title": "Tool kit and installation tools photo set, each tool",
+   "capture": "About 33 photos plus a 20 s lay-out clip. LT1 kit on a tarp by the open van (wide), then each tool: Phillips #1/#2, flats, 11-in-1, nut drivers, lineman's, needle-nose, dikes, strippers, knife, tape, flashlight, NCV, DMM, drill/driver, impact, pouch; Dillon's extras (right-angle attachment, stubby, fish tape). Installation bench: step bits, hole saws, knockout set, fiberglass and glow rods, stud finders, inspection camera, mirror, jab saw, oscillating tool, hammer drill with shroud, labeled bit case; shelf of company specialized tools; personal bag with a new tool added; red-tagged charger; cut cord into copper bin.",
+   "safety": "",
+   "seconds": 20
+  },
+  "LT1b-39": {
+   "title": "Rotary hammer with dust control and other big tools",
+   "capture": "Shop and tool cage: rotary hammer, wire tugger, knockout punch, band saw, parked concrete saw (guard, water hookup, not running), conduit bender (wide). Read manual, cord inspection, red tag on damaged tool; hammer drill vs SDS-plus, bit click, mode selector, side handle, depth rod; drawings, post-tensioned stamp, scan; JSA signed with Danny; shroud and HEPA extractor; trained operator drills block and a dock wall, bit catch and clutch slip; drilling from lift below shoulder; clean vs dusty wall; finished bracket. Dillon bends and reams a 1/2-in EMT 90; pan of parked grinder, recip saw, welder; new tech declines the rotary hammer.",
+   "safety": "Only the rotary hammer runs, by a trained operator with dust control, respirator per JSA, glasses and hearing protection; guardrails on lift.",
+   "seconds": 300
+  },
+  "LT1a-5": {
+   "title": "Ladder, cord and charger inspection, red tag and cut-off",
+   "capture": "Van tailgate at 6:30 a.m., two techs: date and van number on inspection form; pull ladders off rack and work the checklist; rack bolts, welds, rollers, straps; cracked-rail stepladder and loose-rivet 8-ft ladder red-tagged DO NOT USE and carried to out-of-service area; melted-plug drill charger tagged. Cords: unplugged 50-ft cord run hand over hand; plug, ground pin, strain relief, cut jacket; missing ground pin, both ends cut, wire into copper bin; plug into GFCI, corded tool into GFCI; over-under coil tied; both sign; list on stock sheet, phone call, load replacement ladder.",
+   "safety": "Use a retired cord scheduled for disposal; cords unplugged before inspection and cutting.",
+   "seconds": 270
+  },
+  "LT1b-69": {
+   "title": "BuildOps phone app: report sections, items, signature, finish",
+   "capture": "Phone screen recording on a training visit: open visit; scroll all 13 Report sections with green checks and red triangles (red triangle on required Inventory Items); Before Photos; Assets Worked On with only P4 checked; briefcase icon, Add Items to Visit Report, on-truck numbers, lamp qty 1 Each, catch-all item; No Inventory Item Used; After Photos; Assigned Tasks complete; Forms; Recommendations with photos; Summary and notes; flag icon; Signature; Finish question, red triangle fixed; View Past Jobs; field order with vendor, ship to, PO type, receipt photo, line items.",
+   "safety": "Demo or training login and test data only; mask passwords; no real customer, employee or applicant data.",
+   "seconds": 270,
+   "type": "Screen recording"
+  },
+  "LT2-53": {
+   "title": "Service-order software on a demo job: photos, write-ups, notes",
+   "capture": "Screen recording on a test job: attach photos to before/after/write-up sections with real captions (IMG_4471 vs 'North wall pack #3 - fixture label'); service order fields highlighted one at a time; parts form (location, removed, installed, source, warranty); old install date; 'checked and found' text; electrician write-up (location, circuit, complaint, load, observations, work, recommendation); energy facts for sales; nameplate photo landing on tablet; survey table; weak note deleted then full recommendation typed; lead hand-off fields; supervisor sales flag; customer note with directions; pole-head service history; customer signs tablet; crew recap.",
+   "safety": "Demo or training login and test data only; mask passwords; no real customer, employee or applicant data.",
+   "seconds": 300,
+   "type": "Screen recording"
+  },
+  "LT1a-55": {
+   "title": "Training app and phone screens on a demo account",
+   "capture": "Screen captures on a test account. Tech side: phone calendar with four study blocks; skills list; feedback button and suggestion; mock new module; near-miss form; DVIR in company app; heat index tool, weather app wind chill; SDS lookup. Manager side: hiring and interview kits; digital scorecard 1-9; Observe checklist; yellow-flagged kit item edited and saved; LT1-LT5 grade ladder and placeholder grade scale; placement and decision with required reason; tech progress (courses, OJT hours, skills left); lift authorization list; updated-lesson notice.",
+   "safety": "Demo or training login and test data only; mask passwords; no real customer, employee or applicant data.",
+   "seconds": 240,
+   "type": "Screen recording"
+  },
+  "LT3-66": {
+   "title": "Lighting controls software screens on a demo system",
+   "capture": "Screen recordings on a demo or vendor system: controller list with one room controller offline in red, then online green after repair; monitoring zone schedule; BMS page with HVAC and lighting; NLC points list and device discovery count; device names with one factory default in red; sensor settings (mode, timeout, trims, fades); schedule with time zone and DST; 'Configuration exported'; event log with 2 a.m. and 6 a.m. ON events; voltage trend with sag; functional test form signed on tablet; issues log L-014; PoE switch power budget and ports; networked-luminaire app with password prompt; group map; tunable-white curve.",
+   "safety": "Demo or training login and test data only; mask passwords; no real customer, employee or applicant data.",
+   "seconds": 300,
+   "type": "Screen recording"
+  },
+  "MGR-6": {
+   "title": "Danny at his desk: calls and dispatch screens, one sitting",
+   "capture": "Danny at desk and dispatch monitor, sync sound, screens added later. Calls: phone screen, reference checks, verbal offer and pay negotiation, calls with Dillon (stop work, freezer case, coaching), customer, supplier and crane calls, sales rep Chris (also Chris's side), video call with techs, other office. Desk work: reviewing work orders aloud, filtering flags, reading a recap, sorting calls with dispatcher, board conflicts and moving visits, scorecard with purchasing, cost log, vendor binder expiry dates, specifics sheet, filing lift report, calendar, change form, talking to camera; dispatcher from the side creating a visit.",
+   "safety": "Demo or training login and test data only; mask passwords; no real customer, employee or applicant data. No customer names on screens.",
+   "seconds": 420
+  },
+  "LT2-69": {
+   "title": "Emergency lighting and exit sign testing: monthly, annual, UL 924",
+   "capture": "Shop unit and a corridor after hours: press test on an emergency unit, lamps light, second unit stays dark; exit sign and unit together for a still; charge indicator; 30 s test timed with stopwatch, log written; remote wand on high unit. Annual: manager OK, sign posted, qualified person turns off EM LTG breakers, walk, dark unit tagged, 90-minute walk, restore, charge LEDs. ALCR corridor demo; UL 924 device near a controlled fixture and in a control panel; emergency panel red label; normal-branch breaker opened, dimmed fixtures go full, restored; floor plan marked, failures photographed, manager told; facility staff shown test switch.",
+   "safety": "Breakers operated by a qualified person with facility authorization; Article 700 circuits and transfer switches not opened; occupants notified. No customer names, logos, addresses or plates in frame.",
+   "seconds": 300
+  },
+  "LT1b-73": {
+   "title": "Lighting controls parts photo set: switches, sensors, photocells, contactor",
+   "capture": "About 13 bench photos, labels readable, brands covered: single-pole switch with LINE/LOAD marks; three-way switch commons and travelers; occupancy sensor; twist-lock photocell with pins visible and button photocell, LINE/LOAD markings; time clock; lighting contactor with coil label and load terminals; 12 V sign power supply.",
+   "safety": "Blur brand names. No customer names, logos, addresses or plates in frame.",
+   "seconds": 0
+  },
+  "LT4-20": {
+   "title": "0-10V dimming: training ceiling and demo board, polarity, open, short",
+   "capture": "Training ceiling with three LED troffers, wall dimmer and power pack: wide; control/relay/pack close-up; LOTO at panel, open troffer, point to violet and gray; Class 1/Class 2 driver label; qualified DC reading violet-gray as slider moves 10 V to 1 V (meter inset); pair opened (full bright) vs shorted (minimum); disconnect pair at control under LOTO, re-measure; junction box with twisted pair and stapled cable; evenly dimmed. Bench board: violet to +, gray to -, smooth dimming; locked out, pair reversed, re-energized, fixture stays at minimum.",
+   "safety": "Lock, tag and live-dead-live absence-of-voltage test shown before hands go in; panel dead front stays closed unless an electrician supervises. Live readings only by a qualified person in required PPE with a CAT-rated meter.",
+   "seconds": 210
+  },
+  "LT4-33": {
+   "title": "Office controls commissioning and functional testing walk-through",
+   "capture": "Generic finished office with windows and ceiling sensors: whiteboard timeline and design review; floor tape for daylight bands; tablet discovery, identify (troffer blinks), name, group; tech on ladder installs sensor; power pack 0-10V terminations; high-end trim with illuminance meter; window rows dimming, card over photosensor; private office ON/raise/lower/timeout; slow walk test watching sensor LED; L-shaped room and conference sensor seeing hallway; diffuser false trigger; override button; UL 924 exit-path luminaire; corridor/stair step-down; restroom; NLC screen; CxA watching; stopwatch test; stuck-at-full fixtures; record with a fail circled.",
+   "safety": "Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle. Wiring fixes only under LOTO. No customer names, logos, addresses or plates in frame.",
+   "seconds": 360
+  },
+  "LT4-27": {
+   "title": "Lighting contactor close-ups and replacement to HAND-OFF-AUTO test",
+   "capture": "De-energized bench and panel, plus stills: contactor panel closed with lock and tag on feeder; new vs worn contactor; cover and arc chutes off showing coil, armature, contacts, L/T markings, aux block; clean vs pitted, welded contacts, burned terminal, brittle insulation, melted wire nut (prop); wall enclosure with two labeled feeds; nameplates, coil voltage, NO/NC; HOA with pilot light. Replacement: photograph and label wiring, lock out load and control breakers, test every terminal, swap, torque, restore, test HAND, OFF, AUTO, leave in AUTO.",
+   "safety": "Lock, tag and live-dead-live absence-of-voltage test shown before hands go in; panel dead front stays closed unless an electrician supervises.",
+   "seconds": 240
+  },
+  "LT1c-15": {
+   "title": "Interior fixtures in place: ceiling rows, types and settings, clips and stills",
+   "capture": "Filmed from the floor, clips plus about 30 stills, no branding. Clips: office troffer row lit, one dark, row switched off; store aisle alternating dark and lit; classroom with six troffers, 3-way switch at each door, emergency test button; warehouse high-bays; tech points up. Stills: 1x4, 2x2, 2x4 and dark troffers, louvers, dusty vs clean lens, slot, strip, wrap, can, sconce, track, pendants, UFO, HID dome, enclosed MH, linear high-bays, vapor-tight, showroom and pharmacy linears, aging LED row with one brighter, T8 store ceiling, emergency troffer with red dot, exit sign, spent lamp box, retrofit in progress, heat problems (can under insulation, grimy fixture).",
+   "safety": "Floor level only, no lift or ladder work. Blur brand names. No customer names, logos, addresses or plates in frame.",
+   "seconds": 150
+  },
+  "LT1a-7": {
+   "title": "Warehouse high-bay retrofit from a scissor lift, forklift traffic",
+   "capture": "Working warehouse aisle at night under old high-bays: wide of tall ceiling; scissor lift behind barricade with pre-use inspection and setup angles; crew of three; forklifts passing; tech on floor scans up and around before climbing; tech working at 28 ft; lead inspects a corroded housing (locked out); crew huddle when a delivery truck blocks the aisle; second crew heads-down as a forklift honks; first-gen LED high-bays some dim, integral sensors, dusty grayed ceiling; 20-ft high-bay from the floor.",
+   "safety": "Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines. Barricade below; forklift by a qualified driver with spotter; fixture circuits locked out. No customer names, logos, addresses or plates in frame.",
+   "seconds": 240
+  },
+  "LT1a-44": {
+   "title": "Looking above the ceiling: lift tile with tool, light, mirror, stop",
+   "capture": "Office corridor or closed restroom, stepladder under a tile: lift tile with a tool, not the hand; flashlight and inspection mirror before reaching (20-30 s reusable insert); finds lighting control panel with low-voltage wiring (de-energized prop), hand starts in, pulls back, steps down, closes tile, cones, phone call. Extra moments: open junction box; restroom ceiling with capped fake needle, tile lowered; site manager pointing at a break-room outlet; old ceiling tile.",
+   "safety": "Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle. De-energized set; capped, clearly fake needle prop; safety glasses on.",
+   "seconds": 150
+  },
+  "LT3-27": {
+   "title": "Track lighting: system parts, heads on bench, install, aim, restore",
+   "capture": "Retail mock-up, no branding: track with heads overhead; on ladder point to live-end feed, sections, straight and L connectors, end cap, 2-circuit selector, 20 A label; failures (loose live-end terminal, misaligned connector, missing end cap); after lockout land conductors, mount, join sections, supports; restore, every head lights. Bench: halogen PAR, CMH with ballast, LED, MR16 heads; H, J, L adapters; open each (disconnected, cool) showing socket, swivel wiring, ballast label. At display: loosen tilt and rotation locks, aim, lock; photograph head label.",
+   "safety": "Ladder three points of contact. Lockout with live-dead-live on camera. Heads disconnected and cool; gloves.",
+   "seconds": 240
+  },
+  "LT2-73": {
+   "title": "LED tape: CV driver, voltage drop, cove install, RGBW faults",
+   "capture": "Bench and a ceiling cove with ladder: lit tape run with far end visibly dimmer; 12 V and 24 V reels with W/ft marking, cut marks and pads; silicone outdoor tape; cove install fed from center; DC volts at feed and far end; long run with dim pinkish end; RGBW tape with controller and amplifier, common and channels; red showing green past a connector, lock out, swap wires, colors correct; finished evenly lit cove.",
+   "safety": "Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle. Lock, tag and live-dead-live absence-of-voltage test shown before hands go in; panel dead front stays closed unless an electrician supervises.",
+   "seconds": 200
+  },
+  "LT1b-63": {
+   "title": "Work order and fixture photo documentation: bad vs good",
+   "capture": "Phone screen inserts throughout. Pole lot: wide before photo with pole number, close-up of dark head. Wall pack: dark blurry close-up, then wide context, elevation, cleaned label lit from side, tap-focus, zoom; wiring before disconnect; tape across mounting plate; corroded wire nut; after shot lit from the same spot. Troffer from ladder: tag, full label, driver wiring diagram, lens with tape, inside housing. Locked-out decorative exterior fixture set on ground: driver label close-up, Parts Needed flag. Bench: flashlight on ballast and failed-part labels. Measure lens, driver holes, can aperture. Stills: bad photo (blurry, no location) and good photo.",
+   "safety": "Fixtures locked out and verified dead before hands go in; lamps cool. Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle. No faces of the public. No customer names, logos, addresses or plates in frame.",
+   "seconds": 240
+  },
+  "LT3-89": {
+   "title": "Daily JSA/JHA, toolbox talks, huddles and stop work",
+   "capture": "Plant job board at 6:30 a.m. and a service-truck tailgate with crew of four, plus a corridor version: lead walks JSA steps, row close-ups with hands pointing; JSA with 'be careful' crossed out; JHA built at a scissor lift; each person signs; 'poor' toolbox talk (monotone, phones out) vs 'good' one with a damaged ladder prop and a question; forklift-traffic talk; safety coordinator signs customer form; pre-lift talk; sign-in sheet filed in job binder; crew moved beside running conveyor, lead raises hand to stop work; end-of-day huddle, each person speaks.",
+   "safety": "PPE worn; crew follows the JHA. No customer names, logos, addresses or plates in frame.",
+   "seconds": 240
+  },
+  "LT1b-59": {
+   "title": "Secure sites and plant gates: sign-in, badging, orientation, escort",
+   "capture": "Generic security desk and plant gate at dawn: guard checks crew against list and cards; sign in on tablet, visitor badge clipped visibly, hard hat; orientation room video and written test; cards fanned (OSHA 10, aerial lift); tool inventory signed; phone into locker, safety knife swap; escort along pedestrian lanes with forklift at distance; wait at 'Authorized Personnel Only' door; door propped with wedge then removed, latch checked; office walk with eyes on ceiling; ask site contact before photographing; close-up framed to keep people and screens out.",
+   "safety": "Screens show nothing real; no faces of the public. No customer names, logos, addresses or plates in frame.",
+   "seconds": 210
+  },
+  "LT1a-45": {
+   "title": "Attic entry and walk: packing, access ladder, walk boards, vermiculite stop",
+   "capture": "Tailgate: Dillon and new tech pack water, headlamps plus spare, walk boards, gloves, long sleeves, glasses, bump cap, dust masks; phone signal check; brief. Office closet scuttle with ladder: climb with three points of contact while tools are passed up; lay walk boards across joists, point to drywall between; fan, work light, partner at scuttle; headlamp view of roofing nails, low truss, old wiring; flashlight finds housing under gray-brown pebbly prop vermiculite; he freezes, backs out along board, closes scuttle, calls. Stills: boot on joist, nails through deck, insulation, headlamp and spare, water, light on vermiculite, sunny roof exterior. Matthew crouched on board.",
+   "safety": "Safe built set; vermiculite is an inert prop, never touched; step only on joists or walk boards; three points of contact.",
+   "seconds": 270
+  },
+  "LT4-48": {
+   "title": "Field survey and lighting audit walk-through",
+   "capture": "Shop staging: tablet, illuminance meter, laser distance meter, flashlight, camera, clamp meter and stepladder into truck. Generic office and warehouse: room-by-room counts on clipboard and tablet; lock and tag at panel, verify at troffer, photograph ballast label; on ladder photographing fixture labels, after photo of new troffer label; 400 W MH high-bay label read from a lift; plug-in light logger placed in empty corridor; panel schedule read through closed dead front; asking site manager about hours (back to camera); wall toggles and dead sensor; caution sign set, ladder checked; review inventory in truck cab.",
+   "safety": "Fiberglass ladders only near electrical; three points of contact; face the ladder; never stand on top cap or top step; spreaders locked; 4:1 extension angle. Lock, tag and live-dead-live absence-of-voltage test shown before hands go in; panel dead front stays closed unless an electrician supervises. Lift operated only by a trained, authorized operator after pre-start check; outriggers on pads; harness tied off in boom or bucket; cones out; stay well beyond 10 ft of overhead lines. No customer names, logos, addresses or plates in frame.",
+   "seconds": 270
+  },
+  "LT3-96": {
+   "title": "Savings and upgrade conversations with managers, plus lead notes",
+   "capture": "Actors, generic sites, back offices and storefronts: tech asks store manager when lights go on and off; photographs labels and counts fixtures; manager pulls up generic invoices; notepad multiplication; manager asks if LED would save, tech answers; after a relamp asks store manager (yes); second manager declines politely, tech thanks and types; office manager asks about utility incentive; property manager asks cost; medical office troffers tested while fluorescents flicker; lead note typed in truck, phone calculator; supervisor reads note and flags the work order.",
+   "safety": "No customer names, logos, addresses or plates in frame.",
+   "seconds": 300
+  },
+  "LT1a-41": {
+   "title": "Evaluator watches and signs off a demonstrated skill",
+   "capture": "Training bench: evaluator with checklist watches a newer tech wire a fixture, then a new hire choose tools, measure, set up a drill, strap a box and inspect a cord; nods and signs the skill sheet on clipboard; evaluator beside a folded multi-position ladder; tablet skills list close-up.",
+   "safety": "Safety glasses on.",
+   "seconds": 90
+  },
+  "LT1a-15": {
+   "title": "Shop, fleet and crew meeting b-roll",
+   "capture": "Yard at 6:30 a.m.: service trucks lined up with bucket truck and towable boom behind, idling with headlights; slow tracking shot along trucks; techs loading a van, stocked shelves; Danny at shop door with coffee and clipboard; Monday huddle by trucks with load list; crew walking out and trucks pulling out one by one; slow pan of shop; crew meeting applauding a tech; seated safety meeting, crew discussing a case-study card, standing as it ends; a tech unloading at an unfamiliar shop looking around.",
+   "safety": "PPE as required in shop. No customer names, logos, addresses or plates in frame.",
+   "seconds": 180
+  },
+  "LT1a-29": {
+   "title": "Shock, fall and arc-flash first response drills",
+   "capture": "Training room dressed as a retail aisle and a back room: actor at ladder foot with hand on a hanging dead whip; Dillon stops a few feet away, arm out; partner switches off labeled breaker at unpowered panel; bystander told to call 911 (simulated on speaker); CPR on mannequin with training AED; burn care: cool water, loose nonstick dressing, lie down with jacket; locked-out panel photographed, call to supervisor; mannequin by open fixture and tipped ladder; lowered parked scissor lift with actor on a mat, scan, hold head still.",
+   "safety": "Staged scenes, moulage only; training AED and mannequin; nothing energized near actors.",
+   "seconds": 240
+  },
+  "LT3-33": {
+   "title": "Using the tabbed NEC: chapters, articles, exceptions, lookup",
+   "capture": "Tabbed 2023 NEC at bench or shop office table, Danny and a licensed electrician with a tech taking notes: cover, spine and edition close-ups; label tabs one by one, then edge of book with tabs (90, 100, 110, 210, 225, 240, 250, 300, 310, 314, 404, 410, 411, 600, 700, 725, Ch. 9); flip chapter tabs; Article 210 'shall', Exception and Informational Note (no readable page text); Article 100 and 110; index lookup to Article 410 and article scope; short clip of an inspector reviewing an install.",
+   "safety": "",
+   "seconds": 150
+  },
+  "LT1c-7": {
+   "title": "Wire, conductor and cable photo set: gauges, printing, colors, types",
+   "capture": "About 28 photos on a plain bench: row of 18-8 AWG copper plus aluminum, each in a wire gauge; 14/12/10 side by side; AL/CU and CO/ALR markings, AL/CU lugs with antioxidant; THHN/THWN-2 600 V printing macro; spools and wire rack; colors fanned (black, red, blue, brown, orange, yellow, white, gray, green, bare); MC, AC, NM, XHHW-2, TFFN, SOOW; white re-identified with black tape in an MC switch loop; orange-taped conductor; conduit with homeruns; fixture whip with 90°C supply-wire label; plastic insulation strip; taped bundle.",
+   "safety": "Blur brand names.",
+   "seconds": 0
+  },
+  "LT1b-54": {
+   "title": "Ratchet straps and load securement: van, flatbed, poles, lift trailer",
+   "capture": "Van and yard: read strap tag WLL (close-up), strap with no tag; hook to tie-down points; open ratchet, thread spool, pull slack, short strokes; edge protector on box corner; handle locked flat, tail tucked; release with fingers clear; roll strap; cut and knotted straps red-tagged. Loads: pallet of fixtures at flatbed headboard strapped to stake pockets; parts bin in van; heavy boxes low and forward; ladder rack both ends; three poles on dunnage strapped at four points with red flag; scissor lift on trailer tied at marked points; utility trailer with pallet, ladder, recycling under tarp; strap tug at a roadside stop.",
+   "safety": "Lift transported per manufacturer instructions; face out of line when releasing.",
+   "seconds": 270
+  },
+  "LT1b-49": {
+   "title": "Trailer, hitch and brake hardware labels photo set",
+   "capture": "About 18 photos, readable: door-jamb label (GVWR, GAWR, tire pressures); manual towing page; registration (blurred); receiver rating label; ball and coupler stampings; ball mount rating; safety chain tag; chains crossed under tongue with latching hooks; breakaway box, cable and battery, cable clipped to frame loop apart from chains; 7-way beside 4-way plug; brake backing plate and wires; in-cab brake controller gain and manual lever; trailer VIN plate; scissor lift serial plate with weight; Dillon pointing at the door jamb.",
+   "safety": "Blur registration and VIN numbers.",
+   "seconds": 0
+  },
+  "LT1c-2": {
+   "title": "Lighting-circuit training board: lock out, tape and trace, with stills",
+   "capture": "One continuous clip plus about 20 stills, de-energized board, tripod wide and close-ups: lock and tag on breaker; colored tape along hot breaker-switch-fixture (black), switch leg red, neutral white to bar, ground green; trace both returns of shared neutral; point in order breaker, home run, junction box, switch LINE then LOAD, three-way commons and travelers, each troffer, neutral back; sensor, contactor, time clock, emergency driver's two hots; two-pole hot-hot whip; white re-marked black on switch loop; switch in the neutral labeled WRONG; remove a fuse.",
+   "safety": "Board de-energized, lock and tag visible, live-dead-live verified before filming. Blur brand names.",
+   "seconds": 180
+  },
+  "LT3-50": {
+   "title": "3-way mock-up boxes and legal vs illegal 3-way boards",
+   "capture": "Training wall, lock and tag on training panel: open mock-up boxes 1-3, compare conductors to drawing; white re-marked black on traveler; 4-way in box 3; notepad sketch by color and cable. Two identical boards (Board 2 illegal, training only): both switch normally; Board 2 off, non-contact tester at lamp socket lights; mock box with white source on traveler terminal; lock out, photograph labeled wiring, write on work order.",
+   "safety": "Illegal board built and labeled by a qualified electrician. Lock, tag and live-dead-live absence-of-voltage test shown before hands go in; panel dead front stays closed unless an electrician supervises.",
+   "seconds": 150
+  }
+ }
+}
