@@ -1,0 +1,48 @@
+<style>
+.av{padding-right:470px}
+.av .notice{right:470px}
+.av .footer{right:470px}
+.rows{display:flex;flex-direction:column;gap:22px}
+.row{display:flex;align-items:center;gap:30px;background:var(--card);border-radius:16px;border-left:14px solid var(--amber);padding:28px 36px;font-size:46px}
+.row b{font-size:56px;color:var(--amber);min-width:44px}
+.eq{font-size:50px;line-height:1.5}
+.ans{font-weight:700;color:var(--navy)}
+.big{font-size:76px;font-weight:700;color:var(--navy)}
+.lbl{display:inline-block;background:var(--navy);color:#fff;font-size:34px;font-weight:700;padding:6px 18px;border-radius:8px;margin-bottom:18px}
+.lbl.r{background:var(--red)}.lbl.g{background:var(--green)}.lbl.a{background:var(--amber);color:var(--ink)}
+.band{background:var(--amber);color:var(--ink);font-size:48px;font-weight:700;padding:26px 36px;border-radius:14px;margin-top:40px;text-align:center}
+.band.n{background:var(--navy);color:#fff}
+.ring{display:inline-block;border:6px solid var(--amber);border-radius:48px;padding:2px 22px}
+.strike{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:5px}
+.card p{font-size:44px}
+.frame td{font-size:40px;padding:22px 26px}.frame th{font-size:40px}
+.frame>h1{margin-bottom:50px}
+.frame .small{font-size:34px}
+.nw .eq{white-space:nowrap;font-size:44px}
+.mid{display:flex;align-items:center;justify-content:center}
+.pill{display:inline-block;background:rgba(20,32,46,.92);color:#fff;font-size:44px;font-weight:700;padding:16px 30px;border-radius:40px}
+.pill.a{background:var(--amber);color:var(--ink)}
+</style>
+<div class="frame">
+  <h1>Real example: 277 V, forearm on the grid</h1>
+  <div style="display:flex;gap:40px;align-items:flex-start">
+    <div class="card" style="padding:0;overflow:hidden"><svg width="1100" height="640" viewBox="0 0 1100 640"><rect x="0" y="0" width="1100" height="640" fill="#fff"/>
+ <rect x="0" y="250" width="1100" height="16" fill="#9aa3ad"/><text x="30" y="320" font-size="34" font-weight="700" fill="#14202e">metal grid (grounded)</text>
+ <rect x="560" y="70" width="460" height="180" fill="#eef1f4" stroke="#14202e" stroke-width="6"/>
+ <line x1="580" y1="140" x2="1000" y2="140" stroke="#14202e" stroke-width="12"/>
+ <text x="1020" y="50" font-size="38" font-weight="700" text-anchor="end" fill="#c8312b">wire: 277 V, another circuit</text>
+ <circle cx="330" cy="560" r="46" fill="#14202e"/>
+ <line x1="360" y1="520" x2="430" y2="245" stroke="#14202e" stroke-width="38" stroke-linecap="round"/>
+ <line x1="430" y1="240" x2="600" y2="240" stroke="#14202e" stroke-width="34" stroke-linecap="round"/>
+ <line x1="600" y1="240" x2="680" y2="165" stroke="#14202e" stroke-width="30" stroke-linecap="round"/>
+ <path d="M680 160 l30 -40 M680 160 l40 -18" stroke="#f2a516" stroke-width="12" stroke-linecap="round"/>
+ <line x1="700" y1="140" x2="630" y2="200" stroke="#c8312b" stroke-width="10" stroke-linecap="round"/><path d="M630 200 L639 176 L655 195 Z" fill="#c8312b"/><line x1="590" y1="214" x2="460" y2="214" stroke="#ff5a4f" stroke-width="10" stroke-linecap="round"/><path d="M460 214 L483 202 L483 226 Z" fill="#ff5a4f"/><line x1="400" y1="262" x2="260" y2="262" stroke="#c8312b" stroke-width="10" stroke-linecap="round"/><path d="M260 262 L283 250 L283 274 Z" fill="#c8312b"/><line x1="230" y1="262" x2="90" y2="262" stroke="#c8312b" stroke-width="10" stroke-linecap="round"/><path d="M90 262 L113 250 L113 274 Z" fill="#c8312b"/>
+ <text x="740" y="210" font-size="34" font-weight="700" fill="#14202e">cutter</text>
+ <text x="470" y="320" font-size="34" font-weight="700" fill="#14202e">forearm on the grid</text></svg></div>
+    <div style="flex:1;display:flex;flex-direction:column;gap:26px">
+      <div class="card bad"><h3>✗ Wrong</h3><p>Hand to arm to grid: current went through him</p></div>
+      <div class="card"><p>Shocked at 277 V, on a ladder. The current or the fall can kill.</p></div>
+    </div>
+  </div>
+  <div class="footer">LT1-C11 Lesson 1 · Hand and power tools</div>
+</div>

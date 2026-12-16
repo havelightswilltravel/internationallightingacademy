@@ -160,6 +160,22 @@ if SHOTS.exists():
             if x['vid'] not in used[n]:
                 used[n].append(x['vid'])
     # Shot list
+    import os as _os
+    PNG = ROOT / 'docs' / 'video-assets' / 'diagrams' / 'png'
+    dfiles = {}
+    if PNG.exists():
+        from collections import defaultdict as _dd
+        _g = _dd(list)
+        for f in sorted(_os.listdir(PNG)):
+            if f.endswith('.png') and f.split('-')[0].isdigit():
+                _g[int(f.split('-')[0])].append(f)
+        def _k(f):
+            a, b = f[:-4].split('-', 1)
+            n = ''.join(c for c in b if c.isdigit())
+            return (int(n or 0), b)
+        for n, fs in _g.items():
+            fs.sort(key=_k)
+            dfiles[n] = f"{fs[0]} to {fs[-1]} ({len(fs)} images, made by Claude)"
     sl = wb.create_sheet('Shot List', 2)
     sl['A1'] = 'Shot list: photos, clips, screen recordings and diagrams'
     sl['A1'].font = Font(name=F, size=16, bold=True)
@@ -175,7 +191,7 @@ if SHOTS.exists():
     for it in sh['shots']:
         vids = used.get(it['num'], [])
         put(sl, r, [it['num'], it['priority'], it['type'], it['group'], it['title'], it['capture'], it['location'], it['who'],
-                    it.get('seconds') or None, it.get('safety') or None, len(vids), ', '.join(vids), None, None, None, None])
+                    it.get('seconds') or None, it.get('safety') or None, len(vids), ', '.join(vids), dfiles.get(it['num']), None, None, None])
         for c in (13, 14, 15):
             sl.cell(row=r, column=c).fill = linkfill
         r += 1
@@ -240,6 +256,7 @@ if SHOTS.exists():
         ('2', 'Paste the "Presenter says" text as the avatar\'s script for that scene. Do not reword it; the scripts were checked against the lessons and safety rules.'),
         ('3', 'Lay out the scene by the "How to show" column: Avatar = avatar full frame in front of the backdrop shot (column E). Avatar + asset = the shot fills the screen and the avatar sits in a lower corner (about one quarter of the frame). Asset, voice-over = only the shot is seen and the avatar\'s voice narrates; no avatar on screen.'),
         ('4', 'Put in the shots listed in column F. For a long clip, use the part named in brackets and trim it to the scene length (Seconds column). For a photo set, use the photo named in brackets; if there are several shots, show them one after another across the scene. Add a slow zoom to still photos.'),
+        ('4b', 'Diagram images are named by shot and part (146-1.png, 148-2.png). Some have build-up versions with a letter: show the letter versions in order first, then the plain one (148-2a, 148-2b, 148-2c, 148-2d, then 148-2; 160-8a with the question only, then 160-8 with the answers after the pause). Images with a transparent background are overlays: place them over the footage and line up any arrows or circles with what they point at.'),
         ('5', 'If column G has a stock search phrase, use HeyGen\'s stock library for that scene instead of a company shot. Never use AI-generated footage of people doing lighting, electrical, ladder, lift or fall-protection work.'),
         ('6', 'Add the "On-screen text" as a text overlay. Text with a person\'s name and title is a lower third. Safety notices (for example "Qualified persons only...", "Company stance; your company decides its own", "Example figures only") must stay on screen for the whole scene they appear in.'),
         ('7', 'Check the video length against the Video length column on the Video List tab (within about 10%). Read the production notes for the video at the end of its block on the Scripts tab: they list blurring (logos, customer names, app branding) and other must-dos.'),
