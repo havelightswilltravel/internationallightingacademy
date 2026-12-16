@@ -189,14 +189,14 @@ if SHOTS.exists():
     ss['A2'] = ('One row per scene, in video order. "How to show" tells HeyGen the layout; "Shots" lists the shot numbers from the Shot List tab '
                 '(the part in brackets says which part of a longer clip or which photo of a set). The words the avatar says are in the Presenter says column.')
     ss['A2'].font = Font(name=F, size=10, italic=True)
-    header(ss, 4, ['Video ID', 'Scene', 'Presenter', 'How to show', 'Backdrop shot #', 'Shots (shot # and part)', 'Stock search (HeyGen library)',
+    header(ss, 4, ['Video ID', 'Scene', 'Speaker', 'How to show', 'Backdrop shot #', 'Shots (shot # and part)', 'Stock search (HeyGen library)',
                    'On-screen text', 'Presenter says', 'Seconds'], [16, 6, 18, 20, 10, 46, 26, 36, 70, 8])
     r = 5
     for x in sh['scenes']:
         sc = scripts[x['vid']]
         scene = next((y for y in sc['scenes'] if y['scene'] == x['scene']), {})
         shots = '; '.join(f"{i['num']}" + (f" ({i['part']})" if i.get('part') else '') for i in x.get('shots', []))
-        put(ss, r, [x['vid'], x['scene'], sc.get('presenter'), x['show'], x.get('backdrop'), shots or None, x.get('stock') or None,
+        put(ss, r, [x['vid'], x['scene'], scene.get('speaker') or sc.get('presenter'), x['show'], x.get('backdrop'), shots or None, x.get('stock') or None,
                     scene.get('on_screen'), scene.get('says'), scene.get('seconds')])
         r += 1
     ss.freeze_panes = 'C5'
@@ -227,7 +227,7 @@ if SHOTS.exists():
     hg['A1'].font = Font(name=F, size=16, bold=True)
     header(hg, 3, ['Step', 'Instructions'], [8, 120])
     lines = [
-        ('Setup', 'Avatars: each presenter (Kyle McClelland, Chris Munford, Danny Smith, Matthew Berrett, Dillon Jackson) has a HeyGen avatar and voice, made with that person\'s recorded consent. Use the presenter named on the Video List tab (column I) for every scene of that video.'),
+        ('Setup', 'Avatars: each presenter (Kyle McClelland, Chris Munford, Danny Smith, Matthew Berrett, Dillon Jackson) has a HeyGen avatar and voice, made with that person\'s recorded consent. Use the avatar of the person in the Speaker column of the Scene Shots tab for each scene. Most scenes are the video\'s presenter; some scenes have a second person (for example Dillon demonstrating while Danny presents) and use that person\'s avatar and voice. If a clip was filmed with that person\'s live sound, use the clip\'s sound instead.'),
         ('Setup', 'Format: 16:9, 1080p. Font Arial (or the company brand font), white text with a dark band for lower thirds. Keep the same intro and closing card on every video.'),
         ('Setup', 'Files: every photo, clip, screen recording and diagram has a shot number on the Shot List tab. Its file name and OneDrive link are in columns M and N of that tab. Download the shots a video needs before starting it.'),
         ('1', 'Start a new HeyGen video named with the Video ID (for example LT1-C11-L03). Make one HeyGen scene for each row of that video on the Scene Shots tab, in scene order.'),
