@@ -148,5 +148,100 @@ hw['A13'].font = Font(name=F, size=10, italic=True)
 j += 2
 put(sm, j, ['Videos with a link', f'=COUNTA({rng("O")})'], bold=True)
 put(sm, j + 1, ['Videos still without a link', f'=COUNTA({rng("B")})-COUNTA({rng("O")})'], bold=True)
+SHOTS = SCR / 'shots.json'
+if SHOTS.exists():
+    sh = json.loads(SHOTS.read_text())
+    vidinfo = {m['vid']: m for m in man}
+    used = {}
+    for x in sh['scenes']:
+        for n in ([x['backdrop']] if x.get('backdrop') else []) + [i['num'] for i in x.get('shots', [])]:
+            used.setdefault(n, [])
+            if x['vid'] not in used[n]:
+                used[n].append(x['vid'])
+    # Shot list
+    sl = wb.create_sheet('Shot List', 2)
+    sl['A1'] = 'Shot list: photos, clips, screen recordings and diagrams'
+    sl['A1'].font = Font(name=F, size=16, bold=True)
+    sl['A2'] = ('Each shot has one number. Name your file by that number (for example 12.jpg or 12.mp4; a photo set can be 12-1.jpg, 12-2.jpg ...). '
+                'Upload it to OneDrive, then put the file name and the OneDrive link in the yellow columns and set Done. '
+                'Shots needed for LT1 come first (Priority = LT1); many are also reused in later levels. Who = Claude means I make it (diagrams).')
+    sl['A2'].font = Font(name=F, size=10, italic=True)
+    header(sl, 4, ['Shot #', 'Priority', 'Type', 'Group', 'What it is', 'What to capture', 'Where', 'Who', 'Clip length (sec)',
+                   'Safety while filming', 'Number of videos', 'Used in videos', 'Your file name', 'OneDrive link', 'Done?', 'Notes'],
+           [7, 8, 14, 16, 34, 60, 11, 14, 9, 40, 9, 40, 18, 40, 9, 24])
+    r = 5
+    for it in sh['shots']:
+        vids = used.get(it['num'], [])
+        put(sl, r, [it['num'], it['priority'], it['type'], it['group'], it['title'], it['capture'], it['location'], it['who'],
+                    it.get('seconds') or None, it.get('safety') or None, len(vids), ', '.join(vids), None, None, None, None])
+        for c in (13, 14, 15):
+            sl.cell(row=r, column=c).fill = linkfill
+        r += 1
+    slast = r - 1
+    dv3 = DataValidation(type='list', formula1='"Done,Re-shoot,Not needed"', allow_blank=True)
+    sl.add_data_validation(dv3); dv3.add(f'O5:O{slast}')
+    sl.freeze_panes = 'C5'
+    sl.auto_filter.ref = f'A4:P{slast}'
+    # Scene by scene
+    ss = wb.create_sheet('Scene Shots', 3)
+    ss['A1'] = 'Scene by scene: what HeyGen shows'
+    ss['A1'].font = Font(name=F, size=16, bold=True)
+    ss['A2'] = ('One row per scene, in video order. "How to show" tells HeyGen the layout; "Shots" lists the shot numbers from the Shot List tab '
+                '(the part in brackets says which part of a longer clip or which photo of a set). The words the avatar says are in the Presenter says column.')
+    ss['A2'].font = Font(name=F, size=10, italic=True)
+    header(ss, 4, ['Video ID', 'Scene', 'Presenter', 'How to show', 'Backdrop shot #', 'Shots (shot # and part)', 'Stock search (HeyGen library)',
+                   'On-screen text', 'Presenter says', 'Seconds'], [16, 6, 18, 20, 10, 46, 26, 36, 70, 8])
+    r = 5
+    for x in sh['scenes']:
+        sc = scripts[x['vid']]
+        scene = next((y for y in sc['scenes'] if y['scene'] == x['scene']), {})
+        shots = '; '.join(f"{i['num']}" + (f" ({i['part']})" if i.get('part') else '') for i in x.get('shots', []))
+        put(ss, r, [x['vid'], x['scene'], sc.get('presenter'), x['show'], x.get('backdrop'), shots or None, x.get('stock') or None,
+                    scene.get('on_screen'), scene.get('says'), scene.get('seconds')])
+        r += 1
+    ss.freeze_panes = 'C5'
+    ss.auto_filter.ref = f'A4:J{r - 1}'
+    # Shoot plan
+    from collections import defaultdict
+    plan = defaultdict(lambda: [0, 0, 0, 0, 0, 0])
+    for it in sh['shots']:
+        k = (it['priority'], it['location'])
+        idx = {'Photo': 0, 'Photo set': 0, 'Video clip': 1, 'Screen recording': 2, 'Diagram': 3}.get(it['type'], 1)
+        plan[k][idx] += 1
+        if idx in (1, 2):
+            plan[k][4] += int(it.get('seconds') or 0)
+    sp = wb.create_sheet('Shoot Plan', 4)
+    sp['A1'] = 'Shoot plan by place'
+    sp['A1'].font = Font(name=F, size=16, bold=True)
+    sp['A2'] = 'Do the LT1 rows first. Each place is one trip: take every photo and clip on the Shot List for that place and priority (filter the Shot List by Where and Priority).'
+    sp['A2'].font = Font(name=F, size=10, italic=True)
+    header(sp, 4, ['Priority', 'Where', 'Photos', 'Video clips', 'Screen recordings', 'Diagrams (Claude)', 'Clip minutes (approx)'], [10, 16, 10, 12, 16, 16, 18])
+    r = 5
+    for (pr, loc), v in sorted(plan.items(), key=lambda kv: (kv[0][0] != 'LT1', kv[0][1])):
+        put(sp, r, [pr, loc, v[0], v[1], v[2], v[3], round(v[4] / 60)])
+        r += 1
+    put(sp, r, ['Total', '', f'=SUM(C5:C{r-1})', f'=SUM(D5:D{r-1})', f'=SUM(E5:E{r-1})', f'=SUM(F5:F{r-1})', f'=SUM(G5:G{r-1})'], bold=True)
+    # HeyGen instructions
+    hg = wb.create_sheet('HeyGen Instructions', 1)
+    hg['A1'] = 'How HeyGen puts each video together'
+    hg['A1'].font = Font(name=F, size=16, bold=True)
+    header(hg, 3, ['Step', 'Instructions'], [8, 120])
+    lines = [
+        ('Setup', 'Avatars: each presenter (Kyle McClelland, Chris Munford, Danny Smith, Matthew Berrett, Dillon Jackson) has a HeyGen avatar and voice, made with that person\'s recorded consent. Use the presenter named on the Video List tab (column I) for every scene of that video.'),
+        ('Setup', 'Format: 16:9, 1080p. Font Arial (or the company brand font), white text with a dark band for lower thirds. Keep the same intro and closing card on every video.'),
+        ('Setup', 'Files: every photo, clip, screen recording and diagram has a shot number on the Shot List tab. Its file name and OneDrive link are in columns M and N of that tab. Download the shots a video needs before starting it.'),
+        ('1', 'Start a new HeyGen video named with the Video ID (for example LT1-C11-L03). Make one HeyGen scene for each row of that video on the Scene Shots tab, in scene order.'),
+        ('2', 'Paste the "Presenter says" text as the avatar\'s script for that scene. Do not reword it; the scripts were checked against the lessons and safety rules.'),
+        ('3', 'Lay out the scene by the "How to show" column: Avatar = avatar full frame in front of the backdrop shot (column E). Avatar + asset = the shot fills the screen and the avatar sits in a lower corner (about one quarter of the frame). Asset, voice-over = only the shot is seen and the avatar\'s voice narrates; no avatar on screen.'),
+        ('4', 'Put in the shots listed in column F. For a long clip, use the part named in brackets and trim it to the scene length (Seconds column). For a photo set, use the photo named in brackets; if there are several shots, show them one after another across the scene. Add a slow zoom to still photos.'),
+        ('5', 'If column G has a stock search phrase, use HeyGen\'s stock library for that scene instead of a company shot. Never use AI-generated footage of people doing lighting, electrical, ladder, lift or fall-protection work.'),
+        ('6', 'Add the "On-screen text" as a text overlay. Text with a person\'s name and title is a lower third. Safety notices (for example "Qualified persons only...", "Company stance; your company decides its own", "Example figures only") must stay on screen for the whole scene they appear in.'),
+        ('7', 'Check the video length against the Video length column on the Video List tab (within about 10%). Read the production notes for the video at the end of its block on the Scripts tab: they list blurring (logos, customer names, app branding) and other must-dos.'),
+        ('8', 'Export as MP4, 1080p, named with the Video ID (LT1-C11-L03.mp4). Upload it to YouTube or Vimeo, paste the link in column O of the Video List tab, and set the status to Published.'),
+        ('Review', 'Before publishing, a supervisor or Dillon Jackson watches every video that shows hands-on work and confirms it shows safe, correct practice.'),
+        ('Missing shot', 'If a shot is not ready, leave that scene as Avatar in front of the backdrop and write the missing shot number in Link notes (Video List column P). Do not substitute a different product or an AI image.'),
+    ]
+    for i, (a_, b_) in enumerate(lines, start=4):
+        put(hg, i, [a_, b_])
 wb.save(sys.argv[1])
 print('videos', len(man), 'scripts', len(scripts))
