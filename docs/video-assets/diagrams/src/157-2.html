@@ -1,0 +1,41 @@
+<style>
+.av{padding-right:470px}
+.av .notice{right:470px}
+.av .footer{right:470px}
+.rows{display:flex;flex-direction:column;gap:22px}
+.row{display:flex;align-items:center;gap:30px;background:var(--card);border-radius:16px;border-left:14px solid var(--amber);padding:28px 36px;font-size:46px}
+.row b{font-size:56px;color:var(--amber);min-width:44px}
+.eq{font-size:50px;line-height:1.5}
+.ans{font-weight:700;color:var(--navy)}
+.big{font-size:76px;font-weight:700;color:var(--navy)}
+.lbl{display:inline-block;background:var(--navy);color:#fff;font-size:34px;font-weight:700;padding:6px 18px;border-radius:8px;margin-bottom:18px}
+.lbl.r{background:var(--red)}.lbl.g{background:var(--green)}.lbl.a{background:var(--amber);color:var(--ink)}
+.band{background:var(--amber);color:var(--ink);font-size:48px;font-weight:700;padding:26px 36px;border-radius:14px;margin-top:40px;text-align:center}
+.band.n{background:var(--navy);color:#fff}
+.ring{display:inline-block;border:6px solid var(--amber);border-radius:48px;padding:2px 22px}
+.strike{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:5px}
+.card p{font-size:44px}
+.frame td{font-size:40px;padding:22px 26px}.frame th{font-size:40px}
+.frame>h1{margin-bottom:50px}
+.frame .small{font-size:34px}
+.nw .eq{white-space:nowrap;font-size:44px}
+.mid{display:flex;align-items:center;justify-content:center}
+.pill{display:inline-block;background:rgba(20,32,46,.92);color:#fff;font-size:44px;font-weight:700;padding:16px 30px;border-radius:40px}
+.pill.a{background:var(--amber);color:var(--ink)}
+</style>
+<div class="frame">
+  <h1>Inside an atom</h1>
+  <div style="display:flex;gap:60px;align-items:center">
+    <svg width="540" height="500" viewBox="0 0 540 500"><circle cx="270" cy="250" r="200" fill="none" stroke="#18324f" stroke-width="5" stroke-dasharray="4 10"/><circle cx="270.0" cy="250.0" r="26" fill="#c8312b"/><text x="270.0" y="261.7" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">+</text><circle cx="242.7" cy="225.4" r="26" fill="#9aa3ad"/><circle cx="297.3" cy="225.4" r="26" fill="#c8312b"/><text x="297.3" y="237.1" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">+</text><circle cx="226.3" cy="258.2" r="26" fill="#9aa3ad"/><circle cx="313.7" cy="258.2" r="26" fill="#c8312b"/><text x="313.7" y="269.9" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">+</text><circle cx="270.0" cy="288.2" r="26" fill="#9aa3ad"/><circle cx="248.2" cy="195.4" r="26" fill="#c8312b"/><text x="248.2" y="207.1" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">+</text><circle cx="291.8" cy="301.9" r="26" fill="#9aa3ad"/><circle cx="370.0" cy="76.8" r="26" fill="#2266b0"/><text x="370.0" y="88.5" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">−</text><circle cx="370.0" cy="423.2" r="26" fill="#2266b0"/><text x="370.0" y="434.9" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">−</text><circle cx="70.0" cy="250.0" r="26" fill="#2266b0"/><text x="70.0" y="261.7" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">−</text><circle cx="170.0" cy="76.8" r="26" fill="#2266b0"/><text x="170.0" y="88.5" font-size="39" font-weight="700" text-anchor="middle" fill="#fff">−</text></svg>
+    <div class="rows" style="flex:1">
+      <div class="row" style="border-left-color:transparent"><svg width="64" height="64"><circle cx="32.0" cy="32.0" r="28" fill="#c8312b"/><text x="32.0" y="44.6" font-size="42" font-weight="700" text-anchor="middle" fill="#fff">+</text></svg><span><b style="font-size:46px;color:#14202e;display:inline">Protons</b> (+)</span></div>
+      <div class="row" style="border-left-color:transparent"><svg width="64" height="64"><circle cx="32" cy="32" r="28" fill="#9aa3ad"/></svg><span><b style="font-size:46px;color:#14202e;display:inline">Neutrons</b> (no charge)</span></div>
+      <div class="row" style="border-left-color:transparent"><svg width="64" height="64"><circle cx="32.0" cy="32.0" r="28" fill="#2266b0"/><text x="32.0" y="44.6" font-size="42" font-weight="700" text-anchor="middle" fill="#fff">−</text></svg><span><b style="font-size:46px;color:#14202e;display:inline">Electrons</b> (−)</span></div>
+    </div>
+  </div>
+  <div class="grid g2" style="flex:0 0 auto;margin-top:30px">
+    <div class="card mid" style="flex-direction:column;padding:24px"><svg width="480" height="100" viewBox="0 0 480 100"><circle cx="90" cy="50" r="36" fill="#c8312b"/><text x="90" y="66" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">+</text><circle cx="390" cy="50" r="36" fill="#2266b0"/><text x="390" y="66" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">−</text><path d="M150 50 h60 l0 -16 l30 16 l-30 16 l0 -16" fill="#14202e" stroke="#14202e" stroke-width="6"/><path d="M330 50 h-60 l0 -16 l-30 16 l30 16 l0 -16" fill="#14202e" stroke="#14202e" stroke-width="6"/></svg><p style="font-weight:700">Opposite charges attract</p></div>
+    <div class="card mid" style="flex-direction:column;padding:24px"><svg width="480" height="100" viewBox="0 0 480 100"><circle cx="40" cy="50" r="36" fill="#2266b0"/><text x="40" y="66" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">−</text><circle cx="440" cy="50" r="36" fill="#2266b0"/><text x="440" y="66" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">−</text><path d="M190 50 h-60 l0 -16 l-30 16 l30 16 l0 -16" fill="#14202e" stroke="#14202e" stroke-width="6"/><path d="M290 50 h60 l0 -16 l30 16 l-30 16 l0 -16" fill="#14202e" stroke="#14202e" stroke-width="6"/></svg><p style="font-weight:700">Like charges repel</p></div>
+  </div>
+  <div class="footer">LT1-C14 Lesson 2 · Atoms, charge and current flow</div>
+</div>
