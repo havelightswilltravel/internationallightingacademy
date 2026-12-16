@@ -1,0 +1,27 @@
+<style>
+.av{padding-right:500px}
+.eq{font-size:58px;font-weight:700;color:var(--navy);line-height:1.25}
+.eq .hl{color:var(--green)}
+.eqcard{background:var(--card);border:3px solid var(--line);border-left:16px solid var(--amber);border-radius:18px;padding:30px 40px;margin-bottom:28px}
+.lbl{font-size:34px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.pill{display:inline-block;background:rgba(20,32,46,.94);color:#fff;font-size:40px;font-weight:700;padding:16px 30px;border-radius:14px;border-left:14px solid var(--amber);line-height:1.2}
+.pill.amber{background:var(--amber);color:var(--ink);border-left-color:var(--navy)}
+.pill.red{border-left-color:var(--red)}.pill.green{border-left-color:var(--green)}
+.row{display:flex;gap:28px;align-items:stretch}
+.chip{flex:1;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:24px 28px;font-size:48px;font-weight:700;color:var(--navy);text-align:center}
+.chip span{display:block;font-size:34px;color:var(--muted);font-weight:400;margin-bottom:6px}
+.arrow{color:var(--amber);font-weight:700}
+.card p{font-size:36px}
+td.b{font-weight:700;color:var(--navy)}
+.notice.av2{padding-right:520px}
+</style>
+<div class="frame av" style="padding-bottom:120px;">
+ <h1>A whole building</h1>
+
+ <div class="eqcard"><div class="lbl">Total power</div>
+  <div class="eq">50 fixtures &times; 100 W = 5,000 W = <span class="hl">5 kW</span></div></div>
+ <div class="eqcard"><div class="lbl">Energy for 3,000 hours a year</div>
+  <div class="eq">5 kW &times; 3,000 h = <span class="hl">15,000 kWh a year</span></div></div>
+ <div><span class="pill amber">Convert to kW first: no &divide; 1,000 at the end</span></div>
+ <div class="footer">LT1-C14 &middot; Energy and kilowatt-hours</div>
+</div>

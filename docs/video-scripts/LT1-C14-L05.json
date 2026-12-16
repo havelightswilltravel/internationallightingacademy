@@ -44,8 +44,8 @@
    "speaker": "Danny Smith",
    "background": "Danny holds a 100 W, 120 V incandescent lamp, out of any socket, and touches the meter probes to its base contacts. Close-up of the meter showing about 10 Ω.",
    "on_screen": "Hot: 144 Ω | Cold: about 10 Ω\nInrush: 120 ÷ 10 = 12 A | Running: 120 ÷ 144 ≈ 0.83 A",
-   "says": "Now a 100 watt, 120 volt incandescent lamp. Lit, its hot resistance is 144 ohms. But this lamp is out of the socket, cold and unpowered, and the meter reads about 10 ohms. A tungsten filament's resistance rises enormously as it heats past 2,000 degrees. So at switch-on, the cold filament lets an inrush flow: 120 divided by 10 is 12 amps, for a split second. Once hot, it's about 0.83 amps. That's why incandescent lamps usually fail the moment you switch them on. The filament is the same; only its temperature changed.",
-   "seconds": 37
+   "says": "Now a 100 watt, 120 volt incandescent lamp. Lit, its hot resistance is 144 ohms. But this lamp is out of the socket, cold and unpowered, and the meter reads about 10 ohms. A tungsten filament's resistance rises enormously as it heats past 2,000 degrees Celsius. So at switch-on, the cold filament lets an inrush flow: 120 divided by 10 is 12 amps, for a split second. Once hot, it's about 0.83 amps. That's why incandescent lamps usually fail the moment you switch them on. The filament is the same; only its temperature changed.",
+   "seconds": 38
   },
   {
    "scene": 6,

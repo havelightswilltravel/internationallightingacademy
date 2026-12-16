@@ -1,0 +1,27 @@
+<style>.fill{flex:1;display:flex;flex-direction:column;gap:28px;min-height:0}.fill>.grid,.fill>.grow{flex:1}.fill .card{display:flex;flex-direction:column;justify-content:center}.fill .card p{font-size:44px}.big td{font-size:40px;padding:20px 26px}.big th{font-size:40px}</style>
+<div class="frame">
+ <h1>Open shared neutral</h1>
+ <div class="fill"><div class="grid" style="grid-template-columns:760px 1fr;gap:40px">
+  <div style="display:flex;align-items:center"><svg width="740" height="700" viewBox="0 0 760 720">
+ <circle cx="120" cy="360" r="80" fill="#fff" stroke="#18324f" stroke-width="6"/><text x="120" y="352" font-size="38" font-weight="700" text-anchor="middle" fill="#18324f">240 V</text><text x="120" y="392" font-size="26" text-anchor="middle" fill="#5b6675">120/240</text>
+ <path d="M120,280 L120,90 L640,90 L640,160" fill="none" stroke="#14202e" stroke-width="10"/>
+ <path d="M120,440 L120,630 L640,630 L640,560" fill="none" stroke="#c8312b" stroke-width="10"/>
+ <rect x="510" y="160" width="260" height="140" rx="14" fill="#fff" stroke="#2266b0" stroke-width="6" transform="translate(-10,0)"/>
+ <text x="630" y="215" font-size="36" font-weight="700" text-anchor="middle" fill="#14202e">600 W</text><text x="630" y="262" font-size="34" text-anchor="middle" fill="#14202e">24 &Omega;</text>
+ <rect x="500" y="420" width="260" height="140" rx="14" fill="#fff" stroke="#2266b0" stroke-width="6"/>
+ <text x="630" y="475" font-size="36" font-weight="700" text-anchor="middle" fill="#14202e">120 W</text><text x="630" y="522" font-size="34" text-anchor="middle" fill="#14202e">120 &Omega;</text>
+ <path d="M640,300 L640,420" stroke="#2266b0" stroke-width="10"/>
+ <path d="M200,360 L330,360 M420,360 L640,360" stroke="#9aa3ad" stroke-width="10" stroke-dasharray="16 10"/>
+ <text x="375" y="380" font-size="64" font-weight="700" text-anchor="middle" fill="#c8312b">&#10007;</text>
+ <text x="375" y="320" font-size="30" font-weight="700" text-anchor="middle" fill="#c8312b">neutral open</text>
+ <text x="340" y="450" font-size="30" font-weight="700" fill="#2266b0" text-anchor="middle">loads now in series</text>
+</svg></div>
+  <table class="big" style="align-self:center">
+   <tr><td>Loads</td><td>24 + 120 = <b>144 &Omega;</b></td></tr>
+   <tr><td>Current</td><td>240 / 144 = <b>1.67 A</b></td></tr>
+   <tr><td>120 W load</td><td>1.67 &times; 120 = <b class="x">about 200 V</b></td></tr>
+   <tr><td>600 W load</td><td>1.67 &times; 24 = <b>about 40 V</b></td></tr>
+   <tr><td colspan="2" style="background:#fff4dc">Smaller load gets wrecked. <b>Report it right away.</b></td></tr>
+  </table>
+ </div></div>
+ <div class="footer">LT1-C14 &middot; Hot, neutral and ground</div></div>

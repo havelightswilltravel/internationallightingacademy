@@ -1,0 +1,43 @@
+<style>
+.av{padding-right:500px}
+.eq{font-size:58px;font-weight:700;color:var(--navy);line-height:1.25}
+.eq .hl{color:var(--green)}
+.eqcard{background:var(--card);border:3px solid var(--line);border-left:16px solid var(--amber);border-radius:18px;padding:30px 40px;margin-bottom:28px}
+.lbl{font-size:34px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.pill{display:inline-block;background:rgba(20,32,46,.94);color:#fff;font-size:40px;font-weight:700;padding:16px 30px;border-radius:14px;border-left:14px solid var(--amber);line-height:1.2}
+.pill.amber{background:var(--amber);color:var(--ink);border-left-color:var(--navy)}
+.pill.red{border-left-color:var(--red)}.pill.green{border-left-color:var(--green)}
+.row{display:flex;gap:28px;align-items:stretch}
+.chip{flex:1;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:24px 28px;font-size:48px;font-weight:700;color:var(--navy);text-align:center}
+.chip span{display:block;font-size:34px;color:var(--muted);font-weight:400;margin-bottom:6px}
+.arrow{color:var(--amber);font-weight:700}
+.card p{font-size:36px}
+td.b{font-weight:700;color:var(--navy)}
+.notice.av2{padding-right:520px}
+</style>
+<div class="frame av" style="padding-bottom:120px;">
+ <h1>Other systems you may see</h1>
+
+ <div style="display:flex;gap:50px;align-items:flex-start">
+  <svg width="560" height="640" viewBox="0 0 560 640">
+   <rect x="10" y="10" width="540" height="620" rx="20" fill="#e9ecf0" stroke="#18324f" stroke-width="6"/>
+   <rect x="80" y="70" width="44" height="440" rx="8" fill="#14202e"/>
+   <rect x="200" y="70" width="44" height="440" rx="8" fill="#f28c16"/>
+   <rect x="320" y="70" width="44" height="440" rx="8" fill="#14202e"/>
+   <rect x="440" y="70" width="44" height="440" rx="8" fill="#ffffff" stroke="#5b6675" stroke-width="4"/>
+   <text x="102" y="560" text-anchor="middle" font-size="40" font-weight="700" fill="#14202e">A</text>
+   <text x="222" y="560" text-anchor="middle" font-size="40" font-weight="700" fill="#c26a00">B</text>
+   <text x="342" y="560" text-anchor="middle" font-size="40" font-weight="700" fill="#14202e">C</text>
+   <text x="462" y="560" text-anchor="middle" font-size="40" font-weight="700" fill="#14202e">N</text>
+   <text x="102" y="610" text-anchor="middle" font-size="34" fill="#14202e">120 V</text>
+   <text x="222" y="610" text-anchor="middle" font-size="34" font-weight="700" fill="#c26a00">&#8776;208 V</text>
+   <text x="342" y="610" text-anchor="middle" font-size="34" fill="#14202e">120 V</text>
+  </svg>
+  <div style="flex:1">
+   <div class="card" style="border-color:#f28c16;margin-bottom:28px"><h3 style="color:#c26a00">High-leg delta</h3><p>High leg about <b>208 V to neutral</b>, marked <b style="color:#c26a00">orange</b></p></div>
+   <div class="card bad" style="margin-bottom:28px"><p><span class="x">&#10007; Never</span> put a 120 V fixture on the high leg</p></div>
+   <div class="card"><p><b>347/600 V:</b> common in Canada</p></div>
+  </div>
+ </div>
+ <div class="footer">Readings to neutral shown below each bus &middot; LT1-C14 &middot; Building voltage systems</div>
+</div>

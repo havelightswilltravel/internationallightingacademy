@@ -1,0 +1,38 @@
+<style>
+.av{padding-right:500px}
+.eq{font-size:58px;font-weight:700;color:var(--navy);line-height:1.25}
+.eq .hl{color:var(--green)}
+.eqcard{background:var(--card);border:3px solid var(--line);border-left:16px solid var(--amber);border-radius:18px;padding:30px 40px;margin-bottom:28px}
+.lbl{font-size:34px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.pill{display:inline-block;background:rgba(20,32,46,.94);color:#fff;font-size:40px;font-weight:700;padding:16px 30px;border-radius:14px;border-left:14px solid var(--amber);line-height:1.2}
+.pill.amber{background:var(--amber);color:var(--ink);border-left-color:var(--navy)}
+.pill.red{border-left-color:var(--red)}.pill.green{border-left-color:var(--green)}
+.row{display:flex;gap:28px;align-items:stretch}
+.chip{flex:1;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:24px 28px;font-size:48px;font-weight:700;color:var(--navy);text-align:center}
+.chip span{display:block;font-size:34px;color:var(--muted);font-weight:400;margin-bottom:6px}
+.arrow{color:var(--amber);font-weight:700}
+.card p{font-size:36px}
+td.b{font-weight:700;color:var(--navy)}
+.notice.av2{padding-right:520px}
+</style>
+<div class="frame av" style="padding-bottom:120px;">
+ <h1>Power: watts = volts &times; amps</h1>
+
+ <div style="display:flex;gap:70px;align-items:center;flex:1">
+  <svg width="520" height="520" viewBox="0 0 520 520">
+   <circle cx="260" cy="260" r="240" fill="#fff" stroke="#18324f" stroke-width="10"/>
+   <line x1="20" y1="260" x2="500" y2="260" stroke="#18324f" stroke-width="10"/>
+   <line x1="260" y1="260" x2="260" y2="500" stroke="#18324f" stroke-width="10"/>
+   <text x="260" y="205" text-anchor="middle" font-size="150" font-weight="700" fill="#f2a516">P</text>
+   <text x="148" y="420" text-anchor="middle" font-size="130" font-weight="700" fill="#18324f">E</text>
+   <text x="372" y="420" text-anchor="middle" font-size="130" font-weight="700" fill="#18324f">I</text>
+  </svg>
+  <div style="flex:1">
+   <div class="eq" style="font-size:66px;margin-bottom:24px">P = E &times; I</div>
+   <div class="eqcard" style="border-left-color:var(--green)"><div class="lbl" style="color:var(--green)">Used most</div><div class="eq" style="font-size:66px">I = P &divide; E</div></div>
+   <div class="eq" style="font-size:66px;margin-bottom:30px">E = P &divide; I</div>
+   <div style="font-size:36px;color:var(--muted)">P = watts &middot; E = volts &middot; I = amps</div>
+  </div>
+ </div>
+ <div class="footer">LT1-C14 &middot; Power and amperage calculations</div>
+</div>

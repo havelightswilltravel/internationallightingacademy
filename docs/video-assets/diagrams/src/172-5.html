@@ -1,0 +1,35 @@
+<style>
+.av{padding-right:470px}
+.av .notice{right:470px}
+.av .footer{right:470px}
+.rows{display:flex;flex-direction:column;gap:22px}
+.row{display:flex;align-items:center;gap:30px;background:var(--card);border-radius:16px;border-left:14px solid var(--amber);padding:28px 36px;font-size:46px}
+.row b{font-size:56px;color:var(--amber);min-width:44px}
+.eq{font-size:50px;line-height:1.5}
+.ans{font-weight:700;color:var(--navy)}
+.big{font-size:76px;font-weight:700;color:var(--navy)}
+.lbl{display:inline-block;background:var(--navy);color:#fff;font-size:34px;font-weight:700;padding:6px 18px;border-radius:8px;margin-bottom:18px}
+.lbl.r{background:var(--red)}.lbl.g{background:var(--green)}.lbl.a{background:var(--amber);color:var(--ink)}
+.band{background:var(--amber);color:var(--ink);font-size:48px;font-weight:700;padding:26px 36px;border-radius:14px;margin-top:40px;text-align:center}
+.band.n{background:var(--navy);color:#fff}
+.ring{display:inline-block;border:6px solid var(--amber);border-radius:48px;padding:2px 22px}
+.strike{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:5px}
+.card p{font-size:44px}
+.frame td{font-size:40px;padding:22px 26px}.frame th{font-size:40px}
+.frame>h1{margin-bottom:50px}
+.frame .small{font-size:34px}
+.nw .eq{white-space:nowrap;font-size:44px}
+.mid{display:flex;align-items:center;justify-content:center}
+.pill{display:inline-block;background:rgba(20,32,46,.92);color:#fff;font-size:44px;font-weight:700;padding:16px 30px;border-radius:40px}
+.pill.a{background:var(--amber);color:var(--ink)}
+</style>
+<div class="frame">
+  <h1>C10: a 100 W, 120 V lamp on 277 V</h1>
+  <div class="steps" style="flex:0 0 auto">
+    <div class="step"><b>1</b>Hot resistance<br><br><span class="eq">120 × 120 ÷ 100 W</span><br><span class="big">= 144 Ω</span></div>
+    <div class="step"><b>2</b>On 277 V<br><br><span class="eq">277 ÷ 144</span><br><span class="big">≈ 1.9 A</span><br><span class="small">Normal: about 0.83 A</span></div>
+    <div class="step" style="border-top-color:var(--red)"><b style="color:var(--red)">3</b><span class="x" style="font-size:50px">Filament burns out almost instantly</span></div>
+  </div>
+  <div class="band n">A lamp is a fixed resistance: more voltage, more current</div>
+  <div class="footer">LT1-C14 Lesson 17 · Practice problems</div>
+</div>

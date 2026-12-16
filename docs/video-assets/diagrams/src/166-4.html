@@ -1,0 +1,43 @@
+<style>
+.av{padding-right:500px}
+.eq{font-size:58px;font-weight:700;color:var(--navy);line-height:1.25}
+.eq .hl{color:var(--green)}
+.eqcard{background:var(--card);border:3px solid var(--line);border-left:16px solid var(--amber);border-radius:18px;padding:30px 40px;margin-bottom:28px}
+.lbl{font-size:34px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.pill{display:inline-block;background:rgba(20,32,46,.94);color:#fff;font-size:40px;font-weight:700;padding:16px 30px;border-radius:14px;border-left:14px solid var(--amber);line-height:1.2}
+.pill.amber{background:var(--amber);color:var(--ink);border-left-color:var(--navy)}
+.pill.red{border-left-color:var(--red)}.pill.green{border-left-color:var(--green)}
+.row{display:flex;gap:28px;align-items:stretch}
+.chip{flex:1;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:24px 28px;font-size:48px;font-weight:700;color:var(--navy);text-align:center}
+.chip span{display:block;font-size:34px;color:var(--muted);font-weight:400;margin-bottom:6px}
+.arrow{color:var(--amber);font-weight:700}
+.card p{font-size:36px}
+td.b{font-weight:700;color:var(--navy)}
+.notice.av2{padding-right:520px}
+</style>
+<div class="frame av" style="padding-bottom:190px;">
+ <h1>Normal range: about &plusmn;5%</h1>
+
+ <div style="display:flex;gap:50px;align-items:flex-start">
+  <table style="width:640px">
+   <tr><th>Nominal</th><th>Normal range</th></tr>
+   <tr><td class="b">120 V</td><td>114-126 V</td></tr>
+   <tr><td class="b">208 V</td><td>198-218 V</td></tr>
+   <tr><td class="b">277 V</td><td>263-291 V</td></tr>
+   <tr><td class="b">480 V</td><td>456-504 V</td></tr>
+  </table>
+  <div style="flex:1">
+   <svg width="540" height="360" viewBox="0 0 540 360">
+    <rect x="10" y="10" width="520" height="340" rx="40" fill="#f2a516"/>
+    <rect x="50" y="50" width="440" height="190" rx="16" fill="#cfe0c8" stroke="#14202e" stroke-width="5"/>
+    <text x="460" y="185" text-anchor="end" font-size="120" font-weight="700" fill="#14202e" font-family="Courier New, monospace">124.0</text>
+    <text x="460" y="226" text-anchor="end" font-size="34" font-weight="700" fill="#14202e">V AC</text>
+    <text x="270" y="305" text-anchor="middle" font-size="40" font-weight="700" fill="#14202e">On a 120 V circuit</text>
+   </svg>
+   <div style="margin-top:20px"><span class="pill green">Normal</span></div>
+  </div>
+ </div>
+ <div style="margin-top:30px;font-size:36px">Far outside the range? <b>Report it.</b></div>
+ <div class="footer" style="bottom:110px">LT1-C14 &middot; Building voltage systems</div>
+ <div class="notice av2">Qualified persons only: check live voltage only after your supervisor deems you qualified.</div>
+</div>

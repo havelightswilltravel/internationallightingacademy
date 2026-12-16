@@ -1,0 +1,30 @@
+<style>
+.av{padding-right:500px}
+.eq{font-size:58px;font-weight:700;color:var(--navy);line-height:1.25}
+.eq .hl{color:var(--green)}
+.eqcard{background:var(--card);border:3px solid var(--line);border-left:16px solid var(--amber);border-radius:18px;padding:30px 40px;margin-bottom:28px}
+.lbl{font-size:34px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px}
+.pill{display:inline-block;background:rgba(20,32,46,.94);color:#fff;font-size:40px;font-weight:700;padding:16px 30px;border-radius:14px;border-left:14px solid var(--amber);line-height:1.2}
+.pill.amber{background:var(--amber);color:var(--ink);border-left-color:var(--navy)}
+.pill.red{border-left-color:var(--red)}.pill.green{border-left-color:var(--green)}
+.row{display:flex;gap:28px;align-items:stretch}
+.chip{flex:1;background:var(--card);border:3px solid var(--line);border-radius:18px;padding:24px 28px;font-size:48px;font-weight:700;color:var(--navy);text-align:center}
+.chip span{display:block;font-size:34px;color:var(--muted);font-weight:400;margin-bottom:6px}
+.arrow{color:var(--amber);font-weight:700}
+.card p{font-size:36px}
+td.b{font-weight:700;color:var(--navy)}
+.notice.av2{padding-right:520px}
+</style>
+<div class="frame" style="padding-bottom:190px;">
+ <h1>Retrofit savings: 100 fixtures <span class="tag">Example figures only</span></h1>
+
+ <table style="margin-top:10px">
+  <tr><th style="width:260px"></th><th>Calculation</th><th style="width:420px">Energy a year</th></tr>
+  <tr><td class="b" style="font-size:44px">Old</td><td style="font-size:44px">100 &times; 458 W &times; 4,000 h &divide; 1,000</td><td style="font-size:44px">183,200 kWh</td></tr>
+  <tr><td class="b" style="font-size:44px">New</td><td style="font-size:44px">100 &times; 150 W &times; 4,000 h &divide; 1,000</td><td style="font-size:44px">60,000 kWh</td></tr>
+  <tr><td class="b" style="font-size:44px;color:var(--green)">Savings</td><td style="font-size:44px">183,200 &minus; 60,000</td><td style="font-size:48px;font-weight:700;color:var(--green)">123,200 kWh</td></tr>
+ </table>
+ <div style="margin-top:40px"><span class="pill amber">Use input watts from the label, not just lamp watts</span></div>
+ <div class="footer" style="bottom:110px">458 W = 400 W metal halide lamp plus ballast losses &middot; LT1-C14 &middot; Energy and kilowatt-hours</div>
+ <div class="notice">Example figures only. Real rates vary by utility, customer, season and time of day.</div>
+</div>
