@@ -187,6 +187,8 @@ if SHOTS.exists():
     # Scene by scene
     PJ = ROOT / 'docs' / 'video-assets' / 'diagrams' / 'parts.json'
     dpart = {(q['shot'], q['part']): q['id'] for q in json.loads(PJ.read_text())} if PJ.exists() else {}
+    OV = PJ.parent / 'overrides.json'
+    dover = json.loads(OV.read_text()) if OV.exists() else {}
     ss = wb.create_sheet('Scene Shots', 3)
     ss['A1'] = 'Scene by scene: what HeyGen shows'
     ss['A1'].font = Font(name=F, size=16, bold=True)
@@ -199,7 +201,7 @@ if SHOTS.exists():
     for x in sh['scenes']:
         sc = scripts[x['vid']]
         scene = next((y for y in sc['scenes'] if y['scene'] == x['scene']), {})
-        shots = '; '.join((dpart.get((i['num'], i.get('part') or '')) or f"{i['num']}") + (f" ({i['part']})" if i.get('part') else '') for i in x.get('shots', []))
+        shots = '; '.join((dover.get(f"{x['vid']}|{x['scene']}|{dpart.get((i['num'], i.get('part') or ''))}") or dpart.get((i['num'], i.get('part') or '')) or f"{i['num']}") + (f" ({i['part']})" if i.get('part') else '') for i in x.get('shots', []))
         put(ss, r, [x['vid'], x['scene'], scene.get('speaker') or sc.get('presenter'), x['show'], x.get('backdrop'), shots or None, x.get('stock') or None,
                     scene.get('on_screen'), scene.get('says'), scene.get('seconds')])
         r += 1
