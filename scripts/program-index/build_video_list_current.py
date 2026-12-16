@@ -138,13 +138,14 @@ steps = [
     ('4', 'On the Video List tab, find the row with that Video ID (column B) and paste the link in the yellow Video link column (column O).'),
     ('5', 'Set Script status (column K) to Published. Use Link notes (column P) for anything I should know, such as "re-shoot planned".'),
     ('6', 'Upload this spreadsheet in the chat whenever you have a batch of links. I put each link into its lesson on the website.'),
+    ('Photos', 'Photos and clips you take for the videos go on the Shot List tab, not here: name each file by its shot number (12.jpg, 12.mp4, or 12-1.jpg, 12-2.jpg for a photo set), upload it to OneDrive, and paste the file name and OneDrive link in that tab\'s yellow columns (M and N).'),
 ]
 header(hw, 3, ['Step', 'What to do'], [8, 110])
 for i, (n, t) in enumerate(steps, start=4):
     put(hw, i, [n, t])
-header(hw, 11, ['Example row', 'Video ID: LT1-C03-L02    Video link: https://vimeo.com/123456789    Status: Published    (example link only)'], [8, 110])
-hw['A13'] = 'Tips: one link per row; paste only the link, nothing else in that cell. Leave the cell empty until the video is uploaded. Do not change the Video ID column.'
-hw['A13'].font = Font(name=F, size=10, italic=True)
+header(hw, 12, ['Example row', 'Video ID: LT1-C03-L02    Video link: https://vimeo.com/123456789    Status: Published    (example link only)'], [8, 110])
+hw['A14'] = 'Tips: one link per row; paste only the link, nothing else in that cell. Leave the cell empty until the video is uploaded. Do not change the Video ID column.'
+hw['A14'].font = Font(name=F, size=10, italic=True)
 j += 2
 put(sm, j, ['Videos with a link', f'=COUNTA({rng("O")})'], bold=True)
 put(sm, j + 1, ['Videos still without a link', f'=COUNTA({rng("B")})-COUNTA({rng("O")})'], bold=True)
@@ -243,5 +244,7 @@ if SHOTS.exists():
     ]
     for i, (a_, b_) in enumerate(lines, start=4):
         put(hg, i, [a_, b_])
+    want = ['Summary', 'HeyGen Instructions', 'How to add links', 'Video List', 'Shot List', 'Shoot Plan', 'Scene Shots', 'Scripts']
+    wb._sheets = [wb[n] for n in want] + [x for x in wb._sheets if x.title not in want]
 wb.save(sys.argv[1])
 print('videos', len(man), 'scripts', len(scripts))
