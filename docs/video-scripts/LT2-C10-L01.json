@@ -43,7 +43,7 @@
    "speaker": "Danny Smith",
    "background": "Two meters connected to an LED driver input: an average-responding meter and a true-RMS meter showing different current readings.",
    "on_screen": "LED drivers = nonlinear loads | average-responding meters can read low | company standard: true-RMS only",
-   "says": "Incandescent lamps are linear loads; their current follows the voltage. LED drivers and electronic ballasts are nonlinear. They draw current in short pulses near the peaks, so the waveform's distorted, with harmonics. Watch these two meters on the same driver. The cheap average-responding meter assumes a perfect sine wave and reads low. The true-RMS meter reads the real value. Our company standard: true-RMS meters only for lighting service.",
+   "says": "Incandescent lamps are linear loads; their current follows the voltage. LED drivers and electronic ballasts are nonlinear. They draw current in short pulses near the peaks, so the waveform's distorted, with harmonics. Watch these two meters on the same driver. The cheap average-responding meter assumes a perfect sine wave and reads low. The true-RMS meter reads the real value. HLWT's standard: true-RMS meters only for lighting service.",
    "seconds": 27
   },
   {

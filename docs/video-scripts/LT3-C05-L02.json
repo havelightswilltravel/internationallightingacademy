@@ -18,8 +18,8 @@
    "scene": 2,
    "speaker": "Danny Smith",
    "background": "On-screen safety callout over the panel door.",
-   "on_screen": "Dead front off = energized-work exposure. Our company: only under an electrician's supervision. | Company stance; your company decides its own. Qualified-person rule, PPE and approach boundaries still apply.",
-   "says": "Opening the door to operate a breaker is normal work. Removing the dead front exposes energized parts, and that's energized work requiring an arc-flash and shock risk assessment, PPE per the label or company table, and a qualified person. At our company, a tech working under an electrician's supervision may remove a dead front and swap a breaker, with the panel locked out whenever feasible. That's our company's stance; other companies may be stricter, so follow your company's written policy.",
+   "on_screen": "Dead front off = energized-work exposure. HLWT: only under an electrician's supervision. | Company stance; your company decides its own. Qualified-person rule, PPE and approach boundaries still apply.",
+   "says": "Opening the door to operate a breaker is normal work. Removing the dead front exposes energized parts, and that's energized work requiring an arc-flash and shock risk assessment, PPE per the label or company table, and a qualified person. At HLWT, a tech working under an electrician's supervision may remove a dead front and swap a breaker, with the panel locked out whenever feasible. That's HLWT's stance; other companies may be stricter, so follow your company's written policy.",
    "seconds": 32
   },
   {
@@ -71,6 +71,6 @@
    "seconds": 25
   }
  ],
- "production_notes": "Panel de-energized and locked out, per the lesson's video suggestion; lead tech is a qualified person in PPE. Show the lock at the upstream disconnect and live-dead-live before the dead front comes off. Resolved (owner decision, November 2026): at our company a tech working under an electrician's supervision may remove a dead front and swap a breaker; this is a company stance that licensees must set for themselves, so re-record scene 2 if their policy differs. Techs still may not operate main breakers or switchgear (often the upstream lockout point); an electrician operates the upstream lockout.",
+ "production_notes": "Panel de-energized and locked out, per the lesson's video suggestion; lead tech is a qualified person in PPE. Show the lock at the upstream disconnect and live-dead-live before the dead front comes off. Resolved (owner decision, November 2026): at HLWT a tech working under an electrician's supervision may remove a dead front and swap a breaker; this is a company stance that licensees must set for themselves, so re-record scene 2 if their policy differs. Techs still may not operate main breakers or switchgear (often the upstream lockout point); an electrician operates the upstream lockout.",
  "old_vid": "LT3-C05-L02"
 }
