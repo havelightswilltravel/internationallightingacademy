@@ -2,30 +2,30 @@
  "vid": "LT3-C06-L03",
  "title": "De-Energize First and Test Before Touch",
  "course": "LT3-C06",
- "presenter": "Matthew Berrett",
+ "presenter": "Les Banks",
  "source": "lesson",
  "target_seconds": 360,
- "production_notes": "Matthew Berrett presents. Dillon Jackson demonstrates the lockout and the live-dead-live check at a training fixture on a contactor-controlled row; in the troubleshooting scene Dillon plays the qualified technician (in the PPE our electrical safety program requires, CAT III 600 V or higher meter) and a trainee (unnamed) watches from outside the taped boundary. The energized reading in scene 10 is filmed only at a guarded training setup under a qualified supervisor, or as an insert shot on a proving unit; keep the 'Qualified persons only' line on screen throughout that scene. The lockout scenes use a genuinely locked-out circuit. Props: panel directory, a simple drawing sheet, lighting disconnect with visible blades if available, emergency battery pack in the fixture, personal lock and tag, proving unit, non-contact tester, time clock. This is awareness training, not NFPA 70E qualification. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/03-de-energize-first-and-test-before-touch.md.",
+ "production_notes": "Les Banks presents. Dillon Jackson demonstrates the lockout and the live-dead-live check at a training fixture on a contactor-controlled row; in the troubleshooting scene Dillon plays the qualified technician (in the PPE our electrical safety program requires, CAT III 600 V or higher meter) and a trainee (unnamed) watches from outside the taped boundary. The energized reading in scene 10 is filmed only at a guarded training setup under a qualified supervisor, or as an insert shot on a proving unit; keep the 'Qualified persons only' line on screen throughout that scene. The lockout scenes use a genuinely locked-out circuit. Props: panel directory, a simple drawing sheet, lighting disconnect with visible blades if available, emergency battery pack in the fixture, personal lock and tag, proving unit, non-contact tester, time clock. This is awareness training, not NFPA 70E qualification. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/03-de-energize-first-and-test-before-touch.md.",
  "scenes": [
   {
    "scene": 1,
-   "speaker": "Matthew Berrett",
-   "background": "Shop training wall with a row of fixtures, a panel and a time clock. Medium shot of Matthew.",
+   "speaker": "Les Banks",
+   "background": "Shop training wall with a row of fixtures, a panel and a time clock. Medium shot of Les.",
    "on_screen": "De-Energize First and Test Before Touch",
    "says": "For a lighting technician, the normal condition for work is de-energized. NFPA 70E calls it an electrically safe work condition. OSHA and NFPA 70E both start there. Energized work is allowed only when de-energizing would create an additional hazard or is infeasible. Convenience, cost and schedule are not reasons. Not the customer being in a hurry, not you running late. In this lesson you'll see how we set up that safe condition step by step, and why test before touch is the step that protects your life.",
    "seconds": 35
   },
   {
    "scene": 2,
-   "speaker": "Matthew Berrett",
-   "background": "Close-up on Matthew.",
+   "speaker": "Les Banks",
+   "background": "Close-up on Les.",
    "on_screen": "Company stance: a narrow exception for qualified, authorized technicians. Everything else is locked out.",
    "says": "Our company's stance on energized lighting work in occupied buildings, from lesson one, is a narrow exception for qualified, authorized technicians. Your company decides its own. Everything else gets locked out.",
    "seconds": 12
   },
   {
    "scene": 3,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Graphic with questions appearing one at a time over shots of a fixture, an open box, and an emergency battery pack.",
    "on_screen": "Could I touch a conductor? Reach into a box? Am I unqualified? More than one source? Can the area be lit another way?",
    "says": "So before every task, ask. Will I touch, or could I touch, a conductor or terminal? Will I reach inside a wiring compartment or box? Am I unqualified for energized work on this task? If yes to any of those, de-energize, lock out and verify. Is there more than one source, like an emergency battery, an inverter, a second circuit or a generator? Isolate and verify every one. And can the area be lit another way? Then de-energizing creates no hazard. De-energize.",
@@ -33,15 +33,15 @@
   },
   {
    "scene": 4,
-   "speaker": "Matthew Berrett",
-   "background": "Dillon reads a work order, checks the panel directory and a drawing, then opens the fixture door to look for a battery pack. Matthew voice-over.",
+   "speaker": "Les Banks",
+   "background": "Dillon reads a work order, checks the panel directory and a drawing, then opens the fixture door to look for a battery pack. Les voice-over.",
    "on_screen": "1. Identify every source",
    "says": "Here's a real assignment. Replace a fixture on a row of lights controlled by a contactor. Step one: identify every source. Our tech checks the panel directory, the drawing and the fixture itself. He's looking for emergency battery packs, inverters, second circuits in the box, and shared neutrals.",
    "seconds": 19
   },
   {
    "scene": 5,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Dillon turns off the wall switch, opens the breaker, opens a lighting disconnect and looks at the blades, disconnects the battery pack, then applies his own lock and tag.",
    "on_screen": "2. Load off, then open the breaker or disconnect\n3. Check it's open\n4. Release stored energy\n5. Your lock, your tag",
    "says": "Step two: turn off the load at the switch or control first, then open the breaker or disconnect. Step three: check that it's open. Where you can see the blades of a disconnect, look. Step four: release stored energy. Battery packs and some drivers and capacitors store it, so disconnect the battery per the manufacturer's instructions. Step five: your own lock and your own tag, as you learned in the lockout course. Nobody else's lock protects you.",
@@ -49,7 +49,7 @@
   },
   {
    "scene": 6,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Close-up on the time clock and a contactor on the training wall.",
    "on_screen": "A time clock, contactor, photocontrol or sensor is a control, not a disconnect",
    "says": "And watch this trap. A contactor, time clock, photocontrol or occupancy sensor being off does not de-energize the circuit. It's a control device, not an energy-isolating device, and it can close at any moment. Lock out at the breaker or the disconnect.",
@@ -57,7 +57,7 @@
   },
   {
    "scene": 7,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Dillon at the fixture: proves the meter on a proving unit, tests each combination, re-proves the meter. Captions update.",
    "on_screen": "6. Test before touch: Live - Dead - Live\nHot to neutral | Hot to ground | Neutral to ground\nEvery conductor in the box",
    "says": "Step six: test before touch. Until it's done, the circuit is energized, no matter what the breaker handle, the directory or anyone tells you. Live: prove your meter on a known source or a proving unit. Dead: test every conductor at the point of work, each hot to neutral, each hot to ground, and neutral to ground. Every conductor in the box, not just the ones you'll touch. Live again: re-prove the meter.",
@@ -65,7 +65,7 @@
   },
   {
    "scene": 8,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Staged insert: the meter shows a voltage on what should be a dead conductor (shot on a proving unit, not an open live fixture). Dillon lowers the probes, steps back and calls his supervisor.",
    "on_screen": "Voltage where there should be none? Stop. Step back. Find the source or call.",
    "says": "Here's why it matters. Our tech locked out the breaker the directory named, and the meter still reads voltage on one conductor. Maybe the directory's wrong. Maybe there's a second circuit in the box or a shared neutral. It doesn't matter which. He stops, steps back, keeps others away and calls his supervisor. And if the meter fails that last live check, the dead reading means nothing. Fix the meter and start over.",
@@ -73,7 +73,7 @@
   },
   {
    "scene": 9,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Dillon holds a non-contact tester next to his meter; shows the meter's CAT rating and inspects the leads.",
    "on_screen": "Non-contact tester: screening only\nCAT III 600 V or higher for building lighting\nFind voltage? Stop.",
    "says": "Use a meter every time. Never the panel schedule, a label, a supervisor's word, or the fact that the lights are off. A non-contact tester, the sniffer, is for screening only. A quiet sniffer is not proof that a circuit is dead. Shielded cable, a weak battery or a broken neutral can fool it. Use a meter rated for the location: CAT three six hundred volts or higher for building lighting, CAT four at the service. Check the leads and case first. And if you find voltage, stop. Don't work around it. Find the source and lock it out, or call.",
@@ -81,32 +81,32 @@
   },
   {
    "scene": 10,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew on camera.",
+   "speaker": "Les Banks",
+   "background": "Les on camera.",
    "on_screen": "Troubleshooting with power on = meter readings on an energized circuit = exposure tasks",
    "says": "Some troubleshooting needs the power on: confirming line voltage at a fixture, checking a driver's output, or measuring current with a clamp meter. Those are meter readings on an energized circuit. They are exposure tasks, with the same shock and arc-flash hazards you learned about in lesson two, so the boundaries and the PPE apply.",
    "seconds": 22
   },
   {
    "scene": 11,
-   "speaker": "Matthew Berrett",
-   "background": "Dillon, in required PPE, takes a voltage reading at a guarded training setup; the trainee stands outside the tape line. Matthew voice-over.",
+   "speaker": "Les Banks",
+   "background": "Dillon, in required PPE, takes a voltage reading at a guarded training setup; the trainee stands outside the tape line. Les voice-over.",
    "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "If your supervisor hasn't deemed you qualified for the reading, a qualified person takes it in the required PPE, with a CAT-rated meter verified live-dead-live, while you stay outside the boundary. When the reading's done, the circuit is locked out again before anyone puts hands in the fixture. And in some areas, energized testing must be done by or under a licensed electrician. Follow the stricter rule.",
    "seconds": 27
   },
   {
    "scene": 12,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew holding a work order: 'Replace driver, third fixture from the door; lights on a time clock.'",
+   "speaker": "Les Banks",
+   "background": "Les holding a work order: 'Replace driver, third fixture from the door; lights on a time clock.'",
    "on_screen": "Safety check: name the hazards and controls, in order",
    "says": "Try one. Replace the driver in the third fixture from the door, lights on a time clock. Shock first: lock out the breaker, not the time clock, and verify every conductor. A possible battery pack: disconnect and verify. A second circuit: test everything in the compartment. The ladder: a platform ladder and three points of contact. The public below: barricade. PPE last: glasses and gloves. Notice where the list started. With elimination, not with gloves.",
    "seconds": 30
   },
   {
    "scene": 13,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew close-up beside the locked-out panel.",
+   "speaker": "Les Banks",
+   "background": "Les close-up beside the locked-out panel.",
    "on_screen": "Remember: this is awareness. Read the lesson, then take the quiz.",
    "says": "De-energized is how we work. Identify every source, open it, lock it, release stored energy, then test before touch. If anything surprises you, stop and call. Now read the lesson and take the quiz.",
    "seconds": 14

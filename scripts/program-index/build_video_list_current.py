@@ -10,7 +10,7 @@ from openpyxl.worksheet.datavalidation import DataValidation
 ROOT = Path(__file__).resolve().parents[2]
 SCR = ROOT / 'docs' / 'video-scripts'
 man = json.loads((SCR / 'manifest.json').read_text())
-PRESENTERS = ['Kyle McClelland', 'Chris Munford', 'Danny Smith', 'Matthew Berrett', 'Dillon Jackson', 'Other']
+PRESENTERS = ['Kyle McClelland', 'Chris Munford', 'Danny Smith', 'Matthew Berrett', 'Dillon Jackson', 'Les Banks', 'Other']
 STATUSES = ['Script needed', 'Script needs update', 'Check script', 'Script drafted', 'Script approved', 'Recorded', 'Published']
 TODO = {'Script needed': 'Write the script (scene idea in column I)', 'Script needs update': 'Update the script to match the lesson',
         'Check script': 'Check the script against the lesson', 'Script drafted': ''}
@@ -138,7 +138,7 @@ steps = [
     ('4', 'On the Video List tab, find the row with that Video ID (column B) and paste the link in the yellow Video link column (column O).'),
     ('5', 'Set Script status (column K) to Published. Use Link notes (column P) for anything I should know, such as "re-shoot planned".'),
     ('6', 'Upload this spreadsheet in the chat whenever you have a batch of links. I put each link into its lesson on the website.'),
-    ('Photos', 'Photos and clips you take for the videos go on the Shot List tab, not here: name each file by its shot number (12.jpg, 12.mp4, or 12-1.jpg, 12-2.jpg for a photo set), upload it to OneDrive, and paste the file name and OneDrive link in that tab\'s yellow columns (M and N).'),
+    ('Photos', 'Photos and clips you take for the videos go on the Shot List tab, not here: name each file by its shot number (12.jpg, 12.mp4, or 12-1.jpg, 12-2.jpg for a photo set), upload it to OneDrive, and paste the file name and OneDrive link in that tab\'s yellow columns (P and Q).'),
 ]
 header(hw, 3, ['Step', 'What to do'], [8, 110])
 for i, (n, t) in enumerate(steps, start=4):
@@ -181,25 +181,33 @@ if SHOTS.exists():
     sl['A1'].font = Font(name=F, size=16, bold=True)
     sl['A2'] = ('Each shot has one number. Name your file by that number (for example 12.jpg or 12.mp4; a photo set can be 12-1.jpg, 12-2.jpg ...). '
                 'Upload it to OneDrive, then put the file name and the OneDrive link in the yellow columns and set Done. '
+                'Best source (column I): Stock = licensed free stock (Pexels or Pixabay) found with the search words; Claude illustration = I draw it; '
+                'Ours = you photograph or film it (red). Filter column I to see only what you must capture. '
                 'Shots needed for LT1 come first (Priority = LT1); many are also reused in later levels. Who = Claude means I make it: a diagram set is a group of '
                 'images named by shot number and part, for example 148-1.png, 148-2.png; the Scene Shots tab says which one each scene uses.')
     sl['A2'].font = Font(name=F, size=10, italic=True)
-    header(sl, 4, ['Shot #', 'Priority', 'Type', 'Group', 'What it is', 'What to capture', 'Where', 'Who', 'Clip length (sec)',
+    SRCF = SCR / 'shot_sources.json'
+    srcs = json.loads(SRCF.read_text()) if SRCF.exists() else {}
+    header(sl, 4, ['Shot #', 'Priority', 'Type', 'Group', 'What it is', 'What to capture', 'Where', 'Who', 'Best source', 'Stock search words', 'How to get it', 'Clip length (sec)',
                    'Safety while filming', 'Number of videos', 'Used in videos', 'Your file name', 'OneDrive link', 'Done?', 'Notes'],
-           [7, 8, 14, 16, 34, 60, 11, 14, 9, 40, 9, 40, 18, 40, 9, 24])
+           [7, 8, 14, 16, 34, 60, 11, 14, 18, 30, 40, 9, 40, 9, 40, 18, 40, 9, 24])
     r = 5
     for it in sh['shots']:
         vids = used.get(it['num'], [])
+        src = srcs.get(str(it['num'])) or ({'source': 'Claude diagram (done for LT1)' if it['priority'] == 'LT1' else 'Claude diagram', 'search': '', 'note': ''} if it['type'] == 'Diagram'
+               else {'source': 'Ours: quick phone photo', 'search': '', 'note': 'Avatar backdrop; a stock photo of a similar space also works.'})
         put(sl, r, [it['num'], it['priority'], it['type'], it['group'], it['title'], it['capture'], it['location'], it['who'],
+                    src['source'], src.get('search') or None, src.get('note') or None,
                     it.get('seconds') or None, it.get('safety') or None, len(vids), ', '.join(vids), dfiles.get(it['num']), None, None, None])
-        for c in (13, 14, 15):
+        for c in (16, 17, 18):
             sl.cell(row=r, column=c).fill = linkfill
+        sl.cell(row=r, column=9).fill = PatternFill('solid', start_color={'Stock': 'E5F5EC', 'Claude illustration': 'E8F0FB'}.get(src['source'], 'FDECEA' if src['source'].startswith('Ours') or src['source'] == 'Screen recording' else 'F2F2F2'))
         r += 1
     slast = r - 1
     dv3 = DataValidation(type='list', formula1='"Done,Re-shoot,Not needed"', allow_blank=True)
-    sl.add_data_validation(dv3); dv3.add(f'O5:O{slast}')
+    sl.add_data_validation(dv3); dv3.add(f'R5:R{slast}')
     sl.freeze_panes = 'C5'
-    sl.auto_filter.ref = f'A4:P{slast}'
+    sl.auto_filter.ref = f'A4:S{slast}'
     # Scene by scene
     PJ = ROOT / 'docs' / 'video-assets' / 'diagrams' / 'parts.json'
     dpart = {(q['shot'], q['part']): q['id'] for q in json.loads(PJ.read_text())} if PJ.exists() else {}
@@ -243,15 +251,36 @@ if SHOTS.exists():
         put(sp, r, [pr, loc, v[0], v[1], v[2], v[3], round(v[4] / 60)])
         r += 1
     put(sp, r, ['Total', '', f'=SUM(C5:C{r-1})', f'=SUM(D5:D{r-1})', f'=SUM(E5:E{r-1})', f'=SUM(F5:F{r-1})', f'=SUM(G5:G{r-1})'], bold=True)
+    r += 3
+    sp.cell(row=r - 1, column=1, value='Where each shot comes from (see Best source on the Shot List)').font = Font(name=F, size=13, bold=True)
+    header(sp, r, ['Priority', 'Best source', 'Shots', 'Clip minutes (approx)', '', '', ''], [10, 16, 10, 12, 16, 16, 18])
+    tally = defaultdict(lambda: [0, 0])
+    for it in sh['shots']:
+        if it['num'] <= 5:
+            src = 'Ours: quick phone photo'
+        elif it['type'] == 'Diagram':
+            src = 'Claude diagram'
+        else:
+            src = srcs.get(str(it['num']), {}).get('source', 'Unsorted')
+        tally[(it['priority'], src)][0] += 1
+        if it['type'] in ('Video clip', 'Screen recording') and not src.startswith('Claude'):
+            tally[(it['priority'], src)][1] += int(it.get('seconds') or 0)
+    for (pr, src), v in sorted(tally.items(), key=lambda kv: (kv[0][0] != 'LT1', kv[0][1])):
+        r += 1
+        put(sp, r, [pr, src, v[0], round(v[1] / 60) or None])
+        if src.startswith('Ours') or src == 'Screen recording':
+            for c in (1, 2, 3, 4):
+                sp.cell(row=r, column=c).fill = PatternFill('solid', start_color='FDECEA')
+    sp.column_dimensions['B'].width = 26
     # HeyGen instructions
     hg = wb.create_sheet('HeyGen Instructions', 1)
     hg['A1'] = 'How HeyGen puts each video together'
     hg['A1'].font = Font(name=F, size=16, bold=True)
     header(hg, 3, ['Step', 'Instructions'], [8, 120])
     lines = [
-        ('Setup', 'Avatars: each presenter (Kyle McClelland, Chris Munford, Danny Smith, Matthew Berrett, Dillon Jackson) has a HeyGen avatar and voice, made with that person\'s recorded consent. Use the avatar of the person in the Speaker column of the Scene Shots tab for each scene. Most scenes are the video\'s presenter; some scenes have a second person (for example Dillon demonstrating while Danny presents) and use that person\'s avatar and voice. If a clip was filmed with that person\'s live sound, use the clip\'s sound instead.'),
+        ('Setup', 'Avatars: each presenter (Kyle McClelland, Chris Munford, Danny Smith, Matthew Berrett, Les Banks, Dillon Jackson) has a HeyGen avatar and voice, made with that person\'s recorded consent. Use the avatar of the person in the Speaker column of the Scene Shots tab for each scene. Most scenes are the video\'s presenter; some scenes have a second person (for example Dillon demonstrating while Danny presents) and use that person\'s avatar and voice. If a clip was filmed with that person\'s live sound, use the clip\'s sound instead.'),
         ('Setup', 'Format: 16:9, 1080p. Font Arial (or the company brand font), white text with a dark band for lower thirds. Keep the same intro and closing card on every video.'),
-        ('Setup', 'Files: every photo, clip, screen recording and diagram has a shot number on the Shot List tab. Its file name and OneDrive link are in columns M and N of that tab. Download the shots a video needs before starting it.'),
+        ('Setup', 'Files: every photo, clip, screen recording and diagram has a shot number on the Shot List tab. Its file name and OneDrive link are in columns P and Q of that tab. Download the shots a video needs before starting it.'),
         ('1', 'Start a new HeyGen video named with the Video ID (for example LT1-C11-L03). Make one HeyGen scene for each row of that video on the Scene Shots tab, in scene order.'),
         ('2', 'Paste the "Presenter says" text as the avatar\'s script for that scene. Do not reword it; the scripts were checked against the lessons and safety rules.'),
         ('3', 'Lay out the scene by the "How to show" column: Avatar = avatar full frame in front of the backdrop shot (column E). Avatar + asset = the shot fills the screen and the avatar sits in a lower corner (about one quarter of the frame). Asset, voice-over = only the shot is seen and the avatar\'s voice narrates; no avatar on screen.'),

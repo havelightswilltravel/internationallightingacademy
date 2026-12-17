@@ -2,22 +2,22 @@
  "vid": "LT3-C06-L02",
  "title": "Boundaries, Arc-Flash Labels and PPE Categories in the Field",
  "course": "LT3-C06",
- "presenter": "Matthew Berrett",
+ "presenter": "Les Banks",
  "source": "lesson",
  "target_seconds": 320,
- "production_notes": "Matthew Berrett presents. Boundary demo: a qualified electrician (unnamed) lays colored floor tape in front of a lighting panelboard with the dead front removed; Dillon Jackson plays the technician holding a work light. Film the open panel only on a de-energized, locked-out training panel (or use a dummy panel); state nothing on camera that implies it is live, and keep the lock and tag visible to the crew. Tape colors: restricted 1 ft, limited 3 ft 6 in, arc-flash boundary from the label (example: 4 ft). Three generic arc-flash labels (made-up example values, no customer or study-firm names): one PPE category 2 label, one DANGER label above 40 cal/cm2, one dated many years ago; plus a panel with no label. This is awareness training, not NFPA 70E qualification; do not present it as qualifying anyone. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/02-boundaries-labels-and-ppe-categories.md.",
+ "production_notes": "Les Banks presents. Boundary demo: a qualified electrician (unnamed) lays colored floor tape in front of a lighting panelboard with the dead front removed; Dillon Jackson plays the technician holding a work light. Film the open panel only on a de-energized, locked-out training panel (or use a dummy panel); state nothing on camera that implies it is live, and keep the lock and tag visible to the crew. Tape colors: restricted 1 ft, limited 3 ft 6 in, arc-flash boundary from the label (example: 4 ft). Three generic arc-flash labels (made-up example values, no customer or study-firm names): one PPE category 2 label, one DANGER label above 40 cal/cm2, one dated many years ago; plus a panel with no label. This is awareness training, not NFPA 70E qualification; do not present it as qualifying anyone. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/02-boundaries-labels-and-ppe-categories.md.",
  "scenes": [
   {
    "scene": 1,
-   "speaker": "Matthew Berrett",
-   "background": "Mechanical room, a lighting panelboard behind Matthew. Medium shot.",
+   "speaker": "Les Banks",
+   "background": "Mechanical room, a lighting panelboard behind Les. Medium shot.",
    "on_screen": "Boundaries, Arc-Flash Labels and PPE Categories in the Field",
    "says": "NFPA 70E draws boundaries around exposed energized parts: a panel with the dead front off, an open contactor cabinet, an open fixture wiring compartment that's still live. With the covers on and doors closed, the boundaries don't come into play for someone walking by. The moment the cover comes off, they do. This is awareness, so you can stay on the right side of each line.",
    "seconds": 26
   },
   {
    "scene": 2,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Overhead shot: the electrician lays three tape lines in front of the open training panel. Labels animate onto each line.",
    "on_screen": "Arc-flash boundary: from the label\nLimited approach: 3 ft 6 in\nRestricted approach: 1 ft (151 to 750 V)",
    "says": "Three lines. The arc-flash boundary is where an arc flash could cause a second-degree burn. Its distance comes from the label or study, and it's often bigger than the shock lines. The limited approach boundary is a shock boundary. From fifty to seven hundred fifty volts, it's three feet six inches, and ten feet from movable overhead lines. The restricted approach boundary is closer, where contact is likely. Avoid contact at fifty to one fifty volts, and one foot at one fifty-one to seven fifty.",
@@ -25,7 +25,7 @@
   },
   {
    "scene": 3,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Graphic table: who may cross each line.",
    "on_screen": "Arc-flash: only with arc-rated PPE for the hazard\nLimited: qualified; unqualified only escorted and continuously advised\nRestricted: qualified only. Never an unqualified person.",
    "says": "Who may cross? Inside the arc-flash boundary, only people wearing arc-rated PPE for that hazard. Inside the limited boundary, qualified persons, and unqualified persons only when a qualified person escorts and continuously advises them. Inside the restricted boundary, qualified persons only, with shock PPE and a plan. Never an unqualified person.",
@@ -33,15 +33,15 @@
   },
   {
    "scene": 4,
-   "speaker": "Matthew Berrett",
-   "background": "Dillon holding a work light stands outside the limited-approach tape. The electrician waves him in and points to what to light and what not to touch. Matthew voice-over.",
+   "speaker": "Les Banks",
+   "background": "Dillon holding a work light stands outside the limited-approach tape. The electrician waves him in and points to what to light and what not to touch. Les voice-over.",
    "on_screen": "Stay outside 3 ft 6 in unless escorted. Stay well clear of 1 ft.",
    "says": "Here's how it looks. An electrician has the dead front off a 277/480 volt lighting panel. You're holding the work light. Stay outside three foot six unless the electrician escorts you in and tells you exactly what to do and what not to do. And stay well clear of one foot at all times.",
    "seconds": 22
   },
   {
    "scene": 5,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "The arc-flash tape at 4 ft, outside the limited line. Dillon steps back behind the arc-flash tape. A tech sets cones and a barricade for customers.",
    "on_screen": "Stay outside the larger boundary unless you have a task there and the PPE for it",
    "says": "Now say the label shows an arc-flash boundary of four feet. At three foot six, you're inside it, and anyone inside needs arc-rated PPE for that hazard. The simplest control: stay outside the larger of the two boundaries, unless you have a task there and the PPE for it. And mark the boundary with tape, cones or a barricade so customers and coworkers don't wander in.",
@@ -49,7 +49,7 @@
   },
   {
    "scene": 6,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Close-up of a generic arc-flash label; each field highlights as named.",
    "on_screen": "Label: system voltage | arc-flash boundary | incident energy + working distance, or PPE category, or minimum arc rating",
    "says": "Panels and similar equipment that may be worked on energized carry an arc-flash warning label. It must show the nominal system voltage, like 480Y/277. The arc-flash boundary. And at least one of these: the incident energy with its working distance, the PPE category, the minimum arc rating of clothing, or the site's PPE level. Many also show the shock boundaries, the equipment name and the date of the study.",
@@ -57,23 +57,23 @@
   },
   {
    "scene": 7,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew on camera with the PPE category table beside him.",
+   "speaker": "Les Banks",
+   "background": "Les on camera with the PPE category table beside him.",
    "on_screen": "Example label values\nCategory 1: 4 cal/cm2\nCategory 2: 8\nCategory 3: 25\nCategory 4: 40",
    "says": "Incident energy is the heat that would reach you at the working distance, in calories per square centimeter. About one point two on bare skin causes a second-degree burn. A PPE category points to a minimum kit. Category one, four calories. Two, eight. Three, twenty-five. Four, forty. Each category is a whole kit, including arc-rated face protection, not just a shirt. And layered garment ratings are not added together.",
    "seconds": 28
   },
   {
    "scene": 8,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew at a closed, labeled panel in good condition, then at a second label above his issued PPE; he photographs it with a phone.",
+   "speaker": "Les Banks",
+   "background": "Les at a closed, labeled panel in good condition, then at a second label above his issued PPE; he photographs it with a phone.",
    "on_screen": "Label above your PPE? Don't open it, don't enter the boundary. Photograph it and call your supervisor.",
    "says": "So what does a label tell you to do at this level? Label present, door closed, covers on, equipment in good shape: operate a lighting breaker only within our breaker rules. Label above what your issued PPE covers: don't open it, don't work inside its boundary. Photograph the label and call your supervisor.",
    "seconds": 21
   },
   {
    "scene": 9,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Three quick shots: a DANGER label, an unlabeled panel, a label with an old date.",
    "on_screen": "DANGER or over 40 cal/cm2: keep away\nNo label: hazard unknown. Don't open. Report.\nOld label or changed equipment: report it",
    "says": "A DANGER header, or more than forty calories? No PPE category applies. Keep away. That equipment is de-energized for work or left to specialists. No label on a panel that should have one? Treat the hazard as unknown. Don't open it. Photograph and report. A label dated many years ago, or equipment that's obviously changed? The study may be out of date. NFPA 70E calls for review at least every five years. Report it.",
@@ -81,16 +81,16 @@
   },
   {
    "scene": 10,
-   "speaker": "Matthew Berrett",
-   "background": "Close-up on a closed panel with a scorched door edge; Matthew points at it.",
+   "speaker": "Les Banks",
+   "background": "Close-up on a closed panel with a scorched door edge; Les points at it.",
    "on_screen": "Heat, burning smell, buzzing, discoloration or damage: do not operate it",
    "says": "One warning. A label tells you how dangerous equipment is with the cover off and something going wrong. It doesn't promise the equipment is safe with the cover on. Heat, a burning smell, buzzing, discoloration or damage means you do not operate it. Also, polyester and nylon can melt onto skin in an arc flash. Ask your supervisor for our rule on daily clothing and when arc-rated clothing is issued.",
    "seconds": 28
   },
   {
    "scene": 11,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew at the shop with a work order, close-up.",
+   "speaker": "Les Banks",
+   "background": "Les at the shop with a work order, close-up.",
    "on_screen": "Plan your position before the cover comes off",
    "says": "Tomorrow you help an electrician swap a lighting breaker in a 480Y/277 panel. Before you leave the shop, ask: where will I stand? What's the arc-flash boundary on that label? Who barricades the customers? What do my hands do while the dead front is off? Plan it before the cover comes off, not after. Now read the lesson and take the quiz.",
    "seconds": 25

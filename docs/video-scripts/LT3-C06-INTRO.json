@@ -2,30 +2,30 @@
  "vid": "LT3-C06-INTRO",
  "title": "Electrical Safety and Arc-Flash Protection, Part 1: Awareness (course intro)",
  "course": "LT3-C06",
- "presenter": "Matthew Berrett",
+ "presenter": "Les Banks",
  "source": "lesson",
  "target_seconds": 66,
  "production_notes": "Short course intro rewritten from the current LT3-C06 lessons. Lower third corrected to Program Lead. Panel stays closed on camera; the boundary is floor tape. Use a generic arc-flash label (no customer or study firm names). Scene 3 is an absence-of-voltage check after lockout (no qualified-persons notice needed); the dead-front line carries the company-stance callout (governance section 7).",
  "scenes": [
   {
    "scene": 1,
-   "speaker": "Matthew Berrett",
-   "background": "Building electrical room; a lighting panelboard with an arc-flash label, door closed. Floor tape marks a boundary in front of it. Matthew outside the tape, medium shot. Lower third: Matthew Berrett, Program Lead.",
+   "speaker": "Les Banks",
+   "background": "Building electrical room; a lighting panelboard with an arc-flash label, door closed. Floor tape marks a boundary in front of it. Les outside the tape, medium shot. Lower third: Les Banks, Safety Trainer.",
    "on_screen": "Electrical Safety and Arc-Flash Protection, Part 1: Awareness",
    "says": "In LT3 you'll work closer to panels, breakers and branch circuits than ever before. This course is awareness training. You'll learn that qualification is task-specific and your supervisor decides it, the approach boundaries, how to read an arc-flash label and PPE category, and first response to a shock or arc flash.",
    "seconds": 20
   },
   {
    "scene": 2,
-   "speaker": "Matthew Berrett",
-   "background": "Close-up of the arc-flash label, fields highlighted; then Matthew beside the closed panel.",
+   "speaker": "Les Banks",
+   "background": "Close-up of the arc-flash label, fields highlighted; then Les beside the closed panel.",
    "on_screen": "Dead front off: only under an electrician's supervision. Company stance; your company decides its own.",
    "says": "You'll also learn our company stance on energized lighting work in occupied buildings, which is for qualified, authorized techs only, and our dead-front rule: the dead front comes off only under an electrician's supervision. Your company sets its own rules.",
    "seconds": 16
   },
   {
    "scene": 3,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Tech applies a lock and tag at a lighting breaker, then tests a meter on a known source, at the circuit, and on the known source again.",
    "on_screen": "De-energize first. Test before touch.",
    "says": "The safety point that matters most: de-energize first and test before touch. A circuit isn't dead because a breaker's off or a sniffer stays quiet. It's dead when you've locked it out and proven it, live-dead-live, with a rated meter.",
@@ -33,8 +33,8 @@
   },
   {
    "scene": 4,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew to camera outside the taped boundary.",
+   "speaker": "Les Banks",
+   "background": "Les to camera outside the taped boundary.",
    "on_screen": "Start with lesson 1",
    "says": "If you're ever unsure whether you belong inside a boundary, you don't. Stop and call your supervisor. The course ends with field scenarios that put all of this to work. Start with lesson 1.",
    "seconds": 14

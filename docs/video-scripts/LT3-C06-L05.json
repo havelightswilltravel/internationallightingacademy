@@ -2,22 +2,22 @@
  "vid": "LT3-C06-L05",
  "title": "Putting Awareness to Work: Field Scenarios",
  "course": "LT3-C06",
- "presenter": "Matthew Berrett",
+ "presenter": "Les Banks",
  "source": "lesson",
  "target_seconds": 160,
- "production_notes": "Matthew Berrett presents and plays the supervisor at a shop table with a stack of scenario cards; Dillon Jackson and a second technician (unnamed) read and answer. Short cutaways: an electrician at a panel with the dead front off (film only on a de-energized training panel), a store manager (unnamed, back to camera) pointing at a closed panel, a dark aisle with no store branding, a panel with no arc-flash label, a pole hand hole, a mannequin beside a tipped ladder. The scenarios are teaching examples, not real events. Show the 'Qualified persons only' line during the meter-reading scenario. This is awareness training, not NFPA 70E qualification. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/05-putting-awareness-to-work-field-scenarios.md.",
+ "production_notes": "Les Banks presents and plays the supervisor at a shop table with a stack of scenario cards; Dillon Jackson and a second technician (unnamed) read and answer. Short cutaways: an electrician at a panel with the dead front off (film only on a de-energized training panel), a store manager (unnamed, back to camera) pointing at a closed panel, a dark aisle with no store branding, a panel with no arc-flash label, a pole hand hole, a mannequin beside a tipped ladder. The scenarios are teaching examples, not real events. Show the 'Qualified persons only' line during the meter-reading scenario. This is awareness training, not NFPA 70E qualification. Lesson file: curriculum/levels/LT3/courses/LT3-C06/lessons/05-putting-awareness-to-work-field-scenarios.md.",
  "scenes": [
   {
    "scene": 1,
-   "speaker": "Matthew Berrett",
-   "background": "Shop table, Matthew with scenario cards, two technicians seated. Medium shot.",
+   "speaker": "Les Banks",
+   "background": "Shop table, Les with scenario cards, two technicians seated. Medium shot.",
    "on_screen": "Putting Awareness to Work: Field Scenarios",
    "says": "Let's put the course to work. These are teaching examples, the kind of situations you'll meet at this level. Listen to the card, decide what you'd do, then hear the answer.",
    "seconds": 12
   },
   {
    "scene": 2,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Cutaway: an electrician at an open training panel holding out a flashlight. Then back to the table.",
    "on_screen": "Holding the light at 2 ft? Inside the limited boundary (3 ft 6 in). Better: a light on a stand.",
    "says": "One. An electrician has the dead front off a 480Y/277 panel and asks you to hold a flashlight about two feet from the bus. That's inside the limited approach boundary. You're there only if he escorts you and keeps telling you what to do, and with the PPE the label calls for. Better: put a work light on a stand outside the boundary. Never closer than one foot.",
@@ -25,7 +25,7 @@
   },
   {
    "scene": 3,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Cutaway: a manager pointing at a closed panel; a technician sniffs the air.",
    "on_screen": "Burning smell? Don't reset. Photograph, keep people away, call your supervisor.",
    "says": "Two. A store manager asks you to reset a tripped lighting breaker. Door closed, label present, but there's a faint burning smell. Don't reset it. That smell is a sign of failure, and operating the breaker is an arc-flash exposure. Photograph it, keep people away, explain why, and call your supervisor. No warning signs? Our rules allow one reset, standing to the side.",
@@ -33,7 +33,7 @@
   },
   {
    "scene": 4,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Cutaway: a grocery aisle at noon with shoppers (no branding).",
    "on_screen": "Not qualified and authorized? You don't do it live.",
    "says": "Three. A failed driver in a busy aisle at noon, and a coworker says we do these hot all the time. First, look for ways to de-energize: barricade and temporary light, a circuit that kills only that fixture, or after hours. Energized lighting work is for qualified, authorized technicians only. That's our company stance. If that's not you, you don't do it live. Call your supervisor.",
@@ -41,7 +41,7 @@
   },
   {
    "scene": 5,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Cutaway: an old panel with no arc-flash label.",
    "on_screen": "No label = unknown hazard. Don't operate it, don't open it. Report.",
    "says": "Four. The breaker you need is in an old panel with no arc-flash label. The hazard is unknown, so our breaker rules say you may not operate it. Don't open it. Photograph it, report the missing label, and call. A qualified electrician or the facility staff operates it, or the job is rescheduled.",
@@ -49,7 +49,7 @@
   },
   {
    "scene": 6,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Cutaway: a pole hand hole with a meter case beside it; the trainee shakes his head and steps back as a qualified tech takes over.",
    "on_screen": "Qualified persons only: check live voltage only after your supervisor deems you qualified.",
    "says": "Five. Your trainer asks you to measure line voltage in a pole hand hole, and you haven't been deemed qualified for energized readings. Say so. A qualified person takes it while you watch from outside the boundary.",
@@ -57,7 +57,7 @@
   },
   {
    "scene": 7,
-   "speaker": "Matthew Berrett",
+   "speaker": "Les Banks",
    "background": "Cutaway: a mannequin on the floor beside an open fixture and a tipped ladder.",
    "on_screen": "Don't touch. Kill the power if safe. Call 911. CPR and AED if trained. Medical evaluation, always.",
    "says": "Six. Your coworker is down beside an open fixture, wires near his hand. Don't touch him. Kill the circuit at the panel if it's quick and safe, call 911, then check breathing and start CPR and the AED if you're trained. Don't move him. He sees a medical professional even if he says he's fine. Then lock out, leave the scene, and report.",
@@ -65,8 +65,8 @@
   },
   {
    "scene": 8,
-   "speaker": "Matthew Berrett",
-   "background": "Matthew to camera at the table.",
+   "speaker": "Les Banks",
+   "background": "Les to camera at the table.",
    "on_screen": "Pick your next job's scenario. Hazards, controls, your stop point.",
    "says": "Pick the scenario closest to your next job, write down the hazards, your controls in order, and the point where you'd stop and call. Talk it through with your trainer. Then read the lesson and take the quiz.",
    "seconds": 15
