@@ -37,7 +37,7 @@ Our company recycles **all** lamps, including low-mercury lamps that might pass 
 
 Field rules:
 1. Use containers that close and protect lamps from breaking (original boxes or recycler boxes).
-2. Label each container (for example, "Universal Waste - Lamps") and write the **start date**.
+2. Label each container "UNIVERSAL WASTE – LAMPS" (our company label, with a date line) and write the **start date**.
 3. Keep containers closed except when adding lamps.
 4. Never tape lamps into bundles or crush them unless the company has an approved,
    state-allowed system.

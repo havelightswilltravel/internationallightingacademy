@@ -45,8 +45,8 @@ Recycling is part of the job plan, not something you figure out at the end of th
 
 ## Labeling and Dating
 
-7. **Label** each container **"Universal Waste - Lamp(s)"** (or "Waste Lamp(s)" or "Used Lamp(s)") as our
-   procedure and the vendor require.
+7. **Label** each container with our company's label: **"UNIVERSAL WASTE – LAMPS"**, with a date line
+   ("Date: ________") underneath.
 8. Mark the **accumulation start date**: the date the first spent lamp went into that container. Universal
    waste generally may not be stored for more than **one year**, and the date proves how long it has been.
 9. **Count** the lamps by type and write the count on the work order. The office uses the counts for the
@@ -92,6 +92,6 @@ itself. Your part is to hand them clean, counted, labeled, stable pallets.
 ## Key Takeaways
 - Plan recycling before you leave: enough boxes for every lamp, tape, labels and the broken-lamp kit.
 - Lamps go from the fixture straight into a box, intact; never taped, broken or crushed.
-- Label each box "Universal Waste - Lamp(s)" with the accumulation start date, and count lamps on the work order.
+- Label each box "UNIVERSAL WASTE – LAMPS" and fill in the date line with the accumulation start date, and count lamps on the work order.
 - Secure boxes flat and dry on the truck.
 - All recycling is palletized, covered and stable; the recycling vendor handles the rest.
