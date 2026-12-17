@@ -76,10 +76,10 @@ manifest = []
 placement = json.loads(Path(sys.argv[2]).read_text()) if len(sys.argv) > 2 else {}
 covers = {'ADD:' + k: v.get('covers', '') for k, v in (placement.get('additions') or {}).items()}
 n += 1
-manifest.append(dict(n=1, vid='INTRO-01', level='All', course='Intro', course_title='Welcome to the Lighting Academy', lesson='1',
+manifest.append(dict(n=1, vid='INTRO-01', level='All', course='Intro', course_title='Welcome to the International Lighting Academy', lesson='1',
                      title='Welcome, company vision and how the program works', minutes=4, presenter=KYLE, lesson_id=None,
                      outline='Kyle on camera: why the program exists, the five levels over two years, earning your way up by demonstrated skill, safety as the foundation and the Job Mindset, what we expect and that pay follows level.'))
-put(ws, r, [n, 'All', 'Intro', 'Welcome to the Lighting Academy', 1, 'Welcome, company vision and how the program works', 4, KYLE,
+put(ws, r, [n, 'All', 'Intro', 'Welcome to the International Lighting Academy', 1, 'Welcome, company vision and how the program works', 4, KYLE,
             'Kyle on camera at the shop or a job site: why the program exists, the five levels, earning your way up by skill, what we expect and what you can earn by level.', 'Not started'])
 ws.cell(row=r, column=8).fill = yellow
 r += 1

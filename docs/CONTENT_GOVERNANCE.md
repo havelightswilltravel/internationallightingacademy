@@ -68,6 +68,8 @@ Always have a qualified person review AI-proposed changes before they are publis
 
 ## 7. Program-wide practice decisions
 
+- **Names (December 2026).** The program is the **International Lighting Academy**. When a video, lesson or document names our company, it is **HLWT** (spoken H-L-W-T), never "Lighting Maintenance and Service", "LMS" or "Have Lights". Scripts and lessons otherwise say "our company", so licensees can use them as written.
+
 These decisions apply to every course and library guide. Writers and reviewers should keep new
 content consistent with them.
 

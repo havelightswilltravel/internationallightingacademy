@@ -141,7 +141,7 @@ rm = wb.active
 rm.title = 'Read Me'
 rm.column_dimensions['A'].width = 24
 rm.column_dimensions['B'].width = 95
-rm['A1'] = 'Lighting Academy Program Index'
+rm['A1'] = 'International Lighting Academy Program Index'
 rm['A1'].font = title_font
 rows = [
     ('Built', f"{data['built']} from the curriculum files."),
