@@ -1,0 +1,90 @@
+<style>
+.tp{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:18px 22px 22px;display:flex;flex-direction:column;align-items:center}
+.tp h3{font-size:38px;color:var(--navy);margin:6px 0 4px;align-self:flex-start}
+.tp p{font-size:30px;color:var(--muted);align-self:flex-start;line-height:1.25}
+.rule{display:flex;gap:28px;margin-top:28px;align-items:stretch}
+.rule .card{padding:22px 30px;flex:1}
+.rule .card p{font-size:32px}
+</style>
+<div class="frame" style="padding-top:60px">
+  <h1 style="margin-bottom:26px">Inspect before each use <span class="tag">Red tag = do not use</span></h1>
+  <div class="grid g4" style="flex:0 0 auto;gap:26px">
+
+    <!-- 1 cracked handle -->
+    <div class="tp">
+      <svg width="360" height="300" viewBox="0 0 360 300">
+        <rect x="0" y="0" width="360" height="300" rx="14" fill="#eef1f5"/>
+        <g transform="rotate(-28 180 160)">
+          <rect x="60" y="138" width="130" height="44" rx="20" fill="#f2a516" stroke="#b07405" stroke-width="3"/>
+          <rect x="70" y="146" width="110" height="6" rx="3" fill="#ffd27a"/>
+          <rect x="188" y="152" width="150" height="16" rx="4" fill="#9aa4b1" stroke="#5b6675" stroke-width="2"/>
+          <path d="M338 152 l16 8 l-16 8 z" fill="#5b6675"/>
+          <path d="M98 138 l12 14 l-8 8 l14 12 l-6 10" fill="none" stroke="#14202e" stroke-width="4" stroke-linejoin="round"/>
+        </g>
+        <circle cx="122" cy="170" r="46" fill="none" stroke="#c8312b" stroke-width="6"/>
+        <g transform="translate(250 196) rotate(12)"><rect x="0" y="0" width="76" height="92" rx="8" fill="#c8312b"/><circle cx="38" cy="14" r="7" fill="#fff"/><text x="38" y="48" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">DO NOT</text><text x="38" y="72" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">USE</text></g>
+        <path d="M288 210 C 270 190, 250 182, 236 176" fill="none" stroke="#14202e" stroke-width="2"/>
+      </svg>
+      <h3>Cracked handle</h3>
+      <p>Can split under force and cut your hand.</p>
+    </div>
+
+    <!-- 2 worn tip -->
+    <div class="tp">
+      <svg width="360" height="300" viewBox="0 0 360 300">
+        <rect x="0" y="0" width="360" height="300" rx="14" fill="#eef1f5"/>
+        <text x="20" y="36" font-size="22" font-weight="700" fill="#1f8a4c">GOOD</text>
+        <rect x="20" y="52" width="230" height="20" rx="4" fill="#9aa4b1" stroke="#5b6675" stroke-width="2"/>
+        <path d="M250 52 l70 6 l0 8 l-70 6 z" fill="#c3cad3" stroke="#5b6675" stroke-width="2"/>
+        <line x1="320" y1="58" x2="320" y2="66" stroke="#14202e" stroke-width="4"/>
+        <text x="20" y="150" font-size="22" font-weight="700" fill="#c8312b">WORN</text>
+        <rect x="20" y="166" width="230" height="20" rx="4" fill="#9aa4b1" stroke="#5b6675" stroke-width="2"/>
+        <path d="M250 166 l60 6 q14 4 0 8 l-60 6 z" fill="#c3cad3" stroke="#5b6675" stroke-width="2"/>
+        <circle cx="300" cy="176" r="34" fill="none" stroke="#c8312b" stroke-width="6"/>
+        <text x="20" y="250" font-size="22" fill="#5b6675">Rounded tip slips out</text>
+        <text x="20" y="278" font-size="22" fill="#5b6675">and strips the screw</text>
+      </svg>
+      <h3>Worn tip</h3>
+      <p>Slips off the screw and into your hand.</p>
+    </div>
+
+    <!-- 3 nicked insulation -->
+    <div class="tp">
+      <svg width="360" height="300" viewBox="0 0 360 300">
+        <rect x="0" y="0" width="360" height="300" rx="14" fill="#eef1f5"/>
+        <rect x="30" y="118" width="120" height="50" rx="22" fill="#c8312b" stroke="#8e1f1a" stroke-width="3"/>
+        <rect x="148" y="130" width="160" height="26" rx="8" fill="#ffd84d" stroke="#b09312" stroke-width="2"/>
+        <rect x="306" y="136" width="30" height="14" rx="3" fill="#9aa4b1" stroke="#5b6675" stroke-width="2"/>
+        <path d="M206 130 l8 10 l6 -10 z" fill="#9aa4b1" stroke="#5b6675" stroke-width="2"/>
+        <circle cx="213" cy="138" r="30" fill="none" stroke="#c8312b" stroke-width="6"/>
+        <g transform="translate(70 128)"><path d="M0 26 l14 -24 l14 24 z" fill="none" stroke="#fff" stroke-width="3"/><path d="M22 26 l14 -24 l14 24 z" fill="none" stroke="#fff" stroke-width="3"/></g>
+        <text x="30" y="214" font-size="22" font-weight="700" fill="#14202e">1,000 V insulated tool</text>
+        <text x="30" y="244" font-size="22" fill="#5b6675">Any nick or cut through the</text>
+        <text x="30" y="270" font-size="22" fill="#5b6675">insulation: no longer rated</text>
+      </svg>
+      <h3>Damaged insulation</h3>
+      <p>A nick means it no longer protects you.</p>
+    </div>
+
+    <!-- 4 torn glove -->
+    <div class="tp">
+      <svg width="360" height="300" viewBox="0 0 360 300">
+        <rect x="0" y="0" width="360" height="300" rx="14" fill="#eef1f5"/>
+        <path d="M120 270 L120 150 Q118 120 132 118 Q146 118 146 140 L146 70 Q146 52 160 52 Q174 52 174 70 L174 58 Q174 40 188 40 Q202 40 202 58 L202 70 Q202 54 216 54 Q230 54 230 72 L230 96 Q230 82 244 82 Q258 82 258 100 L258 200 Q258 240 236 270 Z" fill="#d9c08a" stroke="#8a7240" stroke-width="3"/>
+        <rect x="114" y="250" width="150" height="30" rx="6" fill="#18324f"/>
+        <path d="M168 150 l10 14 l-8 10 l12 16 l-6 16" fill="none" stroke="#14202e" stroke-width="4" stroke-linejoin="round"/>
+        <ellipse cx="174" cy="176" rx="12" ry="26" fill="#eef1f5" stroke="#14202e" stroke-width="2"/>
+        <circle cx="176" cy="176" r="48" fill="none" stroke="#c8312b" stroke-width="6"/>
+      </svg>
+      <h3>Torn gloves</h3>
+      <p>Holes, cuts or worn-through palms: replace.</p>
+    </div>
+  </div>
+
+  <div class="rule">
+    <div class="card bad"><p><b class="x">Red tagged:</b> set it aside. Nobody uses it until it is repaired or replaced.</p></div>
+    <div class="card"><p><b>Your tool:</b> repair or replace it within <b>30 days</b> and show your supervisor.</p></div>
+    <div class="card"><p><b>Company tool:</b> the company replaces it.</p></div>
+  </div>
+  <div class="footer">LT1-C10 · Lesson 1 · Your tool kit · Illustration</div>
+</div>
